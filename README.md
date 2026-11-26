@@ -30,3 +30,24 @@ NextRoadmap organizes what we intend to do and why. Each HCC project has its own
 Status vocabulary: **Proposed**, **Planned**, **Authorized**, **In progress**, **Blocked**, **Verified**, **Deferred**. Use **Verified** only for the specifically tested or reviewed deliverable; a merged architecture document is not a working service. Record blockers and next steps. No credentials, private evidence, personal data or undisclosed vulnerabilities belong in this workspace. Access to private plans is restricted pending review.
 
 Follow [HCC policies](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md), [AI governance](https://github.com/human-centered-computing/.github/blob/main/AI-GOVERNANCE.md), [contribution standards](https://github.com/human-centered-computing/.github/blob/main/CONTRIBUTION-STANDARDS.md), and the project-specific licenses. The initial repository is private; publication and content licensing need appropriate review. The repository uses the organization default AGPL-3.0 license for its own material, subject to applicable third-party and document-specific terms.
+
+## Shared foundation and readiness plans
+
+The following plans are additional proposed prerequisites for the software factory and human-centered oversight. They do not authorize implementation.
+
+| Project | Plan |
+|---|---|
+| NextLife-Framework | [Foundation plan](NextLife-Framework/README.md) |
+| NextID | [Foundation plan](NextID/README.md) |
+| NextRole | [Foundation plan](NextRole/README.md) |
+| NextApproval | [Foundation plan](NextApproval/README.md) |
+| NextTask | [Foundation plan](NextTask/README.md) |
+| NextFlow | [Foundation plan](NextFlow/README.md) |
+| NextIntegration | [Foundation plan](NextIntegration/README.md) |
+| NextStorage | [Foundation plan](NextStorage/README.md) |
+| NextLog | [Foundation plan](NextLog/README.md) |
+| NextMonitor | [Foundation plan](NextMonitor/README.md) |
+| NextVoice | [Foundation plan](NextVoice/README.md) |
+| NextVote | [Foundation plan](NextVote/README.md) |
+
+See [NextDeveloper delivery readiness](NextDeveloper/DELIVERY-READINESS.md) for cross-cutting security, human developer experience, evidence, operational continuity and release requirements.
