@@ -17,6 +17,8 @@ Implementation repository: [NextDeveloper](https://github.com/human-centered-com
 
 ## ND-01 — Java task and role pilot (first implementation)
 
+**Detailed plan:** [ND-01 — Java task and role pilot](ND-01-java-task-role-pilot.md). Status: deferred; planning only. No implementation authorized.
+
 **What:** Build a small dependency-light Java domain prototype. Begin with stable synthetic task, project, actor, role, assignment, source revision, evidence and decision identifiers. Distinguish human, AI and hybrid actors/participants from roles. Use explicit states (proposed, scoped, assigned, in progress, submitted, independent review, human approved, delivered; changes requested, blocked, cancelled). A changed revision invalidates previous approval. Scope, expiry and project constrain grants.
 
 **Why:** Prove the core workflow before adding Spring Boot, durable workflow orchestration, persistence or real AI providers. In-memory domain tests are not authentication or production authorization.
