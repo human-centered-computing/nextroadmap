@@ -17,6 +17,7 @@ NextRoadmap organizes what we intend to do and why. Each HCC project has its own
 | NextContribution | [Contribution verification and blockchain](NextContribution/README.md) |
 | NextAudit | [Independent verification](NextAudit/README.md) |
 | NextResult | [Human-benefit evaluation](NextResult/README.md) |
+| Human-Centered Review Council | [Independent governance and human-benefit oversight (planned)](Human-Centered-Review-Council/README.md) |
 
 ## Planning workflow
 
