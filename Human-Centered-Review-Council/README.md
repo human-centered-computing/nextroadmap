@@ -75,7 +75,7 @@ The charter must define which Council decisions are advisory and which are bindi
 | [NextAudit](../NextAudit/README.md) | Independent integrity and technical evidence review |
 | [NextContribution](../NextContribution/README.md) | Actual contributions and verified attribution, not human-benefit scores |
 | Human-Centered Review Council | Decentralized individual human review and reasoned decisions within approved competence and mandate |
-| NextCouncil (future software, optional) | Tools for case intake, reviewer assignment, deliberation, decisions and audit; the software confers no authority |
+| [NextCouncil](../NextCouncil/README.md) (proposed software) | Tools for case intake, independent reviewer assignment, reasoned decisions, appeals and audit; the software confers no authority. The [private project workspace](https://github.com/human-centered-computing/nextcouncil) exists; implementation is deferred. |
 
 NextAgora remains a discussion and research venue, not the decision-making Council. Keep each integration provider-neutral and respect existing APIs and data boundaries. The Council must also be accountable to independent review and member/community feedback.
 
@@ -89,7 +89,7 @@ NextAgora remains a discussion and research venue, not the decision-making Counc
 | HCRC-01D | Create separate organizational repository after authorization | Correct owner/visibility, approved English docs, privacy and licensing review |
 | HCRC-01E | Pilot one low-risk synthetic HCC project review | Demonstrate a single authorized reviewer can decide an ordinary case; test missing evidence, out-of-scope review, recusals, material disputes, serious risks, correction, appeal and no AI approval; no real release blocked/authorized by simulation |
 | HCRC-01F | Adopt governance and run limited real reviews | Record explicit delegated mandate, actual members/roles, secure access and accountability; evaluate impacts and revise |
-| HCRC-01G | Consider NextCouncil digital tooling | Separate plan, authorization and testing only after human procedure is validated; do not create competing evaluation or voting modules |
+| HCRC-01G | Plan NextCouncil digital tooling | Private workspace created; see [NC-01](../NextCouncil/README.md). Implementation, authorization and testing only after human procedure is validated; do not create competing evaluation or voting modules |
 
 ## 8. Acceptance criteria and current result
 
