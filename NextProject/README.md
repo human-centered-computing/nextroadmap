@@ -1,0 +1,13 @@
+# NextProject
+
+**Status:** Planned.
+
+- [Existing NextProject design](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextProject).
+
+## NP-01 — Approved project execution
+**What / why:** NextRoadmap holds proposed work and criteria; NextProject manages authorized project initiation, scope, resources, tasks, milestones, dependencies, progress, contributions and outcomes. Initially use GitHub Projects and Issues as adapters.
+**Acceptance:** Trace an approved plan to one project and its tasks, maintain stable IDs, links and decision history; avoid duplicate execution or implicit authorization.
+
+## NP-02 — Independent lifecycle service (deferred)
+**What / why:** Add a provider-neutral service as needs mature, while retaining GitHub/local integration.
+**Acceptance:** Export/restore authorized metadata, reconcile conflicts and preserve history and access controls. Measure real benefit with NextResult, not issue counts.
