@@ -18,7 +18,7 @@
 
 **Status:** Proposed; planning only. Implementation requires separate human authorization.
 
-**Goal:** Recognize actual contributions, including contributions made with AI assistance, without turning GitHub activity volume into a score or ranking people.
+**Goal:** Recognize actual contributions, including contributions made with AI assistance, with human benefit as the primary purpose, without turning GitHub activity volume into a score or ranking people.
 
 ### Evaluation unit and collection
 
@@ -29,17 +29,20 @@
 
 ### Proposed pilot rubric
 
-Evaluate each contribution in the context of its type and intended problem; retain a five-dimensional profile rather than an automated person-level ranking. Proposed scale: 0–5 individually per applicable criterion, with 0 meaning evidence of no demonstrated value in that criterion, 1–4 increasing supported value, and 5 strong demonstrated value. Missing evidence is **unknown**, and inapplicable criteria are **N/A**, not zero. Define and calibrate type-specific anchors and weights (if needed) before evaluation.
+Evaluate each contribution in the context of its type and intended problem; retain a six-dimensional profile rather than an automated person-level ranking. Proposed scale: 0–5 individually per applicable criterion, with 0 meaning evidence of no demonstrated value in that criterion, 1–4 increasing supported value, and 5 strong demonstrated value. Missing evidence is **unknown**, and inapplicable criteria are **N/A**, not zero. Define and calibrate type-specific anchors and weights (if needed) before evaluation.
 
 | Criterion | Evidence sought |
 |---|---|
+| Human benefit (primary criterion) | Identified beneficiaries and genuine human needs; expected or demonstrated improvements in dignity, well-being, safety, accessibility, agency, learning, time or public benefit; direct or indirect effects, potential harms, and supporting evidence. Link validated outcomes from NextResult when available. |
 | Problem-solving impact | Relevant requirement, decision, resolved issue or demonstrated improvement |
 | Technical or task-appropriate quality | Review findings, correctness, quality checks or evaluation appropriate to the contribution type |
 | Originality | Evidence of distinct insight or adaptation, with prior work and other contributors credited; routine maintenance remains eligible |
 | Verifiability | Traceable provenance, reproducible tests, supporting artifacts or independently inspectable rationale |
 | Sustainability and maintainability | Reusability, clarity, accessibility, documentation, maintainability or continuing project value |
 
-A score is a contextual assessment of a contribution, not a person's worth, entitlement, productivity total, or measured human benefit. A valuable idea can outweigh activity volume, but no automatic leaderboard, compensation decision or aggregate individual score follows from this pilot. NextResult separately evaluates observed human outcomes.
+Human benefit is the primary criterion, distinct from technical problem-solving impact. Record who is expected to benefit, how, with what evidence, and what harms or rights risks could arise. For enabling work such as maintenance, testing or documentation, trace indirect benefits rather than assuming that absence of direct user contact means absence of benefit. Distinguish expected benefit from observed and independently validated benefit; missing outcome evidence is unknown, not zero or demonstrated benefit. NextResult separately assesses actual human outcomes against a baseline and provides evidence that NextContribution can reference. Technical merit must not cancel unresolved rights or safety concerns.
+
+A score is a contextual assessment of a contribution, not a person's worth, entitlement, productivity total, or independent proof of measured human benefit. A valuable idea can outweigh activity volume, but no automatic leaderboard, compensation decision or aggregate individual score follows from this pilot.
 
 ### Pilot workflow
 
@@ -54,5 +57,6 @@ A score is a contextual assessment of a contribution, not a person's worth, enti
 - One contribution with many commits is not scored repeatedly; a single PR with multiple meaningful contributions preserves their separate attribution.
 - Ideas, documentation, reviews and tests without commits can be recorded; human, AI and hybrid roles are distinguished without conflating uploader with author.
 - Rubric evidence, unknowns, applicability, reviewer reasoning and exact revision are inspectable; missing evidence cannot silently become a low score.
-- Independent review, corrections, disputes and appeals are demonstrated; no automatic ranking or inference of legal rights or human benefit.
+- Human benefit is explicitly assessed, with direct and indirect beneficiaries, expected versus observed outcomes, evidence and potential harms distinguished; GitHub activity alone cannot demonstrate human benefit.
+- Independent review, corrections, disputes and appeals are demonstrated; no automatic ranking or inference of legal rights or human benefit from activity.
 - A pilot evaluation report documents agreement, limitations and any rubric revisions. A merged plan is not an implemented or validated service.
