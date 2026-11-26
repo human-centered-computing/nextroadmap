@@ -6,9 +6,9 @@
 
 ## Verified baseline
 
-The reviewed NextRoadmap main branch contains seven project plans. NextDeveloper has a merged architecture, advisory repository guard, Local Git templates and task/contribution contract, but no operational factory. NextLife contains application workspaces and a Core catalog; documentation alone is not evidence of migrated or deployed services. The initial GitHub private/free-plan branch rules were not enforceable when examined. No change to billing, repository visibility, privileges, or actual deployment is in scope.
+At the start of this gap review, the NextRoadmap main branch contained seven project plans. NextDeveloper has a merged architecture, advisory repository guard, Local Git templates and task/contribution contract, but no operational factory. NextLife contains application workspaces and a Core catalog; documentation alone is not evidence of migrated or deployed services. The initial GitHub private/free-plan branch rules were not enforceable when examined. No change to billing, repository visibility, privileges, or actual deployment is in scope.
 
-Existing open reviews remain untouched: [ND-01 detailed Java pilot](https://github.com/human-centered-computing/nextroadmap/pull/2) and [Human-Centered Review Council plan](https://github.com/human-centered-computing/nextroadmap/pull/3). They are proposed plans, not activated features or authorities.
+Related planning reviews, since merged with human approval: [ND-01 detailed Java pilot](https://github.com/human-centered-computing/nextroadmap/pull/2) and [Human-Centered Review Council plan](https://github.com/human-centered-computing/nextroadmap/pull/3). They are proposed plans, not activated features or authorities.
 
 ## Gaps and priority
 
