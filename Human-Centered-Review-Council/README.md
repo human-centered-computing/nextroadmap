@@ -1,7 +1,7 @@
 # Human-Centered Review Council
 
 **Plan ID:** HCRC-01  
-**Status:** Proposed / deferred implementation — planning only.  
+**Status:** Proposed governance / deferred activation — private founding workspace created; no members appointed.  
 **Decision date:** 2026-11-26  
 **Owner:** Human-Centered Computing (HCC); the accountable human and member appointments will be recorded after approval of the charter.
 
@@ -13,27 +13,27 @@ The proposed body has no governmental or statutory power by virtue of its name, 
 
 ## 2. Proposed repository structure
 
-After separate human authorization, create an independent HCC repository named `human-centered-review-council`. English is the canonical language. The following are planned documents, not existing institutions, appointees or decisions.
+The independent private repository `human-centered-review-council` and secret GitHub team were created with human authorization. English is the canonical language. The following are proposed governance documents for review, not an active institution, appointees or decisions.
 
 | Path | Purpose |
 |---|---|
 | `README.md` | Mission, status, governance and public navigation |
 | `CHARTER.md` | Mandate, jurisdiction, authority, limitations, independence and accountability |
 | `MEMBERSHIP.md` | Eligibility, nominations, selection, terms, rotation, removal and representation |
-| `PROCEDURES.md` | Agenda, case intake, quorum, deliberation, voting, recusals, escalation and appeals |
+| `PROCEDURES.md` | Case intake, scoped individual review, recusals, escalation and appeals |
 | `HUMAN-BENEFIT-STANDARD.md` | Evidence and evaluation framework, rights safeguards, uncertainty and review thresholds |
 | `templates/REVIEW.md` | Proposal, scope, evidence, review questions, findings, decision and follow-up |
 | `reviews/` | Authorized, appropriately protected review summaries and remediation tracking |
 | `decisions/` | Versioned reasoned decisions, dissent, corrections and review outcomes |
 
-The initial repository should remain private until privacy, security and publication review; publish safe records and standards only after authorization. Never put confidential case material, personal data or vulnerability details in public repository history. A protected evidence store is a separate future requirement. No separate repository has been created by this plan.
+The initial repository should remain private until privacy, security and publication review; publish safe records and standards only after authorization. Never put confidential case material, personal data or vulnerability details in public repository history. A protected evidence store is a separate future requirement. The founding repository and team exist; no formal member appointment, new access grant or decision authority is active.
 
 ## 3. Governance, membership and independence
 
 - Recruit a multidisciplinary body: people affected by the work, technical specialists, domain practitioners, human-rights/ethics/accessibility and evaluation expertise, with appropriate representation for underserved groups. Community participation must be accessible and not merely symbolic.
-- Proposed initial scale: five to seven voting human members, subject to approved selection, availability, independence and mandate. Define eligibility, published selection process, term lengths, rotation, succession, transparent removal and an appropriately independent appointment mechanism before activation. No people have been nominated or appointed.
-- Each case has a chair, independent reviewer(s), and accountable decision owner. Authors, direct beneficiaries with material conflicts, project owners evaluating their own work and other conflicted members disclose and recuse from the independent decision. Require qualified independent review; if unavailable, hold the decision rather than claim independence.
-- Propose a quorum of a majority of eligible non-conflicted voting members, with a minimum of three independent people and appropriate expertise; ordinary decisions by majority of votes cast under approved rules. Define abstentions, ties, dissent and enhanced thresholds for charter amendments or high-risk decisions before adoption. A lack of quorum is a deferred decision, never automatic approval.
+- No fixed membership size, president, chair, deputy or standing hierarchy. Members are real humans admitted progressively through an approved independent selection process. Define eligibility, publication and privacy rules, terms, renewal, removal and appeals. Record each member's competence and delegated authority. No people have been formally nominated or appointed.
+- Each case has an authorized independent human reviewer with the relevant competence and delegated decision scope. Members may take cases asynchronously; case coordination is administrative, not leadership. Authors, project owners evaluating their own work and others with material conflicts disclose and recuse. If competence, independence or authority is missing, defer the case.
+- An ordinary review may be approved by one eligible, qualified, non-conflicted human member within documented authority; no full meeting, quorum or collective vote is required. Serious risks, material disputes or missing competence require additional independent review or escalation before approval. Unresolved serious rights or safety concerns cannot be overridden. Charter changes require a documented independent review and accountable HCC human approval, not a compulsory Council-wide vote.
 - AI may help retrieve evidence, translate, summarize, identify counterevidence and compare alternatives, but it is not a member, has no vote, cannot issue binding decisions and cannot silently alter its criteria or review itself. Humans decide and record their reasoning.
 - Provide a confidential means to raise concerns, accessible correction and appeal; appeals must be considered by non-conflicted reviewers who were not responsible for the original decision where feasible. Protect participants from retaliation and prohibit automated ranking of people.
 
@@ -58,7 +58,7 @@ Define context-specific baselines, indicators, expected change, sampling and rev
 2. **During development:** Review changed scope, evidence, accessibility, security and ethical risks at appropriate milestones. Obtain independently reviewed technical results; do not redesign the delivery workflow or take ownership of source code.
 3. **Before release:** Assess relevant human-impact safeguards and evidence for the exact revision; produce a reasoned approval, conditional approval (conditions verified before authorized release), request for correction, deferred decision for insufficient evidence, or recommendation/decision to withhold release within expressly delegated internal authority.
 4. **After deployment:** Review actual user experience and outcomes against baseline, including unintended harm and differing groups. Recommend corrections and repeat measurement. Material changes trigger a new review.
-5. **Accountability:** Record case ID, scope and revision, review participants and recusals, evidence references and restrictions, findings, uncertainty, votes/decision, dissent, conditions, appeal, follow-up owner and due date. Corrections are new documented decisions, not concealed rewrites. Escalate serious safety or rights concerns through authorized channels.
+5. **Accountability:** Record case ID, scope and revision, responsible authorized reviewer and competence, recusals, evidence references and restrictions, findings, uncertainty, reasoned decision, material objections, escalation, conditions, appeal, follow-up owner and due date. Corrections are new documented decisions, not concealed rewrites. Escalate serious safety or rights concerns through authorized channels.
 
 The charter must define which Council decisions are advisory and which are binding internally. Until adoption, all findings are proposals and no authority to stop or approve a release is presumed. An approved internal release gate requires separately implemented and tested enforcement; a repository or PR alone is not enforcement.
 
@@ -70,11 +70,11 @@ The charter must define which Council decisions are advisory and which are bindi
 | NextProject | Authorized project lifecycle, corrective tasks and follow-up |
 | NextDeveloper / NextCode | Separate production and evidence; no self-approval |
 | NextVoice | Individual experiences, feedback and objections |
-| NextVote | Authorized human consultation and voting, preserving vote privacy |
+| NextVote | Separate authorized human consultation or voting where needed, not a routine Council approval prerequisite |
 | [NextResult](../NextResult/README.md) | Human-benefit measurements and evaluation evidence |
 | [NextAudit](../NextAudit/README.md) | Independent integrity and technical evidence review |
 | [NextContribution](../NextContribution/README.md) | Actual contributions and verified attribution, not human-benefit scores |
-| Human-Centered Review Council | Independent human deliberation and reasoned decisions under its approved mandate |
+| Human-Centered Review Council | Decentralized individual human review and reasoned decisions within approved competence and mandate |
 | NextCouncil (future software, optional) | Tools for case intake, reviewer assignment, deliberation, decisions and audit; the software confers no authority |
 
 NextAgora remains a discussion and research venue, not the decision-making Council. Keep each integration provider-neutral and respect existing APIs and data boundaries. The Council must also be accountable to independent review and member/community feedback.
@@ -84,10 +84,10 @@ NextAgora remains a discussion and research venue, not the decision-making Counc
 | Stage | What | Why / acceptance |
 |---|---|---|
 | HCRC-01A | Draft charter, mandate and relationship to HCC policies | Human review resolves authority, independence and limits; record rationale |
-| HCRC-01B | Establish membership, selection and procedural rules | Validate representation, quorum, conflict handling, accessibility and appeal; no fictitious members |
+| HCRC-01B | Establish membership, selection and procedural rules | Validate representation, delegated individual authority, conflict handling, independent escalation, accessibility and appeal; no fictitious members |
 | HCRC-01C | Define benefit standard and review templates | Baseline, evidence, rights/harm and uncertainty criteria traceable to NextResult; stakeholder review |
 | HCRC-01D | Create separate organizational repository after authorization | Correct owner/visibility, approved English docs, privacy and licensing review |
-| HCRC-01E | Pilot one low-risk synthetic HCC project review | Demonstrate missing evidence, recusals, dissent, correction, appeal, no AI vote and qualified independent review; no real release blocked/authorized by simulation |
+| HCRC-01E | Pilot one low-risk synthetic HCC project review | Demonstrate a single authorized reviewer can decide an ordinary case; test missing evidence, out-of-scope review, recusals, material disputes, serious risks, correction, appeal and no AI approval; no real release blocked/authorized by simulation |
 | HCRC-01F | Adopt governance and run limited real reviews | Record explicit delegated mandate, actual members/roles, secure access and accountability; evaluate impacts and revise |
 | HCRC-01G | Consider NextCouncil digital tooling | Separate plan, authorization and testing only after human procedure is validated; do not create competing evaluation or voting modules |
 
@@ -95,6 +95,6 @@ NextAgora remains a discussion and research venue, not the decision-making Counc
 
 - Charter, membership and decision procedures reviewed and separately approved; accountable decision authority and conflict protections verified.
 - A sample benefit review shows pre/post indicators and affected-person evidence, uncertainty, harms and correction handling; lack of evidence does not yield approval.
-- Independent audit verifies evidence for exact revision; AI cannot vote or bypass human review. A conflicted member cannot establish quorum or decide their own case.
+- Independent audit verifies evidence for exact revision; AI cannot vote or bypass human review. A conflicted or out-of-scope member cannot approve; one eligible independent member can decide an ordinary case without meeting or voting. Material disputes and serious unresolved risks require further independent review.
 - Safe records, access restrictions and appeal/corrections demonstrated; public summaries contain no unauthorized sensitive data.
-- No actual appointment, legal power, new repository, digital tool, enforcement, spending or deployment claimed. All stages remain planned/deferred; obtain human authorization before implementation.
+- The founding repository and team exist; governance documents remain proposed pending human adoption. No actual appointment, legal power, review decision, runtime tool, enforcement, spending or deployment is claimed. Remaining activation stages are deferred pending human authorization and verification.
