@@ -31,11 +31,11 @@ The initial repository should remain private until privacy, security and publica
 ## 3. Governance, membership and independence
 
 - Recruit a multidisciplinary body: people affected by the work, technical specialists, domain practitioners, human-rights/ethics/accessibility and evaluation expertise, with appropriate representation for underserved groups. Community participation must be accessible and not merely symbolic.
-- No fixed membership size, president, chair, deputy or standing hierarchy. Members are real humans admitted progressively through an approved independent selection process. Define eligibility, publication and privacy rules, terms, renewal, removal and appeals. Record each member's competence and delegated authority. No people have been formally nominated or appointed.
+- No fixed membership size, president, chair, deputy or standing hierarchy. The HCC founder selects real human Council members progressively and exclusively from existing Human-Centered Computing (HCC) members under published eligibility, independence, conflict, consent and privacy rules. Define terms, renewal, removal and appeals. Record and make independently reviewable each selection rationale, confirmed HCC membership, competence, conflicts, consent and delegated authority. Defer contested appointments or scope changes pending independent scrutiny of material conflicts or objections. The founder's selection authority is not a Council leadership role and does not confer authority to direct or overturn independent case decisions. No people have been formally nominated or appointed.
 - Each case has an authorized independent human reviewer with the relevant competence and delegated decision scope. Members may take cases asynchronously; case coordination is administrative, not leadership. Authors, project owners evaluating their own work and others with material conflicts disclose and recuse. If competence, independence or authority is missing, defer the case.
 - An ordinary review may be approved by one eligible, qualified, non-conflicted human member within documented authority; no full meeting, quorum or collective vote is required. Serious risks, material disputes or missing competence require additional independent review or escalation before approval. Unresolved serious rights or safety concerns cannot be overridden. Charter changes require a documented independent review and accountable HCC human approval, not a compulsory Council-wide vote.
 - AI may help retrieve evidence, translate, summarize, identify counterevidence and compare alternatives, but it is not a member, has no vote, cannot issue binding decisions and cannot silently alter its criteria or review itself. Humans decide and record their reasoning.
-- Provide a confidential means to raise concerns, accessible correction and appeal; appeals must be considered by non-conflicted reviewers who were not responsible for the original decision where feasible. Protect participants from retaliation and prohibit automated ranking of people.
+- Provide a confidential means to raise concerns, accessible correction and appeal; appeals must be considered by qualified, independent, non-conflicted Council members who did not participate in the original contested decision. If none is available, defer the appeal and disputed authorization pending independent review; no founder intervention or original reviewer may override that requirement. Protect participants from retaliation and prohibit automated ranking of people.
 
 ## 4. Human-benefit evaluation
 
@@ -84,7 +84,7 @@ NextAgora remains a discussion and research venue, not the decision-making Counc
 | Stage | What | Why / acceptance |
 |---|---|---|
 | HCRC-01A | Draft charter, mandate and relationship to HCC policies | Human review resolves authority, independence and limits; record rationale |
-| HCRC-01B | Establish membership, selection and procedural rules | Validate representation, delegated individual authority, conflict handling, independent escalation, accessibility and appeal; no fictitious members |
+| HCRC-01B | Establish membership, selection and procedural rules | Validate founder selection exclusively from existing HCC members, independently reviewable selection and scope records, representation, delegated individual authority, conflict handling, independent escalation, accessibility and mandatory independent appeal; no fictitious members |
 | HCRC-01C | Define benefit standard and review templates | Baseline, evidence, rights/harm and uncertainty criteria traceable to NextResult; stakeholder review |
 | HCRC-01D | Create separate organizational repository after authorization | Correct owner/visibility, approved English docs, privacy and licensing review |
 | HCRC-01E | Pilot one low-risk synthetic HCC project review | Demonstrate a single authorized reviewer can decide an ordinary case; test missing evidence, out-of-scope review, recusals, material disputes, serious risks, correction, appeal and no AI approval; no real release blocked/authorized by simulation |
@@ -93,7 +93,7 @@ NextAgora remains a discussion and research venue, not the decision-making Counc
 
 ## 8. Acceptance criteria and current result
 
-- Charter, membership and decision procedures reviewed and separately approved; accountable decision authority and conflict protections verified.
+- Charter, membership and decision procedures reviewed and separately approved; founder-led selection from existing HCC members, independent selection-record scrutiny, accountable decision authority, conflict protections and independent appeals verified.
 - A sample benefit review shows pre/post indicators and affected-person evidence, uncertainty, harms and correction handling; lack of evidence does not yield approval.
 - Independent audit verifies evidence for exact revision; AI cannot vote or bypass human review. A conflicted or out-of-scope member cannot approve; one eligible independent member can decide an ordinary case without meeting or voting. Material disputes and serious unresolved risks require further independent review.
 - Safe records, access restrictions and appeal/corrections demonstrated; public summaries contain no unauthorized sensitive data.
