@@ -1,0 +1,9 @@
+# NextResult
+
+**Status:** Planned.
+
+- [Existing NextResult design](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult).
+
+## NR-01 — Human-benefit evaluation
+**What / why:** Define human-centered baseline and measurable outcomes before interventions. Collect authorized feedback, evidence of benefits and harms, uncertainty and alternative explanations; independent human review of any AI-supported analysis.
+**Acceptance:** Explicit criteria and reproducible evidence, accessibility and privacy review, appeal/correction; no conflation of commits, task completion, contribution receipts or model scores with actual benefit. Publish only approved safe results.
