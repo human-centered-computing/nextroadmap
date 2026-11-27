@@ -1,0 +1,31 @@
+# NextArchitecture — specialist workspace analysis
+- Plan ID: NEXTARCHITECTURE-A01
+- Date: 2026-11-27
+- Status: private founding documentation repository created and bilingual root README/work template recorded. Runtime implementation remains proposed.
+- Independent repository: [NextArchitecture](https://github.com/human-centered-computing/nextarchitecture); accountable human: HCC maintainer; independent reviewer per authorized task.
+- Related: [NextDeveloper role-to-workspace mapping](../NextDeveloper/ROLE-WORKSPACES.md), [HCC engineering standards](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md).
+
+## 1. Human need and goal
+The independent technical architecture workspace of NextLife, serving all HCC projects. Define reviewed architecture decisions, service boundaries, data and API/event contracts, interoperability, technical risks and reproducible design trade-offs. The aim is improved human benefit, traceability and independent review of specialist work without turning a documentation workspace into a runtime dependency.
+
+## 2. Current state and gap
+Root standards, bilingual README and project record template exist. No task execution engine, automated integration, deployed agent, verified pilot or production permission. Per-project authorized work is not yet initiated.
+
+## 3. Alternatives and reuse
+Evaluate reuse of existing product records, GitHub Issues/PRs and plain Markdown templates first; compare dedicated tools or native integration only after documenting real need, maintenance, cost, exact version/license, privacy, interoperability and human benefit. No third-party component selected or approved. Reuse HCC governance, project IDs and NextRoadmap analysis rather than duplicating records.
+
+## 4. Ownership and boundaries
+NextRoadmap owns needs and plans; HCTA leads human-centered transformation; NextArchitecture owns technical design records, not source code, approval or deployment. Role: Architect; authorized human/AI/hybrid actor; human approver human-only. Each project uses a stable directory in the dedicated workspace. Keep source and operational configuration in appropriate product repositories; respect restricted data and independent evidence review.
+
+## 5. Proposed work and sequence
+- Architecture decision records (ADRs), alternatives, trade-offs and versioned interface contracts.
+- Domain boundaries, dependency diagrams, data ownership, resilience and compatibility; avoid premature complexity.
+- Trace implementation constraints to the approved human need; coordinate with HCTA, NextDesign, NextOpenSource, NextSecurity and NextDevOps.
+- Record decision rationale, evidence, exact revisions, review results and unresolved risks.
+Begin with a human-authorized pilot for an existing project, baseline and explicit non-goals; independent review before claims of readiness. No development or deployment authorization is implied.
+
+## 6. Acceptance and human benefit
+Verify exact revision, scope, evidence traceability, accessible bilingual navigation, correct project directory, measurable acceptance criteria and independent reviewer decision. Evaluate reduced rework, errors and risk alongside actual affected people's needs; record adverse effects and uncertainty. NextResult and NextAudit independently evaluate outcomes/evidence when integrated.
+
+## 7. Review
+Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.

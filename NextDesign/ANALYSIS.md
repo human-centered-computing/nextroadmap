@@ -1,0 +1,31 @@
+# NextDesign — specialist workspace analysis
+- Plan ID: NEXTDESIGN-A01
+- Date: 2026-11-27
+- Status: private founding documentation repository created and bilingual root README/work template recorded. Runtime implementation remains proposed.
+- Independent repository: [NextDesign](https://github.com/human-centered-computing/nextdesign); accountable human: HCC maintainer; independent reviewer per authorized task.
+- Related: [NextDeveloper role-to-workspace mapping](../NextDeveloper/ROLE-WORKSPACES.md), [HCC engineering standards](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md).
+
+## 1. Human need and goal
+The independent user experience, interface design and accessibility workspace of NextLife, serving all HCC projects. Research human needs and tasks, design original interfaces, and evaluate usability, inclusion and localization. The aim is improved human benefit, traceability and independent review of specialist work without turning a documentation workspace into a runtime dependency.
+
+## 2. Current state and gap
+Root standards, bilingual README and project record template exist. No task execution engine, automated integration, deployed agent, verified pilot or production permission. Per-project authorized work is not yet initiated.
+
+## 3. Alternatives and reuse
+Evaluate reuse of existing product records, GitHub Issues/PRs and plain Markdown templates first; compare dedicated tools or native integration only after documenting real need, maintenance, cost, exact version/license, privacy, interoperability and human benefit. No third-party component selected or approved. Reuse HCC governance, project IDs and NextRoadmap analysis rather than duplicating records.
+
+## 4. Ownership and boundaries
+NextRoadmap owns requirements; NextDesign owns UX/UI design work and evidence. Product repositories own assets and implementation; NextSecurity independently verifies acceptance. Do not copy proprietary interfaces. Role: UX/UI designer; authorized human/AI/hybrid actor; human approver human-only. Each project uses a stable directory in the dedicated workspace. Keep source and operational configuration in appropriate product repositories; respect restricted data and independent evidence review.
+
+## 5. Proposed work and sequence
+- Authorized user research, task flows, information architecture and design alternatives.
+- Product-specific design identity, components, accessibility, responsive behavior, keyboard operation and language/localization requirements.
+- Prototype and usability evaluation records with consent and minimized personal data; link evidence and design versions.
+- Human approval of design concept; coordinate with HCTA, Architect and NextSecurity for independent acceptance tests.
+Begin with a human-authorized pilot for an existing project, baseline and explicit non-goals; independent review before claims of readiness. No development or deployment authorization is implied.
+
+## 6. Acceptance and human benefit
+Verify exact revision, scope, evidence traceability, accessible bilingual navigation, correct project directory, measurable acceptance criteria and independent reviewer decision. Evaluate reduced rework, errors and risk alongside actual affected people's needs; record adverse effects and uncertainty. NextResult and NextAudit independently evaluate outcomes/evidence when integrated.
+
+## 7. Review
+Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.

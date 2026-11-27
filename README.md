@@ -1,5 +1,7 @@
 # NextRoadmap
 
+[English](README.md) · [Türkçe](README.tr.md)
+
 **The analysis and roadmap planning module of NextLife, serving the entire Human-Centered Computing (HCC) ecosystem.**
 
 ## What is NextRoadmap?
@@ -12,7 +14,7 @@ Every project has its own directory (project submenu), with its own analysis, re
 
 NextProject manages authorized project execution; NextDeveloper coordinates software delivery; NextContribution verifies attribution; NextAudit audits evidence; and NextResult evaluates actual human benefit. Implementation, source code, tests, releases and operational ownership remain in each project's independent repository. NextRoadmap does not replace these systems and is not a runtime dependency.
 
-English is the canonical language for all plans, technical requirements, milestones and decisions.
+English is the canonical language for all plans, technical requirements, milestones and decisions. The root README and its Turkish translation follow the [HCC bilingual documentation standard](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md#bilingual-repository-documentation).
 
 ## Analysis standards and project directories
 
@@ -79,7 +81,11 @@ Analysis is maintained **separately in each project directory**, following the p
 
 - [Human-Centered-Computing](Human-Centered-Computing/ANALYSIS.md)
 - [NextRoadmap](NextRoadmap/ANALYSIS.md)
-- [NextSecurity (proposed independent project)](NextSecurity/ANALYSIS.md)
+- [NextSecurity](NextSecurity/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextsecurity)
+- [NextArchitecture](NextArchitecture/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextarchitecture)
+- [NextDesign](NextDesign/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextdesign)
+- [NextOpenSource](NextOpenSource/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextopensource)
+- [NextDevOps](NextDevOps/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextdevops)
 - [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
 - [NextCouncil](NextCouncil/ANALYSIS.md)
 - [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
