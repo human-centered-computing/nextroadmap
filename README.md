@@ -1,10 +1,18 @@
 # NextRoadmap
 
-**Shared, independent planning workspace for Human-Centered Computing (HCC).**
+**The analysis and roadmap planning module of NextLife, serving the entire Human-Centered Computing (HCC) ecosystem.**
+
+## What is NextRoadmap?
+
+NextRoadmap is the first-stage analysis, research and planning module of NextLife. It is where we decide **what should be done, why it matters to people, what already exists, what is missing, which open-source components can be reused or adapted, and what must be developed independently** before authorizing implementation. It provides a shared, independently maintained planning workspace for all HCC projects, including projects outside NextLife itself.
+
+Every project has its own directory (project submenu), with its own analysis, requirements, alternatives, dependencies, risks, milestones, decisions and measurable human-benefit and acceptance criteria. The root README is the navigation entry point, not a single combined analysis replacing individual project records. Existing Core repositories, upstream licenses, localization and product-specific design are examined at this stage.
+
+**Current phase: analysis and planning.** NextRoadmap is initially a private GitHub documentation workspace and a proposed NextLife module, not an implemented application. Analysis or a merged plan does not authorize development. An accountable human must review the relevant project analysis and explicitly authorize implementation before work moves forward.
+
+NextProject manages authorized project execution; NextDeveloper coordinates software delivery; NextContribution verifies attribution; NextAudit audits evidence; and NextResult evaluates actual human benefit. Implementation, source code, tests, releases and operational ownership remain in each project's independent repository. NextRoadmap does not replace these systems and is not a runtime dependency.
 
 English is the canonical language for all plans, technical requirements, milestones and decisions.
-
-NextRoadmap organizes what we intend to do and why. Each HCC project has its own directory here; implementation, source code, tests, releases and operational ownership stay in the relevant project's independent repository. NextProject manages authorized project execution, NextDeveloper coordinates software delivery, NextContribution verifies attribution, NextAudit audits evidence, and NextResult evaluates real human benefit. NextRoadmap does not replace any of those systems and is not a runtime dependency.
 
 ## Project plans
 
