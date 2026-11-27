@@ -52,3 +52,55 @@ The following plans are additional proposed prerequisites for the software facto
 | NextVote | [Foundation plan](NextVote/README.md) |
 
 See [NextDeveloper delivery readiness](NextDeveloper/DELIVERY-READINESS.md) for cross-cutting security, human developer experience, evidence, operational continuity and release requirements.
+
+## Project-specific analysis register (2026-11-27)
+
+Analysis is maintained **separately in each project directory**, following the planning template and existing HCC rules. The following register is navigation only, not a combined project analysis. All findings and candidate choices are proposals, not implementation authorization. Keep NextRoadmap private. See the [Core–product adaptation reference](NextLife-Framework/CORE-PRODUCT-ANALYSIS.md), based on the observed NextID upstream/Core/product separation.
+
+### Organization and independent projects
+
+- [Human-Centered-Computing](Human-Centered-Computing/ANALYSIS.md)
+- [NextRoadmap](NextRoadmap/ANALYSIS.md)
+- [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
+- [NextCouncil](NextCouncil/ANALYSIS.md)
+- [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
+- [Tapetum-Sentinel](Tapetum-Sentinel/ANALYSIS.md)
+- [Human-Centered-Universe](Human-Centered-Universe/ANALYSIS.md)
+- [PII-Shield](PII-Shield/ANALYSIS.md)
+- [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
+
+### NextLife workspaces (31)
+
+- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
+- [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
+- [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog
+- [NextTask](NextTask/ANALYSIS.md) — NextID, NextRole, NextVoice, NextProject
+- [NextFlow](NextFlow/ANALYSIS.md) — NextApproval, NextTask, NextIntegration
+- [NextIntegration](NextIntegration/ANALYSIS.md) — NextID, NextRole, NextLog
+- [NextStorage](NextStorage/ANALYSIS.md) — NextID, NextRole, NextArchive
+- [NextLog](NextLog/ANALYSIS.md) — NextID, NextRole, NextMonitor, NextAudit
+- [NextMonitor](NextMonitor/ANALYSIS.md) — NextLog, NextIntegration
+- [NextAI](NextAI/ANALYSIS.md) — NextID, NextRole, NextAudit, NextDeveloper
+- [NextDeveloper](NextDeveloper/ANALYSIS.md) — NextCode, NextAI, NextProject, NextContribution, NextAudit, NextResult
+- [NextCode](NextCode/ANALYSIS.md) — NextDeveloper, NextID, NextRole
+- [NextContribution](NextContribution/ANALYSIS.md) — NextDeveloper, NextCode, NextAudit, NextResult, NextID
+- [NextAudit](NextAudit/ANALYSIS.md) — NextContribution, NextResult, NextLog, NextID, NextRole
+- [NextResult](NextResult/ANALYSIS.md) — NextVoice, NextVote, NextProject, NextAudit
+- [NextProject](NextProject/ANALYSIS.md) — NextVoice, NextTask, NextApproval, NextResult
+- [NextVoice](NextVoice/ANALYSIS.md) — NextForm, NextTask, NextProject, NextResult
+- [NextVote](NextVote/ANALYSIS.md) — NextID, NextRole, NextResult, NextForm
+- [NextAgora](NextAgora/ANALYSIS.md) — Human-Centered-Universe, NextKnowledge, NextContribution
+- [NextDocs](NextDocs/ANALYSIS.md) — NextStorage, NextSearch, NextApproval, NextArchive
+- [NextForm](NextForm/ANALYSIS.md) — NextID, NextData, NextVoice, NextVote
+- [NextArchive](NextArchive/ANALYSIS.md) — NextDocs, NextStorage, NextSearch, NextAudit
+- [NextData](NextData/ANALYSIS.md) — NextIntegration, NextRole, NextAudit
+- [NextKnowledge](NextKnowledge/ANALYSIS.md) — NextSearch, NextDocs, NextAI
+- [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
+- [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
+- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
+- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
+- [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
+- [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
+
+All project candidates require exact version/license and independent evaluation. The original per-project roadmaps remain authoritative for approved milestones; analysis supplements them and does not silently overwrite any decision.

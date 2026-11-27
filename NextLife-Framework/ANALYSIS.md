@@ -1,0 +1,14 @@
+# NextLife Framework — system-wide baseline
+- Plan ID: NLF-A01
+- Status: Proposed / analysis only, 2026-11-27.
+- Existing [foundation roadmap](README.md), [Core-product assessment](CORE-PRODUCT-ANALYSIS.md).
+- Evidence: [Framework README](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.md), [Core catalog](https://github.com/human-centered-computing/nextlife-framework/blob/main/Core/README.md), [personal NextLife](https://github.com/muratdelen/NextLife).
+
+## What and why
+A modular ecosystem for institutional human-centered transformation. Verified repository baseline: 28 application scaffolds plus three project workspaces (NextAgora, NextCode, NextContribution); three pinned Core submodules. Most are documentation, not operating services. The personal account contains distinct Core and deployment/workspace projects; review their actual maturity and do not claim that code has been migrated.
+
+## Future plan
+Use project-specific analysis records linked in the root index. P0: identity, role, organizational/person boundaries, approval, secure storage/logging, factory scope, AI/provider restrictions and human-benefit/evidence design. P1: tasks, workflow, integration, monitoring, forms, voice and source continuity. P2: downstream document/search/data/knowledge/reporting, participation and communication. These priorities organize analysis and dependency decisions, not deadlines or implementation permission; synthetic pilots can proceed independently after authorization. NextDeveloper, NextCode, NextAI and NextProject remain independently owned domains; NextLife is an independent product, not the factory.
+
+## Acceptance
+Each module has a source reference, candidate reuse/native scope, risks, dependency boundaries and an outcome measure. Define a portable API/event contract, avoid duplicate databases and ownership; retain separate product-specific UX. Before implementation, review licenses, exact version, security, data ownership, cost, capacity, accessibility, rollback and independent acceptance. Measure time, error, access and user benefit against baseline rather than count services. All work remains planning only.
