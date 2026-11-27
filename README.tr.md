@@ -97,6 +97,7 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 
 ### NextLife çalışma alanları (31)
 
+- [NextConfig](NextConfig/ANALYSIS.md) — [bağımsız gizli kurum yapılandırma alanı](https://github.com/human-centered-computing/nextconfig)
 - [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
 - [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
 - [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog

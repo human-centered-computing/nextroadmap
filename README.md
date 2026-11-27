@@ -97,6 +97,7 @@ Analysis is maintained **separately in each project directory**, following the p
 
 ### NextLife workspaces (31)
 
+- [NextConfig](NextConfig/ANALYSIS.md) — [independent private institution configuration workspace](https://github.com/human-centered-computing/nextconfig)
 - [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
 - [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
 - [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog
