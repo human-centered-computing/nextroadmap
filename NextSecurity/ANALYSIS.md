@@ -1,7 +1,7 @@
 # NextSecurity — independent test and security project analysis
 - Plan ID: NSE-A01
-- Status: Proposed / analysis only, 2026-11-27.
-- Accountable owner: HCC human maintainer; implementation repository and independent reviewer to be recorded if created.
+- Status: private founding documentation workspace created; implementation remains proposed, 2026-11-27.
+- Accountable owner: HCC human maintainer; [independent repository](https://github.com/human-centered-computing/nextsecurity); independent reviewer to be recorded for specific authorized work.
 - Context: [NextDeveloper roles](https://github.com/human-centered-computing/nextdeveloper/blob/main/agents/README.md) and [HCC security policy](https://github.com/human-centered-computing/.github/blob/main/SECURITY.md).
 
 ## Purpose

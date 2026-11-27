@@ -1,0 +1,31 @@
+# NextDevOps — specialist workspace analysis
+- Plan ID: NEXTDEVOPS-A01
+- Date: 2026-11-27
+- Status: private founding documentation repository created and bilingual root README/work template recorded. Runtime implementation remains proposed.
+- Independent repository: [NextDevOps](https://github.com/human-centered-computing/nextdevops); accountable human: HCC maintainer; independent reviewer per authorized task.
+- Related: [NextDeveloper role-to-workspace mapping](../NextDeveloper/ROLE-WORKSPACES.md), [HCC engineering standards](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md).
+
+## 1. Human need and goal
+The independent build, release preparation and operational continuity workspace of NextLife, serving all HCC projects. Plan reproducible builds, delivery, environments, observability, backup/restore and local continuity without autonomous production access. The aim is improved human benefit, traceability and independent review of specialist work without turning a documentation workspace into a runtime dependency.
+
+## 2. Current state and gap
+Root standards, bilingual README and project record template exist. No task execution engine, automated integration, deployed agent, verified pilot or production permission. Per-project authorized work is not yet initiated.
+
+## 3. Alternatives and reuse
+Evaluate reuse of existing product records, GitHub Issues/PRs and plain Markdown templates first; compare dedicated tools or native integration only after documenting real need, maintenance, cost, exact version/license, privacy, interoperability and human benefit. No third-party component selected or approved. Reuse HCC governance, project IDs and NextRoadmap analysis rather than duplicating records.
+
+## 4. Ownership and boundaries
+NextRoadmap owns planning; NextDevOps owns operational work records; actual CI/CD and environment configuration stay in the relevant authorized repository/environment. No deployment, credentials or production access by default. Role: DevOps; authorized human/AI/hybrid actor; human approver human-only. Each project uses a stable directory in the dedicated workspace. Keep source and operational configuration in appropriate product repositories; respect restricted data and independent evidence review.
+
+## 5. Proposed work and sequence
+- Versioned build/runbooks, environment prerequisites, dependency pinning and artifact provenance.
+- Release readiness, deployment and rollback plans, least-privilege access boundaries and authorization gates.
+- Backup, restore, local/offline continuity and disaster recovery plans with actual test evidence and known limits.
+- Coordinate with NextMonitor and NextLog, independent NextSecurity checks and NextAudit evidence review; record human release authorization.
+Begin with a human-authorized pilot for an existing project, baseline and explicit non-goals; independent review before claims of readiness. No development or deployment authorization is implied.
+
+## 6. Acceptance and human benefit
+Verify exact revision, scope, evidence traceability, accessible bilingual navigation, correct project directory, measurable acceptance criteria and independent reviewer decision. Evaluate reduced rework, errors and risk alongside actual affected people's needs; record adverse effects and uncertainty. NextResult and NextAudit independently evaluate outcomes/evidence when integrated.
+
+## 7. Review
+Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.
