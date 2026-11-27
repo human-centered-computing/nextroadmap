@@ -35,3 +35,7 @@ Successful SSO and denied expired/revoked sessions; rollback and upgrade on synt
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## Founding product update — 2026-11-27
+
+The human maintainer authorized an independent [NextID product repository](https://github.com/human-centered-computing/nextid), and made it and [NextOpenSource](https://github.com/human-centered-computing/nextopensource) public. The shared [NextID-Core](https://github.com/human-centered-computing/nextopensource/tree/857048365d9a5265f43c10c0f1611409c00233ee/Core/NextID-Core) is now the pinned product build source. [Product PR #1](https://github.com/human-centered-computing/nextid/pull/1) contains the bilingual product README, Docker distribution, localized theme resources and synthetic pilot configuration. Target registry: `ghcr.io/human-centered-computing/nextid`. Build and smoke-test evidence: [Actions run](https://github.com/human-centered-computing/nextid/actions/runs/45966635402). This updates the historical initial-analysis status; a reviewed foundation is in progress, not a verified service, published image, migrated identity data or production deployment. The remaining human-benefit and independent security acceptance gates are unchanged.
