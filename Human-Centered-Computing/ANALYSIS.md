@@ -25,7 +25,7 @@ Source/documentation analysis only; no implementation, release, rights change, d
 
 ## Portfolio follow-up — 2026-11-27
 
-**Verified baseline:** 18 organization repositories (7 public, 11 private); 31 NextLife module/workspace directories; 46 project analysis records plus the analysis template. The organizational README standard is established but not applied in every repository. NextDeveloper's 12 roles and specialist workspaces are defined; the advisory repository guard has passing runs, but there is no operating human/AI factory. NextID has a pinned shared Core and successful candidate build and synthetic PostgreSQL/realm checks; the final README revision and image publication remain to be verified. NextConfig is private and separates institution and module configuration; Harran's NextLife, NextID and NextRole workspaces contain documentation, not live configuration. No real Council appointments, operational independent review service, or measured human-benefit claim is established.
+**Verified baseline:** 18 organization repositories (7 public, 11 private); 31 NextLife module/workspace directories; 46 project analysis records plus the analysis template. The organizational README standard is established but not applied in every repository. NextDeveloper's 12 roles and specialist workspaces are defined; the advisory repository guard has passing runs, but there is no operating human/AI factory. NextID has a pinned shared Core and successful candidate build and synthetic PostgreSQL/realm checks; the final README revision passed candidate checks and PR #1 was merged; main image publication is in progress. NextConfig is private and separates institution and module configuration; Harran's NextLife, NextID and NextRole workspaces contain documentation, not live configuration. No real Council appointments, operational independent review service, or measured human-benefit claim is established.
 
 | Priority | Proposed next action | Canonical analysis / acceptance |
 |---|---|---|
@@ -37,3 +37,7 @@ Source/documentation analysis only; no implementation, release, rights change, d
 | P2 | Compare reusable Core candidates before new implementations; complete repository license, README and source-provenance checks. Advance research projects independently: reproduce Tapetum experiments, validate Sentinel beyond scaffold, implement PII-Shield and test privacy, evaluate HCU as a distinct research/creative workspace. | [NextOpenSource](../NextOpenSource/ANALYSIS.md), [Tapetum Framework](../Tapetum-Framework/ANALYSIS.md), [Tapetum Sentinel](../Tapetum-Sentinel/ANALYSIS.md), [PII-Shield](../PII-Shield/ANALYSIS.md), [HCU](../Human-Centered-Universe/ANALYSIS.md). |
 
 Workstream proposals are not implementation or deployment authorization. Preserve each project's separate analysis, evidence and human review. Do not count README files, commits, repositories or successful builds as actual human benefit. Use the first synthetic NextID/NextRole pilot to observe login completion time, accessibility, revocation/denial, error recovery and independently verified benefit before expanding.
+
+## Detailed dated report
+
+[English](PORTFOLIO-REVIEW-2026-11-27.md) · [Türkçe](PORTFOLIO-REVIEW-2026-11-27.tr.md)
