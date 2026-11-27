@@ -82,6 +82,7 @@ Analysis is maintained **separately in each project directory**, following the p
 - [Human-Centered-Computing](Human-Centered-Computing/ANALYSIS.md)
 - [NextRoadmap](NextRoadmap/ANALYSIS.md)
 - [NextSecurity](NextSecurity/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextsecurity)
+- [NextHumanCenteredTransformationArchitect](NextHumanCenteredTransformationArchitect/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect)
 - [NextArchitecture](NextArchitecture/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextarchitecture)
 - [NextDesign](NextDesign/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextdesign)
 - [NextOpenSource](NextOpenSource/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextopensource)
