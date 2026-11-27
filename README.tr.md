@@ -82,6 +82,7 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [Human-Centered-Computing](Human-Centered-Computing/ANALYSIS.md)
 - [NextRoadmap](NextRoadmap/ANALYSIS.md)
 - [NextSecurity](NextSecurity/ANALYSIS.md) — [bağımsız özel çalışma alanı](https://github.com/human-centered-computing/nextsecurity)
+- [NextHumanCenteredTransformationArchitect](NextHumanCenteredTransformationArchitect/ANALYSIS.md) — [bağımsız özel çalışma alanı](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect)
 - [NextArchitecture](NextArchitecture/ANALYSIS.md) — [bağımsız özel çalışma alanı](https://github.com/human-centered-computing/nextarchitecture)
 - [NextDesign](NextDesign/ANALYSIS.md) — [bağımsız özel çalışma alanı](https://github.com/human-centered-computing/nextdesign)
 - [NextOpenSource](NextOpenSource/ANALYSIS.md) — [bağımsız özel çalışma alanı](https://github.com/human-centered-computing/nextopensource)
