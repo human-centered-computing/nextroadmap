@@ -1,16 +1,34 @@
 # NextRoadmap
 
-**Shared, independent planning workspace for Human-Centered Computing (HCC).**
+**The analysis and roadmap planning module of NextLife, serving the entire Human-Centered Computing (HCC) ecosystem.**
+
+## What is NextRoadmap?
+
+NextRoadmap is the first-stage analysis, research and planning module of NextLife. It is where we decide **what should be done, why it matters to people, what already exists, what is missing, which open-source components can be reused or adapted, and what must be developed independently** before authorizing implementation. It provides a shared, independently maintained planning workspace for all HCC projects, including projects outside NextLife itself.
+
+Every project has its own directory (project submenu), with its own analysis, requirements, alternatives, dependencies, risks, milestones, decisions and measurable human-benefit and acceptance criteria. The root README is the navigation entry point, not a single combined analysis replacing individual project records. Existing Core repositories, upstream licenses, localization and product-specific design are examined at this stage.
+
+**Current phase: analysis and planning.** NextRoadmap is initially a private GitHub documentation workspace and a proposed NextLife module, not an implemented application. Analysis or a merged plan does not authorize development. An accountable human must review the relevant project analysis and explicitly authorize implementation before work moves forward.
+
+NextProject manages authorized project execution; NextDeveloper coordinates software delivery; NextContribution verifies attribution; NextAudit audits evidence; and NextResult evaluates actual human benefit. Implementation, source code, tests, releases and operational ownership remain in each project's independent repository. NextRoadmap does not replace these systems and is not a runtime dependency.
 
 English is the canonical language for all plans, technical requirements, milestones and decisions.
 
-NextRoadmap organizes what we intend to do and why. Each HCC project has its own directory here; implementation, source code, tests, releases and operational ownership stay in the relevant project's independent repository. NextProject manages authorized project execution, NextDeveloper coordinates software delivery, NextContribution verifies attribution, NextAudit audits evidence, and NextResult evaluates real human benefit. NextRoadmap does not replace any of those systems and is not a runtime dependency.
+## Analysis standards and project directories
+
+NextRoadmap is the **single source of truth for project analysis**. Use one stable, canonical project/module directory per project; reuse it for revisions. Create a new top-level directory only when a genuinely new project or independently owned module is identified. Preserve existing names and identifiers, add a navigation link in this README, and use [the analysis template](templates/ANALYSIS.md). Keep implementation in its independently owned repository. Optional topic/evidence/decision files may be added within the same project directory, not as duplicate projects.
+
+Every analysis must establish the human need and affected people; the observed baseline and its source revision/date; scope and non-goals; reusable Core/upstream components and alternatives; original adaptation and localization; architecture and dependent owners; security, privacy, rights, accessibility, licensing, cost and maintenance; measurable expected benefit and harm indicators; priorities, proposed sequence and acceptance tests; missing evidence/uncertainty; responsible human, role/actor and review status. Distinguish observed repository contents, proposed technology, tested functionality and demonstrated human outcomes. Use actual evidence links and exact revisions where available; record gaps honestly. Preserve history, record AI assistance, and require independent review and separate implementation authorization. Never put secrets, private evidence, personal data or undisclosed vulnerabilities in documentation.
+
+## NextDeveloper Analyst integration
+
+The [Analyst role](https://github.com/human-centered-computing/nextdeveloper/blob/main/agents/README.md) of the independently maintained NextDeveloper factory (human, AI or hybrid) uses NextRoadmap as its canonical input and output. Read the root standards, the existing project directory, approved decisions and authorized project sources before taking a task. Update the same project analysis via a scoped branch and reviewable PR; preserve prior decisions and evidence. Create a new project directory only for a new, authorized analysis subject. A scoped analyst cannot modify source products, grant privileges, approve its own work, merge its own proposal without required review, or authorize development. See [Analyst workspace contract](NextDeveloper/ANALYST-INTEGRATION.md).
 
 ## Project plans
 
 | Project | Plan |
 |---|---|
-| NextDeveloper | [Software factory implementation and outstanding work](NextDeveloper/README.md) |
+| NextDeveloper | [Software factory implementation and outstanding work](NextDeveloper/README.md) · [role-workspace mapping](NextDeveloper/ROLE-WORKSPACES.md) |
 | NextCode | [Source and revision management](NextCode/README.md) |
 | NextAI | [Provider-independent AI integration](NextAI/README.md) |
 | NextProject | [Project execution and lifecycle](NextProject/README.md) |
@@ -52,3 +70,56 @@ The following plans are additional proposed prerequisites for the software facto
 | NextVote | [Foundation plan](NextVote/README.md) |
 
 See [NextDeveloper delivery readiness](NextDeveloper/DELIVERY-READINESS.md) for cross-cutting security, human developer experience, evidence, operational continuity and release requirements.
+
+## Project-specific analysis register (2026-11-27)
+
+Analysis is maintained **separately in each project directory**, following the planning template and existing HCC rules. The following register is navigation only, not a combined project analysis. All findings and candidate choices are proposals, not implementation authorization. Keep NextRoadmap private. See the [Core–product adaptation reference](NextLife-Framework/CORE-PRODUCT-ANALYSIS.md), based on the observed NextID upstream/Core/product separation.
+
+### Organization and independent projects
+
+- [Human-Centered-Computing](Human-Centered-Computing/ANALYSIS.md)
+- [NextRoadmap](NextRoadmap/ANALYSIS.md)
+- [NextSecurity (proposed independent project)](NextSecurity/ANALYSIS.md)
+- [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
+- [NextCouncil](NextCouncil/ANALYSIS.md)
+- [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
+- [Tapetum-Sentinel](Tapetum-Sentinel/ANALYSIS.md)
+- [Human-Centered-Universe](Human-Centered-Universe/ANALYSIS.md)
+- [PII-Shield](PII-Shield/ANALYSIS.md)
+- [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
+
+### NextLife workspaces (31)
+
+- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
+- [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
+- [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog
+- [NextTask](NextTask/ANALYSIS.md) — NextID, NextRole, NextVoice, NextProject
+- [NextFlow](NextFlow/ANALYSIS.md) — NextApproval, NextTask, NextIntegration
+- [NextIntegration](NextIntegration/ANALYSIS.md) — NextID, NextRole, NextLog
+- [NextStorage](NextStorage/ANALYSIS.md) — NextID, NextRole, NextArchive
+- [NextLog](NextLog/ANALYSIS.md) — NextID, NextRole, NextMonitor, NextAudit
+- [NextMonitor](NextMonitor/ANALYSIS.md) — NextLog, NextIntegration
+- [NextAI](NextAI/ANALYSIS.md) — NextID, NextRole, NextAudit, NextDeveloper
+- [NextDeveloper](NextDeveloper/ANALYSIS.md) — NextCode, NextAI, NextProject, NextContribution, NextAudit, NextResult
+- [NextCode](NextCode/ANALYSIS.md) — NextDeveloper, NextID, NextRole
+- [NextContribution](NextContribution/ANALYSIS.md) — NextDeveloper, NextCode, NextAudit, NextResult, NextID
+- [NextAudit](NextAudit/ANALYSIS.md) — NextContribution, NextResult, NextLog, NextID, NextRole
+- [NextResult](NextResult/ANALYSIS.md) — NextVoice, NextVote, NextProject, NextAudit
+- [NextProject](NextProject/ANALYSIS.md) — NextVoice, NextTask, NextApproval, NextResult
+- [NextVoice](NextVoice/ANALYSIS.md) — NextForm, NextTask, NextProject, NextResult
+- [NextVote](NextVote/ANALYSIS.md) — NextID, NextRole, NextResult, NextForm
+- [NextAgora](NextAgora/ANALYSIS.md) — Human-Centered-Universe, NextKnowledge, NextContribution
+- [NextDocs](NextDocs/ANALYSIS.md) — NextStorage, NextSearch, NextApproval, NextArchive
+- [NextForm](NextForm/ANALYSIS.md) — NextID, NextData, NextVoice, NextVote
+- [NextArchive](NextArchive/ANALYSIS.md) — NextDocs, NextStorage, NextSearch, NextAudit
+- [NextData](NextData/ANALYSIS.md) — NextIntegration, NextRole, NextAudit
+- [NextKnowledge](NextKnowledge/ANALYSIS.md) — NextSearch, NextDocs, NextAI
+- [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
+- [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
+- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
+- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
+- [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
+- [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
+
+All project candidates require exact version/license and independent evaluation. The original per-project roadmaps remain authoritative for approved milestones; analysis supplements them and does not silently overwrite any decision.

@@ -1,0 +1,15 @@
+# NextDeveloper Analyst ↔ NextRoadmap workspace contract
+- Plan ID: ND-A02
+- Status: Proposed / documentation only, 2026-11-27.
+- Source: [NextDeveloper role definitions](https://github.com/human-centered-computing/nextdeveloper/blob/main/agents/README.md), [task contract](https://github.com/human-centered-computing/nextdeveloper/blob/main/core/TASK-ROLE-CONTRACT.md).
+- Canonical workspace: this private NextRoadmap repository. Project-specific directory is the persistent analysis record, not an agent's private conversation.
+
+## Scope and workflow
+1. NextDeveloper orchestrator assigns the Analyst role to authorized human, AI or hybrid actor with stable task/project IDs, scope, revision, classification and access budget. Analyst reads root standards and existing project directory, related approved decisions, then authorized source repositories.
+2. Analyst identifies current state, needs, alternatives, open-source/own work distinction, risks, dependencies, measurable human benefit and acceptance. Use [analysis template](../templates/ANALYSIS.md). If project directory doesn't exist and assignment authorizes it, create the directory and register its index; otherwise update the existing directory, preserving history. All analysis artifacts reside here.
+3. Submit changes in a scoped branch/PR; record evidence, attribution, unknowns and decisions. Architect, UX specialist, open-source specialist, security/test specialists and human-centered transformation architect can contribute within authorized roles and link findings; separate independent review and human decision.
+4. Later work receives the exact reviewed analysis revision; never assume a merged analysis authorizes implementation. NextDeveloper owns coordination, not the analysis records; products own their source.
+5. Future adapter must read/write by stable project ID and exact revision, prevent out-of-scope writes and conflict overwrites, use least-privilege credentials, enforce no self-approval, and fail closed on stale revision, missing approval or unavailable workspace. No live agent/access/integration is activated here. No data egress to unapproved providers.
+
+## Acceptance
+Synthetic task locates existing project by ID, reads prior decisions, creates a scoped proposed revision without duplicate folder, links exact source and records attribution. A new authorized project can create one distinct folder. Deny cross-project writes, root modification without explicit permission, stale approval, raw sensitive evidence and automatic implementation. Independent reviewer can reproduce reasoning from recorded evidence and request correction.
