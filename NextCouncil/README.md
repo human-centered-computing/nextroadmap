@@ -1,5 +1,7 @@
 # NextCouncil
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 - **Plan ID:** NC-01
 - **Implementation workspace:** [nextcouncil](https://github.com/human-centered-computing/nextcouncil) (private, documentation only).
 - **Status:** Proposed implementation / workspace established; not an active service.

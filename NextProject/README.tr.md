@@ -1,5 +1,7 @@
 # NextProject
 
+> Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Durum: Planlandı. Uygulama iddiası yok.**
