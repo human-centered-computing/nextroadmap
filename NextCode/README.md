@@ -1,5 +1,7 @@
 # NextCode
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Status:** Planned; no independent implementation or deployment is established by this document.
 
 - [Existing NextCode design](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextCode).

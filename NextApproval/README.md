@@ -1,5 +1,7 @@
 # NextApproval — foundation plan
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Plan ID:** NAP-01  
 **Status:** Proposed / deferred — planning only.  
 **Design reference:** [Existing NextApproval workspace](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextApproval).

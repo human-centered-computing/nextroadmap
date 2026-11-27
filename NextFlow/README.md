@@ -1,5 +1,7 @@
 # NextFlow — foundation plan
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Plan ID:** NF-01  
 **Status:** Proposed / deferred — planning only.  
 **Design reference:** [Existing NextFlow workspace](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextFlow).
