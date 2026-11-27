@@ -14,11 +14,21 @@ NextProject manages authorized project execution; NextDeveloper coordinates soft
 
 English is the canonical language for all plans, technical requirements, milestones and decisions.
 
+## Analysis standards and project directories
+
+NextRoadmap is the **single source of truth for project analysis**. Use one stable, canonical project/module directory per project; reuse it for revisions. Create a new top-level directory only when a genuinely new project or independently owned module is identified. Preserve existing names and identifiers, add a navigation link in this README, and use [the analysis template](templates/ANALYSIS.md). Keep implementation in its independently owned repository. Optional topic/evidence/decision files may be added within the same project directory, not as duplicate projects.
+
+Every analysis must establish the human need and affected people; the observed baseline and its source revision/date; scope and non-goals; reusable Core/upstream components and alternatives; original adaptation and localization; architecture and dependent owners; security, privacy, rights, accessibility, licensing, cost and maintenance; measurable expected benefit and harm indicators; priorities, proposed sequence and acceptance tests; missing evidence/uncertainty; responsible human, role/actor and review status. Distinguish observed repository contents, proposed technology, tested functionality and demonstrated human outcomes. Use actual evidence links and exact revisions where available; record gaps honestly. Preserve history, record AI assistance, and require independent review and separate implementation authorization. Never put secrets, private evidence, personal data or undisclosed vulnerabilities in documentation.
+
+## NextDeveloper Analyst integration
+
+The [Analyst role](https://github.com/human-centered-computing/nextdeveloper/blob/main/agents/README.md) of the independently maintained NextDeveloper factory (human, AI or hybrid) uses NextRoadmap as its canonical input and output. Read the root standards, the existing project directory, approved decisions and authorized project sources before taking a task. Update the same project analysis via a scoped branch and reviewable PR; preserve prior decisions and evidence. Create a new project directory only for a new, authorized analysis subject. A scoped analyst cannot modify source products, grant privileges, approve its own work, merge its own proposal without required review, or authorize development. See [Analyst workspace contract](NextDeveloper/ANALYST-INTEGRATION.md).
+
 ## Project plans
 
 | Project | Plan |
 |---|---|
-| NextDeveloper | [Software factory implementation and outstanding work](NextDeveloper/README.md) |
+| NextDeveloper | [Software factory implementation and outstanding work](NextDeveloper/README.md) · [role-workspace mapping](NextDeveloper/ROLE-WORKSPACES.md) |
 | NextCode | [Source and revision management](NextCode/README.md) |
 | NextAI | [Provider-independent AI integration](NextAI/README.md) |
 | NextProject | [Project execution and lifecycle](NextProject/README.md) |
@@ -69,6 +79,7 @@ Analysis is maintained **separately in each project directory**, following the p
 
 - [Human-Centered-Computing](Human-Centered-Computing/ANALYSIS.md)
 - [NextRoadmap](NextRoadmap/ANALYSIS.md)
+- [NextSecurity (proposed independent project)](NextSecurity/ANALYSIS.md)
 - [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
 - [NextCouncil](NextCouncil/ANALYSIS.md)
 - [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
