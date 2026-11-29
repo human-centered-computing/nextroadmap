@@ -1,5 +1,7 @@
 # NextApproval — current state and future analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Plan ID: NAP-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P0 (dependency-driven, subject to human review; no deadline)
@@ -27,3 +29,46 @@ Reject self-approval, missing required human review, stale revision; measure app
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 analysis supplement — institutional approval and authorization
+
+**Scope:** Founder authorized continuing NextApproval analysis after NextVote (#23). Preserve NAP-01 and earlier analysis. This is a proposed design for founder review, not implementation permission, a grant of authority or approval of any institutional action.
+
+**Reviewed evidence:** [Framework NextApproval](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.md) (blob `4bc54b41d00433f47d76005b28ea3ba48b1c94d6`), [foundation plan](README.md) (blob `bb6f419bf5b0d6a5a6679323d97e53bcb0491dc7`), [NextRole analysis](../NextRole/ANALYSIS.md) (blob `5412ec85a5c2d60c8942f515bb9ba9119299c88d`), [NextFlow analysis](../NextFlow/ANALYSIS.md) (blob `415a4a28b49f7b7784cff0d1f7bd54157f4ace3c`), [personal app README](https://github.com/muratdelen/NextLife/blob/main/apps/NextApproval/README.md) (blob `6859919b2821cf63d98ea708ecbd4c0b6a8ec719`). Personal [NextApproval-Core](https://github.com/muratdelen/NextApproval-Core) exists, default branch main; prior analysis describes it as Flowable-derived. No source-level, licensing or runtime verification occurred, and an independent HCC product repository was not accessible by the queried name.
+
+### Human need and function
+
+Provide timely, transparent, accountable authorization when institutional work requires permission, from routine requests to projects, resource commitments, changes and publication. People should know who must decide, what is being decided, which information is needed, and how to correct or contest an outcome. Reduce unnecessary bureaucracy without removing authority, rights or independent verification.
+
+- **NextRole / NextID:** establish and enforce eligibility, delegated competence, scope and expiry; holding a role does not approve a particular transaction.
+- **NextApproval:** owns approval requests, approval policies/contracts, individual and collective decision records, conditions, rationale, validity, effective authorization and history.
+- **NextVote:** collects an eligible group's opinion, selection or collective decision. When the group has formal authority, NextApproval verifies the decision against the predeclared rules, applicable delegation and exact request scope and records the effective approval. A survey or advisory vote is not authorization.
+- **NextFlow:** orchestrates sequential, parallel or conditional approval steps and notifications/retries. NextApproval owns decision semantics; no competing workflow engines.
+- **NextTask / NextProject:** execute only actions within the effective authorized scope; a proposed project or approved analysis is not implementation/spending authorization.
+- **NextAudit / NextSecurity / Next Human AI / NextResult:** technical evidence and impact review remain distinct from permission. Where mandated, independent qualified human review must precede authorization; AI can assist preparation, not give binding approval. NextCouncil may provide human oversight if duly established and delegated, not by default.
+
+### Proposed lifecycle
+
+| Phase | Rule |
+|---|---|
+| Request | Authorized requester identifies action, exact artifact/plan revision, scope, purpose, affected people, supporting evidence, resources, expected human benefit and requested validity. |
+| Determine route | Versioned institutional rules specify authorized individual/role/group, delegation, risk, conditions, mandatory reviewers, separation of duties, sequence/parallel participation, optional collective NextVote and final decision owner before review. |
+| Review | Eligible humans receive relevant evidence and deadline via NextMessage; request missing information or return for correction. Record conflict/recusal, escalation, dissent and independent review where needed; protect sensitive records. |
+| Decide | Approved, conditionally approved, rejected, returned for revision, deferred, or no valid decision; record reason, human identity/authorized group decision reference, exact scope, revision, policy version, conditions, time and expiry. Conditions must be verified before activation; silence or expiration is not approval. |
+| Verify and activate | Validate all mandatory steps, current competence, group result, conditions and revision; issue scoped effective authorization only if all gates pass. Receiving service checks at execution time and fails closed if revoked, expired, superseded or mismatched. |
+| Follow-up | Record use, amendments, revocation, expiry, appeal, and reasoned reopening; notify affected authorized parties. Material changes invalidate old approval and require new review. Preserve versioned audit history and avoid automatic authority expansion. |
+
+The institution determines which routine low-risk actions may follow preapproved policies, what requires individual human approval, what requires collective decision or independent review, and which exceptions are legally permitted. The founder's current final authority for internal roadmap documentation is scoped to this planning workspace; do not infer blanket institutional powers or waive mandated independent review. No risk thresholds, legal authority or delegation rules are approved by this supplement. Urgent routing must not create fabricated approval. Escalation does not make a missed deadline an automatic approval.
+
+### Minimum records and integration
+
+Request ID, institution, source/subject type and stable ID, immutable requested revision/scope digest, purpose and expected outcome; requester, applicable policy version, required steps and decision owners (role/group snapshot), privilege/delegation reference, evidence and review references, conflict handling; each decision/condition/reason/time/expiry; effective authorization ID, permitted action/resource, scope, expiry/revocation; appeals, amendments and use audit. Separate confidential evidence from appropriate status summaries; least privilege, retention, tamper-evident NextLog/NextAudit history and authenticated idempotent events (requested, reviewed, returned, approved, rejected, active, expired, revoked, superseded). Never require a participant to reveal a secret vote to prove collective approval. English default with Turkish, German and Arabic selectable.
+
+### Proposed acceptance and human benefit (not executed)
+
+- Individual, sequential, parallel and collective approval cases obey frozen policy and authorization scope; invalid group result, out-of-scope actor, expired delegation, missing mandatory review, self-approval where prohibited and AI approval cannot activate an action.
+- Conditioned approval remains inactive until conditions are independently checked as required; revised artifact, revoke, timeout, duplicate delivery, replay, concurrency and service outage cannot bypass gates. Verify audit trail, notification, appeal and re-submission.
+- A NextVote advisory result cannot activate an approval; a valid authorized group decision is linked without exposing secret ballots. NextFlow remains orchestration, NextRole permission, NextApproval binding decision record.
+- Measure time to meaningful decision, avoidable waiting, repeated submissions, rework, unauthorized or inconsistent decisions, accessibility, requester comprehension and harms; compare with baseline and set scope-specific targets before pilot. NextResult examines actual subsequent outcomes; faster approval and higher approval counts are not human benefit by themselves.
+
+**Next work:** Define approval policy/role matrix, separation-of-duties rules, group authority and version-bound authorization contracts, revocation/expiry, audit and appeal schema, synthetic test scenarios. Compare exact Flowable versions and shared NextFlow engine versus alternatives before selecting technology. Implementation owner and independent reviewer remain to be designated. AI-assisted analysis; no operational approval engine, deployed gate, tested result or rights change is claimed.
