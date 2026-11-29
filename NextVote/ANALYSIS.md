@@ -1,5 +1,7 @@
 # NextVote — current state and future analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Plan ID: NVT-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P2 (dependency-driven, subject to human review; no deadline)
@@ -27,3 +29,42 @@ Synthetic eligible/noneligible votes, no duplicate vote, verifiability and surve
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 analysis supplement — group opinion, approval and selection
+
+**Scope:** Founder requested reanalysis of the existing NextVote model for any defined group: asking opinions, obtaining group approval, and choosing among options. Preserve NVOTE-01 and the existing two-mode design (information/consultation versus decision/voting); the latter now explicitly distinguishes group approval from selection. This is documentation only, not authority to conduct a vote, deploy software or make a binding decision.
+
+**Reviewed evidence:** [Framework NextVote Turkish design](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.tr.md) (blob `09ca49f6e6b91bb9c41c55c086d7e62e27c18802`), [NextApproval](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.md) (blob `4bc54b41d00433f47d76005b28ea3ba48b1c94d6`), [participatory governance](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextAgora/discussions/participatory-governance) (blob `7627e3899ea08a2c3b82a00577452b024b459391`), [personal app README](https://github.com/muratdelen/NextLife/blob/main/apps/NextVote/README.md) (blob `b0d1fe84b73414607747c06c4e57f253a844d789`), and [personal NextVote-Core](https://github.com/muratdelen/NextVote-Core) (repository exists, default branch master). The Core is described in prior analysis as Helios-derived; exact revision, license, cryptographic/security properties and suitability have not been tested here. Existing documents do not prove integrated functionality.
+
+### Three use cases within two modes
+
+| Use case | Purpose | Examples and decision boundary |
+|---|---|---|
+| 1. Group opinion/information | Obtain structured or open-ended views from a defined population or authorized group; consultations, surveys, needs and before/after experience. | Survey university staff about service access, gather student opinions or suggestions. Non-binding by default; document coverage, sampling, nonresponse and limitations. |
+| 2. Group approval | Ask an authorized group whether a stated proposal is approved, rejected, abstained from or requires revision under a predefined rule. | Committee approval of a project proposal or a shared plan; distinguish advisory preference and formal collective authorization. NextVote collects/verifies the collective decision; NextApproval records/enforces institutional approval authority, scope, history and downstream effects where required. |
+| 3. Selection / voting | Ask eligible person(s) or group to choose between candidates, proposals, priorities or alternative solutions, using a predetermined selection/count rule. | Choose a meeting date, project priority, technical alternative or authorized representative. Can be advisory or binding only within established competence and applicable rules. |
+
+The first case is the existing **information mode**; the second and third are distinct workflows in the existing **decision mode**. No automatic legal authority, universal voting method or requirement for consensus is implied. An opinion poll may inform a choice without ever authorizing one. NextVoice remains available for spontaneous individual feedback; NextVote is a deliberately initiated question/decision event for a defined group.
+
+### Initiation and decision rules
+
+1. Authorized organizer defines purpose, question/options and accessibility, target group/eligibility snapshot, invitation process and participation period. Record whether participation is voluntary, how data are protected, who can see results, and how a participant can object or seek correction. Avoid leading questions, coercion and selective exclusion.
+2. For a decision, determine decision owner/authority, binding or advisory effect, applicable competence, eligibility, one-person-one-vote or other expressly lawful approved rule, quorum/participation threshold, majority/consensus or selection method, abstentions, invalid and tie handling, secrecy, verifiability, result approval and appeals **before** opening. If required quorum fails or a tie is unresolved, do not fabricate consensus or a winner; follow the declared procedure. No universal threshold or voting scheme is approved in this analysis.
+3. NextID/NextRole/NextOrg provide identity and authorized group membership where needed; separate eligibility checks from secret ballots. NextMessage delivers invitations/progress without disclosing votes. NextForm or SurveyJS are candidates for survey/questionnaire forms; Helios-derived Core is a candidate for suitable scoped voting, subject to exact-version technical, rights, licensing and threat-model review. High-stakes elections require independent legal/security suitability and separate authorization; never claim Helios or any tool alone guarantees secrecy or legitimacy.
+4. Collect only lawful necessary responses; support accessible multilingual interfaces (English default, Turkish, German and Arabic selectable), review before submission, correction as appropriate to the declared procedure, non-digital alternatives where feasible, duplicate prevention and independently verifiable counts/tallies. Do not silently alter rules/options after opening.
+5. Report the outcome in the declared mode with participation, limitations, dissent and applicable verification: opinion distribution or themes (not a binding mandate), approval/rejection/no decision, or chosen alternative/no valid selection. Provide scope-limited result and safe audit record. AI may help translate, identify leading wording, summarize aggregate opinions or flag anomalies; cannot choose participants, cast votes, change rules, certify outcomes or make the institution's decision.
+6. Return an authorized collective approval to NextApproval when required, or a reasoned selection/consultation finding to the responsible unit. NextProject/NextTask act only on separately authorized scope; a vote does not itself launch a project or create tasks. NextResult evaluates what resulting actions actually changed for people, using suitable group evidence (including before/after surveys), individual NextVoice experiences and verified institutional measures; secret individual votes must not be joined to identifiable experiences.
+
+### Records and safeguards
+
+Proposed event fields: stable event ID, use case and underlying mode, question/option versions, purpose, institution, organizer and decision authority, population/eligibility criteria and membership snapshot reference, binding effect, approved rules (quorum, tally, ties/abstentions, secrecy, appeal), time window, access/consent or other applicable lawful basis, verification method, result status and safe result/decision references, dispute history, release/retention controls. Separate confidential survey responses, secret ballots, eligibility credentials and authorized aggregate results; audit via NextLog/NextAudit without revealing identities/votes. Enforce least privilege, integrity, nonrepudiation as appropriate to the mode, and safe aggregation with small-group/linkage risk checks under NextResult's publication policy. No public raw responses, ballots or identifying join keys.
+
+### Proposed acceptance and human benefit (not executed)
+
+- Defined group can submit opinions; report coverage, nonresponse and uncertainty without treating it as a vote or claiming representativeness without evidence.
+- Authorized group approval obeys frozen scope, eligibility, quorum and explicit decision rule. Below-quorum/invalid/tied cases follow published rules; unapproved proposals do not execute. NextApproval preserves accountable approval and rejects unauthorized scope.
+- Selection respects a predeclared method; eligible choices are counted accurately, ineligible/duplicate votes prevented, and independent verification works without exposing secret choices. Misconfiguration, retries, outages, rule-change, cancellation, accessible participation and challenge scenarios are tested.
+- No AI vote or invented consensus; no secret-ballot linkage, unauthorized disclosure, or coerced participation. Anonymity and security are evaluated, not assumed.
+- Measure participation coverage, accessibility, understanding, response/decision time, unresolved appeals, perceived fairness, exclusion harms and independent tally accuracy; targets and windows set before pilot. NextResult measures actual subsequent human outcomes. Response count, turnout, majority and approval alone are not human benefit.
+
+**Next work:** Specify event types, permission/rule matrix, neutrality and accessibility criteria, group membership/eligibility contracts, privacy/threat model, tally verification, appeal and NextApproval/NextResult integration. Compare exact Core and approved alternatives before implementation authorization. No technology choice, numeric decision thresholds, deployment, elections or tested benefits claimed. Founder retains final roadmap decision; independent reviewer and implementation owner remain unassigned. AI-assisted analysis.
