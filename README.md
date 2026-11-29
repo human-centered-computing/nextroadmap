@@ -89,6 +89,7 @@ Analysis is maintained **separately in each project directory**, following the p
 - [NextDevOps](NextDevOps/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextdevops)
 - [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
 - [NextCouncil](NextCouncil/ANALYSIS.md)
+- [Next Human AI](NextHumanAI/ANALYSIS.md) — proposed human-benefit oversight research (analysis only, 2026-11-29)
 - [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
 - [Tapetum-Sentinel](Tapetum-Sentinel/ANALYSIS.md)
 - [Human-Centered-Universe](Human-Centered-Universe/ANALYSIS.md)
