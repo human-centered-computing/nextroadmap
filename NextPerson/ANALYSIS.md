@@ -27,3 +27,9 @@ Authorized access only and correction/export/deletion as applicable; measure pro
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 clarification — proposed consolidation (historical analysis)
+
+The founder clarified that basic person profiles belong within [NextID](../NextID/ANALYSIS.md), not a separate active NextPerson module. This prior proposal is retained as historical evidence and a requirements source; no standalone implementation is proposed by the current analysis. NextOrg owns institutional positions/relationships; NextRole owns scoped permissions; sensitive domain-specific records remain with their authorized domains. Preserve privacy, correction and retention requirements in the responsible owners' plans. [NextHuman](../NextHuman/ANALYSIS.md) is an independent human-centered AI structure, not a person directory. No repository deletion, migration or implementation is authorized. Pending roadmap review.
+
+**Türkçe:** Temel kişi profili NextID içindedir; bağımsız etkin NextPerson modülü önerilmez. Bu analiz geçmiş gereksinim ve kanıt olarak korunur. Kurumsal konum/ilişkiler NextOrg, yetkiler NextRole kapsamındadır. Hassas alana özgü kayıtlar yetkili sahiplerinde kalır. NextHuman kişi dizini değil, bağımsız insan merkezli yapay zekâ yapısıdır. Depo silme, taşıma veya uygulama yetkisi yoktur. Yol haritası incelemesi beklenmektedir.
