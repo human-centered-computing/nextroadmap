@@ -89,6 +89,7 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [NextDevOps](NextDevOps/ANALYSIS.md) — [bağımsız özel çalışma alanı](https://github.com/human-centered-computing/nextdevops)
 - [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
 - [NextCouncil](NextCouncil/ANALYSIS.md)
+- [Next Human AI](NextHumanAI/ANALYSIS.tr.md) — insan faydası denetimi araştırması önerisi (yalnızca analiz, 29.11.2026)
 - [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
 - [Tapetum-Sentinel](Tapetum-Sentinel/ANALYSIS.md)
 - [Human-Centered-Universe](Human-Centered-Universe/ANALYSIS.md)
