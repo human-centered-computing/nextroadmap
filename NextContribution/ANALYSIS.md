@@ -27,3 +27,45 @@ One multi-commit contribution counted once, ideas without commits captured, huma
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## Analysis refinement — 2026-11-29: effort, contribution and human benefit
+
+- Revision: NCT-A01 follow-up, 2026-11-29; planning and documentation only.
+- Scope: organization-wide contribution records across academic research, software, digital transformation, design, maintenance and other HCC work. NextRoadmap is the canonical planning location; no product source, runtime, deployment or implementation is changed or authorized.
+- Decision status: HCC founder requested documenting the three-part model discussed in the session; AI-assisted draft prepared for independent review. The previous NCT-03 rubric and milestones remain in the historical record; this refinement is proposed for the subsequent pilot, not an automatically adopted policy.
+
+### 1. Three independent assessment areas
+
+Effort is the input, contribution is the output, and human benefit is the outcome. Preserve a separate profile for each area rather than collapsing them into a single score or counting human benefit twice.
+
+| Effort (input) | Contribution (output) | Human benefit (outcome) |
+|---|---|---|
+| Time spent | Problem-solving impact | Time saved |
+| Mental and physical effort | Quality | Economic benefit |
+| Task difficulty | Originality | Quality of life |
+| Knowledge and expertise applied | Verifiability | Safety and human rights |
+| Responsibility assumed | Sustainability and maintainability | Education and development |
+| Human–AI division of work | Knowledge sharing | Accessibility and societal benefit |
+
+Human benefit remains the primary purpose of HCC, but it is evaluated separately from contribution quality. These headings are not predetermined numerical weights; no aggregate person ranking or compensation decision is implied. Assess context and indirect benefits in research, testing, documentation and foundational work. Respect privacy and human dignity; do not infer effort, difficulty or authorship from commit counts, surveillance or AI activity alone. Record unknown and not applicable distinctly from zero.
+
+### 2. Effort and contribution records
+
+For each meaningful task/contribution, use a stable ID, project/task, actual contributor(s), role, work description, voluntarily declared or otherwise appropriately authorized time when available, assistance and division of human/AI work, exact evidence references, reviewer, verification status and correction history. Record contributor and uploader separately; preserve individual and shared attribution. GitHub issues, PRs, commits, reviews and test evidence can supply candidate records through NextDeveloper; capture permitted non-GitHub work (including ideas and academic research) by contributor declaration and appropriate evidence. Group related commits, avoid duplicates, and let contributors inspect, correct and contest their records. NextContribution is the proposed single attribution registry; NextAudit provides independent evidence review.
+
+### 3. Expected versus realized human benefit
+
+| Stage | Benefit record | Evidence and use |
+|---|---|---|
+| Before implementation | Expected benefit | Identify affected people, genuine need, baseline, target, proposed measurement method, uncertainty and possible harms. Use this to select and plan work; label it as an expectation. |
+| During or after implementation/use | Realized (observed) benefit | Measure actual outcomes against the baseline with an appropriate comparison and record the date, population, method, limitations, adverse effects and uncertainty. Use observed evidence to assess results and update the benefit record. |
+| Independent verification | Independently verified benefit | Link the independent review of the actual measurements and their provenance. Preserve both the original expectation and subsequent findings. |
+
+Example (hypothetical, not an observed result): NextID's single sign-on pilot might target 10 minutes of daily time savings. An authorized pilot could subsequently measure 5 or 15 minutes. Record the target and observed value separately, not as two additive benefits. Missing outcome data is unknown, not zero; an uncompleted project can still have recorded and verified effort and contribution. NextResult owns outcome evidence; NextAudit supports independent verification. Fundamental rights and serious harms are safeguards that cannot be offset by aggregate positive benefits.
+
+### 4. Follow-up and acceptance
+
+- Record effort and contribution as work occurs; revise human benefit when outcome evidence becomes available, retaining history and expected/observed/verified status.
+- In an authorized synthetic or permission-reviewed pilot, verify at least an idea without commits, a multi-commit contribution, a review/test contribution and a human–AI contribution; check deduplication, attribution and independent correction/appeal.
+- Pilot the separate human-benefit record using a baseline, target, actual measurement, possible harms and independent review; select specific indicators and thresholds for each project's authorized context before implementation. Do not equate time, activity or a completed deliverable with demonstrated human benefit.
+- Keep project-specific analyses and dated revisions in NextRoadmap's existing canonical project directories under its analysis standards. Review this proposal before revising the NCT-03 pilot rubric or authorizing product development.
