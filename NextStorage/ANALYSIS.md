@@ -1,5 +1,7 @@
 # NextStorage — current state and future analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Plan ID: NST-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P0 (dependency-driven, subject to human review; no deadline)
@@ -27,3 +29,33 @@ S3 contract, presigned access, multipart, version/lifecycle, recoverability and 
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 supplement — protected storage, access and durable recovery
+
+**Scope:** Founder authorized NextStorage analysis after NextConfig (#29). Preserve NST-A01/NSTO-01 and existing implementation references. Documentation only; no data access, migration, provider selection, code, permissions, production or deployment authorization.
+
+**Observed baseline:** [Framework NextStorage](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextStorage/README.md) (blob `7c5b6f7030614fd1d57ae50b05e359f7c787b78d`), [NSTO-01](README.md) (blob `eb492f6996cc5588177875286ec3bb1d8a8838f2`), [personal app](https://github.com/muratdelen/NextLife/tree/main/apps/NextStorage) README (blob `f17dfd59ab07794f2cc3d9ffca7316516486d94a`) and [NextStorage-Core](https://github.com/muratdelen/NextStorage-Core/blob/main/README.md) (blob `042f5e4faaf5e49547981a55aa9060337e8c9e5a`). Personal Core exists (main) and documents republishing MinIO at `ghcr.io/muratdelen/nextstorage-core`; this is a distribution wrapper, not a distinct storage implementation. Its README example is not a secure production configuration; use reviewed secrets, network scope and durable storage. GitHub metadata confirms minio/minio archived, seaweedfs/seaweedfs and deuxfleurs-org/garage not archived on review date; this does not establish maintenance/security guarantees or compatibility. No independent HCC NextStorage product accessible by queried name, current published image digest, runtime, license compliance or production installation verified.
+
+### Human need and module responsibility
+
+Securely store and retrieve files, documents, generated artifacts and authorized evidence without loss, excessive duplication, inaccessible services or leaked data. NextStorage owns object bytes, physical storage references, object/version integrity, protected delivery and recovery; NextDocs owns document collaboration/metadata, NextArchive owns retention/disposition and legal-hold policies, NextSearch indexes only authorized records, NextData owns structured business data, and NextAudit/NextContribution reference authorized evidence via immutable version/checksum, not public contents. NextID supplies user/group/workload identity, NextRole defines scoped read/write/share permissions; NextApproval covers exceptional or consequential actions, NextConfig stores institution-specific provider/environment references, NextLog/NextMonitor/NextSecurity audit and test, NextResult evaluates actual benefit.
+
+### Proposed storage and security contract
+
+- Stable object ID, tenant, owning module/person or institution, classification, version, checksum and size, content-type and source reference; store physical locator privately. Separate authorized metadata, content and audit. Deny by default; explicit object/resource/action scope and short-lived delivery credentials; signed URLs scoped to operation and expiry, test sharing, revocation and leakage. Never expose administrative credentials to ordinary users or public clients.
+- Support upload/download, multipart/resumability, versioning, authorized delete, restore, checksum validation, lifecycle enforcement and portability through a provider-neutral S3-compatible contract (verify actual provider features). Quarantine untrusted uploads and validate appropriate malware/content restrictions before serving. Avoid treating object names, prefixes or bucket layout alone as authorization.
+- Encryption in transit and at rest with approved key custody/rotation/backup; protected metadata/logs, minimum retention and access. No passwords, raw private evidence or personal exports in Git, public image or public blockchain. NextArchive provides authorized retention, hold/release and disposition policy; storage enforces it and records conflicts. Deletion/version expiry must respect holds and documented backup retention; no promise of immediate irreversible erasure without validation.
+- Support institution-owned deployment and shared hosted service only if tenant isolation, separate policies/credentials, quotas, recovery and independent security evidence are validated. NextConfig records storage endpoint/provider and secret references; NextRole scopes all requests by institution and resource. No cross-institution sharing by default.
+- Define backup independence, versioned exports with manifest/checksums, restore verification, recovery point/time objectives and crisis operation before pilot. Replication alone is not backup. Test failure, corrupted object, unauthorized restore, compromised credential and provider migration with verification of content, metadata, holds and permissions.
+
+### Technology decision and next work
+
+Retain existing MinIO wrapper as a reviewed migration baseline; do not assume archived upstream offers future fixes or that a mirrored floating image is safe. Compare exact MinIO baseline to SeaweedFS and Garage, and simpler authorized local storage where appropriate, against required S3 operations, identity/policy enforcement, multipart, presigned URLs, version/retention/hold behavior, encryption/key control, data consistency, portability, performance, capacity, backup/restore, maintenance, security response and total operating cost. Review exact release, source provenance, licenses/dependency notices and redistribution requirements before selection; no technology decision or unsafe deployment authorized. Prefer provider-neutral NextStorage adapter to prevent lock-in. Plan verified migration/export, rollback and controlled dual-read/reconciliation as needed, not silent data copy.
+
+### Proposed acceptance and human benefit (not executed)
+
+- Synthetic users, groups and workloads cannot access unauthorized/private or other-institution objects; object and version checks, upload limits, signed URL expiry, least privilege, revoked credentials and protected logs tested.
+- Multipart/interrupted upload, duplicate request, corrupt checksum, version conflict, lifecycle, valid hold/deletion, backup loss and restore, recovery and provider migration tests preserve integrity and policy. Compare equivalent contracts against pinned candidate versions before ADR.
+- Measure upload/retrieval success and time, lost/corrupt/duplicate files, access errors, accessibility, downtime, actual recovery time, storage/administrative burden, cost and privacy/security harms versus baseline. Define service-specific targets, sample and follow-up before pilot; NextResult verifies real benefit. No running service, validated configuration or actual outcome claimed.
+
+Founder retains final merge decision. Independent reviewer, implementation owner, exact provider/versions and measurable thresholds remain pending. AI-assisted analysis.
