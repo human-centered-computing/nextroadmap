@@ -41,3 +41,9 @@ Workstream proposals are not implementation or deployment authorization. Preserv
 ## Detailed dated report
 
 [English](PORTFOLIO-REVIEW-2026-11-27.md) · [Türkçe](PORTFOLIO-REVIEW-2026-11-27.tr.md)
+
+## Human-centered AI research — 2026-11-29
+
+[HCC-R01: Human contribution, independent multidisciplinary oversight and review speed (English)](HUMAN-CENTERED-AI-OVERSIGHT-RESEARCH.md) · [Türkçe](HUMAN-CENTERED-AI-OVERSIGHT-RESEARCH.tr.md)
+
+Cross-project research proposal: evaluate AI-assisted human contribution measurement through NextContribution, independent multidisciplinary review through the Human-Centered Review Council and NextCouncil, and review acceleration through NextAI with independent NextAudit/NextSecurity evidence. NextResult measures actual human benefit separately. Compare manual, deterministic and AI-assisted review under a predeclared protocol; no autonomous AI approval, active Council, implementation authorization or empirically demonstrated benefit is implied.
