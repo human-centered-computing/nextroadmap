@@ -1,5 +1,7 @@
 # NextConfig — institutional configuration analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Status: private documentation workspace created; proposed development and review, 2026-11-27.
 - Evidence: [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main), [NextID](https://github.com/human-centered-computing/nextid).
 - Owner/reviewer: to be assigned by the human maintainer. No live configuration or deployment is authorized by this record.
@@ -19,3 +21,37 @@ Maintain independently versioned configuration by institution domain and NextLif
 2. Define a synthetic institute configuration, schema and deployment contract; reject invalid, unauthorized and cross-tenant settings.
 3. Test a dry run, approval, deployment and rollback in a non-production environment; document exact revision and independent evidence in NextSecurity.
 4. Measure configuration time, errors, recovery and access separation; human benefit only after actual evidence. Any real institutional setup requires separately authorized scope and institution owner.
+
+## 2026-11-29 supplement — institutional configuration and dual deployment modes
+
+**Scope:** Continue founder-authorized analysis after NextID/NextRole (#28). Preserve the private NextConfig repository and domain/module directory convention. This is a documentation proposal only; no live settings, credentials, access grants, product modifications, connection or deployment authorized.
+
+**Verified baseline:** [human-centered-computing/nextconfig](https://github.com/human-centered-computing/nextconfig) is a private independent repository (main). [Root README](https://github.com/human-centered-computing/nextconfig/blob/main/README.md) (blob `5cdf18c27a569eff909b67d12d68c6288a53ddbe`) documents the founding `harran.edu.tr/` directory with [NextLife](https://github.com/human-centered-computing/nextconfig/blob/main/harran.edu.tr/NextLife/README.md) (`9921c68911b3519778639c003fcde9d64e45c16d`), [NextID](https://github.com/human-centered-computing/nextconfig/blob/main/harran.edu.tr/NextID/README.md) (`136c609b180a302b40a02ae268c750593762429e`) and [NextRole](https://github.com/human-centered-computing/nextconfig/blob/main/harran.edu.tr/NextRole/README.md) (`6a5ba0245cff90a563a137aa413d0267b7d48b60`). NextID has realm, roles-and-groups and deployment subdirectories according to that documentation. Existing descriptions explicitly say no live settings/accounts/activation. Only documentation and metadata were reviewed; no secret values or actual user exports examined.
+
+### Human need and architecture
+
+Deploy and maintain the same open-source product across institutions without code forks, duplicated administration or uncontrolled cross-institution data access. NextConfig owns versioned institution/environment-specific **desired configuration** and approved deployment references, not product source, container image, runtime credential storage, identity database or authority decisions. Institutions govern their own settings and may select applicable modules.
+
+- Continue domain root / module child folders, adding modules when authorized. Proposed non-secret configuration manifest per institution/environment: stable institution ID, verified domain, selected modules and pinned versions/digests, language and accessibility defaults, public endpoints or protected endpoint references, dependency bindings, deployment mode, schema version and owner. Environment-specific overlays and validated defaults keep development/test/production distinct; do not assume a folder or DNS name itself proves authority.
+- **Central NextID mode:** shared NextID installation, explicitly isolated realm/tenant per institution, distinct trusted issuer/realm and administrator scope; private configuration for the operator and each participating institution only where authorized. Version and test realm isolation, identity mappings and shared service dependencies.
+- **Independent NextID mode:** each institution uses the same approved image, with its own issuer/domain, identity store, environment, operator and deployment configuration. Record mode and instance references; separate deployment approval. No separate product fork.
+- NextID creates/manages users, groups and membership, separate service principals and approved federated identity mappings; NextRole defines and binds scoped roles to those identifiers, not creating a duplicate group directory. NextConfig stores reviewed configuration/policy references; not live assignments or credential records. Existing NextConfig README wording assigning group definitions to NextRole needs future alignment with #28; this PR records the discrepancy, not a product/configuration edit.
+- NextFlow coordinates approved configuration rollout; NextApproval authorizes the exact version/environment/scope; NextID/NextRole enforce access; NextIntegration consumes authorized non-secret connector settings; NextSecurity tests isolation, configuration and recovery; NextLog/NextAudit preserve redacted history. NextResult evaluates human benefit.
+
+### Configuration lifecycle and privacy
+
+1. Define an accountable owner, purpose, schema/validation, required modules, compatibility and default inheritance. Model both deployment topologies using synthetic institution identifiers. Maintain module-specific record ownership and explicit environment overrides; reject unknown or unsafe fields rather than silently applying them.
+2. Prepare and review versioned non-secret values, reference secret-store paths/IDs rather than values; no passwords, keys, tokens, database dumps, identifiable user/role assignments or production exports in Git or public image. Protect even internal configuration and logs. Private repository access is repository-level, not per-folder security: before giving independently governed institutional operators access, use separate access-controlled repositories or a configuration store where necessary. Do not grant access on the assumption that folders isolate institutions.
+3. Validate schema, pinned component versions, references, realm/issuer/tenant isolation, role mapping consistency and secret-reference permissions; review diffs and dry run against isolated synthetic/test environment. Confirm current authorization and independent security evidence, approve exact revision, target and allowed operation.
+4. Apply only separately authorized configuration with staged rollout, backup/restore, health check and auditable provenance. Detect drift without silently overwriting live changes, reconcile with owner, fail closed for unauthorized/unsafe mismatches, roll back to approved revision where safe. Separate desired from observed runtime configuration. No real institution deployment follows from this document.
+5. Record approved revision, actual applied version, date, owner, verification outcome, exceptions, change/rollback history and follow-up. Retire outdated settings, revoke access and manage retention; no credentials in reports.
+
+**Technology candidates:** Git change history, JSON Schema or equivalent typed validation, Docker Compose overrides and approved secret-management infrastructure; compare environment portability, exact versions/licenses, security and operations before adoption. No new technology selection here.
+
+### Proposed acceptance and benefit (not executed)
+
+- Two synthetic institution configs support centralized isolated and separate installations of the same image. Validate schema, module and image references, group/role mapping and correct environment; reject wrong tenant/issuer, cross-institution read/write and unauthorized change.
+- No secret values or live user records in repo/image/history/logs; test secret-reference access, invalid configs, drift, dependency incompatibility, incomplete updates, backup/restore and safe rollback. Verify access isolation independently of directory layout.
+- Measure time to prepare/apply a valid configuration, repetitive administrative effort, misconfiguration, service disruption, recovery time, accessibility and security/privacy failures versus baseline; specify targets and observation period before pilot. NextResult independently evaluates actual human benefit. No observed deployment, validation or human outcome claimed.
+
+**Next work:** Define synthetic manifest/schema, environment and tenant boundary, secret-reference conventions, approval contract, validation/dry-run and rollback workflow; align product and private configuration documentation separately. Founder retains final analysis merge decision; institution owner and independent reviewer pending. AI-assisted analysis.
