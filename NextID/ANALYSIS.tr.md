@@ -37,3 +37,13 @@ NextID, **entegre edilen** NextLife uygulamalarında merkezi kimlik ve SSO; Open
 
 ### İnsan faydası ve karar
 Ayrı onaylı pilotta başlangıca göre giriş başarı/süresi, tekrar hesap/parola yükü, başarısız/engellenen erişim ve kurtarma, erişilebilirlik/grup hata oranı, yönetim emeği, güvenlik olayı ve hak/gizlilik zararı ölçülür. Yalnız izinli uygulamaya erişim başarıdır; aşırı yetkiyle hızlı giriş fayda değildir. Eşik, karşılaştırma ve örneklem pilot öncesi; NextResult gerçek faydayı doğrular. Önceki aday testi teknik kanıttır, insan faydası değildir. Kurulmuş Keycloak ürününde yeni teknoloji seçimi gerekmiyor; yayının kanıtı, istemci/güvenlik entegrasyonu, eksik yerelleştirme öncelikli. Mevcut uygulama ve erişim izinleri değiştirilmedi. Nihai analiz birleştirme kararı kurucuya aittir; bağımsız inceleme ve kurum dağıtım onayı bekler. Yapay zekâ destekli dokümantasyon.
+
+## 29.11.2026 açıklaması — kimlik sahipliği ve iki kurulum seçeneği
+
+NextID kullanıcıları, grupları ve üyelikleri, ayrı servis/iş yükü kimliklerini oluşturur ve yönetir. Harici federasyon güvenilen kimlik kaynağıdır; onaylı sağlayıcı/kararlı özne eşlemesiyle yerel kimliğe bağlanır. NextRole bu kimlik/gruplara kapsamlı rol atar, grup üyeliği oluşturmaz. Bkz. [NextRole](../NextRole/ANALYSIS.tr.md). Eski ürün/yapılandırma ifadelerini netleştirir; uyumlama ayrı çalışmadır.
+
+**Her iki kurulum biçimi (kurucunun değerlendirme önerisi):**
+- **Merkezi NextID:** Tek işletilen hizmet birden fazla kurumu ayrı realm/kimlik alanıyla barındırabilir. Ayrı yapılandırma, sınırlandırılmış yönetici, kesin kurum/veri ayrımı ve kurum politikası gerekir. Ortak altyapı kesinti/güvenlik etkisini büyütebilir; işletici/veri sorumluluğu ve kurum ayrımı doğrulanmalıdır.
+- **Kuruma özel NextID:** Her kurum aynı onaylı/sabitlenmiş Docker imajını kendi ortamında, kendi kimlik deposu, alan adı/sağlayıcı, yöneticileri ve özel NextConfig ile çalıştırır. Daha fazla kontrol ve ayrım; kurum bazında bakım, yükseltme, kurtarma ve izleme yükü.
+- Tek ürün dağıtımıyla her ikisi desteklenir; kurulum biçimi kurum yapılandırmasıdır, ayrı kod fork'u değil. NextRole bağları kurum/sağlayıcı kapsamında tutulur; gerektiğinde açıkça yetkilendirilmiş federasyon. Kimlik, grup üyeliği, parola veya yetki kendiliğinden paylaşılmaz; federasyonla giriş diğer kuruma erişim yetkisi değildir.
+- İki biçim sentetik kurumlarla bağımsız test edilir: aynı kullanıcı/grup adı, yanlış sağlayıcı/kurum, kurumlar arası yetkisiz erişim, yönetici izolasyonu, SSO, iptal, yedek/geri yükleme, kesinti/toparlanma. Kurumun yetkili karar sahibi hassasiyet, işletim kapasitesi, hukuki yönetişim ve maliyete göre seçer; daha güçlü ayrım gerektiğinde bağımsız kurulum tercih edilir. Gerçek yapılandırma/dağıtım yetkisi yoktur.
