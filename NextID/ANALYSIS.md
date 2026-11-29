@@ -1,5 +1,7 @@
 # NextID — current state and future analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Plan ID: NI-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P0 (dependency-driven, subject to human review; no deadline)
@@ -35,3 +37,32 @@ Successful SSO and denied expired/revoked sessions; rollback and upgrade on synt
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 status supplement — existing product, remaining readiness gates
+
+**Scope:** Founder confirmed NextID had already been worked on and authorized reviewing that work, not restarting implementation. Preserve NI-A01, NI-01, the historical personal reference and the approved independent HCC product. The following current evidence supersedes the older baseline only where explicitly updated; no product code or deployment changes.
+
+### Observed current product and provenance
+
+- Independent public product: [human-centered-computing/nextid](https://github.com/human-centered-computing/nextid), main; latest returned commit [78e9998fd33628dff985004a13708468c72ee02c](https://github.com/human-centered-computing/nextid/commit/78e9998fd33628dff985004a13708468c72ee02c) (2026-11-27). Its merge message records prior candidate build and synthetic realm smoke test success. [Product README](https://github.com/human-centered-computing/nextid/blob/main/README.md) (blob `5011aef817f9e2d9d90e2e20e972fb039d1f63e7`) confirms earlier candidate checks, not current release or production verification.
+- [NextOpenSource/NextID-Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextID-Core) README (blob `bb032093951b92f26de190b27ec55526c743265e`) documents exact upstream Keycloak source snapshot, Apache-2.0 provenance. Product [core.lock](https://github.com/human-centered-computing/nextid/blob/main/core.lock) (blob `df49c5f5661e5a36b1578df8341e3a5680b52dc1`) pins NextOpenSource revision `857048365d9a5265f43c10c0f1611409c00233ee`, source tree `6f439a9bda71c39bf725150cea5d50f149e423f6`, Keycloak 26.8.2 and upstream commit `e514445f9dcdabc5bdcf67cab56c1e49655de067`. This is the recorded product source, not the personal fork. Preserve upstream licensing/NOTICE; original additions need confirmed redistribution terms.
+- [Docker Compose](https://github.com/human-centered-computing/nextid/blob/main/docker-compose.yml) (blob `9c4d1e1e50042f3f150cbcd1a44bb0efd7f9f28a`) defines PostgreSQL 16, product image `ghcr.io/human-centered-computing/nextid` with overridable tag, explicit local passwords via environment, synthetic realm import and loopback-only HTTP port. [Build notes](https://github.com/human-centered-computing/nextid/blob/main/docs/BUILD.md) (blob `99a29d6c0536d6540637fa7c4ece12415dbd3e1e`) document local source build, smoke checks and main-branch GHCR publishing workflow. This is not a production-ready configuration. Pin released image and base digests before approved deployment.
+- Latest commit combined status query returned no statuses; the accessible workflow query returned no PR-triggered runs for that SHA and cannot rule out main/push workflows. No current published package digest or successful latest-revision build was verified in this review. Earlier candidate successes are historical recorded evidence only. No build, CI repair or live login was performed.
+- [NextConfig](../NextConfig/ANALYSIS.md) is the private domain/module-specific configuration plan, including the founding harran.edu.tr workspace. No live institution config or secrets were inspected/imported; product remains reusable across institutions.
+
+### Capability and readiness requirements
+
+NextID is central identity and SSO for **configured** NextLife applications, with open-standard identity (OpenID Connect/OAuth 2.0 as design direction), separate human/workload principals, account lifecycle, session/logout/revocation, recovery, and institution-specific realm/group mappings. NextID owns identity and approved group membership; NextRole owns authorization policy and role definitions, applications enforce permission and resource scope, NextApproval owns transaction-specific approval, NextConfig holds institution-specific configuration outside public product and secrets outside Git. NextPerson/NextOrg may supply authorized organizational/person references, not duplicate credentials. NextLog/NextAudit/NextSecurity support minimal audit and verification without logging sensitive tokens. AI workloads are separate scoped identities, never impersonate people or acquire human decision rights. Federation, migration, linked accounts, MFA/recovery, credential revocation and tenant separation need evidence.
+
+| Readiness item | Status / next evidence |
+|---|---|
+| Public independent product and pinned Core source | Observed repository, documentation and source lock; retain provenance and approved changes. |
+| Docker packaging and isolated pilot configuration | Observed files; recorded previous candidate smoke success; verify reproducible latest build including base digests. |
+| GHCR distribution | Intended image/workflow documented; current successful release and digest unverified. Inspect authorized workflow/package evidence, test pull with pinned digest. |
+| SSO and lifecycle | Proposed/partly supported by underlying product; independent synthetic end-to-end SSO between two clients, logout, expired/revoked credentials, identity linking/recovery, group changes and workload separation required. Revocation behavior must be tested across client token/session types, not assumed. |
+| Localization and accessibility | English/Turkish product docs and theme support documented; German and Arabic required by current HCC language policy. Verify all four selectable locales, screen-level accessibility, translation/placeholders, email and account/admin/login screens. |
+| Security/production | Not verified; exact release vulnerability/license review, TLS/hostname/proxy, secret storage/rotation, admin hardening, backup/restore, upgrade/rollback, tenant isolation, least privilege and independent NextSecurity evidence. Release approval and institution deployment are distinct. |
+
+### Human benefit and decision
+
+Measure baseline versus separately authorized pilot: login completion and time, repeated account/password burden, failed/denied access and recovery time, accessibility and error rates across groups, administrative effort, incidents and privacy/rights harms. Track successful access only to allowed applications; a faster login with excessive privilege is not benefit. Define thresholds, comparison and sample before testing; NextResult verifies actual impact. Candidate smoke tests are technical evidence, not human benefit. No new technology choice is needed for the established Keycloak product; prioritize release evidence, client integration/security and missing localization before production readiness. Existing implementation and permissions remain untouched. Founder retains final analysis merge decision; independent review and institutional deployment authorization are pending. AI-assisted documentation.
