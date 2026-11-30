@@ -2,7 +2,7 @@
 
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
-> **Güncel yön (NLEDGER-D02, 30 Kasım 2026):** Aşağıdaki dört bağımsız kurum önerisi, bir sonraki sentetik pilot için önceki iki organizasyonlu topoloji ve Fabric önceliğinin yerini alır. Önceki analiz karar geçmişi olarak korunmuştur. Canlı teknoloji seçimi ve gerçek kurum katılımı henüz onaylanmamıştır.
+> **Güncel yön (NLEDGER-D02, 30 Kasım 2026):** Aşağıdaki NLEDGER-D02 dört kurumlu pilot ve NLEDGER-D03 yedi kurumlu erişilebilirlik hedefi, bir sonraki sentetik pilot için önceki iki organizasyonlu topoloji ve Fabric önceliğinin yerini alır. Önceki analiz karar geçmişi olarak korunmuştur. Canlı teknoloji seçimi ve gerçek kurum katılımı henüz onaylanmamıştır.
 
 - Analiz: NLEDGER-A01 — 30 Kasım 2026.
 - Karar: Kurucu kayıt bütünlüğü için bağımsız NextLedger modülü ve izinli blok zinciri yönünü onayladı. Öncelikli pilot adayı Hyperledger Fabric. Canlı teknoloji/sürüm, düğüm yöneticileri, hukuki veri politikası, anahtar ve dağıtım yetkisi verilmedi.
@@ -57,3 +57,15 @@ Harran Üniversitesi'nin merkez/koordinasyon rolü tek taraflı zincir kontrolü
 Kaynak: [CometBFT uzlaşma protokolü](https://github.com/cometbft/cometbft/blob/main/spec/consensus/consensus.md) · [Ağ ve dört düğüm hata toleransı](https://github.com/cometbft/cometbft/blob/main/docs/core/using-cometbft.md).
 
 Durum: **Öneri.** Kurumsal katılım, canlı kurulum, test, anahtar, hukuki/güvenlik kabulü iddiası yoktur. NextArchitecture, NextSecurity ve NextApproval uygulama/yayından önce inceleme yapar; NextResult insanların zamanı, hakları ve güveni üzerindeki etkileri ayrıca ölçer.
+
+## NLEDGER-D03 — İki kurum kesintisine dayanıklılık (kurucu gereksinimi, 30 Kasım 2026)
+
+Dört kurumlu yapı ilk sentetik pilot, dört kurum da aday olarak korunur. Nihai hedef herhangi iki bağımsız kurum çevrim dışı kaldığında ortak zincirin yeni uygun işlemleri kesinleştirmesini sürdürmesidir. CometBFT'nin üçte ikiden fazla oy gücü şartı nedeniyle iki bağımsız kurum kaybına tolerans için yedi eşit ağırlıklı bağımsız doğrulayıcı (3f+1, f=2) ve en az beş onay gerekir. Altı doğrulayıcıda kalan dört oy tam üçte iki olduğu için yeterli değildir. Dört mevcut adayın yanında üç yeni, henüz seçilmemiş kurum yuvası ayrılır. Harran koordinasyon merkezi olsa da zorunlu bağımlılık değildir. Aynı kurumun ek sunucuları ayrı kurum hata alanı sayılmaz.
+
+Kabul: Harran dâhil her iki kurum kombinasyonu (21 çift) tamamen izole edilir; kalan beş sağlıklı, birbirine erişebilen ve dürüst kurum yetkili işlemleri kesinleştirip geçmiş makbuzları doğrulamalıdır. İki kurum geri döndüğünde zincir yakınsaması, tekrar ve çelişkili kesinleşme olmaması doğrulanır. Üç veya daha fazla kayıp garanti edilen hata bütçesini aşar. Gecikme ve kurtarma hedefleri testten önce belirlenir. Gerçek kurum katılımı, kurulum veya test sonucu yoktur. [CometBFT uzlaşma tanımı](https://github.com/cometbft/cometbft/blob/main/spec/consensus/consensus.md).
+
+### Çevrim dışı çalışma, otomatik eşitleme ve güvenli üyelik
+
+Geçici olarak çevrim dışı olan kurum yetkili doğrulayıcı kümesinden otomatik çıkarılmaz ve quorum hesabının paydası otomatik düşürülmez. Çevrim içi ve toplam yetkili doğrulayıcı sayısı ayrı gösterilir. Diğer kurumlar sabit yetkili oy gücü eşiği sağlandığı sürece yeni kayıtları kesinleştirmeyi sürdürür. Ağın bölünmesi ile kurumun çökmesi güvenilir biçimde ayırt edilemediğinden, anlık bağlantı durumuna göre onay eşiğini düşürmek yasaktır; aksi hâlde ağın iki tarafı çelişen geçmişleri kesinleştirebilir. Kalıcı üyelik değişikliği ancak mevcut uzlaşma politikasıyla yetkilendirilmiş, kesinleşmiş ve sürümlü bir yönetişim işlemi olur.
+
+Kurum tekrar çevrim içi olduğunda kimliği doğrulanır; güvenilir kontrol noktasından zincir ve kesinleşme imzalarını denetler, eksik blokları veya doğrulanmış durum görüntüsünü eşitler, uygulama durumunu doğrular, çift imzalamayı önler. Yeterince eşitlenmiş ve hâlâ yetkili ise oy vermeye otomatik döner. Kesinleşmiş geçmiş yeniden yazılmaz. Geçici izolasyonda yerel olarak yetkili işlem talepleri kalıcı kuyruğa alınabilir, **beklemede** gösterilir ve bağlantı gelince idempotent biçimde yeniden sunulur; ayrı bir kesin zincir üretilmez. Elindeki eski kanıtlar güvenilir kontrol noktalarına göre doğrulanabilir. Kabul testleri bir ve iki kurum kesintisi, ağ bölünmesi, yeniden bağlantı, tekrar gönderim, eski düğümün eşitlenmesi ve quorum kaybından çelişkili kesinleşme olmadan toparlanmayı kapsar.
