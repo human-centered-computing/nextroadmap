@@ -21,3 +21,7 @@ Human authorization, responsible owner, approved scope, dependency and privacy r
 
 ## Result and next step
 Existing architecture documentation reviewed. No code, service, configuration, access grant, deployment or actual acceptance test is authorized or claimed here. Link future implementation and evidence to this plan. See [foundation sequencing](../NextLife-Framework/README.md).
+
+## Founding product update — 2026-11-27
+
+The human maintainer authorized an independent [NextID product repository](https://github.com/human-centered-computing/nextid), and made it and [NextOpenSource](https://github.com/human-centered-computing/nextopensource) public. The shared [NextID-Core](https://github.com/human-centered-computing/nextopensource/tree/857048365d9a5265f43c10c0f1611409c00233ee/Core/NextID-Core) is now the pinned product build source. [Product PR #1](https://github.com/human-centered-computing/nextid/pull/1) contains the bilingual product README, Docker distribution, localized theme resources and synthetic pilot configuration. Target registry: `ghcr.io/human-centered-computing/nextid`. Build and smoke-test evidence: [Actions run](https://github.com/human-centered-computing/nextid/actions/runs/45966635402). This updates the historical initial-analysis status; a reviewed foundation is in progress, not a verified service, published image, migrated identity data or production deployment. The remaining human-benefit and independent security acceptance gates are unchanged.
