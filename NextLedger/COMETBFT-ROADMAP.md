@@ -45,3 +45,37 @@ The candidate institutions are Harran University (coordination, not mandatory le
 With four equal validators the threshold is three. An offline proposer can be replaced by the stock consensus mechanism. Any one institution outage must allow progress when the other three are healthy and connected. Two online institutions can serve available previously committed evidence and durably accept pending events, but do **not** finalize new canonical blocks until quorum returns. Reconnect via block sync or verified supported state sync, then resume voting according to eligibility; preserve signing state and never double-sign. Two-of-four automatic quorum reduction is out of scope. Seven independent equal validators with five votes remains an option if uninterrupted new finality during any two institutional outages is later mandatory.
 
 Compare the pilot with a signed append-only log alternative. Record verification time, disputed-record resolution time, privacy risks, operational effort, and understandable correction/appeal outcomes before accepting increased complexity. The ledger proves integrity of committed evidence, not the truth, legality or benefit of the source record. No deployment or test result is claimed.
+
+## 5. Implementation progress and local test decision — 2026-11-30
+
+The founder authorized preparing the synthetic four-node setup, then requested that remaining fault/recovery validation be performed **locally**, not through automatically triggered GitHub tests. Preserve all earlier planning and acceptance criteria.
+
+| Work | Status and evidence |
+|---|---|
+| Core registration | **Completed:** [NextOpenSource/Core/NextLedger-Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextLedger-Core), merged [PR #5](https://github.com/human-centered-computing/nextopensource/pull/5), pinned v0.40.0. Full dependency/security acceptance remains pending. |
+| Product pilot setup | **Merged; local acceptance pending:** [NextLedger PR #2](https://github.com/human-centered-computing/nextledger/pull/2); Docker Compose, four separate validator homes, synthetic keys, equal weights, source lock and smoke harness are prepared. Four-language READMEs aligned; old Fabric design preserved as history. Merge commit: `f1d296616f30105be75a9e8f1b6d866e6d29f77b`. |
+| Private institutional configuration | **Prepared for review:** [NextConfig PR #3](https://github.com/human-centered-computing/nextconfig/pull/3); disabled Harran template, four candidates including Almanya Üniversitesi; no real endpoints or keys. |
+| Framework documentation | **Prepared for review:** [NextLife Framework PR #12](https://github.com/human-centered-computing/nextlife-framework/pull/12); four-language module definition aligned. |
+| Observed CI results | [Run 1](https://github.com/human-centered-computing/nextledger/actions/runs/46426265014): source build passed, test init permission failed and was fixed. [Run 2](https://github.com/human-centered-computing/nextledger/actions/runs/46426720666): source build, four unique validators/keys, same genesis, equal votes and container startup passed; logs show nodes finalizing common blocks. Smoke test could not reach published RPC on internal-only Docker network. A dedicated bridge with loopback-only published RPC and improved diagnostics was committed; runtime after correction is **not verified**. No automated PR workflow remains; manual option retained. |
+| Next step | **Local test pending:** use the [testnet instructions](https://github.com/human-centered-computing/nextledger/tree/main/deploy/testnet) on an authorized Docker host. Run `bash lab.sh init`, `bash lab.sh up`, `bash lab.sh test`, `bash lab.sh status`, `bash lab.sh stop`. Validate single outages, six paired outages, recovery/convergence and fixture submission. Record exact revision, results and unresolved findings before accepting P1. |
+
+The pilot is synthetic with the upstream demonstration app, not a production ledger. P2 (custom ABCI application registry/evidence IDs, commitments, receipt semantics), P3 (API, authorization, durable queue), independent security tests and real institution authorization remain outstanding.
+
+## 6. Approved P2 work plan — 2026-11-30
+
+**Decision:** Begin developing the P2 application core; P1 local fault and recovery acceptance remains open. Starting P2 does not imply P1 acceptance or real institutional participation. Keep CometBFT v0.40.0 unmodified. Product code belongs in NextLedger; planning and acceptance evidence in NextRoadmap.
+
+| Order | Work package | Delivery and verification |
+|---|---|---|
+| P2.1 | Application registry | Administrator-signed registration, unique increasing Application ID, application public key; synthetic contribution and log examples. Reject unauthorized registration and duplicate names. |
+| P2.2 | Evidence and signatures | Version, chain ID, opaque event ID, Application ID, SHA-256 content commitment with secret nonce, and Ed25519-signed deterministic encoding. Raw source data/IDs and nonce remain off-chain. Test tampering, wrong application, signature and cross-chain replay. |
+| P2.3 | Final transaction and receipt | Bind increasing Transaction ID, block height, common UTC block time, application ID, commitment and receipt hash in block order. Exact signed event retries return the original receipt; conflicting events are rejected. Corrections append linked records, preserving history. |
+| P2.4 | ABCI++ and state storage | CheckTx, PrepareProposal, ProcessProposal, FinalizeBlock, Commit and query adapter; identical inputs yield identical app hashes. Each node has independently persisted committed state and restores it on restart. |
+| P2.5 | Local acceptance | Unit and deterministic replay tests, invalid signatures/IDs/conflicts/revisions, restart; then identical IDs, receipts and app hashes across four nodes. Single and paired outages and recovery are validated locally under P1/P4. |
+| P2.6 | Review and next phase | Record implementation, test commands, exact version and observed results in PR. Proceed after acceptance to P3 API, NextID/NextRole, durable pending queue and independent NextAudit verification. |
+
+**Limits:** P2 is an application core, not a production API or independent secure inclusion proof. The application receipt does not replace CometBFT validator signatures. Two online validators cannot finalize new blocks; durable pending intake belongs to P3. No real institutional connections or keys. No automatically triggered GitHub tests; record local test results. **Status: P2 approved and development started; acceptance tests not yet completed.**
+
+### P2 implementation progress — 2026-11-30
+
+[NextLedger PR #3](https://github.com/human-centered-computing/nextledger/pull/3) was merged into main (`c9b737ff1b5ec71f00147d39012cf136a5336d94`) after the P1 PR #2 merge. The initial version includes the application registry, Ed25519 signatures, sequential IDs, SHA-256 content commitments, linked revisions, receipts, ABCI++ adapter and atomic local state storage. Using Go 1.25.0, dependency hash verification, three named tests (deterministic ledger, commitments, two independent ABCI instances and restart), `go vet ./...` and server build passed. No automatic GitHub test was triggered. Fresh synthetic four-node ABCI integration, local fault and sync acceptance, and independent security review remain **pending**. P2 acceptance and P3 API are not complete.

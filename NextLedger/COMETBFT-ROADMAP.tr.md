@@ -45,3 +45,37 @@ Yeni blok zinciri, lider jetonu, uzlaşma protokolü, P2P ağı veya doğrulayı
 Dört eşit doğrulayıcıda üç oy gerekir. Mevcut önerici çevrim dışı kaldığında hazır uzlaşma mekanizması sonraki önericiye geçer. Diğer üç sağlıklı ve birbirine erişen kurum yeni blok kesinleştirir. İki kurum kaldığında mevcut kanıt sorgusu ve kalıcı bekleyen işlem alımı sürer; quorum dönene kadar yeni kesin blok oluşmaz. Dönen düğüm eksik blokları veya doğrulanmış desteklenen durum görüntüsünü eşitler; yeterli eşitlenme ve yetkiyle oylamaya döner. İmza durumu korunur, çift imzalama ve dörtte iki otomatik quorum yasaktır. İki kurum kesintisinde kesintisiz yeni kesinleşme zorunlu olursa yedi bağımsız eşit doğrulayıcı ve beş oy seçeneği ayrıca incelenir.
 
 Basit imzalı yalnız eklemeli kayıtla karşılaştır; tartışmalı kayıt inceleme süresi, insanın doğrulama için harcadığı zaman, düzeltme/itiraz hakkı, mahremiyet etkileri ve işletim maliyeti ölçülür. Kanıt bütünlüğü, kaynak girdisinin doğruluğu veya insan faydası demek değildir. Kurulum ve test sonucu iddia edilmez.
+
+## 5. Uygulama ilerlemesi ve yerel test kararı — 30 Kasım 2026
+
+Kurucu dört düğümlü sentetik test ortamının hazırlanmasını, kalan kesinti ve kurtarma doğrulamalarının ise **yerelde** yapılmasını istedi. Önceki plan ve kabul kriterleri korunur.
+
+| Çalışma | Durum ve kanıt |
+|---|---|
+| Core kaydı | **Tamamlandı:** [NextOpenSource/Core/NextLedger-Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextLedger-Core), [PR #5](https://github.com/human-centered-computing/nextopensource/pull/5) birleştirildi, CometBFT v0.40.0 sabitlendi. Bağımsız lisans/bağımlılık ve güvenlik kabulü bekliyor. |
+| Ürün pilot hazırlığı | **Ana dala alındı; yerel kabul bekliyor:** [NextLedger PR #2](https://github.com/human-centered-computing/nextledger/pull/2). Docker Compose, dört ayrı doğrulayıcı dizini, sentetik anahtarlar, eşit oy, kaynak sabitleme ve test betikleri hazır. Dört dil README güncellendi; eski Fabric tasarımı geçmiş olarak korunuyor. Ana dal birleştirme commit'i: `f1d296616f30105be75a9e8f1b6d866e6d29f77b`. |
+| Kurum ayarları | **İncelemeye hazır:** [NextConfig PR #3](https://github.com/human-centered-computing/nextconfig/pull/3). Kullanıma kapalı Harran şablonu ve Almanya Üniversitesi dahil dört aday; gerçek uç nokta/anahtar yok. |
+| Framework tanımı | **İncelemeye hazır:** [NextLife Framework PR #12](https://github.com/human-centered-computing/nextlife-framework/pull/12); dört dilde yeni planla uyumlu. |
+| Gözlenen CI sonucu | [İlk çalışma](https://github.com/human-centered-computing/nextledger/actions/runs/46426265014) kaynak derlemesini geçti; başlangıç dizini izin hatası düzeltildi. [İkinci çalışma](https://github.com/human-centered-computing/nextledger/actions/runs/46426720666) derleme, dört farklı doğrulayıcı ve anahtar, ortak genesis, eşit oy ve konteyner başlatma adımlarını geçti; loglarda ortak blok kesinleşmesi gözlendi. İç ağ nedeniyle test betiği RPC'ye erişemedi. Loopback RPC yayınlayan ayrı Docker bridge ve daha iyi hata tanısı eklendi; düzeltme sonrası çalışma **henüz doğrulanmadı**. GitHub testleri yalnız manuel tetiklenir. |
+| Sıradaki adım | **Yerel test bekliyor:** yetkili Docker sunucusunda [test kılavuzu](https://github.com/human-centered-computing/nextledger/tree/main/deploy/testnet) ile `bash lab.sh init`, `bash lab.sh up`, `bash lab.sh test`, `bash lab.sh status`, `bash lab.sh stop` komutları. Dört tekli ve altı ikili kurum kesintisi, dönüşte zincir eşitlemesi ve örnek işlem doğrulanır. P1 kabulünden önce kaynak revizyonu, sonuçlar ve bulgular kaydedilir. |
+
+Bu pilot CometBFT'nin sentetik örnek uygulamasını kullanır; canlı NextLedger değildir. P2 (ABCI uygulama kayıtları, işlem ID'leri, hash taahhüdü ve makbuz), P3 (API, yetki, kalıcı kuyruk), bağımsız güvenlik testleri ve kurumların gerçek katılım onayları sonraki çalışmalardır.
+
+## 6. Onaylanan P2 iş planı — 30 Kasım 2026
+
+**Karar:** P2 uygulama çekirdeği geliştirilmeye başlanacak; P1 yerel kesinti ve geri dönüş kabulü açık kalacak. P2, P1'in geçtiği veya gerçek kurumların katıldığı anlamına gelmez. CometBFT v0.40.0 değiştirilmez. Ürün kodu NextLedger'da, plan ve kabul kanıtı NextRoadmap'te tutulur.
+
+| Sıra | İş paketi | Teslim ve doğrulama |
+|---|---|---|
+| P2.1 | Uygulama kayıt defteri | Yönetici imzalı kayıt, benzersiz ve artan Application ID, uygulama açık anahtarı; katkı ve log sentetik örnekleri. Yetkisiz kayıt ve isim çakışması reddedilir. |
+| P2.2 | Kanıt ve imza | Sürüm, zincir kimliği, opak olay kimliği, Application ID, gizli nonce ile SHA-256 içerik taahhüdü ve Ed25519 imzalı deterministik kodlama. Ham kaynak veri/ID ve nonce zincir dışı kalır. İmza, içerik taahhüdü, yanlış uygulama ve başka zincirde tekrar sınanır. |
+| P2.3 | Kesin işlem ve makbuz | Artan Transaction ID, blok yüksekliği ve ortak UTC blok zamanı, uygulama kimliği, taahhüt ve makbuz hash'i blok sırasına göre bağlanır. Aynı imzalı olay tekrarı aynı makbuzu döndürür; çakışan olay reddedilir. Düzeltme önceki ID'ye bağlı yeni kayıt; eski kayıt silinmez. |
+| P2.4 | ABCI++ ve durum deposu | CheckTx, PrepareProposal, ProcessProposal, FinalizeBlock, Commit ve sorgu adaptörü; aynı işlemler aynı app hash üretir. Her düğüm bağımsız kalıcı durum tutar; yeniden başlatmada commit edilmiş durumu açar. |
+| P2.5 | Yerel kabul testleri | Birim ve deterministik tekrar testleri, geçersiz imza/kimlik/çakışma/düzeltme testleri, yeniden başlatma; ardından dört düğümde aynı ID, makbuz ve app hash. Bir ve iki düğüm kesintisi ile geri dönüş P1/P4 kabulüne bağlı olarak yerelde sınanır. |
+| P2.6 | İnceleme ve sonraki aşama | Kod, test komutları, sürüm ve gerçek sonuçlar PR'da kaydedilir. P2 kabulünden sonra P3 kayıt API'si, NextID/NextRole, dayanıklı bekleyen kuyruk ve bağımsız NextAudit doğrulaması. |
+
+**Sınırlar:** P2 bir uygulama çekirdeği, üretim API'si veya bağımsız güvenli dahil olma kanıtı değildir. Uygulama makbuzu CometBFT'nin doğrulayıcı imzalarının yerini tutmaz. İki çevrim içi doğrulayıcı yeni blok kesinleştiremez; kalıcı bekleyen kayıt hizmeti P3 kapsamındadır. Canlı kurum bağlantısı ve gerçek anahtar yoktur. GitHub otomatik test başlatılmaz; yerel test sonuçları kaydedilir. **Durum: P2 onaylandı, geliştirme başladı; kabul testleri henüz tamamlanmadı.**
+
+### P2 uygulama ilerlemesi — 30 Kasım 2026
+
+[NextLedger PR #3](https://github.com/human-centered-computing/nextledger/pull/3) P1 PR #2 ana dala alındıktan sonra ana dala birleştirildi (`c9b737ff1b5ec71f00147d39012cf136a5336d94`). İlk sürüm uygulama kayıtları, Ed25519 imzası, sıralı kimlikler, SHA-256 içerik taahhüdü, bağlı düzeltme, makbuz, ABCI++ adaptörü ve atomik yerel durum deposunu içerir. Go 1.25.0 ile bağımlılık hash doğrulaması, üç isimli test (deterministik kayıt, taahhüt, iki bağımsız ABCI örneği ve yeniden başlatma), `go vet ./...` ve sunucu derlemesi geçti. Otomatik GitHub testi başlatılmadı. Sentetik dört düğüme yeni ABCI uygulamasını bağlama, yerel kesinti ve eşitleme kabul testleri ile bağımsız güvenlik incelemesi **bekliyor**. P2 kabulü ve P3 API henüz tamamlanmadı.
