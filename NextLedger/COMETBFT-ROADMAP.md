@@ -60,3 +60,18 @@ The founder authorized preparing the synthetic four-node setup, then requested t
 | Next step | **Local test pending:** use the [testnet instructions](https://github.com/human-centered-computing/nextledger/tree/pilot/cometbft-four-node/deploy/testnet) on an authorized Docker host. Run `bash lab.sh init`, `bash lab.sh up`, `bash lab.sh test`, `bash lab.sh status`, `bash lab.sh stop`. Validate single outages, six paired outages, recovery/convergence and fixture submission. Record exact revision, results and unresolved findings before accepting P1. |
 
 The pilot is synthetic with the upstream demonstration app, not a production ledger. P2 (custom ABCI application registry/evidence IDs, commitments, receipt semantics), P3 (API, authorization, durable queue), independent security tests and real institution authorization remain outstanding.
+
+## 6. Approved P2 work plan — 2026-11-30
+
+**Decision:** Begin developing the P2 application core; P1 local fault and recovery acceptance remains open. Starting P2 does not imply P1 acceptance or real institutional participation. Keep CometBFT v0.40.0 unmodified. Product code belongs in NextLedger; planning and acceptance evidence in NextRoadmap.
+
+| Order | Work package | Delivery and verification |
+|---|---|---|
+| P2.1 | Application registry | Administrator-signed registration, unique increasing Application ID, application public key; synthetic contribution and log examples. Reject unauthorized registration and duplicate names. |
+| P2.2 | Evidence and signatures | Version, chain ID, opaque event ID, Application ID, SHA-256 content commitment with secret nonce, and Ed25519-signed deterministic encoding. Raw source data/IDs and nonce remain off-chain. Test tampering, wrong application, signature and cross-chain replay. |
+| P2.3 | Final transaction and receipt | Bind increasing Transaction ID, block height, common UTC block time, application ID, commitment and receipt hash in block order. Exact signed event retries return the original receipt; conflicting events are rejected. Corrections append linked records, preserving history. |
+| P2.4 | ABCI++ and state storage | CheckTx, PrepareProposal, ProcessProposal, FinalizeBlock, Commit and query adapter; identical inputs yield identical app hashes. Each node has independently persisted committed state and restores it on restart. |
+| P2.5 | Local acceptance | Unit and deterministic replay tests, invalid signatures/IDs/conflicts/revisions, restart; then identical IDs, receipts and app hashes across four nodes. Single and paired outages and recovery are validated locally under P1/P4. |
+| P2.6 | Review and next phase | Record implementation, test commands, exact version and observed results in PR. Proceed after acceptance to P3 API, NextID/NextRole, durable pending queue and independent NextAudit verification. |
+
+**Limits:** P2 is an application core, not a production API or independent secure inclusion proof. The application receipt does not replace CometBFT validator signatures. Two online validators cannot finalize new blocks; durable pending intake belongs to P3. No real institutional connections or keys. No automatically triggered GitHub tests; record local test results. **Status: P2 approved and development started; acceptance tests not yet completed.**
