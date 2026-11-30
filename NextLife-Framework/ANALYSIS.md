@@ -16,3 +16,7 @@ Each module has a source reference, candidate reuse/native scope, risks, depende
 ## Later system-wide review (2026-11-30)
 
 See [NLF-A02 — module responsibilities and integration boundaries](MODULE-RESPONSIBILITIES.md) · [Türkçe](MODULE-RESPONSIBILITIES.tr.md). This proposed supplement reflects the later 35-product catalog; the dated NLF-A01 baseline and all prior decisions above are retained. It does not authorize development.
+
+## NextLedger integrity module (2026-11-30)
+
+Founder approved NextLedger. See [NLEDGER-A01](../NextLedger/ANALYSIS.md) and the dated supplement to [NLF-A02](MODULE-RESPONSIBILITIES.md). No runtime or production deployment is claimed.

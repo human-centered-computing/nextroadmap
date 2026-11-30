@@ -106,6 +106,7 @@ Jede Analyse im eigenen Projektordner nach Vorlage und HCC-Regeln. Register dien
 - [NextCode](NextCode/ANALYSIS.md) — NextDeveloper, NextID, NextRole
 - [NextContribution](NextContribution/ANALYSIS.md) — NextDeveloper, NextCode, NextAudit, NextResult, NextID
 - [NextAudit](NextAudit/ANALYSIS.md) — NextContribution, NextResult, NextLog, NextID, NextRole
+- [NextLedger](NextLedger/ANALYSIS.md) — NextAudit, NextID, NextRole, NextConfig, NextData, NextStorage, NextApproval, NextCollect, NextContribution, NextVote, NextResult
 - [NextResult](NextResult/ANALYSIS.md) — NextVoice, NextVote, NextProject, NextAudit
 - [NextProject](NextProject/ANALYSIS.md) — NextVoice, NextTask, NextApproval, NextResult
 - [NextVoice](NextVoice/ANALYSIS.md) — NextForm, NextTask, NextProject, NextResult
