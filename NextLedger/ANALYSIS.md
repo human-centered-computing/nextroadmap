@@ -2,7 +2,7 @@
 
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
-> **Current direction (NLEDGER-D02, 2026-11-30):** See the four-independent-institution proposal below. It supersedes the earlier two-organization topology and Fabric-first candidate for the next synthetic pilot; the earlier analysis remains below as decision history. Production selection and institutional participation remain unapproved.
+> **Current direction (NLEDGER-D02, 2026-11-30):** See NLEDGER-D02 (four-institution pilot) and NLEDGER-D03 (seven-institution availability target) below. It supersedes the earlier two-organization topology and Fabric-first candidate for the next synthetic pilot; the earlier analysis remains below as decision history. Production selection and institutional participation remain unapproved.
 
 - Analysis ID: NLEDGER-A01 — 2026-11-30.
 - Decision: Founder approved creation of an independent NextLedger module for record integrity and the recommended direction of a permissioned blockchain. Preferred pilot candidate: Hyperledger Fabric. Production technology/version, administrators, legal data policy, keys and deployment are not authorized by this foundation.
@@ -57,3 +57,13 @@ Harran's proposed coordination role does not give it unilateral control of conse
 References: [CometBFT consensus specification](https://github.com/cometbft/cometbft/blob/main/spec/consensus/consensus.md); [four-node fault tolerance and configuration](https://github.com/cometbft/cometbft/blob/main/docs/core/using-cometbft.md).
 
 Status: **Proposed**. No real deployment, partnership, credentials, testing, legal or security acceptance is asserted. NextArchitecture, NextSecurity and NextApproval review before implementation/release; NextResult measures effects on people's time, rights and trust separately.
+
+## NLEDGER-D03 — Two-institution outage tolerance (founder requirement, 2026-11-30)
+
+The four-institution/four-validator design above remains a synthetic pilot and initial candidate list, not the final availability target. The founder requires the shared ledger to keep finalizing eligible transactions even when **any two entire institutions** fail or become unreachable. Under CometBFT's strict greater-than-two-thirds voting-power threshold and equal voting weights, the minimum for tolerating two arbitrary independent faulty institutional domains is seven independent validators (3f + 1 with f = 2); five of seven votes are required. Six validators would leave only four of six after two failures, which is exactly two-thirds and insufficient.
+
+Target: seven independently administered institutional domains, one equal-weight validator per domain. Keep the four named candidates above and reserve three additional institution slots, not yet selected. Harran remains a nonmandatory coordination center. Additional processes within the same institution do not count as independent institutional fault domains. Do not weaken the consensus threshold to keep a four-institution chain writing during a two-versus-two partition.
+
+Acceptance: independently isolate every pair of institutional domains (21 combinations), including pairs involving Harran; the five remaining healthy, mutually reachable and honest domains must continue authorized submissions, commit valid transactions and verify receipts without depending on either failed domain. Verify recovery and convergence of returned domains, with no duplicate receipts or conflicting finality. Three or more independent failures exceed this design's guaranteed fault budget and must not lead to unsafe finalization. Set availability, recovery time and latency targets before testing. Independent identity, networking, service and state dependencies remain required; source data held exclusively by an offline institution may be unavailable. No tests or deployments are claimed.
+
+Protocol reference: [CometBFT consensus specification](https://github.com/cometbft/cometbft/blob/main/spec/consensus/consensus.md).
