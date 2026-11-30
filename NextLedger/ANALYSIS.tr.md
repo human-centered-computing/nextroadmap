@@ -85,3 +85,7 @@ Kurucu yönü: ayrı jeton veya lider protokolü yazmak yerine seçilen açık k
 Kabul: dört eşit doğrulayıcıda önerici sıralaması gözlenir; mevcut önerici (Harran test yuvası dâhil) kapatılır ve üç kalan doğrulayıcı ile sonraki tura/önericiye geçiş ve yeni blok kesinleşmesi doğrulanır. Geri dönüşte zincir eşitlemesi test edilir. İki kurum kapalıyken güvenli bekleme ve kayıt kuyruğu da doğrulanır. Ölçülen geçiş süresi ve kesin yapılandırma kaydedilir; pilot çalışmadan test sonucu gösterilmez.
 
 Sabit upstream kaynak: [önerici seçimi](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/consensus/proposer-selection.md) · [uzlaşma turları ve zaman aşımı](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/consensus/consensus.md). Kaynak kod değişikliği, derleme, kurulum veya test sonucu iddia edilmez.
+
+## Uygulama yol haritası
+
+[NLEDGER-R01 — CometBFT açık kaynak temelli yol haritası](COMETBFT-ROADMAP.tr.md): sabit sürümün hazır yetenekleri, NextLedger'a özgü geliştirmeler, dört düğümlü pilot aşamaları ve ölçülebilir kabul şartları. Kurucu planlama yönünü onayladı; canlı kurulum onayı değildir.
