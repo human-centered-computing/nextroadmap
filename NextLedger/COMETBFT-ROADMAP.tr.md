@@ -60,3 +60,18 @@ Kurucu dört düğümlü sentetik test ortamının hazırlanmasını, kalan kesi
 | Sıradaki adım | **Yerel test bekliyor:** yetkili Docker sunucusunda [test kılavuzu](https://github.com/human-centered-computing/nextledger/tree/pilot/cometbft-four-node/deploy/testnet) ile `bash lab.sh init`, `bash lab.sh up`, `bash lab.sh test`, `bash lab.sh status`, `bash lab.sh stop` komutları. Dört tekli ve altı ikili kurum kesintisi, dönüşte zincir eşitlemesi ve örnek işlem doğrulanır. P1 kabulünden önce kaynak revizyonu, sonuçlar ve bulgular kaydedilir. |
 
 Bu pilot CometBFT'nin sentetik örnek uygulamasını kullanır; canlı NextLedger değildir. P2 (ABCI uygulama kayıtları, işlem ID'leri, hash taahhüdü ve makbuz), P3 (API, yetki, kalıcı kuyruk), bağımsız güvenlik testleri ve kurumların gerçek katılım onayları sonraki çalışmalardır.
+
+## 6. Onaylanan P2 iş planı — 30 Kasım 2026
+
+**Karar:** P2 uygulama çekirdeği geliştirilmeye başlanacak; P1 yerel kesinti ve geri dönüş kabulü açık kalacak. P2, P1'in geçtiği veya gerçek kurumların katıldığı anlamına gelmez. CometBFT v0.40.0 değiştirilmez. Ürün kodu NextLedger'da, plan ve kabul kanıtı NextRoadmap'te tutulur.
+
+| Sıra | İş paketi | Teslim ve doğrulama |
+|---|---|---|
+| P2.1 | Uygulama kayıt defteri | Yönetici imzalı kayıt, benzersiz ve artan Application ID, uygulama açık anahtarı; katkı ve log sentetik örnekleri. Yetkisiz kayıt ve isim çakışması reddedilir. |
+| P2.2 | Kanıt ve imza | Sürüm, zincir kimliği, opak olay kimliği, Application ID, gizli nonce ile SHA-256 içerik taahhüdü ve Ed25519 imzalı deterministik kodlama. Ham kaynak veri/ID ve nonce zincir dışı kalır. İmza, içerik taahhüdü, yanlış uygulama ve başka zincirde tekrar sınanır. |
+| P2.3 | Kesin işlem ve makbuz | Artan Transaction ID, blok yüksekliği ve ortak UTC blok zamanı, uygulama kimliği, taahhüt ve makbuz hash'i blok sırasına göre bağlanır. Aynı imzalı olay tekrarı aynı makbuzu döndürür; çakışan olay reddedilir. Düzeltme önceki ID'ye bağlı yeni kayıt; eski kayıt silinmez. |
+| P2.4 | ABCI++ ve durum deposu | CheckTx, PrepareProposal, ProcessProposal, FinalizeBlock, Commit ve sorgu adaptörü; aynı işlemler aynı app hash üretir. Her düğüm bağımsız kalıcı durum tutar; yeniden başlatmada commit edilmiş durumu açar. |
+| P2.5 | Yerel kabul testleri | Birim ve deterministik tekrar testleri, geçersiz imza/kimlik/çakışma/düzeltme testleri, yeniden başlatma; ardından dört düğümde aynı ID, makbuz ve app hash. Bir ve iki düğüm kesintisi ile geri dönüş P1/P4 kabulüne bağlı olarak yerelde sınanır. |
+| P2.6 | İnceleme ve sonraki aşama | Kod, test komutları, sürüm ve gerçek sonuçlar PR'da kaydedilir. P2 kabulünden sonra P3 kayıt API'si, NextID/NextRole, dayanıklı bekleyen kuyruk ve bağımsız NextAudit doğrulaması. |
+
+**Sınırlar:** P2 bir uygulama çekirdeği, üretim API'si veya bağımsız güvenli dahil olma kanıtı değildir. Uygulama makbuzu CometBFT'nin doğrulayıcı imzalarının yerini tutmaz. İki çevrim içi doğrulayıcı yeni blok kesinleştiremez; kalıcı bekleyen kayıt hizmeti P3 kapsamındadır. Canlı kurum bağlantısı ve gerçek anahtar yoktur. GitHub otomatik test başlatılmaz; yerel test sonuçları kaydedilir. **Durum: P2 onaylandı, geliştirme başladı; kabul testleri henüz tamamlanmadı.**
