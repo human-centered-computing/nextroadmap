@@ -89,3 +89,7 @@ Founder direction: follow the selected open-source CometBFT reference rather tha
 Acceptance: observe proposer rotation under four equal-weight validators, stop the current proposer (including the Harran test slot), verify a later round/proposer and new committed blocks with the remaining three, then reconnect and verify catch-up. Repeat with two offline to verify safe pause and pending submission behavior. Record observed delay and exact configuration; do not assert tested performance before pilot execution.
 
 Pinned upstream specification: [proposer selection](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/consensus/proposer-selection.md) · [consensus rounds and timeouts](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/consensus/consensus.md). No source modifications, build, deployment or test results claimed.
+
+## Implementation roadmap
+
+[NLEDGER-R01 — CometBFT upstream-driven roadmap](COMETBFT-ROADMAP.md) records the pinned-source capabilities, product-specific work, phased four-node pilot and measurable acceptance. Founder approved planning, not runtime deployment.
