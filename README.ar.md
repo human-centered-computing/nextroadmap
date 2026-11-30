@@ -111,6 +111,7 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 - [NextVote](NextVote/ANALYSIS.md) — NextID, NextRole, NextResult, NextForm
 - [NextAgora](NextAgora/ANALYSIS.md) — Human-Centered-Universe, NextKnowledge, NextContribution
 - [NextDocs](NextDocs/ANALYSIS.md) — NextStorage, NextSearch, NextApproval, NextArchive
+- [NextCollect](NextCollect/ANALYSIS.md) — NextIntegration, NextData, NextStorage, NextConfig, NextRole, NextAudit
 - [NextForm](NextForm/ANALYSIS.md) — NextID, NextData, NextVoice, NextVote
 - [NextArchive](NextArchive/ANALYSIS.md) — NextDocs, NextStorage, NextSearch, NextAudit
 - [NextData](NextData/ANALYSIS.md) — NextIntegration, NextRole, NextAudit
