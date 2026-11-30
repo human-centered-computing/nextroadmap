@@ -27,3 +27,59 @@ One multi-commit contribution counted once, ideas without commits captured, huma
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## Analysis refinement — 2026-11-29: effort, contribution and human benefit
+
+- Revision: NCT-A01 follow-up, 2026-11-29; planning and documentation only.
+- Scope: organization-wide contribution records across academic research, software, digital transformation, design, maintenance and other HCC work. NextRoadmap is the canonical planning location; no product source, runtime, deployment or implementation is changed or authorized.
+- Decision status: HCC founder requested documenting the three-part model discussed in the session; AI-assisted draft prepared for independent review. The previous NCT-03 rubric and milestones remain in the historical record; this refinement is proposed for the subsequent pilot, not an automatically adopted policy.
+
+### 1. Three independent assessment areas
+
+Effort is the input, contribution is the output, and human benefit is the outcome. Preserve a separate profile for each area rather than collapsing them into a single score or counting human benefit twice.
+
+| Effort (input) | Contribution (output) | Human benefit (outcome) |
+|---|---|---|
+| Time spent | Problem-solving impact | Time saved |
+| Mental and physical effort | Quality | Economic benefit |
+| Task difficulty | Originality | Quality of life |
+| Knowledge and expertise applied | Verifiability | Safety and human rights |
+| Responsibility assumed | Sustainability and maintainability | Education and development |
+| Human–AI division of work | Knowledge sharing | Accessibility and societal benefit |
+
+Human benefit remains the primary purpose of HCC, but it is evaluated separately from contribution quality. These headings are not predetermined numerical weights; no aggregate person ranking or compensation decision is implied. Assess context and indirect benefits in research, testing, documentation and foundational work. Respect privacy and human dignity; do not infer effort, difficulty or authorship from commit counts, surveillance or AI activity alone. Record unknown and not applicable distinctly from zero.
+
+### 2. Effort and contribution records
+
+For each meaningful task/contribution, use a stable ID, project/task, actual contributor(s), role, work description, voluntarily declared or otherwise appropriately authorized time when available, assistance and division of human/AI work, exact evidence references, reviewer, verification status and correction history. Record contributor and uploader separately; preserve individual and shared attribution. GitHub issues, PRs, commits, reviews and test evidence can supply candidate records through NextDeveloper; capture permitted non-GitHub work (including ideas and academic research) by contributor declaration and appropriate evidence. Group related commits, avoid duplicates, and let contributors inspect, correct and contest their records. NextContribution is the proposed single attribution registry; NextAudit provides independent evidence review.
+
+### 3. Expected versus realized human benefit
+
+| Stage | Benefit record | Evidence and use |
+|---|---|---|
+| Before implementation | Expected benefit | Identify affected people, genuine need, baseline, target, proposed measurement method, uncertainty and possible harms. Use this to select and plan work; label it as an expectation. |
+| During or after implementation/use | Realized (observed) benefit | Measure actual outcomes against the baseline with an appropriate comparison and record the date, population, method, limitations, adverse effects and uncertainty. Use observed evidence to assess results and update the benefit record. |
+| Independent verification | Independently verified benefit | Link the independent review of the actual measurements and their provenance. Preserve both the original expectation and subsequent findings. |
+
+Example (hypothetical, not an observed result): NextID's single sign-on pilot might target 10 minutes of daily time savings. An authorized pilot could subsequently measure 5 or 15 minutes. Record the target and observed value separately, not as two additive benefits. Missing outcome data is unknown, not zero; an uncompleted project can still have recorded and verified effort and contribution. NextResult owns outcome evidence; NextAudit supports independent verification. Fundamental rights and serious harms are safeguards that cannot be offset by aggregate positive benefits.
+
+### 4. Follow-up and acceptance
+
+- Record effort and contribution as work occurs; revise human benefit when outcome evidence becomes available, retaining history and expected/observed/verified status.
+- In an authorized synthetic or permission-reviewed pilot, verify at least an idea without commits, a multi-commit contribution, a review/test contribution and a human–AI contribution; check deduplication, attribution and independent correction/appeal.
+- Pilot the separate human-benefit record using a baseline, target, actual measurement, possible harms and independent review; select specific indicators and thresholds for each project's authorized context before implementation. Do not equate time, activity or a completed deliverable with demonstrated human benefit.
+- Keep project-specific analyses and dated revisions in NextRoadmap's existing canonical project directories under its analysis standards. Review this proposal before revising the NCT-03 pilot rubric or authorizing product development.
+
+### 5. Visibility before scoring — agreed analysis direction (2026-11-29)
+
+The first-stage objective is to make human effort visible, not to award points. Do not assign numerical or ordinal effort, contribution or personal scores at this stage, aggregate them, rank individuals or tie them to compensation. Measured time, cost, usage and outcome indicators may be recorded in their natural units; these are evidence, not points. Describe the six effort headings in context: what was done and when, voluntarily declared duration if available, nature of the mental/physical work, complexity and obstacles, knowledge applied, responsibilities undertaken, and the actual division of work between humans and AI. Keep qualitative descriptions and traceable evidence, distinguish self-declared facts from independently verified facts, and preserve unknown/N/A separately. Similarly describe the contribution produced and the expected, observed or verified benefit, without requiring a score. A future scoring proposal, if ever necessary, would require new analysis, justification, independent review and explicit authorization. This decision refines the earlier proposed rubric for the current analysis phase without deleting its history.
+
+### 6. Open problem register — 2026-11-29
+
+**NCT-P01 — Measuring and automating human contribution in the AI era**
+
+- **Research question:** In the age of artificial intelligence, how can we use AI itself to measure, make visible, and automate the evidence-based recording and evaluation of human contributions?
+- **Problem context:** AI can generate substantial work from human ideas, instructions, decisions and verification. Neither output volume nor GitHub activity reliably reveals the human role or the value of that role. Contributions may also happen outside digital systems, in collaboration, or produce benefits much later.
+- **Open questions:** Which evidence can AI collect and organize reliably? How can human, AI-assisted and shared contributions be distinguished fairly? Can quantitative indicators or a contextual score add useful information without misrepresenting value? How can unknowns, attribution errors, privacy, human correction and independent review be handled?
+- **Success direction:** An auditable, assistive collection and evaluation process that makes meaningful human work visible, preserves evidence and uncertainty, and supports human validation and correction without presuming that a numerical score measures actual contribution.
+- **Status:** Open research/design problem; no solution, scoring model, automation, evaluation outcome or implementation authorization is asserted. Initial recording remains descriptive while alternatives are investigated.
