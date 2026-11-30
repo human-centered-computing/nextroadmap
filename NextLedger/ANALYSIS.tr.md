@@ -2,6 +2,8 @@
 
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
+> **Güncel yön (NLEDGER-D02, 30 Kasım 2026):** Aşağıdaki dört bağımsız kurum önerisi, bir sonraki sentetik pilot için önceki iki organizasyonlu topoloji ve Fabric önceliğinin yerini alır. Önceki analiz karar geçmişi olarak korunmuştur. Canlı teknoloji seçimi ve gerçek kurum katılımı henüz onaylanmamıştır.
+
 - Analiz: NLEDGER-A01 — 30 Kasım 2026.
 - Karar: Kurucu kayıt bütünlüğü için bağımsız NextLedger modülü ve izinli blok zinciri yönünü onayladı. Öncelikli pilot adayı Hyperledger Fabric. Canlı teknoloji/sürüm, düğüm yöneticileri, hukuki veri politikası, anahtar ve dağıtım yetkisi verilmedi.
 - Sorumlu: HCC insan yöneticisi; kaynak/kurum sahipleri, bağımsız yönetilen doğrulayıcı alanlar, etkilenen kişiler ve inceleyiciler belirlenecek.
@@ -27,3 +29,29 @@ Bu analiz ürün ve pilot yönünü belirler; kapsamı yetkilendirilmiş gelişt
 ## Initial Consortium & Expansion
 
 Kurucu kararı: Harran Üniversitesi ve Human-Centered Computing ile başlayıp diğer kurumları sürümlü, onaylı üyelik yönetişimiyle dahil etmek. [Network Topology](https://github.com/human-centered-computing/nextledger/blob/main/docs/NETWORK-TOPOLOGY.md) önerisi: kurum başına iki olmak üzere dört SmartBFT orderer, sentetik pilotta üye başına bir peer, bağımsız MSP/anahtar yönetimi ve iki kurumun endorsement'ı. Dört orderer için quorum üçtür; varsayımlar altında bir orderer hatası tolere edilir, bir kurucu kurumun bütünüyle kaybı veya ele geçirilmesi tolere edilmez. Yeni üyeler açık rol onayı, kanal geçmişi erişiminin değerlendirilmesi, MSP, geçerli konfigürasyon onayları ve senkronizasyon doğrulamasıyla katılır. Bir bağımsız kurumun kaybına dayanıklı hedef dört ayrı ordering yönetim alanıdır; gerçek bağımsızlık ayrıca doğrulanmalıdır. NextApproval üyelik/yönetişim kararlarını, NextAudit ve NextSecurity kontrol doğrulamasını, NextConfig özel ayar referanslarını yönetir. Gerçek kurum taahhüdü, anahtar, dağıtım veya gerçek veri yetkisi/iddiası yoktur.
+
+## NLEDGER-D02 — Dört bağımsız kurumlu doğrulayıcı ağı (öneri, 30 Kasım 2026)
+
+Kurucu yönü: dört doğrulayıcı yuvasını kurumdan bağımsız biçimde hazırlamak; aşağıdaki kurumları sonradan seçim ve ayrı onay için **aday** olarak kaydetmek.
+
+| Yuva | Önerilen kurum | Önerilen rol |
+|---|---|---|
+| Doğrulayıcı 1 | Harran Üniversitesi | Pilot koordinasyon merkezi; bir bağımsız doğrulayıcı oyu |
+| Doğrulayıcı 2 | Hacettepe Üniversitesi | Bir bağımsız doğrulayıcı oyu |
+| Doğrulayıcı 3 | Şanlıurfa Büyükşehir Belediyesi | Bir bağımsız doğrulayıcı oyu |
+| Doğrulayıcı 4 | Almanya Üniversitesi | Bir bağımsız doğrulayıcı oyu; geçici kurum etiketi |
+
+Harran Üniversitesi'nin merkez/koordinasyon rolü tek taraflı zincir kontrolü, diğer kurumların özel anahtarlarına erişim veya kaynak verilere ayrıcalıklı erişim anlamına gelmez. Dört doğrulayıcı eşit oy ağırlığına sahiptir. Bunlar önerilen adaylardır; kesinleşmiş işbirliği veya kurum taahhüdü değildir.
+
+### Teknik yön
+
+- Bu sentetik pilot için CometBFT öncelikli adaydır; [NextLedger-Core aktarım önerisi](https://github.com/human-centered-computing/nextopensource/pull/5) (v0.40.0, sabit upstream sürümü) kullanılır. Fabric önceki değerlendirilmiş alternatif olarak korunur; nihai seçim mimari, lisans, güvenlik, bakım ve maliyet incelemesinden sonra yapılır.
+- Her bağımsız kurum kendi özel anahtarını ve açık doğrulayıcı kimliğini yönetir. Ortak incelenmiş genesis yapılandırması açık anahtarları ve oy ağırlıklarını içerir; doğrulanmış P2P iletişimi blok önerileri ve imzalı oyları dağıtır. NextLedger, kanıt sunumu ve doğrulama API'lerini sağlar. Konsensüs sıfırdan yazılmaz, özel anahtar paylaşılmaz.
+- Üçte ikiden fazla oy gücü gerekir: dört eşit doğrulayıcıdan en az üçü. Protokol varsayımları altında bir hatalı/kapalı doğrulayıcı tolere edilebilir; iki doğrulayıcı kaybında yeni kayıt kesinleşmez. Quorum azaltılmaz. Tek yöneticinin dört test süreci gerçek bağımsız kurum güveni göstermez.
+- Önce kurumdan bağımsız dört test yuvası, sentetik veri ve geçici anahtarlarla hazırlanır; gelecekte kurum uç noktaları özel NextConfig içinde yapılandırılır. Tek düğümlü başlangıç yerel işleyişi gösterebilir, bağımsız güven sağlamaz. Gerçek kurum bağlantısı için ayrı kurumsal izin, yönetişim, güvenlik ve veri paylaşımı incelemesi gerekir.
+- Uygulama kaydı uygulama ID'si üretir; NextLedger sıralı işlem ID'si ve onaylı zaman damgası atar. İçerik taahhüdü, ID'ler, zaman damgası ve izinli alanların deterministik sürümlü kodlaması ile yeni bir gizli nonce üzerinden hesaplanır. Nonce ve asıl veri kurumda zincir dışında kalır; kaynak ID ve kişisel veri zincire taşınmaz. Teknik kayıt bütünlüğü, ilk girdinin doğruluğu veya insan faydası demek değildir.
+- Kabul: imza ve taahhüt doğrulama, deterministik uygulama işleme, tekrar/çakışma reddi, dörtte üç onayla kesinleşme, bir doğrulayıcı kesintisinde ilerleme, iki kesintide güvenli durma, kurtarma, zincir yakınsaması ve mahremiyet. Testten önce gecikme, maliyet ve bağımsız inceleme ölçütleri belirlenir.
+
+Kaynak: [CometBFT uzlaşma protokolü](https://github.com/cometbft/cometbft/blob/main/spec/consensus/consensus.md) · [Ağ ve dört düğüm hata toleransı](https://github.com/cometbft/cometbft/blob/main/docs/core/using-cometbft.md).
+
+Durum: **Öneri.** Kurumsal katılım, canlı kurulum, test, anahtar, hukuki/güvenlik kabulü iddiası yoktur. NextArchitecture, NextSecurity ve NextApproval uygulama/yayından önce inceleme yapar; NextResult insanların zamanı, hakları ve güveni üzerindeki etkileri ayrıca ölçer.
