@@ -75,3 +75,7 @@ The pilot is synthetic with the upstream demonstration app, not a production led
 | P2.6 | Review and next phase | Record implementation, test commands, exact version and observed results in PR. Proceed after acceptance to P3 API, NextID/NextRole, durable pending queue and independent NextAudit verification. |
 
 **Limits:** P2 is an application core, not a production API or independent secure inclusion proof. The application receipt does not replace CometBFT validator signatures. Two online validators cannot finalize new blocks; durable pending intake belongs to P3. No real institutional connections or keys. No automatically triggered GitHub tests; record local test results. **Status: P2 approved and development started; acceptance tests not yet completed.**
+
+### P2 implementation progress — 2026-11-30
+
+[NextLedger PR #3](https://github.com/human-centered-computing/nextledger/pull/3) is open as a draft stacked on P1 PR #2. The initial version includes the application registry, Ed25519 signatures, sequential IDs, SHA-256 content commitments, linked revisions, receipts, ABCI++ adapter and atomic local state storage. Using Go 1.25.0, dependency hash verification, three named tests (deterministic ledger, commitments, two independent ABCI instances and restart), `go vet ./...` and server build passed. No automatic GitHub test was triggered. Fresh synthetic four-node ABCI integration, local fault and sync acceptance, and independent security review remain **pending**. P2 acceptance and P3 API are not complete.
