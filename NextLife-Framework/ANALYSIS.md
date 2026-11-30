@@ -12,3 +12,7 @@ Use project-specific analysis records linked in the root index. P0: identity, ro
 
 ## Acceptance
 Each module has a source reference, candidate reuse/native scope, risks, dependency boundaries and an outcome measure. Define a portable API/event contract, avoid duplicate databases and ownership; retain separate product-specific UX. Before implementation, review licenses, exact version, security, data ownership, cost, capacity, accessibility, rollback and independent acceptance. Measure time, error, access and user benefit against baseline rather than count services. All work remains planning only.
+
+## Later system-wide review (2026-11-30)
+
+See [NLF-A02 — module responsibilities and integration boundaries](MODULE-RESPONSIBILITIES.md) · [Türkçe](MODULE-RESPONSIBILITIES.tr.md). This proposed supplement reflects the later 35-product catalog; the dated NLF-A01 baseline and all prior decisions above are retained. It does not authorize development.
