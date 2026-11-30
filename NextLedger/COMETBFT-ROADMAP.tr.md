@@ -1,0 +1,47 @@
+# NextLedger — Açık kaynak temelli uygulama yol haritası
+
+[English](COMETBFT-ROADMAP.md) · [Türkçe](COMETBFT-ROADMAP.tr.md) · [Analiz](ANALYSIS.tr.md)
+
+**Plan NLEDGER-R01 · 30 Kasım 2026 · Öneri.** Kurucu açık kaynak referansına dayalı planlama yönünü, ilk dört kurum adayını ve bağımsız çalışmayı onayladı. Gerçek kurum katılımı, kurulmuş pilot veya test sonucu yoktur. Uygulama/yayın ayrı kapsam, yetki ve incelemeye tabidir.
+
+## 1. Doğrulanan açık kaynak çekirdeği
+
+[NextLedger-Core aktarım önerisi](https://github.com/human-centered-computing/nextopensource/pull/5): CometBFT v0.40.0, `0880b4d378f347ab16e54ec677ff50d803f37d62`, Apache-2.0. Sabit sürüm temiz yerel kopyada incelendi; bu derleme, güvenlik denetimi veya çalışma testi değildir.
+
+| CometBFT'den hazır kullanılacak | Sabit kaynak kanıtı |
+|---|---|
+| Eşit oy ağırlıklı test ağı, ortak genesis, ayrı test anahtarları | [testnet.go](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/cmd/cometbft/commands/testnet.go) — `cometbft testnet --v 4 --o ./testnet` |
+| P2P düğümler ve kalıcı eş bağlantıları | [Yapılandırma](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/docs/core/configuration.md), [config](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/config/toml.go) |
+| Önerici rotasyonu, imzalı oy, quorum ve blok kesinleşmesi | [Önerici seçimi](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/consensus/proposer-selection.md), [uzlaşma](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/consensus/consensus.md) |
+| Zincir depolama, blok eşitleme, kurtarma ve uygulama destekliyse durum görüntüsü eşitleme | [İşletim](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/docs/core/running-in-production.md), [blok eşitleme](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/docs/core/block-sync.md), [durum eşitleme](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/docs/core/state-sync.md) |
+| Uygulama arayüzü ve işlem iletimi | [ABCI yöntemleri](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/abci/abci++_methods.md), [uygulama kuralları](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/spec/abci/abci++_app_requirements.md), [örnek uygulama](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/abci/example/kvstore/kvstore.go), [RPC](https://github.com/cometbft/cometbft/blob/0880b4d378f347ab16e54ec677ff50d803f37d62/rpc/core/routes.go) |
+
+Yeni blok zinciri, lider jetonu, uzlaşma protokolü, P2P ağı veya doğrulayıcı imza sistemi yazılmaz. Üst kaynak ayrı inceleme olmadan değiştirilmez. Kendi iş kurallarımız ABCI++ arayüzüyle geliştirilir; upstream RPC iç servistir, genel kaynak verisi API'si değildir.
+
+## 2. NextLedger'da geliştireceğimiz katman
+
+- **Uygulama kayıt tablosu:** yetkili Application ID, izinli şema/sürüm, taahhüt politikası, imzalayan açık anahtar referansı ve durum; asgari, hassas olmayan üstveri. Önce katkı ve izinli log örnekleri.
+- **Kanıt işlemi:** istemci olay/idempotency ID'si, yetkili Application ID, kaynak imzası, izinli kaynak olay zamanı, korunacak izinli içeriğin deterministik kodlamasından ve kurumda saklanan yeni gizli nonce'dan oluşturulan sürümlü hash taahhüdü. Gerçek kaynak ID'si ve ham veri zincir dışında. NextID/NextRole ile sunum yetkisi; çoğaltılan uygulamada deterministik imza/politika doğrulaması.
+- **Kesin işlem kimliği:** NextLedger'ın sıralı Transaction ID'si her kurumun yerel veritabanından bağımsız ayrı ayrı değil, tutarlı blok yürütmesinde atanır. Application ID, Transaction ID, izinli kesinleşme zaman anlamı ve giriş taahhüdü son sürümlü makbuzda bağlanır. Kaynağın bildirdiği zaman ile blok zamanı ayrılır; hukuken tanınmış zaman damgası iddia edilmez. Henüz atanmamış ID'yi istemciden imzalaması istenmez; kaynak imzası ile kesinleşme kanıtı farklıdır.
+- **ABCI++ adaptörü:** `CheckTx` ön kontrol; `PrepareProposal`/`ProcessProposal` geçerli öneri; `FinalizeBlock` deterministik işlem ve sonuçlar; `Commit` kalıcı uygulama durumu. Dört düğüm aynı girdiden aynı durum/app hash üretir. Konsensüs yürütmesinde merkezî SQL'e, harici API'ye, yerel saate veya her düğümde ayrı üretilen rastgele sayıya bağımlılık olmaz.
+- **API ve kalıcı kuyruk:** önerilen `registerApplication`, `submitEvidence`, `getReceipt`, `verifyReceipt`, `supersede` semantik işlemleri için OpenAPI sözleşmesi; kurum başına yetkili API ve dayanıklı yerel bekleyen işlem deposu, tekrar ve uzlaştırma. CometBFT mempool kalıcı teslim garantisi vermez. Sunum başarısı kesinleşme değildir; makbuz, başarılı commit, dahil olma ve güvenilir blok/imza kanıtı doğrulanmadan kesin gösterilmez. Beklemede, kesin-geçerli, geçersiz/çakışma, erişilemiyor durumları ayrılır.
+- **Güvenlik/mahremiyet:** bağımsız anahtar saklama, ham kayıt yerine sürümlü kanıt, gizli oy/kimlik/anahtar zincirde yok, kaynak düzeltmesi bağlı yeni kayıt, bağımsız kontrol noktaları. NextConfig özel uç noktalar/güvenli anahtar referansları; NextAudit bağımsız doğrulama; NextSecurity test; NextMonitor quorum, gecikme, kuyruk, önerici değişimi ve kurtarma izleme; NextResult insan faydası.
+
+## 3. Aşamalar ve kabul ölçütleri
+
+| Aşama | İş | Önerilen ölçülebilir tamamlanma şartı |
+|---|---|---|
+| P0 · Core hazırlığı | NextOpenSource/NextSecurity: sabit sürüm, LICENSE/NOTICE, bağımlılık/SBOM, destek ve yeniden üretilebilir derleme | Commit/tree ve derleme çıktısı özeti kayıtlı, güvenlik bulguları incelenmiş, PR hazır |
+| P1 · Dört tarafsız test düğümü | NextLedger/NextDevOps: hazır testnet komutu, dört ayrı node home, 1 oy, ortak genesis, geçici benzersiz anahtarlar, P2P bağlantı, ayrı API; yalnız sentetik örnek | Dördünde aynı kesinleşmiş yükseklik/hash; merkezi tek düğüme bağımlılık yok; tekrar kurulabilir |
+| P2 · Uygulama çekirdeği | ABCI ile uygulama kayıtları, kanıt, makbuz, bağlı sürüm, durum deposu | Aynı app hash, sıralı benzersiz ID, hash değişiklik kontrolü; yetkisiz/tekrar/çakışma reddi |
+| P3 · API ve bekleyen kayıtlar | NextID/NextRole, bağımsız kurum API'si, kalıcı kuyruk, idempotent yeniden gönderim ve makbuz | Sağlıklı herhangi API ile sunum; süreç yeniden başlasa kuyruk kaybolmaz; sahte kesin makbuz yok, tekrar tek kayıt |
+| P4 · Kesinti/güvenlik | Her kurum kesintisi, önerici devri, iki çevrim içi kurum, ağ bölünmesi, geri dönüş, eşitleme, anahtar iptali, yedek | Dörtte üç onayla quorum; iki kurumda bekleyen alım ve eski kanıt doğrulama, yeni kesinleşme yok; dönüşte aynı zincir ve her ID bir kez. Altı ikili kesinti test edilir, gecikme/kurtarma hedefleri önceden belirlenir |
+| P5 · Kurumsal hazırlık | NextApproval/NextConfig/NextDevOps: bağımsız yönetim, izin, mahremiyet, saklama, yargı alanı, destek | Her kurum ayrı katılım/rol/veri yetkisi, anahtar saklama, denetim ve insan faydası değerlendirmesi; onay olmadan canlıya geçilmez |
+
+İlk adaylar: Harran Üniversitesi (koordinasyon; zorunlu lider değil), Hacettepe Üniversitesi, Şanlıurfa Büyükşehir Belediyesi ve **Almanya Üniversitesi** (geçici etiket). Gerçek bağlantı öncesi tarafsız test yuvaları kullanılır.
+
+## 4. Sınırlar ve değerlendirme
+
+Dört eşit doğrulayıcıda üç oy gerekir. Mevcut önerici çevrim dışı kaldığında hazır uzlaşma mekanizması sonraki önericiye geçer. Diğer üç sağlıklı ve birbirine erişen kurum yeni blok kesinleştirir. İki kurum kaldığında mevcut kanıt sorgusu ve kalıcı bekleyen işlem alımı sürer; quorum dönene kadar yeni kesin blok oluşmaz. Dönen düğüm eksik blokları veya doğrulanmış desteklenen durum görüntüsünü eşitler; yeterli eşitlenme ve yetkiyle oylamaya döner. İmza durumu korunur, çift imzalama ve dörtte iki otomatik quorum yasaktır. İki kurum kesintisinde kesintisiz yeni kesinleşme zorunlu olursa yedi bağımsız eşit doğrulayıcı ve beş oy seçeneği ayrıca incelenir.
+
+Basit imzalı yalnız eklemeli kayıtla karşılaştır; tartışmalı kayıt inceleme süresi, insanın doğrulama için harcadığı zaman, düzeltme/itiraz hakkı, mahremiyet etkileri ve işletim maliyeti ölçülür. Kanıt bütünlüğü, kaynak girdisinin doğruluğu veya insan faydası demek değildir. Kurulum ve test sonucu iddia edilmez.
