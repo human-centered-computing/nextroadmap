@@ -1,5 +1,7 @@
 # NextLife Framework — shared foundations and planning gap review
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Plan ID:** NLF-01  
 **Status:** Proposed / deferred — planning only, 2026-11-26.  
 **Scope:** Shared prerequisites for the NextDeveloper factory and Human-Centered Computing's planned independent oversight; not a claim that every NextLife application must be implemented first.

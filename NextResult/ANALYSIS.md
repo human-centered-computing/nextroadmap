@@ -1,5 +1,7 @@
 # NextResult — current state and future analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Plan ID: NR-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P0 (dependency-driven, subject to human review; no deadline)
@@ -27,3 +29,51 @@ Compare real baseline to follow-up; distinguish expected, observed and verified 
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 decision supplement — evidence of actual human benefit
+
+**Scope and decision:** The founder approved refining NextResult as the cross-cutting human-benefit evaluation layer after NextVoice (#19), NextTask (#20) and NextProject (#21). Preserve NR-01 and the existing algorithm and safe-publication design. This is analysis/documentation authorization only, not authorization to develop, deploy, collect real personal data or publish case results.
+
+**Existing evidence:** [NextResult specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) (blob `9eb4a11e5cda0b15592e69715d8df1c101964983`); [human–AI evaluation algorithm](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/EVALUATION_ALGORITHM.md) (blob `c3efe77e79fecf02f455dad3e1651845bf40bc26`); [publication policy](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/PUBLICATION_POLICY.md) (blob `c4e61e3eaf63a9530bf16a0ae6cd2f4cc184d4b0`); [assessment template](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) (blob `f82a803666a9f2d334832416d943fee4573c6fca`). These are proposals, not a validated algorithm or running service. A separate HCC NextResult repository was not accessible by the queried name.
+
+### Four governing principles
+
+1. **Actual effect, not claimed benefit:** Distinguish activity (work done), output (delivered result) and human outcome (change experienced by people). Separate expected benefit, observed outcome and independently verified benefit; a completed task/project, AI score or contribution count is not evidence by itself.
+2. **People and rights:** Identify beneficiaries, affected groups, people not reached, and possible adverse impacts; respect safety, dignity, fairness, accessibility, privacy and participation rights. Do not average away harms or compensate for serious rights violations with an aggregate benefit score.
+3. **Evidence and uncertainty:** Specify question, baseline, comparison method, indicator units, time window, source/provenance, sample/coverage, qualitative testimony, missing data, alternative explanations and limitations. A measured association is not necessarily causal; absence of evidence is not evidence of no benefit.
+4. **Independent validation:** The producer cannot self-certify benefit. An appropriately qualified human reviewer, independent of the assessed work, checks evidence, method, rights and uncertainty; record decision, dissent, conflict-of-interest checks, revisions and appeal. Founder retains final roadmap decisions; this does not substitute for independent validation of real-world outcome claims.
+
+### Assessment stages and candidate measures
+
+- **Before:** NextRoadmap/NextProject defines intended affected groups, baseline, expected outcomes, safeguards and a proportionate evaluation plan. Record targets, units, sampling and comparison strategy in advance; if no reliable baseline exists, mark it missing rather than invent one.
+- **During:** NextVoice collects purpose-specific individual experiences separately from complaints; NextVote provides appropriate collective surveys/consultations and separately governed voting decisions. NextTask/NextProject supply execution and delivery evidence. Monitor harms, barriers and changing conditions; stop/escalate serious risk through competent authority.
+- **After:** NextResult links permissible evidence, compares with baseline and targets, reports change and distribution per domain, examines rival explanations and evidence quality. NextAI supports translation/coding/analysis; Next Human AI independently assists human-benefit/rights review; NextAudit corroborates evidence/provenance. No AI final approval.
+- **Review and follow-up:** Independent qualified human validation leads to a scoped conclusion and authorized decision: continue, correct, redesign, reassess, pause or stop. Return permitted findings to the source record and people; define follow-up for durability and recurrence. NextCouncil/Human-Centered Review Council is a proposed escalation/oversight layer, not an activated institution.
+- **Publish safely:** The existing publication policy governs the distinct protected result and safe public summary. Separate IDs; no raw records, identifiable case links or secret individual ballots; review linkage, small-group, repeated-release and inference risks. Publish only lawful, safe aggregates after separate human approval; otherwise suppress or withhold. Corrections, withdrawal and audit trail are required.
+
+| Candidate domain | Example measurement (choose only when relevant) |
+|---|---|
+| Problem resolution and durability | Recurrence per defined exposure period; verified resolution proportion; later follow-up. |
+| Time and economic burden | Minutes per completed service, direct cost per affected person, distribution and accessibility of savings. |
+| Accessibility and inclusion | Successful access/completion by relevant groups, barriers and who remains unserved. |
+| Safety, rights and dignity | Recorded adverse events, credible rights concerns, safeguards and qualitative experience; serious unresolved violations are blockers, not score offsets. |
+| Quality of life / lived experience | Co-designed validated or explicitly exploratory instruments; narratives, uncertainty, nonresponse and distribution. |
+| Institutional effort and sustainability | Intervention and maintenance resources, opportunity cost and feasibility; distinguish input/output from human outcome. |
+
+For comparable numeric indicators, report actual baseline and follow-up in their units, absolute change and relative change only if meaningful and denominator nonzero; specify direction of improvement, sample and uncertainty. Illustrative: a population's median service time declining from 40 to 25 minutes is a 15-minute (37.5%) reduction in measured time, not automatically a 37.5% causal increase in human benefit. Use credible comparative designs where possible. Qualitative evidence and rights checks remain separate; no universal benefit percentage, weights or threshold is approved.
+
+### Record and system boundaries
+
+Stable result ID and intervention/source links; affected groups and scope; owner, producer and independent reviewer; baseline, expected outcome, indicator definitions and direction, evidence sources/versions/permissions, measurement periods and method; domain outcomes, distributions, adverse effects, confidence/uncertainty, competing explanations and dissent; recommendation, authorized decision, corrective owner/due date, review and reassessment; separate public release ID/status and audit trail. Results may be not assessed, assessment planned, in progress, insufficient evidence, improvement supported, mixed, harm supported or reassessment required. Label verified benefit only when supported by appropriate independent evidence and review.
+
+NextResult owns assessment, not feedback intake, project delivery, task completion, model access, or institutional decision authority. NextVoice owns feedback and individual measurements; NextVote group evidence/authorized decisions; NextTask/NextProject execution evidence; NextRoadmap analysis; NextAudit evidence verification; Next Human AI specialist oversight; NextLog audit trail; NextReport/NextView authorized reporting. NextContribution's effort and contribution are distinct from measured human benefit. Keep stable references, idempotent updates, least privilege and retention limits; never join identifiable experiences to secret ballots. English default, Turkish, German and Arabic selectable.
+
+### Proposed acceptance and validation (not executed)
+
+- Synthetic cases with supported improvement, mixed outcomes, unresolved harms, no baseline, selection bias, conflicting testimony, and no evidence; reject unsupported causal or verified-benefit claims and recognize minority harms.
+- Trace a response, task, project or lawful collective decision to evidence and a reviewed domain-specific result, preserve the three feedback tracks, distinguish actual closure from benefit verification, and send permitted follow-up to source records.
+- Verify independent review, conflict checks, evidence provenance, version/revision, dissent, challenge and correction; block unauthorized data access and publication, including re-identification and ballot linkage.
+- Offline compare human-only, deterministic checks and AI-assisted evaluation on predefined synthetic/reference cases, measuring consequential error detection, reviewer agreement, time/cost and outcome interpretation by affected groups. Predefine thresholds, sampling, holdout cases and review requirements before an approved pilot. Algorithm/rule revisions need versioned testing, human approval and rollback, not self-deployment.
+- No actual impact, validated metric, privacy guarantee, selected technology or executed test is claimed.
+
+**Next work:** Define indicator catalog and evidence-strength rubric with affected people and qualified reviewers, role matrix, protected schema, integration and release contracts, pilot methodology and decision thresholds. The proposed Spring Boot/PostgreSQL stack remains a candidate requiring exact version/licensing, privacy and security review. Independent reviewer and implementation owner remain unassigned. AI-assisted documentation; founder approved the four principles and roadmap changes on 2026-11-29.

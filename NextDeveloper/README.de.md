@@ -1,0 +1,27 @@
+# NextDeveloper
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+> Diese Zusammenfassung ist ein noch zu prüfender Übersetzungsentwurf, keine vollständige Übersetzung. Maßgeblich für Details und Abnahmekriterien ist die [englische Quelle](README.md).
+
+Nur Planung; jede Implementierung separat menschlich autorisieren. ND-00 Ausgangslage/Lücken; ND-01 erster synthetischer Java-Rollen-/Aufgabenpilot; ND-02 dauerhafter Spring-Boot-Workflow; ND-03 vertrauenswürdige Sicherheit und unabhängige Prüfung; ND-04 anbieterneutrale KI; ND-05 Eigenentwicklung; ND-06 Upstream-erhaltende Anpassung; ND-07 eigenständige UX/UI und Qualität; ND-08 NextContribution, NextAudit, NextResult; ND-09 Docker Local Git-Kontinuität zurückgestellt; ND-10 Integration, Release und Weiterentwicklung. Exakte Revisionsbelege, minimale Rechte, unabhängige Tests, keine Selbstfreigabe, menschliche Releaseentscheidung, Offline-Recovery und messbarer Nutzen. Entwurf ist keine laufende Fabrik.
+
+## Verweise aus dem Original
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
+- [architecture](https://github.com/human-centered-computing/nextdeveloper/blob/main/docs/ARCHITECTURE.md)
+- [task and role contract](https://github.com/human-centered-computing/nextdeveloper/blob/main/core/TASK-ROLE-CONTRACT.md)
+- [security status](https://github.com/human-centered-computing/nextdeveloper/blob/main/security/CONTROL-STATUS.md)
+- [PR #1](https://github.com/human-centered-computing/.github/pull/1)
+- [PR #2](https://github.com/human-centered-computing/nextlife-framework/pull/2)
+- [#1](https://github.com/human-centered-computing/nextdeveloper/pull/1)
+- [#2](https://github.com/human-centered-computing/nextdeveloper/pull/2)
+- [#3](https://github.com/human-centered-computing/nextdeveloper/pull/3)
+- [#4](https://github.com/human-centered-computing/nextdeveloper/pull/4)
+- [run](https://github.com/human-centered-computing/nextdeveloper/actions/runs/45766025811)
+- [ND-01 — Java task and role pilot](ND-01-java-task-role-pilot.md)
+- [NextAI plan](../NextAI/README.md)
+- [NextContribution](../NextContribution/README.md)
+- [NextAudit](../NextAudit/README.md)
+- [NextResult](../NextResult/README.md)
+- [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)

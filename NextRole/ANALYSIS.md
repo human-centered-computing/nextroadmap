@@ -1,5 +1,7 @@
 # NextRole — current state and future analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Plan ID: NROLE-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P0 (dependency-driven, subject to human review; no deadline)
@@ -27,3 +29,26 @@ Reject self-grant, out-of-scope and expired permissions; compare administrative 
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 analysis supplement — who, where and what role
+
+**Scope:** Founder clarified that NextID answers **who / which group**, and NextRole answers **where / which role**. Users and groups are created and maintained in NextID, not duplicated in NextRole. Users and groups can both receive roles. Service accounts (including authorized applications, automation and AI workloads) are separate non-human principals. Federated identity providers authenticate external identities which must be safely linked to an accepted NextID principal; the provider itself is not a human or group role subject. This is a documentation proposal and does not create accounts, groups, roles, or access grants.
+
+**Baseline:** [Current NextID analysis](../NextID/ANALYSIS.md); [NextRole foundation plan](README.md) (blob `0711807f2ffecf32dc52d5baf8364a7dd208650c`); [Framework NextRole](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextRole/README.md) (blob `9df99f896ecc22a02ee1b135a86bca4f5dfedea1`); [personal app README](https://github.com/muratdelen/NextLife/blob/main/apps/NextRole/README.md) (blob `d2610f6af795bc160bbc33dbede58551436342fd`); personal NextRole-Core exists (main, size 1 per repository metadata; earlier analysis describes a placeholder). [Harran NextRole configuration](https://github.com/human-centered-computing/nextconfig/blob/main/harran.edu.tr/NextRole/README.md) (blob `6a5ba0245cff90a563a137aa413d0267b7d48b60`) is a documentation-only configuration. Its wording about group definitions is clarified by this decision: NextID owns groups and membership; NextRole owns role-to-group policies. Product/config specifications require future alignment; this PR changes NextRoadmap analysis only. An independent HCC NextRole product was not accessible by queried name; no implemented authorization service established.
+
+### Identity, group and role ownership
+| Question | Module and authority |
+|---|---|
+| Who is the actor? | NextID: human user identity or separate service/workload principal; authentication, account lifecycle and revocation. |
+| Which group? | NextID: create groups, manage membership and group identifiers; an approved membership is not itself a grant to act everywhere. |
+| Where? | NextRole: explicit institution/tenant, organizational unit when applicable, application and optional resource/project scope. Never assume identity in one institution grants rights in another. |
+| Which role / actions? | NextRole: define role and its permissions, assign to NextID user/group/workload with scope, conditions, delegation, effective period and revocation. Group membership can confer the assigned scoped role; permitted direct grants are distinct. |
+| Is this particular action approved? | NextApproval: transaction-specific decision and exact version/scope gates; NextFlow orchestrates. Applications enforce authorization server-side. |
+
+Proposed grant: `(trusted issuer, identity type, stable NextID subject/group ID, institution, application, resource scope, role, policy version, validity)`. Include approval rationale and granter, audit/revocation history. Federated user linking requires explicit issuer + stable subject mapping, not matching email alone. For shared and independent NextID installations, use issuer/tenant-scoped identifiers; do not conflate equal usernames/group names or reuse another institution's role bindings. A group membership change or revocation must remove inherited privileges within a tested, bounded propagation policy. Resolve conflicts conservatively using explicitly approved rules; default deny missing scope, invalid issuer, conflicts with mandatory rights restrictions, unavailable authoritative permission or stale permission as appropriate. AI/service accounts have restricted, separate auditable scopes; no human-only approvals merely by role naming.
+
+### Proposed dual deployment support
+Support both NextID topologies described in [NextID analysis](../NextID/ANALYSIS.md): a shared hosted installation with isolated institution realms, and an institution-owned separate installation using the same product image. NextRole must work with either through trusted issuer/realm and institution-aware policy mappings. No cross-tenant grant by default; federation is optional with explicit institutional trust and role mapping. NextConfig maintains private per-institution configuration and references without credentials or actual user assignments.
+
+### Readiness, human benefit and proposed tests
+Preserve Keycloak authorization and optional OPA evaluation; choose no duplicate policy authority. Define role catalog, resource/action model, group inheritance/conflict resolution, delegation and revocation, role management approval, enforcement contracts, institution boundaries and audit. Test direct/group/workload grants, membership removal, issuer collision, same group names across institutions, wrong application/resource, expired/revoked access, role escalation, prohibited self-grant, human/workload separation and required independent review. Verify identical semantics in both proposed deployment modes with synthetic identities; check server-side enforcement, caching/revocation and outage behavior. Measure access setup and recovery time, administrative work, legitimate access failures, inappropriate access, accessibility and rights harms versus baseline; NextResult independently evaluates actual human benefit. No technology choice, runtime, deployment or tested result claimed. Founder retains final merge decision; independent reviewer and implementation owner pending. AI-assisted analysis.

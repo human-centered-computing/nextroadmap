@@ -1,6 +1,6 @@
 # NextRoadmap
 
-[English](README.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Human-Centered Computing (HCC) ekosisteminin tamamına hizmet veren NextLife analiz ve yol haritası planlama modülü.**
 
@@ -14,7 +14,7 @@ Her projenin kendi klasörü (alt menüsü), analizi, gereksinimleri, alternatif
 
 NextProject yetkili proje yürütümünü, NextDeveloper yazılım teslimat koordinasyonunu, NextContribution katkı doğrulamasını, NextAudit bağımsız denetimi, NextResult gerçek insan faydası değerlendirmesini yönetir. Uygulama, kaynak kod, testler, yayınlar ve operasyon sorumluluğu her projenin bağımsız deposundadır. NextRoadmap bunların yerine geçmez ve çalışma zamanı bağımlılığı değildir.
 
-Planlar, teknik gereksinimler, kilometre taşları ve kararlar için İngilizce esas dildir. Kök README ve Türkçe sürümü [HCC iki dilli dokümantasyon standardına](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md#bilingual-repository-documentation) uyar.
+Planlar, teknik gereksinimler, kilometre taşları ve kararlar için İngilizce esas dildir. Kök README ve Türkçe sürümü [HCC dört dilli dokümantasyon standardına](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md#bilingual-repository-documentation) uyar.
 
 ## Analiz standartları ve proje klasörleri
 
@@ -89,15 +89,18 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [NextDevOps](NextDevOps/ANALYSIS.md) — [bağımsız özel çalışma alanı](https://github.com/human-centered-computing/nextdevops)
 - [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
 - [NextCouncil](NextCouncil/ANALYSIS.md)
+- [NextHuman](NextHuman/ANALYSIS.tr.md) — bağımsız insan merkezli yapay zekâ yapısı (öneri, 29.11.2026)
+- [Next Human AI](NextHumanAI/ANALYSIS.tr.md) — insan faydası denetimi araştırması önerisi (yalnızca analiz, 29.11.2026); NextHuman ile önerilen uzman araştırma ilişkisi
 - [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
 - [Tapetum-Sentinel](Tapetum-Sentinel/ANALYSIS.md)
 - [Human-Centered-Universe](Human-Centered-Universe/ANALYSIS.md)
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### NextLife çalışma alanları (31)
+### Önerilen NextLife çalışma alanları (31)
 
-- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
+- [NextConfig](NextConfig/ANALYSIS.md) — [bağımsız gizli kurum yapılandırma alanı](https://github.com/human-centered-computing/nextconfig)
+- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextLog
 - [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
 - [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog
 - [NextTask](NextTask/ANALYSIS.md) — NextID, NextRole, NextVoice, NextProject
@@ -123,10 +126,13 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [NextKnowledge](NextKnowledge/ANALYSIS.md) — NextSearch, NextDocs, NextAI
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
-- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
-- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
+
+### Tarihsel analizler
+
+- [NextPerson](NextPerson/ANALYSIS.md) — temel kişi profillerinin NextID içinde birleştirilmesi önerisi; tarihsel analiz korunur (29.11.2026).
 
 Tüm proje adayları kesin sürüm/lisans ve bağımsız değerlendirme gerektirir. Mevcut proje yol haritaları onaylanmış kilometre taşları için geçerlidir; analiz bunları tamamlar, kararları sessizce değiştirmez.

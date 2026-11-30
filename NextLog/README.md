@@ -1,5 +1,7 @@
 # NextLog — foundation plan
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Plan ID:** NLOG-01  
 **Status:** Proposed / deferred — planning only.  
 **Design reference:** [Existing NextLog workspace](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextLog).

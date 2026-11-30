@@ -1,0 +1,15 @@
+# NextAI
+
+> Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+**Durum: Planlandı. Uygulama iddiası yok.**
+
+[NextAI](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextAI)
+
+## NA-01 / NA-02
+
+Sağlayıcı sözleşmesi ve kaydı: görev/sonuç, yetenek, sağlayıcı ayarı, veri politikası ve maliyetleri normalize et. Codex, diğer ticari ve yerel modeller, sağlayıcı bağımlılığı yok. Kabul: mock ve iki ayrı yetkili adaptör aynı sözleşmeyi geçer; destek dışı yetenek, izinsiz erişim veya kısıtlı veri aktarımı reddedilir; sırlar Git dışında.
+
+Yerel/hibrit çalışma ertelendi: NextDeveloper ile uygun yerel model ve harici AI olmadan insan çalışması. Sağlayıcı kesintisi, sınırlı tekrar, güvenli fallback/bloke, insan duraklatma/onay ve kaynak kaydı test edilir. Hesap, ücretli servis veya model kurulumu yetkilendirilmedi.

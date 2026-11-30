@@ -1,5 +1,7 @@
 # NextDeveloper — implementation roadmap
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Status:** Planning only. All implementation below is deferred until separately authorized. English is canonical.
 
 Implementation repository: [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper). Approved design: [architecture](https://github.com/human-centered-computing/nextdeveloper/blob/main/docs/ARCHITECTURE.md), [task and role contract](https://github.com/human-centered-computing/nextdeveloper/blob/main/core/TASK-ROLE-CONTRACT.md), [security status](https://github.com/human-centered-computing/nextdeveloper/blob/main/security/CONTROL-STATUS.md).

@@ -1,5 +1,7 @@
 # NextProject — current state and future analysis
 
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
 - Plan ID: NP-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P1 (dependency-driven, subject to human review; no deadline)
@@ -27,3 +29,46 @@ Trace feedback to response/task/project with reasons; separate completion from v
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-11-29 analysis supplement — from validated need to sustained transformation
+
+**Scope and decision:** Continue the founder-authorized analysis sequence after NextVoice (PR #19) and NextTask (PR #20). Preserve NP-01/NP-02 and earlier decisions. This is a proposed design for review, not permission to launch a project, spend resources, implement software or deploy. Founder retains final decision on this analysis; implementation authority remains institution-specific.
+
+**Human need:** Repeated or structural problems should be resolved at their roots, rather than repeatedly consuming people's time and institutional resources. NextProject owns the transformation project lifecycle; a project is a means to human benefit, not a goal in itself.
+
+**Observed baseline:** [Framework NextProject specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.md) (blob `753d429bdb2c4d0df59646faba442bf758facf44`); [NV-A01](../NextVoice/ANALYSIS.md) (blob `35ada49acfe48dc12ea6ad3bdf5b0aa18f4a239f`); [NTASK-A01](../NextTask/ANALYSIS.md) (blob `5d691035a13e58b2cb38994b79f01fb7ee414740`); [NP-01/NP-02](README.md) (blob `7a791304aeb009043c7cc53c848065bfbc629873`). These are documented proposals. A separately owned HCC NextProject repository could not be accessed by the queried name; no running service, pilot outcomes or migrated source are established.
+
+### Candidate formation and prioritization
+
+- Sources: NextVoice structural/recurring case clusters (one credible serious structural case can qualify), NextTask recurrence or unresolved root causes, authorized institutional needs and approved NextRoadmap plans; NextVote consultation can inform options and priorities without overriding institutional authority or rights. NextAgora research proposals may be referenced, not treated as approved projects.
+- Preserve original identifiers, individual responses and related tasks; validate the common cause and merge duplicate *candidates*, not protected personal records. Link an existing appropriate project rather than duplicating it; urgent operational mitigation may proceed through authorized NextTask in parallel.
+- Compare alternatives, including doing nothing, simpler operational adjustment and reuse of existing solutions. Assess the problem with affected people; establish baseline, expected benefit and harm, durability, evidence quality, feasibility/resources, alternatives and distribution of impacts.
+- Proposed priority dimensions: severity, urgency, rights/safety/accessibility, affected people (including minority needs), recurrence/duration, magnitude and durability of expected human benefit, feasibility, cost and capacity, dependencies and uncertainty. Serious rights/safety risks have escalation and mandatory safeguards; popularity, project size and aggregate scores cannot justify violations or unfair exclusion. Neither a universal numeric formula nor weights are approved. Document reasons for priority, selection, deferral, rejection and changed priorities; offer correction and challenge.
+
+### Project lifecycle and decision gates
+
+| Phase | Outputs and accountable decision |
+|---|---|
+| Candidate | Stable candidate ID; verified need and source links, affected groups, root-cause hypothesis; classify as operational action, transformation candidate, existing project link or reasoned no-project decision. |
+| Analysis / alternatives | NextRoadmap maintains the analysis, options, risks, baseline and human-benefit criteria; assess technical/organizational/legal feasibility, accessibility, privacy, cost, resources and alternatives, including no-build where suitable. |
+| Approval and planning | Authorized institutional owner approves purpose, scope/non-goals, project sponsor/manager, deliverables, milestones, budget and staffing assumptions, dependencies, timeline, risk and acceptance/outcome plan via NextApproval. Do not treat a documented candidate as permission to execute. |
+| Execution and monitoring | NextProject owns approved scope, milestones, progress, resource use, risks and change decisions; NextTask owns assignments and task verification; NextFlow may coordinate authorized workflows. Material changes require approval before execution; record blockers and deviations. |
+| Delivery verification | Verify deliverables and agreed acceptance evidence; document defects, outstanding work and handover/maintenance. NextAudit/NextSecurity may verify where appropriate; a delivered output is not a benefit verdict. |
+| Human outcome evaluation | NextResult compares actual outcome evidence with baseline/targets, NextVoice follow-up and suitable NextVote evidence; consider recurrence, harms, opportunity cost, inclusion and uncertainty. Next Human AI may assist human-benefit oversight; accountable human review remains required. |
+| Closure / learning | Authorized owner accepts delivery or records correction/pause/stop/reopening; retain separate outcome status (e.g. not yet assessed, insufficient evidence, improvement supported, mixed or harm). Record reason, maintenance responsibility, follow-up window and corrective actions; return authorized status/results to original feedback records. Delivery closure is not a claim of verified benefit. |
+
+### Integration and minimum record
+
+NextRoadmap owns analysis and approved-plan references; NextProject owns candidate/project records, authorized execution and change control; NextTask owns task work; NextVoice owns feedback and individual outcome input; NextResult owns evidence synthesis and human-benefit assessment. NextID/NextRole manage identities/permissions; NextApproval grants documented institutional authorization; NextMessage delivers status; NextLog preserves audit history; NextReport may report eligible results; NextContribution distinguishes verified effort and contribution from achieved benefit. NextDeveloper owns software-factory execution: initially GitHub Projects/Issues adapters for software activities may use stable links/portable metadata, never a duplicate institutional project register. Candidate OpenProject backend and native/provider-neutral alternatives require exact-version, license, security, accessibility, portability and cost review; no provider choice is final.
+
+Minimum fields: candidate/project ID, institution, sources, accountable sponsor/manager and reviewers, human need, affected groups, baseline and evidence references, alternative analysis, priority/risk rationale, expected outcomes and adverse effects, approved scope, milestones, resources/budget/timeline, authorization reference, task links, state and changes, risks/blockers, delivery acceptance, separate outcome status, follow-up period, maintenance owner, decision and reasons. Retain authorized linkages and audit events, not raw protected feedback; least privilege, retention, access and safe summaries. Idempotent event/link contracts prevent duplicate projects/tasks; include approved, changed, blocked, delivered, outcome reviewed, closed and reopened events. Support English default and Turkish, German and Arabic selectable languages.
+
+### Proposed verification and human-benefit criteria (not executed)
+
+1. Several correlated feedbacks map to one candidate with individual histories preserved; unrelated candidates are not grouped. One serious structural case escalates without arbitrary recurrence threshold. Routine work is not promoted artificially.
+2. An unapproved or unauthorized candidate cannot create funded execution; approval, scope, sponsor, resources, risks, baseline, deliverable and outcome plan are traceable. Material changes require recorded authority; declined projects retain reason and source feedback links.
+3. Authorized tasks/milestones report progress and verification evidence without duplicate records; blockers, delayed work and amendments have accountable follow-up; access controls, retry and export/restore tests preserve history.
+4. A delivered but ineffective project is recorded without false benefit claims; NextResult can support positive/mixed/adverse/insufficient outcomes, and trigger corrective review. The requester receives permitted progress and conclusion; validate accessibility and appeal.
+5. Evaluate time from validated need to decision and implementation, recurrence reduction, access, affected people's time and cost burden, outcome distribution, adverse impacts, maintenance cost and durability. Define service-specific indicators, baselines, comparison methods, sample sizes, targets and observation windows before a pilot. Expected, observed and independently verified human benefit are separate states; project volume, spending and completion percentage are not benefit measures.
+
+**Next work:** Specify role matrix, candidate/approval/closure transitions, project and event schemas, plan/budget change policy, source linkage and pilot tests with authorized stakeholders. Human-approved technology choice, institutional decision owners and independent reviewer remain pending. AI-assisted documentation; no implementation or verified real-world improvement is claimed.
