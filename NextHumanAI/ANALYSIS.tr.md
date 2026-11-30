@@ -54,3 +54,7 @@ Yararlanıcı sonuçları (ör. görev tamamlama, zaman yükü, erişim, güvenl
 ## 7. İnceleme ve karar
 
 Kullanıcı Next Human AI adını verdi ve yapay zekâ veya sistem tarafından yürütülen işlerin insan faydasını denetlemeyi ana amaç olarak belirledi; analiz fikri yol haritasına yazılması için kabul edildi. İnsan tarafından üretilen işler de aynı ölçütlerle değerlendirilir. Model/mimari ayrıntısı, bağımsızlık düzeni, ölçüm eşikleri, bağımsız depo oluşturma ve uygulama ayrıca incelenecek/yetkilendirilecek. Bağımsız inceleyici ve depo sorumlusu henüz atanmadı. HCC-R01 ve eski proje kararları korunur.
+
+## 29.11.2026 mimari açıklaması — NextHuman ile önerilen ilişki
+
+Kurucu bağımsız insan merkezli yapay zekâ yapısı istedi. [NextHuman](../NextHuman/ANALYSIS.tr.md) üst mimari ve koordinasyonu önerir; NHAI-A01 uzman insan faydası araştırma/değerlendirme yönteminin esas kaydıdır. Bu ilişki incelemeye sunulan öneridir; isim değiştirme, yerine geçme veya ikinci rakip uygulama değildir. NextAI ortak teknik yapay zekâ katmanı olarak kalır; karar yetkisi yetkin bağımsız insanlardadır. Mevcut araştırma kararları ve ayrı uygulama yetkisi gereksinimleri değişmez.

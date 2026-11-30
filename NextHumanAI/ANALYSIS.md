@@ -54,3 +54,7 @@ Measure relevant beneficiary outcomes (e.g., task completion, time burden, acces
 ## 7. Review and decision
 
 The user named Next Human AI and established human-benefit oversight for work by AI or systems as its focus; the analysis concept is accepted for written roadmap work. Human-produced work is included as an equivalent evaluation subject. Model/architecture details, independence arrangements, metric thresholds, repository creation and implementation await separate review/authorization. The independent human reviewer and repository owner are not yet assigned. Preserve HCC-R01 and prior project decisions.
+
+## 2026-11-29 architecture clarification — proposed relationship to NextHuman
+
+The founder requested an independent human-centered AI structure. [NextHuman](../NextHuman/ANALYSIS.md) proposes the umbrella architecture and orchestration; this NHAI-A01 remains the canonical specialist human-benefit research/evaluation method. This relationship is proposed for review, not a rename, replacement or second competing implementation. NextAI remains the shared technical AI layer; independent qualified humans retain decision authority. Existing research decisions and separate implementation authorization requirements are unchanged.

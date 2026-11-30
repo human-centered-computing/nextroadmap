@@ -1,0 +1,62 @@
+# NextHuman — human-centered AI architecture analysis
+
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+
+- Analysis ID: NH-A01, revision 1 — 2026-11-29.
+- Status: Proposed — analysis only; independent structure requested by the founder, detailed boundaries pending review.
+- Workspace: private NextRoadmap/NextHuman. No implementation repository, model, deployment, budget or appointment authorized.
+- Accountable human: HCC decision owner; implementation owner, affected-person representatives and independent reviewer to be designated.
+- Attribution: founder-originated direction; AI-assisted architecture proposal. Previous research remains authoritative for its own scope.
+
+## 1. Human need and goal
+
+Build an independent human-centered AI structure for the whole HCC ecosystem: put genuine human needs, dignity, agency, rights, accessibility and demonstrated benefit ahead of automation or model performance. Support people in defining problems, comparing alternatives, understanding recommendations and checking effects before and after decisions. Apply the same principles to work by people, AI, automated systems and hybrid teams. Do not create a person-scoring service, duplicate the identity directory, infer sensitive personal traits, or replace human decision authority.
+
+## 2. Observed baseline and gaps
+
+The 2026-11-29 conversation establishes two directions: NextHuman is separate from NextAI; a separate NextPerson module is not needed for basic person profiles. The exact relationship between NextHuman and the existing NextHumanAI analysis is a proposed interpretation for review: NextHuman is the independent human-centered AI structure, and NextHumanAI is its existing specialist human-benefit evaluation research/function, not a second competing evaluation implementation. Preserve its directory and decisions.
+
+Documentary evidence (private NextRoadmap; observed files, not runtime evidence):
+- [Next Human AI, NHAI-A01](../NextHumanAI/ANALYSIS.md), blob 9bf8acaa93c1133f7d8b67cc8f7a31e0e3a74483, and [HCC-R01 research](../Human-Centered-Computing/HUMAN-CENTERED-AI-OVERSIGHT-RESEARCH.md), blob 208fb7d7c72107e4f5fb4496229f934253e93980.
+- [NextAI](../NextAI/ANALYSIS.md), merged roadmap revision 3ab6128ac28e502c473bf39f7a6236189f10cf86: shared AI/provider-neutral infrastructure.
+- [NextID](../NextID/ANALYSIS.md), blob 67fa9be3d73ae7f607121057ab0e5a2624208235; [historical NextPerson proposal](../NextPerson/ANALYSIS.md), blob 158e13574f9cda3dbd762b3c8aa2bd03ae7e6e65.
+- [NextCouncil](../NextCouncil/ANALYSIS.md), blob 46af8e94224716aba490632ef37d8406a2718d7a; [Human-Centered Review Council](../Human-Centered-Review-Council/ANALYSIS.md), blob 525e4be03983e0872c1239a9891856870b4f8d0b.
+
+There is no verified NextHuman service, trained model, measured impact, approved operating policy or benchmark result in this analysis. Inventory any historical NextHuman materials and clarify naming before implementation.
+
+## 3. Alternatives and reuse
+
+Compare (a) manual participatory review with existing HCC workflows, (b) deterministic checklists/rules, (c) an independent human-centered AI structure using NextAI's existing interfaces and the NextHumanAI evaluation method, and (d) custom models only if evidence demonstrates a genuine gap. Option (c) is the proposed architectural direction, not a model choice; (a) and (b) are necessary baselines and fallbacks. Reuse authorized domain interfaces rather than duplicating identity, evidence or provider services. Verify exact upstream versions, licenses, provenance, dependency security, maintenance, resource costs and data-use terms before adopting a component. No new Core fork, model training or provider contract is assumed.
+
+## 4. Product and architecture
+
+| Owner | Boundary |
+|---|---|
+| NextHuman | Human-centered AI principles, participatory needs/benefit context, case-level guidance and orchestration of specialist evaluation; independent policy/versioning and escalation. |
+| NextHumanAI | Existing specialist methodology: evaluate human benefit, evidence, harms, uncertainty and recommendation; retain NHAI-A01 as its canonical research record. |
+| NextAI | Common model/provider access, routing and technical governance; no automatic authority over human-benefit findings. |
+| NextID / NextOrg / NextRole | NextID identifies people, accounts, groups and workload principals; NextOrg owns institutional relationships; NextRole owns scoped authorization. No standalone NextPerson identity store, duplicate credentials or universal personal dossier. |
+| NextHumanCenteredTransformationArchitect | Human needs, participatory transformation design and alternatives; NextHuman supports and evaluates, not replaces, that work. |
+| NextVoice / NextVote / NextResult | Authorized participation, collective input and measured outcomes; do not treat votes or model outputs as proof of benefit. |
+| NextAudit / NextSecurity | Independent evidence, technical/security verification and findings. |
+| NextCouncil / Human-Centered Review Council / NextApproval | Qualified human review, escalation, appeal and applicable authorized approval; AI cannot vote, sign, approve, activate a council or deploy. |
+
+Conceptual flow: authorized need/context and affected groups → accessible alternatives and expected benefits → evidence-linked NextHumanAI review → independent checks and appropriate human decision → observed outcomes from NextResult and participant feedback → correction, appeal and reassessment.
+
+A case references its purpose, authorized actor/institution, affected groups, alternatives, criteria/policy version, evidence revisions, predicted and observed benefits, harms/uncertainty, reviewer, decision and appeal status. Retain pointers to authoritative data instead of copying private profiles. Require purpose-bound scoped access, institution isolation (shared and institution-owned NextID modes), minimization, correction, access/retention rules, redaction, and protection against manipulated inputs, leakage, automation bias and conflicts of interest. Treat unverified evidence as unknown; never optimize aggregate benefit at the expense of serious rights/safety violations. Separate producer and reviewer, provide manual fallback, and allow affected people to contest or correct findings. Design accessible multilingual explanations (English/Turkish, and German/Arabic to be evaluated per HCC requirements). Maintain auditable versions without exposing sensitive evidence in Git.
+
+## 5. Proposed sequence (no implementation authorization)
+
+1. Confirm hierarchy/naming, responsibilities and independent review; inventory existing work and establish representative affected-person participation.
+2. Define human-centered criteria, risk taxonomy, case/evidence contracts and role boundaries with NextAI, NextHumanAI, NextID, NextResult and NextCouncil. Predeclare blocked, deferred, conditional and suitable recommendation criteria.
+3. Analyze synthetic and permission-reviewed scenarios against manual/deterministic baselines under HCC-R01; include hidden harms, contested needs, misleading claims, missing evidence, accessibility barriers, and cross-institution misuse.
+4. Only after separate authorization, evaluate a minimal reversible pilot using pinned, reviewed components and independent review. Record operational, localization, governance and cost evidence; no autonomous consequential decision.
+5. Compare observed benefit and harm with baseline, record failures/uncertainty and revise; consider further work only after human review.
+
+## 6. Acceptance and impact
+
+Before any pilot, agree on beneficiaries, sample, time window, meaningful metrics and thresholds. Compare task success, burden, comprehension, accessibility, meaningful participation, ability to correct/appeal, distribution of benefit and harm, consequential-error detection and review time/cost. Require all seeded critical blockers to be detected/escalated, no unsupported verified-benefit claims, no unauthorized/cross-tenant data access, no duplicate identity record, no AI-only consequential approval and reproducible revision-linked human decisions on agreed fixtures. Test non-inferiority of consequential-error detection against manual review with a predeclared margin; HCC-R01's exploratory reviewer-time target is a hypothesis, not proof of benefit. Independently confirm real human outcome using NextResult and audit evidence. Expected, observed and independently verified outcomes remain distinct.
+
+## 7. Review and decision
+
+The founder requested independent NextHuman and basic person profiles within NextID. The separation of the NextHuman structure from its existing NextHumanAI specialist research is proposed for confirmation, not a silent rename or duplication. Keep historical NextPerson evidence; revisit dependent plans in a separately scoped review if necessary. No products, repositories, identities, permissions, human appointments, training, deployment or implementation are changed by this analysis. Review/merge decision and any future implementation approval are separate.

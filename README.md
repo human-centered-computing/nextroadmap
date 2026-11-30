@@ -89,17 +89,18 @@ Analysis is maintained **separately in each project directory**, following the p
 - [NextDevOps](NextDevOps/ANALYSIS.md) — [independent private workspace](https://github.com/human-centered-computing/nextdevops)
 - [Human-Centered-Review-Council](Human-Centered-Review-Council/ANALYSIS.md)
 - [NextCouncil](NextCouncil/ANALYSIS.md)
-- [Next Human AI](NextHumanAI/ANALYSIS.md) — proposed human-benefit oversight research (analysis only, 2026-11-29)
+- [NextHuman](NextHuman/ANALYSIS.md) — independent human-centered AI structure (proposed, 2026-11-29)
+- [Next Human AI](NextHumanAI/ANALYSIS.md) — proposed human-benefit oversight research (analysis only, 2026-11-29); proposed specialist research relationship to NextHuman
 - [Tapetum-Framework](Tapetum-Framework/ANALYSIS.md)
 - [Tapetum-Sentinel](Tapetum-Sentinel/ANALYSIS.md)
 - [Human-Centered-Universe](Human-Centered-Universe/ANALYSIS.md)
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### NextLife workspaces (31)
+### Proposed NextLife workspaces (31)
 
 - [NextConfig](NextConfig/ANALYSIS.md) — [independent private institution configuration workspace](https://github.com/human-centered-computing/nextconfig)
-- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
+- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextLog
 - [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
 - [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog
 - [NextTask](NextTask/ANALYSIS.md) — NextID, NextRole, NextVoice, NextProject
@@ -125,10 +126,13 @@ Analysis is maintained **separately in each project directory**, following the p
 - [NextKnowledge](NextKnowledge/ANALYSIS.md) — NextSearch, NextDocs, NextAI
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
-- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
-- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
+
+### Historical analyses
+
+- [NextPerson](NextPerson/ANALYSIS.md) — proposed consolidation of basic person profiles into NextID; historical analysis retained (2026-11-29).
 
 All project candidates require exact version/license and independent evaluation. The original per-project roadmaps remain authoritative for approved milestones; analysis supplements them and does not silently overwrite any decision.
