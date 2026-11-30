@@ -129,3 +129,13 @@ Her ürün kendi alan verisi, sözleşmesi, kodu, sürümü ve yetki uygulaması
 ## Acceptance, missing evidence and human benefit
 
 Her ürün için yetkili sahip, kapsam dışı işler, sürümlü yetki kontrollü sözleşme, asıl veri sahibi, asgari bilgi ve saklama, bağımsız incelenebilir test, geri alma, gerçek upstream sürüm/lisans ve maliyet, yerelleştirme/erişilebilirlik ve ölçülebilir insan etkisi gerekir. Pilot ölçüt önerileri: manuel veri alım dakikası, alım güvenilirliği/güncelliği, geri bildirim çözüm süresi ve erişilebilir katılım, hizmet başarısı/hata, zarar ve adalet göstergeleri, hatalı onay, kurum izolasyonu ve denetim kanıtının bulunabilirliği. Etkilenen nüfus, başlangıç, hedef, zaman aralığı, risk ve kısıtlar önceden belirlenir; bireysel kayıt korunur, yalnız uygun toplulaştırılmış yetkili sonuç yayımlanır. Beklenen, gözlenen ve bağımsız doğrulanan fayda ayrı tutulur; ciddi hak/güvenlik sorunları yayını engeller. Depo sayısından teknoloji, maliyet, tarih veya uygulama kararı çıkarılmaz. Sınır önerileri ve eksik ürün planları mimari karar veya geliştirme öncesi yetkili insanla incelenir.
+
+## NLF-A02 Supplement — NextLedger (2026-11-30)
+
+Kurucu kayıt bütünlüğü ve izinli blok zinciri için bağımsız **[NextLedger](https://github.com/human-centered-computing/nextledger)** modülünü onayladı; Security & Governance altında yer alır. Yukarıdaki 44 çalışma alanlı onaylı tarihsel görünüm korunmuştur. Güncel katalog: 36 bağımsız Framework ürünü + dokuz ilişkili alan = 45; kuruluşta 52 depo.
+
+| Module | Responsibility | Boundary / non-goal |
+|---|---|---|
+| [NextLedger](https://github.com/human-centered-computing/nextledger) | Kayıt sürümleri için kriptografik taahhütler, imzalı makbuzlar ve bağımsız doğrulanabilir izinli blok zinciri kanıtları. | Asıl verinin, insan kararının veya bağımsız denetim sonucunun sahibi değildir; kişisel veri ve gizli bilgi zincir dışında kalır, bütünlük gerçeklik kanıtı değildir. |
+
+[NLEDGER-A01](../NextLedger/ANALYSIS.tr.md) öncelikli Fabric pilot yönü, zincir dışı mahremiyet ve bağımsız doğrulama gereksinimlerini kaydeder; çalışan zincir kurulmamıştır.

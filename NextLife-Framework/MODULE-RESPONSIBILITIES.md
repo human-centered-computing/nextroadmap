@@ -129,3 +129,13 @@ Each product owns its domain state, contracts, code, release and authorization e
 ## Acceptance, missing evidence and human benefit
 
 Every product requires a named owner, non-goals, versioned permission-aware contract, authoritative data owner, minimal information/retention, independently reviewable tests, rollback, actual upstream versions/licenses and costs, localization/accessibility and measurable user impact. Propose pilot metrics: manual minutes and reliability/freshness of data collection; time to resolve feedback and accessibility/participation; service success and errors, harm and fairness indicators; erroneous approvals, cross-tenant isolation and independent evidence retrievability. Predeclare affected population, baseline, target, measurement window, risks and constraints, protect individual records and publish only appropriately aggregated authorized results. Treat expected, observed and independently verified benefit separately; unresolved serious rights/security issues block release. No technology selection, cost estimate, deadline or implementation decision inferred from repository count. Review boundary proposals and missing product plans with accountable human before ADRs or development.
+
+## NLF-A02 Supplement — NextLedger (2026-11-30)
+
+Founder approved an independent **[NextLedger](https://github.com/human-centered-computing/nextledger)** module for tamper-evident record integrity and permissioned blockchain evidence, grouped under Security & Governance. The original 44-workspace approved snapshot above is preserved. Current catalog: 36 independent Framework products + nine related workspaces = 45, with 52 organization repositories.
+
+| Module | Responsibility | Boundary / non-goal |
+|---|---|---|
+| [NextLedger](https://github.com/human-centered-computing/nextledger) | Shared cryptographic commitments, signed receipts and independently verifiable, permissioned blockchain evidence for record revisions. | Not the owner of source data, human decisions or independent audit findings; keep personal data and secrets off-chain and distinguish integrity from truth. |
+
+[NLEDGER-A01](../NextLedger/ANALYSIS.md) records the preferred Fabric pilot direction, privacy-preserving off-chain design and independent-verification requirements; no production chain is established.
