@@ -1,5 +1,7 @@
 # NextContribution
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Status:** Planned; design exists, no working contribution service or blockchain deployment.
 
 - [Existing NextContribution design](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextContribution).

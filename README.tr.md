@@ -1,6 +1,6 @@
 # NextRoadmap
 
-[English](README.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Human-Centered Computing (HCC) ekosisteminin tamamına hizmet veren NextLife analiz ve yol haritası planlama modülü.**
 
@@ -14,7 +14,7 @@ Her projenin kendi klasörü (alt menüsü), analizi, gereksinimleri, alternatif
 
 NextProject yetkili proje yürütümünü, NextDeveloper yazılım teslimat koordinasyonunu, NextContribution katkı doğrulamasını, NextAudit bağımsız denetimi, NextResult gerçek insan faydası değerlendirmesini yönetir. Uygulama, kaynak kod, testler, yayınlar ve operasyon sorumluluğu her projenin bağımsız deposundadır. NextRoadmap bunların yerine geçmez ve çalışma zamanı bağımlılığı değildir.
 
-Planlar, teknik gereksinimler, kilometre taşları ve kararlar için İngilizce esas dildir. Kök README ve Türkçe sürümü [HCC iki dilli dokümantasyon standardına](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md#bilingual-repository-documentation) uyar.
+Planlar, teknik gereksinimler, kilometre taşları ve kararlar için İngilizce esas dildir. Kök README ve Türkçe sürümü [HCC dört dilli dokümantasyon standardına](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md#bilingual-repository-documentation) uyar.
 
 ## Analiz standartları ve proje klasörleri
 

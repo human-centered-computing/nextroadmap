@@ -1,5 +1,7 @@
 # NextAudit
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Status:** Planned.
 
 - [Existing NextAudit design](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextAudit).

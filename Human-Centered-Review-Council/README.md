@@ -1,5 +1,7 @@
 # Human-Centered Review Council
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Plan ID:** HCRC-01  
 **Status:** Proposed governance / deferred activation — private founding workspace created; no members appointed.  
 **Decision date:** 2026-11-26  
