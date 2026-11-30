@@ -75,3 +75,7 @@ Bu pilot CometBFT'nin sentetik örnek uygulamasını kullanır; canlı NextLedge
 | P2.6 | İnceleme ve sonraki aşama | Kod, test komutları, sürüm ve gerçek sonuçlar PR'da kaydedilir. P2 kabulünden sonra P3 kayıt API'si, NextID/NextRole, dayanıklı bekleyen kuyruk ve bağımsız NextAudit doğrulaması. |
 
 **Sınırlar:** P2 bir uygulama çekirdeği, üretim API'si veya bağımsız güvenli dahil olma kanıtı değildir. Uygulama makbuzu CometBFT'nin doğrulayıcı imzalarının yerini tutmaz. İki çevrim içi doğrulayıcı yeni blok kesinleştiremez; kalıcı bekleyen kayıt hizmeti P3 kapsamındadır. Canlı kurum bağlantısı ve gerçek anahtar yoktur. GitHub otomatik test başlatılmaz; yerel test sonuçları kaydedilir. **Durum: P2 onaylandı, geliştirme başladı; kabul testleri henüz tamamlanmadı.**
+
+### P2 uygulama ilerlemesi — 30 Kasım 2026
+
+[NextLedger PR #3](https://github.com/human-centered-computing/nextledger/pull/3) taslak olarak açıldı; P1 PR #2 dalına bağımlı. İlk sürüm uygulama kayıtları, Ed25519 imzası, sıralı kimlikler, SHA-256 içerik taahhüdü, bağlı düzeltme, makbuz, ABCI++ adaptörü ve atomik yerel durum deposunu içerir. Go 1.25.0 ile bağımlılık hash doğrulaması, üç isimli test (deterministik kayıt, taahhüt, iki bağımsız ABCI örneği ve yeniden başlatma), `go vet ./...` ve sunucu derlemesi geçti. Otomatik GitHub testi başlatılmadı. Sentetik dört düğüme yeni ABCI uygulamasını bağlama, yerel kesinti ve eşitleme kabul testleri ile bağımsız güvenlik incelemesi **bekliyor**. P2 kabulü ve P3 API henüz tamamlanmadı.
