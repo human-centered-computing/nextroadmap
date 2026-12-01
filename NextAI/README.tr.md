@@ -13,3 +13,6 @@
 Sağlayıcı sözleşmesi ve kaydı: görev/sonuç, yetenek, sağlayıcı ayarı, veri politikası ve maliyetleri normalize et. Codex, diğer ticari ve yerel modeller, sağlayıcı bağımlılığı yok. Kabul: mock ve iki ayrı yetkili adaptör aynı sözleşmeyi geçer; destek dışı yetenek, izinsiz erişim veya kısıtlı veri aktarımı reddedilir; sırlar Git dışında.
 
 Yerel/hibrit çalışma ertelendi: NextDeveloper ile uygun yerel model ve harici AI olmadan insan çalışması. Sağlayıcı kesintisi, sınırlı tekrar, güvenli fallback/bloke, insan duraklatma/onay ve kaynak kaydı test edilir. Hesap, ücretli servis veya model kurulumu yetkilendirilmedi.
+## 01.12.2026 — NextVoice yaşam döngüsü bağı
+
+[Yanıt, dönüşüm projesi, kapatma/fayda ölçümü ve NextAI analizi](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md) bu modülün sözleşme ve kabul kapsamını tamamlar. Yeni arayüz/otomasyon henüz uygulanmadı; ayrıntılar güncel analiz ekindedir.

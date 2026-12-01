@@ -34,3 +34,7 @@ The requesting human asked for analysis review followed by implementation. [NV-P
 Current delivery: NV-P02 and the authorized NextVoiceCenter slice are implemented in local Docker. See [executed evidence and scope](NV-P02-IMPLEMENTATION.md#executed-local-evidence--2026-12-01). Registered-user on-behalf creation, exact five Center permissions and owner-visible resolution history are included; task/project integrations remain pending.
 
 NextVoiceResponse: Center-appointed unit representatives now have a scoped support workspace. See [authorization and evidence](RESPONSE.md). Final user response/closure remains in Center.
+
+## NV-A02 — current lifecycle and benefit analysis
+
+[Response, projects, owner-confirmed closure, 1–10 usefulness and AI roadmap](LIFECYCLE-AND-BENEFIT.md). NV-PR01/CL01/HB01/AUTO01 are planned, not implemented. Existing local Center/representative evidence is in [RESPONSE.md](RESPONSE.md); older planning-only statements retain their historical scope.

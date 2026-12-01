@@ -4,7 +4,7 @@
 
 - Plan kimliği: NV-A01 (analiz eki; mevcut uygulama kilometre taşlarının yerine geçmez)
 - Durum: Öneri — yalnız analiz, 2026-11-27; 2026-11-29 karar eki aşağıdadır.
-- Güncel kapsam (01.12.2026): İlk yerel pilot test edildi; takdir/teşekkür ve birim seçimi devam ediyor. Güncel karar eki aşağıdadır.
+- Güncel kapsam (01.12.2026): Yerel gönderim/takip, merkez ve temsilci desteği uygulandı. Proje bağlantısı, kullanıcı onaylı kapatma, fayda puanı ve AI otomasyonu analiz aşamasındadır. [NV-A02](LIFECYCLE-AND-BENEFIT.tr.md) · [Uygulama kanıtı](RESPONSE.md).
 - Önerilen öncelik: P1 (bağımlılıklara göre, insan incelemesine tabi, son tarih yok)
 - Karar sahibi: HCC insan sorumlusu; uygulamadan önce hesap verebilir sorumlu ve bağımsız inceleyici kaydedilecektir.
 - Kanıtlar: [Framework tasarımı](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice) · [Mevcut yol haritası](README.md) · [surveyjs/survey-library](https://github.com/surveyjs/survey-library)
@@ -86,3 +86,7 @@ Alındı, değerlendirmede, görevlendirildi, karar bekliyor, yanıt iletildi, �
 Mevcut canlı test gerçek NextID/PKCE/MFA, HTTPS gönderim, PostgreSQL kalıcılığı, tekrarda kopya oluşturmama, değiştirilmiş tekrarın reddi, sahiplik ve anonim/yanlış hedefli belirteç reddini doğruladı. Test kimliği ve sentetik kayıt temizlendi. Güncel 38 arayüz testi ortak uygulamaya aittir; hepsi NextVoice testi değildir. Kullanıcının kaydı düzeltmesi, yanıt/görev/proje akışı, tam durum geçişleri ve memnuniyet ölçümü henüz tamamlanmadı.
 
 [İngilizce güncel analiz, sabit kaynak sürümleri ve test kanıtları](ANALYSIS.md#2026-12-01-authorized-pilot-and-updated-delivery-sequence) · [Ortak adres kararı NLF-A03](../NextLife-Framework/MODULE-ROUTING.md). Kurum işletim sorumlusu ve bağımsız inceleyici atanmadı. Yapay zekâ destekli güncelleme; insan faydası ölçülmüş sayılmadı.
+
+## 01.12.2026 — NV-A02 yaşam döngüsü ve fayda kararı
+
+Kullanıcı; doğrudan/birim desteğiyle yanıt, yeni veya mevcut NextProject dönüşüm projesine bağlama, hak sahibine kapatma isteği ve 10 üzerinden fayda puanı, NextResult aktarımı ve ileride sorumlu insan gözetiminde NextAI otomasyonu istedi. [Ayrıntılı analiz](LIFECYCLE-AND-BENEFIT.tr.md); sözleşme taslağı, ayrı kapatma/değerlendirme durumları, mahremiyet, öz bildirim sınırları ve teslimat kabul planını içerir. Bu ek analiz yetkisidir; yeni entegrasyonlar uygulanmış sayılmaz. Mevcut doğrudan çözme işlemi kullanıcı onaylı kapatma akışının yerine geçmez.

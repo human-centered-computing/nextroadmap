@@ -11,3 +11,6 @@
 ## NR-01
 
 Müdahale öncesi insan merkezli başlangıç ve ölçülebilir sonuçlar belirle. Yetkili geri bildirim, fayda/zarar, belirsizlik ve alternatif açıklama kanıtı; AI destekli analiz bağımsız insan incelemesi. Kabul: açık kriter, yeniden üretilebilir kanıt, erişilebilirlik/gizlilik ve itiraz/düzeltme. Commit, görev, katkı makbuzu veya model puanı gerçek fayda değildir. Yalnız onaylı güvenli sonuç yayımlanır.
+## 01.12.2026 — NextVoice yaşam döngüsü bağı
+
+[Yanıt, dönüşüm projesi, kapatma/fayda ölçümü ve NextAI analizi](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md) bu modülün sözleşme ve kabul kapsamını tamamlar. Yeni arayüz/otomasyon henüz uygulanmadı; ayrıntılar güncel analiz ekindedir.

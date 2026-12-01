@@ -13,3 +13,7 @@
 ## NP-02 — Independent lifecycle service (deferred)
 **What / why:** Add a provider-neutral service as needs mature, while retaining GitHub/local integration.
 **Acceptance:** Export/restore authorized metadata, reconcile conflicts and preserve history and access controls. Measure real benefit with NextResult, not issue counts.
+
+## 2026-12-01 — NextVoice lifecycle dependency
+
+[Response, transformation, closure/usefulness and AI analysis](../NextVoice/LIFECYCLE-AND-BENEFIT.md) supplements this module's proposed contracts and acceptance. New integration/automation is not implemented; see the dated analysis supplement.

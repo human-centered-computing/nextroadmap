@@ -57,3 +57,9 @@ NextResult değerlendirmeyi yönetir; geri bildirim, görev, proje teslimatı, m
 - Gerçek etki, doğrulanmış ölçüt, gizlilik garantisi, kesin teknoloji veya yapılmış test iddia edilmez.
 
 **Sonraki adım:** Etkilenen insanlar ve yetkin inceleyicilerle gösterge kataloğu, kanıt gücü ölçütleri, rol matrisi, korumalı şema, entegrasyon/yayın sözleşmeleri, yöntem ve pilot eşikleri belirlenir. Spring Boot/PostgreSQL aday seçenek olarak kalır; sürüm/lisans, gizlilik/güvenlik incelenmelidir. Bağımsız inceleyici ve uygulama sahibi henüz belirlenmedi. Yapay zekâ destekli dokümantasyon; kurucu dört ilke ve roadmap değişikliklerini 29.11.2026 tarihinde onayladı.
+
+## 01.12.2026 — NV-A02 kapatma sonrası fayda beyanı
+
+[NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md), kullanıcı onaylı kapatma ile ayrı, sürümlü 1–10 tam sayı fayda beyanı önerir. Başkası adına açılmış kayıtta da hak sahibi yanıtlar; merkez, temsilci veya AI vekâleten puan veremez. Puan vermeme, değerlendirememe, bekleyen ve yanıtsız durumlar ayrıdır; 0 veya 10 olarak doldurulmaz. Kapatma onayı ile puan birbirine koşul olmaz.
+
+Beyanın kaynağı NextVoice'tur. NextResult; amaçla sınırlı kurum/kayıt/değerlendirme/çözüm sürümü, ölçek sürümü, yöntem/zaman ve puan veya puanlamama nedenini alır. Düzeltme, geri çekme ve saklama/silme politikaları yansıtılır; gereksiz kimlik/iletişim ve iç notlar aktarılmaz. Projeler aynı değerlendirmeye referans verir; insan veya kanıt mükerrer sayılmaz. Puan öz bildirilen yarardır; nedensel veya bağımsız doğrulanmış fayda değildir. Başlangıç durumu, sorun tekrarı, gerçek sonuçlar, zarar, belirsizlik ve bağımsız incelemeyle birlikte değerlendirilir; dağılım, yanıt oranı ve eksik veri gösterilir. İnsan/AI/karma yöntem bağlamdır, kendi başarısını onaylama değildir. Bu planlanan veri sözleşmesidir; puan toplandığı veya yeni puanlama algoritması doğrulandığı iddia edilmez. NR-01 ve önceki kanıt standartları korunur.

@@ -13,3 +13,7 @@
 ## NA-02 — Local and hybrid operation (deferred)
 **What / why:** Enable local models where suitable and offline human work with no external AI dependency. Collaborate with [NextDeveloper](../NextDeveloper/README.md).
 **Acceptance:** Simulate provider unavailability, bounded retries, safe fallback or blocked state, human pause/approval, recorded provenance. No provider account, paid service or model install authorized.
+
+## 2026-12-01 — NextVoice lifecycle dependency
+
+[Response, transformation, closure/usefulness and AI analysis](../NextVoice/LIFECYCLE-AND-BENEFIT.md) supplements this module's proposed contracts and acceptance. New integration/automation is not implemented; see the dated analysis supplement.

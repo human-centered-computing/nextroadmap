@@ -4,7 +4,7 @@
 
 - Plan ID: NV-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
-- Current scoped status (2026-12-01): Verified local submission/own-tracking pilot; positive-feedback and routing extension In progress. See dated supplement below.
+- Current scoped status (2026-12-01): Local feedback/Center/representative support implemented; project linkage, owner-confirmed closure, benefit ratings and AI automation are analysis only. See [NV-A02](LIFECYCLE-AND-BENEFIT.md) and [implemented evidence](RESPONSE.md).
 - Proposed priority: P1 (dependency-driven, subject to human review; no deadline)
 - Decision owner: HCC human maintainer; accountable owner and independent reviewer to be recorded before implementation.
 - Evidence: [Framework specification](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice) · [Existing roadmap](README.md) · [surveyjs/survey-library](https://github.com/surveyjs/survey-library)
@@ -114,3 +114,7 @@ The requesting human asked for analysis review followed by implementation. [NV-P
 Current delivery: NV-P02 and the authorized NextVoiceCenter slice are implemented in local Docker. See [executed evidence and scope](NV-P02-IMPLEMENTATION.md#executed-local-evidence--2026-12-01). Registered-user on-behalf creation, exact five Center permissions and owner-visible resolution history are included; task/project integrations remain pending.
 
 NextVoiceResponse: Center-appointed unit representatives now have a scoped support workspace. See [authorization and evidence](RESPONSE.md). Final user response/closure remains in Center.
+
+## 2026-12-01 — NV-A02 lifecycle and benefit decision
+
+The user requested direct or unit-assisted Center response, new/existing NextProject linkage, an owner closure request with a 10-point usefulness response for NextResult, and later NextAI automation with reduced routine human work and accountable ethical oversight. [NV-A02](LIFECYCLE-AND-BENEFIT.md) defines proposed contracts, separate closure/rating states, privacy, self-report limitations and staged acceptance. This is analysis authorization; these new integrations are not implemented. Existing direct resolution is not yet owner-confirmed closure.

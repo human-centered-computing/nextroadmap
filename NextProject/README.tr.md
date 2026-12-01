@@ -11,3 +11,6 @@
 ## NP-01 / NP-02
 
 NextRoadmap öneri ve ölçüt, NextProject yetkili başlangıç, kapsam, kaynak, görev, kilometre taşı, bağımlılık, ilerleme, katkı ve sonuçları yönetir. İlk GitHub Projects/Issues adaptörleri. Kabul: onaylı plan tek projeye/görevlere izlenir, kalıcı ID/bağ/karar geçmişi; çift yürütme veya örtük yetki yok. Bağımsız yaşam döngüsü servisi ertelendi; sağlayıcıdan bağımsız katman GitHub/yerel entegrasyonu korur. Yetkili metadata dışa aktarım/kurtarma, çatışma ve erişim geçmişi. NextResult ile insan faydası; issue sayısı değil.
+## 01.12.2026 — NextVoice yaşam döngüsü bağı
+
+[Yanıt, dönüşüm projesi, kapatma/fayda ölçümü ve NextAI analizi](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md) bu modülün sözleşme ve kabul kapsamını tamamlar. Yeni arayüz/otomasyon henüz uygulanmadı; ayrıntılar güncel analiz ekindedir.
