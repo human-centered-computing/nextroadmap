@@ -25,3 +25,6 @@
 - [NextAudit](../NextAudit/README.md)
 - [NextResult](../NextResult/README.md)
 - [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)
+## قرار الأولوية في 01.12.2026
+
+الأولوية لـ NextDeveloper: يحدد الإنسان الحاجة، وينسق المصنع التحليل والتخطيط وتوزيع المهام والتنفيذ والاختبار والتصحيح. ND-01 أول خطوة تنفيذ مقترحة. تأتي NextHuman وNextContribution وNextResult لاحقاً بوصفها وحدات مستقلة. [خطة ND-P01 الإنجليزية](FACTORY-FIRST-PLAN.md). يلزم تفويض منفصل للتنفيذ.
