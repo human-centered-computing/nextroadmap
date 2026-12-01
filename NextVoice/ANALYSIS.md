@@ -106,3 +106,9 @@ Human benefit remains expected. Define participant scope, baseline, accessibilit
 ## Later 2026-12-01 draft publication update
 
 The existing appreciation/thanks and optional unit-routing backend prototype is now published for review at [NextVoice draft 4b81209](https://github.com/human-centered-computing/nextvoice/tree/4b81209bf12ec6dd54057ef3820b794d8af0bbcc). Fourteen synthetic backend tests pass. This is not the institution-pinned/deployed pilot; source pin remains ff6be14. The prototype still forwards the user's token to the directory and therefore does not satisfy the planned least-privilege service-reader design for all feedback authors. Selector UI, service identity, institution settings and full end-to-end acceptance remain pending. Publishing the draft does not complete NV-P02 or authorize migration/deployment.
+
+## NV-P02 execution stage
+
+The requesting human asked for analysis review followed by implementation. [NV-P02 implementation record](NV-P02-IMPLEMENTATION.md) specifies the current requirements, least-privilege integration, migration and planned checks before the next code changes. Status: Authorized / In progress; prior deployed source and pending broader phases remain as recorded above.
+
+Current delivery: NV-P02 and the authorized NextVoiceCenter slice are implemented in local Docker. See [executed evidence and scope](NV-P02-IMPLEMENTATION.md#executed-local-evidence--2026-12-01). Registered-user on-behalf creation, exact five Center permissions and owner-visible resolution history are included; task/project integrations remain pending.
