@@ -97,10 +97,10 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### Önerilen NextLife çalışma alanları (31)
+### Önerilen NextLife çalışma alanları (34)
 
 - [NextConfig](NextConfig/ANALYSIS.md) — [bağımsız gizli kurum yapılandırma alanı](https://github.com/human-centered-computing/nextconfig)
-- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextLog
+- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
 - [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
 - [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog
 - [NextTask](NextTask/ANALYSIS.md) — NextID, NextRole, NextVoice, NextProject
@@ -128,13 +128,11 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [NextKnowledge](NextKnowledge/ANALYSIS.md) — NextSearch, NextDocs, NextAI
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
-- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole
+- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
+- [NextPerson](NextPerson/ANALYSIS.md) — İnsanla ilgili tüm bilgileri yetkili kaynaklardan tek noktada birleştiren bağımsız merkez; kişinin kendi bilgilerine erişimi, kaynak ve düzeltme. · [next-person](https://github.com/human-centered-computing/next-person)
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
 
-### Tarihsel analizler
-
-- [NextPerson](NextPerson/ANALYSIS.md) — temel kişi profillerinin NextID içinde birleştirilmesi önerisi; tarihsel analiz korunur (29.11.2026).
 
 Tüm proje adayları kesin sürüm/lisans ve bağımsız değerlendirme gerektirir. Mevcut proje yol haritaları onaylanmış kilometre taşları için geçerlidir; analiz bunları tamamlar, kararları sessizce değiştirmez.
