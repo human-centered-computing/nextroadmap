@@ -52,3 +52,13 @@ Pre-routing self submissions used a fingerprint without the optional target sepa
 The requesting human explicitly approved assigning the five Center operations to their existing administrator account. Live identity mappings stay private and are not source configuration exports. Fresh login is needed to receive changed roles. This is local Docker acceptance, not an independent review, manual browser/accessibility audit or public server release. NextTask/project creation, reopening and unit-staff permission propagation remain future work.
 
 Institutional deployment/configuration and reproducible acceptance scripts: NextConfig `ff434f3d4010badfa2d3af1a267fab89ab5454f6`. Private backups/reports remain excluded from Git.
+
+## Follow-up authorized correction — 2026-12-01
+
+User reports the institution/program search unusable. Replace the hidden native-select-only search feedback with visible selectable matches, accent-insensitive multiword hierarchy matching, and a clear no-results state; preserve selected destinations and central default. Apply shared matching to Center assignment/on-behalf selectors. Verify actual input events and Turkish names.
+
+User explicitly authorizes muratdelen as a permanent platform superadministrator for all modules. Maintain an explicit institution bootstrap administrator assignment and a composite of declared application permissions, refreshed when new module definitions are initialized. Do not bypass backend operation checks or grant technical realm-management/impersonation rights. Existing password/MFA stay unchanged; fresh login required.
+
+Correction evidence: NextLife `cfe2778cda02ff198c4b4aaf8d004aae1e614624`; 55 frontend tests and production build passed, including real search-input events, Turkish unaccented multiword matching, visible destination selection and no-results behavior without losing the selected destination. Shared Center uses the same hierarchy matching and visible results. Live administrator verification confirmed all 234 declared application permissions plus the superadmin role through the institution-managed composite. Password and MFA remain intact.
+
+Docker portal rebuild completed. Repeated institution initialization succeeded without credential resets; authenticated routing acceptance and canonical module/menu checks passed after the correction. Synthetic fixtures were cleaned.
