@@ -25,3 +25,6 @@ Nur Planung; jede Implementierung separat menschlich autorisieren. ND-00 Ausgang
 - [NextAudit](../NextAudit/README.md)
 - [NextResult](../NextResult/README.md)
 - [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)
+## Prioritätsentscheidung vom 01.12.2026
+
+Zuerst NextDeveloper: Der Mensch formuliert den Bedarf; die Fabrik koordiniert Analyse, Planung, Aufgaben, Umsetzung, Tests und Korrekturen. ND-01 ist der erste Implementierungskandidat. NextHuman, NextContribution und NextResult folgen unabhängig. [ND-P01 (englischer verbindlicher Plan)](FACTORY-FIRST-PLAN.md). Separate Autorisierung erforderlich.
