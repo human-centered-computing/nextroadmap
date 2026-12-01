@@ -55,3 +55,7 @@ Kaynaklar ve ayrıntılı kabul ölçütleri [İngilizce ana planda](LOCAL-AI-PI
 ## Uygulanabilir iş listesi (NH-P02)
 
 [İş listesi](IMPLEMENTATION-BACKLOG.tr.md): 14 planlı iş, sorumlular, bağımlılıklar, sentetik denetim karşılaştırması ve üç kabul kapısı. NH-P01 korunur; uygulama yetkisi değildir.
+
+## Fabrika önceliği
+
+[ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) kararıyla önce bağımsız test edilmiş asgari NextDeveloper (FA), sonra NextHuman pilotu ve insan değeri modülleri. Teknoloji seçimleri ve NH-P02 kabul ölçütleri değişmez.
