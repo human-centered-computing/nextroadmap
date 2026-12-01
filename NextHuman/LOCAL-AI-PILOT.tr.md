@@ -59,3 +59,7 @@ Kaynaklar ve ayrıntılı kabul ölçütleri [İngilizce ana planda](LOCAL-AI-PI
 ## Fabrika önceliği
 
 [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) kararıyla önce bağımsız test edilmiş asgari NextDeveloper (FA), sonra NextHuman pilotu ve insan değeri modülleri. Teknoloji seçimleri ve NH-P02 kabul ölçütleri değişmez.
+
+## Ortak çalışma motoru sahipliği (01.12.2026)
+
+Ortak yerel model/motor (llama.cpp üzerinden Qwen3-8B) ve harici sağlayıcı adaptörleri NextHuman değil NextAI sorumluluğundadır. NextHuman kendi politika/kanıt/rapor verileri ve kimlik bilgileriyle ayrı Docker Compose değerlendirme servisi olarak çalışır, kapsamı sınırlı sürümlü NextAI API'sini kullanır. İsteğe bağlı AnythingLLM değiştirilebilir arayüz/bilgi erişimi aracıdır, denetim yetkisi değildir. NH-P02-03 NextAI çalışma motoru Compose'u ve NextHuman değerlendirme Compose'u arasında bölünür; özgün güvenlik ve yeniden üretilebilirlik ölçütleri ikisine de uygulanır. NH-P02-04 ortak CPU motorunu ölçer; NextHuman'a özgü kalite kapıları değişmez. Daha önce doğrulanmış NextAI bileşenleri çoğaltılmadan kullanılır. FA kapısı önceliğini, bağımsız inceleme, aktör ayrımı ve kanıt zorunluluğu geçerliliğini korur. Bkz. [NextAI](../NextAI/ANALYSIS.tr.md) ve [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md). Uygulama yetkisi verilmemektedir.
