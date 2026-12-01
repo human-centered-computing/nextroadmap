@@ -27,4 +27,5 @@
 - [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)
 ## قرار الأولوية في 01.12.2026
 
-الأولوية لـ NextDeveloper: يحدد الإنسان الحاجة، وينسق المصنع التحليل والتخطيط وتوزيع المهام والتنفيذ والاختبار والتصحيح. ND-01 أول خطوة تنفيذ مقترحة. تأتي NextHuman وNextContribution وNextResult لاحقاً بوصفها وحدات مستقلة. [خطة ND-P01 الإنجليزية](FACTORY-FIRST-PLAN.md). يلزم تفويض منفصل للتنفيذ.
+الأولوية لـ NextDeveloper: يحدد الإنسان الحاجة، وينسق المصنع التحليل والتخطيط وتوزيع المهام والتنفيذ والاختبار والتصحيح. تم تنفيذ التجربة المحلية للمرحلة A1 + A2 + A3-mock عبر Docker في [NextDeveloper PR #10](https://github.com/human-centered-computing/nextdeveloper/pull/10) (`59e33a749d83bf9451cccfb2c21742eb014eb679`) مع اجتياز الاختبارات الاصطناعية، وهي بانتظار المراجعة البشرية المستقلة وقرار الدمج. تأتي NextHuman وNextContribution وNextResult لاحقاً بوصفها وحدات مستقلة. [خطة ND-P01 الإنجليزية](FACTORY-FIRST-PLAN.md).
+

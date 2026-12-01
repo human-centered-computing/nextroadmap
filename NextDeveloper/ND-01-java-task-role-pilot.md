@@ -1,8 +1,8 @@
 # ND-01 — Java task and role pilot
 
 - **Project:** NextDeveloper
-- **Status:** Deferred (planning complete; implementation not authorized)
-- **Decision date:** 2026-11-26 — remain in planning; no code development or installation.
+- **Status:** Pilot implemented in [NextDeveloper PR #10](https://github.com/human-centered-computing/nextdeveloper/pull/10) (`59e33a749d83bf9451cccfb2c21742eb014eb679`); awaiting independent review and human merge decision.
+- **Decision date:** 2026-12-01 — founder authorized Phase A1 + A2 + A3-mock local synthetic Docker pilot implementation (no live credentials or deployment).
 - **Accountable decision owner:** human maintainer; implementation and independent reviewer assignments are to be confirmed.
 - **Implementation repository:** [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
 - **Related plans:** [NextDeveloper roadmap](README.md), [NextContribution](../NextContribution/README.md), [NextAI](../NextAI/README.md), [NextAudit](../NextAudit/README.md).
@@ -58,6 +58,12 @@ The pilot passes only if these checks pass, the implementation's exact revision 
 
 ## Results and next step
 
-- Preparation only: Java availability inspected; no new implementation, test execution, deployment or spending carried out.
-- Remaining decisions: detailed domain model, exact tools, independent review identity and runtime security controls.
-- Implementation, Spring Boot, persistent workflow, real AI adapters and contribution/blockchain services stay deferred until separately authorized. Updating or merging this plan does not authorize any of them.
+- **2026-12-01 pilot implementation (PR in review):** Founder authorized Phase A1 + A2 + A3-mock local pilot implementation with synthetic data and Docker verification. Implemented in [NextDeveloper PR #10](https://github.com/human-centered-computing/nextdeveloper/pull/10) at exact commit `59e33a749d83bf9451cccfb2c21742eb014eb679` (`core/` zero-dependency Java 21 domain core + `service/` ND-02/03/04 mock persistent Docker pilot).
+- **Observed toolchain:** OpenJDK `21.0.13.0.3`, Apache Maven `3.9.15`, Docker `29.10.0`, Docker Compose `v5.8.0`.
+- **Actual checks executed on `59e33a749d83bf9451cccfb2c21742eb014eb679`:**
+  - Pure JDK 21 zero-dependency core compilation (`javac --release 21 -d /tmp/nd01-pure-check $(find core/src/main/java -name '*.java')`) — **passed**.
+  - `mvn -B test` — **passed** (`Nd01AcceptanceTests`: 12/12 passing for `ND-01-T01` through `ND-01-T12`; `PhaseAServiceIntegrationTests`: 3/3 passing).
+  - `docker compose up -d --build && ./scripts/docker-smoke-test.sh` — **passed** (PostgreSQL 17 persistence, container restart recovery, 401/403/422 fail-closed checks, dual mock AI adapters, idempotent replay deduplication, `NextHuman: UNAVAILABLE_DEFERRED` disclosure).
+  - `python3 -m unittest discover -s tests -p test_repository_guard.py` (9/9 passed) and `python3 security/checks/repository_guard.py --repo . --revision 59e33a749d83bf9451cccfb2c21742eb014eb679` (`status: passed`, `findings: []`).
+- **Remaining gates & limitations:** PR #10 awaits independent human review and merge decision; authentication uses synthetic local pilot tokens (not NextID/OIDC/mTLS); AI providers are deterministic mocks; `DELIVERED` is simulated only; no product repository writes, live credentials, or production deployment are authorized. No human benefit claim is made here.
+

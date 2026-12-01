@@ -27,4 +27,5 @@ Nur Planung; jede Implementierung separat menschlich autorisieren. ND-00 Ausgang
 - [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)
 ## Prioritätsentscheidung vom 01.12.2026
 
-Zuerst NextDeveloper: Der Mensch formuliert den Bedarf; die Fabrik koordiniert Analyse, Planung, Aufgaben, Umsetzung, Tests und Korrekturen. ND-01 ist der erste Implementierungskandidat. NextHuman, NextContribution und NextResult folgen unabhängig. [ND-P01 (englischer verbindlicher Plan)](FACTORY-FIRST-PLAN.md). Separate Autorisierung erforderlich.
+Zuerst NextDeveloper: Der Mensch formuliert den Bedarf; die Fabrik koordiniert Analyse, Planung, Aufgaben, Umsetzung, Tests und Korrekturen. Der lokale Docker-Pilot für Phase A1 + A2 + A3-Mock ist in [NextDeveloper PR #10](https://github.com/human-centered-computing/nextdeveloper/pull/10) (`59e33a749d83bf9451cccfb2c21742eb014eb679`) mit synthetischen Tests umgesetzt und wartet auf unabhängige menschliche Prüfung und Merge-Entscheidung. NextHuman, NextContribution und NextResult folgen unabhängig. [ND-P01 (englischer verbindlicher Plan)](FACTORY-FIRST-PLAN.md).
+

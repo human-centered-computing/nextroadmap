@@ -27,4 +27,5 @@ Yalnız planlama; her uygulama ayrı insan yetkisiyle. ND-00 gözlenen temel ve 
 - [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)
 ## 01.12.2026 öncelik kararı
 
-Önce NextDeveloper: insan yalnızca ihtiyacını söyler; fabrika analiz, plan, görev dağıtımı, üretim, test ve düzeltmeyi yürütür. ND-01 ilk uygulama adayıdır. NextHuman, NextContribution ve NextResult sonraki aşamalarda bağımsız bağlanır. [ND-P01 ayrıntılı plan](FACTORY-FIRST-PLAN.tr.md). Uygulama için ayrı yetki gerekir.
+Önce NextDeveloper: insan yalnızca ihtiyacını söyler; fabrika analiz, plan, görev dağıtımı, üretim, test ve düzeltmeyi yürütür. A1 + A2 + A3-mock yerel Docker pilotu [NextDeveloper PR #10](https://github.com/human-centered-computing/nextdeveloper/pull/10) (`59e33a749d83bf9451cccfb2c21742eb014eb679`) içinde uygulanıp sentetik testlerden geçmiştir; bağımsız insan incelemesi ve birleştirme kararı beklenmektedir. NextHuman, NextContribution ve NextResult sonraki aşamalarda bağımsız bağlanır. [ND-P01 ayrıntılı plan](FACTORY-FIRST-PLAN.tr.md).
+
