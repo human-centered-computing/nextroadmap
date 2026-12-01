@@ -138,3 +138,11 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [NextPerson](NextPerson/ANALYSIS.md) — temel kişi profillerinin NextID içinde birleştirilmesi önerisi; tarihsel analiz korunur (29.11.2026).
 
 Tüm proje adayları kesin sürüm/lisans ve bağımsız değerlendirme gerektirir. Mevcut proje yol haritaları onaylanmış kilometre taşları için geçerlidir; analiz bunları tamamlar, kararları sessizce değiştirmez.
+
+## 01.12.2026 güncellemesi
+
+Sonraki açık yetki kapsamında yerelde test edilen NextOrg yönetimi, NextVoice ilk pilotu ve ortak modül adresleri kaydedildi. Takdir/teşekkür, birim seçimi ve yanıt/görev/proje aşamalarının durumu ayrıca ayrıldı. Eski kararlar korunur; bağımsız kabul ve üretim yayını bekliyor.
+
+[NextOrg](NextOrg/README.tr.md) · [NextVoice](NextVoice/README.tr.md) · [NLF-A03: canonical routing and tested local status](NextLife-Framework/MODULE-ROUTING.md)
+
+AI-assisted translation; human language review pending.

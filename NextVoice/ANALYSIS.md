@@ -4,6 +4,7 @@
 
 - Plan ID: NV-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
+- Current scoped status (2026-12-01): Verified local submission/own-tracking pilot; positive-feedback and routing extension In progress. See dated supplement below.
 - Proposed priority: P1 (dependency-driven, subject to human review; no deadline)
 - Decision owner: HCC human maintainer; accountable owner and independent reviewer to be recorded before implementation.
 - Evidence: [Framework specification](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice) · [Existing roadmap](README.md) · [surveyjs/survey-library](https://github.com/surveyjs/survey-library)
@@ -70,3 +71,34 @@ Track states such as received, under assessment, assigned, waiting for decision,
 - Completed intervention: linked baseline/follow-up and NextResult assessment of problem recurrence, response/resolution time, accessibility, affected people’s actual time/cost burden and adverse impacts. Measure classification errors, routing delay, incomplete assessments, resolution/reopening rates and user understanding; stratify where lawful and methodologically justified. Define thresholds, samples and measurement windows before testing. Counts of closed submissions, tasks and projects do not establish human benefit.
 
 **Next work:** Specify the role matrix, event/interface contracts, data/privacy model, escalation rules and service-specific measurable decision criteria with authorized stakeholders; then obtain separate implementation authorization. AI-assisted analysis refinement; founder authorization for documentation recorded on 2026-11-29. Independent reviewer and implementation owner remain to be designated; no service, deployment or tested outcome claimed.
+
+## 2026-12-01 authorized pilot and updated delivery sequence
+
+**Current status:** Verified local submission/own-tracking pilot; positive-feedback and organizational routing extensions are Authorized / In progress, not deployed. This dated supplement records later explicit human authorization to implement locally and publish the scoped code/configuration. It supersedes the earlier “analysis only / not started” description only for the completed pilot scope. The three-impact model and existing plan IDs NV-A01 / NVOICE-01 are retained. Production rollout and independent acceptance are not implied.
+
+### Phase and ownership decisions
+
+| Phase | Scope | Current status |
+|---|---|---|
+| NV-P01 | Sign in through NextID; submit individual feedback; obtain a tracking number; inspect only one's own list/detail | Verified in local Docker and through canonical HTTPS; status currently `RECEIVED` |
+| NV-P02 | Add appreciation and thanks as feedback kinds; optional NextOrg unit/program selection; unselected submissions go to the institution's central feedback pool | Authorized / In progress; backend draft exists locally, but these extensions are not in the deployed/pinned pilot and no end-to-end delivery is claimed |
+| NV-P03 | Reasoned response and, where warranted, operational assignment through NextTask | Planned / Deferred from the current implementation scope; preserve each assessment and no-action reasons |
+| NV-P04 | Validated individual or recurring structural issues become an authorized NextProject candidate; actual human benefit evaluated through NextResult | Planned / Deferred; no automatic project launch, universal count threshold or claim of institutional transformation |
+
+**Current source and proof:** [NextVoice ff6be14](https://github.com/human-centered-computing/nextvoice/tree/ff6be1486d9a7f85ba4fea453386e00536f78c38) implements the initial Java 21/Spring/PostgreSQL API (10 initial service tests); [NextLife 034e8a8](https://github.com/human-centered-computing/nextlife/tree/034e8a899a979941335f9f2966edbc1d9ed6459d) contains the shared form and personal tracking workspace. [NextConfig f29c7c7](https://github.com/human-centered-computing/nextconfig/tree/f29c7c7402e2f36340e05845ea8bb7309949877b) pins sources, configures Docker and provides [the live synthetic check](https://github.com/human-centered-computing/nextconfig/blob/f29c7c7402e2f36340e05845ea8bb7309949877b/scripts/check-nextvoice.py). The latest shared frontend suite has 38 tests across features; do not attribute that whole count to NextVoice. Source is on development branches; no new main merge or production release is claimed.
+
+The live test verified real NextID Authorization Code + PKCE/MFA flow, HTTPS submission, PostgreSQL persistence, duplicate-retry protection, changed-content conflict, own list/detail, another principal's denial and anonymous/wrong-audience rejection. Only synthetic submissions and a temporary identity were created and removed. English, Turkish, German and Arabic feature text exists. No manual usability/accessibility audit, response/task/project integration, submitter correction/editing, status progression beyond `RECEIVED`, representative satisfaction measurement or independent review is claimed.
+
+### Positive experience and institutional routing requirements
+
+- Appreciation and thanks are first-class positive feedback types, alongside problem/suggestion/request/complaint/objection/other. They provide qualitative satisfaction signals. Their count is not a satisfaction score, representative sample or demonstrated institutional benefit.
+- The user may select an active, selectable NextOrg unit or program from the configured institution. No selection explicitly targets that institution's central feedback pool. Institution identity comes from trusted configuration/scope, not caller-controlled ownership fields.
+- NextOrg remains the organization system of record, initialized from institution metadata in NextConfig. NextVoice must not maintain an independent hardcoded Harran unit list or grant organizational viewing/management rights to all feedback authors.
+- Before deploying NV-P02, implement least-privilege service-to-service target lookup behind the authenticated NextVoice API. A defined role alone is not an implemented connector. Missing/inactive/wrong-institution targets must be rejected; a selected target must not silently become central when the catalog fails. Central submissions must remain possible when NextOrg is unavailable. Repeated idempotent submissions preserve the original target snapshot rather than creating duplicates or changing historical destinations.
+- Keep a safe unit-name/type snapshot and stable target ID on feedback so later organizational changes do not erase routing context. That target never grants access to another person's feedback. Review retention and minimized aggregation before satisfaction reporting.
+
+### Next acceptance gate
+
+Implement NV-P02 through reviewable product/configuration commits, add positive types and optional searchable selector in all four languages, persist the destination through a forward-only database migration, and test central fallback, valid program/unit, inactive ancestor, cross-institution scope, catalog outage, retry and historical snapshots. Repeat the own-record isolation checks. Then independently review before changing the local deployed baseline. The prior three-impact assessment acceptance criteria remain proposed until NV-P03/NV-P04 are implemented; no task/project is fabricated in the pilot.
+
+Human benefit remains expected. Define participant scope, baseline, accessibility/error measures, response burden and a review window with an accountable owner; do not equate completed software or positive submission counts with verified impact. Independent reviewer and institution operational owner remain unassigned. AI-assisted analysis and implementation are disclosed.

@@ -139,3 +139,7 @@ Kurucu kayıt bütünlüğü ve izinli blok zinciri için bağımsız **[NextLed
 | [NextLedger](https://github.com/human-centered-computing/nextledger) | Kayıt sürümleri için kriptografik taahhütler, imzalı makbuzlar ve bağımsız doğrulanabilir izinli blok zinciri kanıtları. | Asıl verinin, insan kararının veya bağımsız denetim sonucunun sahibi değildir; kişisel veri ve gizli bilgi zincir dışında kalır, bütünlük gerçeklik kanıtı değildir. |
 
 [NLEDGER-A01](../NextLedger/ANALYSIS.tr.md) öncelikli Fabric pilot yönü, zincir dışı mahremiyet ve bağımsız doğrulama gereksinimlerini kaydeder; çalışan zincir kurulmamıştır.
+
+## 01.12.2026 — ortak adres ve yerel pilot eki
+
+[NLF-A03](MODULE-ROUTING.md), sonraki açık kullanıcı yetkisini ve yerelde test edilmiş durumu kaydeder. Modül girişleri NextLife adresi altında küçük harfli modül adıyla açılır; servisler bağımsız kalır. NextOrg yönetimi ve NextVoice ilk gönderim/takip akışı yerelde çalışır. Takdir/teşekkür, birim seçimi, yanıt/görev/proje akışı ve geniş üyelik/fabrika işleri ayrı kalan aşamalardır. Bu ek eski kapsam/envanter kayıtlarını silmez, bağımsız kabul ya da üretim yayını iddia etmez.

@@ -25,3 +25,7 @@ Erişilebilir katılımla bireysel geri bildirim ve insan merkezli sonuç ölç�
 
 ## Sonuç ve sonraki adım
 Mevcut mimari dokümantasyonu incelendi. Bu plan kod, servis, yapılandırma, erişim, dağıtım veya gerçek kabul testi yetkisi ya da gerçekleştiği iddiası değildir. Gelecekteki uygulama ve kanıtları plana bağla. [Temel sıralama](../NextLife-Framework/README.md).
+
+## 01.12.2026 güncel durum
+
+İlk giriş/gönderim/kendi kayıtlarını takip etme pilotu yerelde test edildi. Takdir/teşekkür, isteğe bağlı NextOrg birim seçimi ve seçim yapılmadığında kurumsal merkezi havuz sonraki aşamada devam ediyor. Yanıt, görev ve proje süreçleri henüz uygulanmadı. Önceki “başlanmadı” kaydı tarihsel başlangıç durumudur. [Güncel analiz](ANALYSIS.tr.md) · [Ortak adres kararı](../NextLife-Framework/MODULE-ROUTING.md). Bağımsız kabul, üretim yayını veya yeni main birleştirmesi yapılmış sayılmaz.

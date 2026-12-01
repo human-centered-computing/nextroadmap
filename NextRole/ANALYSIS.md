@@ -4,6 +4,7 @@
 
 - Plan ID: NROLE-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
+- Current scoped status (2026-12-01): canonical portal entry and protected API locally tested; broader delegation/approval/expiry scope remains pending.
 - Proposed priority: P0 (dependency-driven, subject to human review; no deadline)
 - Decision owner: HCC human maintainer; accountable owner and independent reviewer to be recorded before implementation.
 - Evidence: [Framework specification](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextRole) · [Personal Core](https://github.com/muratdelen/NextRole-Core) · [Personal app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextRole) · [Existing roadmap](README.md) · [open-policy-agent/opa](https://github.com/open-policy-agent/opa)
@@ -52,3 +53,9 @@ Support both NextID topologies described in [NextID analysis](../NextID/ANALYSIS
 
 ### Readiness, human benefit and proposed tests
 Preserve Keycloak authorization and optional OPA evaluation; choose no duplicate policy authority. Define role catalog, resource/action model, group inheritance/conflict resolution, delegation and revocation, role management approval, enforcement contracts, institution boundaries and audit. Test direct/group/workload grants, membership removal, issuer collision, same group names across institutions, wrong application/resource, expired/revoked access, role escalation, prohibited self-grant, human/workload separation and required independent review. Verify identical semantics in both proposed deployment modes with synthetic identities; check server-side enforcement, caching/revocation and outage behavior. Measure access setup and recovery time, administrative work, legitimate access failures, inappropriate access, accessibility and rights harms versus baseline; NextResult independently evaluates actual human benefit. No technology choice, runtime, deployment or tested result claimed. Founder retains final merge decision; independent reviewer and implementation owner pending. AI-assisted analysis.
+
+## 2026-12-01 local integration update
+
+The NextRole workspace is reached at the canonical `/nextrole` path through the shared NextLife session; protected API access was verified locally. NextOrg uses separate view/create/update/deactivate/delete permissions and institution scope from signed NextID tokens. Defining roles does not automatically grant them, and hierarchy membership or general administrator aliases do not grant NextOrg rights. Broad delegation, expiry, approval and independent authorization assurance remain outside this pilot.
+
+See [NLF-A03](../NextLife-Framework/MODULE-ROUTING.md) and [NORG-A01](../NextOrg/ANALYSIS.md) for source revisions, executed tests, authority boundaries and remaining review gates. The earlier analysis-only baseline is historical for this scoped local work, not authorization for broader implementation. AI-assisted update; independent review pending.

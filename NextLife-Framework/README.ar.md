@@ -27,3 +27,9 @@ NLF-01 مراجعة الأساس بتاريخ 26 نوفمبر 2026 مقترحة 
 - [Contribution](../NextContribution/README.md)
 - [Local continuity](../NextCode/README.md)
 - [NextLife repository](https://github.com/human-centered-computing/nextlife-framework)
+
+## 2026-12-01
+
+تم تحديث حالة NextOrg وNextVoice وعناوين الوحدات المشتركة. تبقى القرارات السابقة محفوظة والمراجعة المستقلة والنشر الإنتاجي قيد الانتظار.
+
+[NLF-A03](MODULE-ROUTING.md).

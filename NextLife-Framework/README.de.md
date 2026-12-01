@@ -27,3 +27,9 @@ NLF-01, Grundlagenanalyse 26.11.2026, vorgeschlagen/zurückgestellt. Damals Arch
 - [Contribution](../NextContribution/README.md)
 - [Local continuity](../NextCode/README.md)
 - [NextLife repository](https://github.com/human-centered-computing/nextlife-framework)
+
+## Aktualisierung vom 01.12.2026
+
+Die später ausdrücklich autorisierte lokale NextOrg-Verwaltung, der erste NextVoice-Pilot und gemeinsame Moduladressen sind dokumentiert. Anerkennung/Dank, Zielauswahl sowie Antwort/Aufgabe/Projekt bleiben getrennte weitere Phasen. Frühere Entscheidungen bleiben erhalten; unabhängige Abnahme und Produktionsfreigabe stehen aus.
+
+[NLF-A03](MODULE-ROUTING.md).

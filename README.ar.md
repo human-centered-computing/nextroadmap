@@ -127,3 +127,11 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 
 
 جميع الخيارات تحتاج تحققاً من الإصدار والترخيص وتقييماً مستقلاً. تظل خرائط المشاريع الأصلية مرجع المراحل المعتمدة؛ التحليل يكملها دون استبدال صامت للقرارات.
+
+## 2026-12-01
+
+تم تحديث حالة NextOrg وNextVoice وعناوين الوحدات المشتركة. تبقى القرارات السابقة محفوظة والمراجعة المستقلة والنشر الإنتاجي قيد الانتظار.
+
+[NextOrg](NextOrg/README.ar.md) · [NextVoice](NextVoice/README.ar.md) · [NLF-A03: canonical routing and tested local status](NextLife-Framework/MODULE-ROUTING.md)
+
+AI-assisted translation; human language review pending.

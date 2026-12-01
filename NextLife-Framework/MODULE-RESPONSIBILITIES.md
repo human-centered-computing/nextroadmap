@@ -139,3 +139,7 @@ Founder approved an independent **[NextLedger](https://github.com/human-centered
 | [NextLedger](https://github.com/human-centered-computing/nextledger) | Shared cryptographic commitments, signed receipts and independently verifiable, permissioned blockchain evidence for record revisions. | Not the owner of source data, human decisions or independent audit findings; keep personal data and secrets off-chain and distinguish integrity from truth. |
 
 [NLEDGER-A01](../NextLedger/ANALYSIS.md) records the preferred Fabric pilot direction, privacy-preserving off-chain design and independent-verification requirements; no production chain is established.
+
+## 2026-12-01 routing and local pilot update
+
+See [NLF-A03 — canonical module routing and local delivery status](MODULE-ROUTING.md). It records later explicit authorization and tested local behavior, preserving this historical planning baseline. NextOrg institution management and initial NextVoice submission/own tracking are locally implemented; the feedback extensions and wider module/factory scope remain distinct. Development PRs and self-run tests are not independent acceptance or production release.

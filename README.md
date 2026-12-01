@@ -138,3 +138,14 @@ Analysis is maintained **separately in each project directory**, following the p
 - [NextPerson](NextPerson/ANALYSIS.md) — proposed consolidation of basic person profiles into NextID; historical analysis retained (2026-11-29).
 
 All project candidates require exact version/license and independent evaluation. The original per-project roadmaps remain authoritative for approved milestones; analysis supplements them and does not silently overwrite any decision.
+
+## 2026-12-01 authorized local delivery reconciliation
+
+The project-specific dated records below update earlier analysis-only baselines after later explicit human authorization. They distinguish executed local technical checks from pending work, independent review, main merges, production release and demonstrated human benefit. NextRoadmap itself remains the documentation/planning workspace, not an implemented runtime dependency.
+
+- [NextOrg institution/unit decisions, scoped CRUD and evidence](NextOrg/ANALYSIS.md).
+- [NextVoice initial pilot, positive feedback, central-pool/unit-routing decisions and remaining phases](NextVoice/ANALYSIS.md).
+- [NLF-A03 — shared module URL standard and independent backend boundaries](NextLife-Framework/MODULE-ROUTING.md).
+- [NextConfig authorized local configuration update](NextConfig/ANALYSIS.md).
+
+Current development evidence is in NextOrg PR #1, NextLife PR #4 and NextConfig PR #6; these are reviewable drafts, not new main merges. No private runtime reports or actual feedback/identity data are copied here. AI-assisted reconciliation; independent reviewer assignment remains open.

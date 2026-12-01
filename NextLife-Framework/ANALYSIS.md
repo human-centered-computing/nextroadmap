@@ -1,6 +1,7 @@
 # NextLife Framework — system-wide baseline
 - Plan ID: NLF-A01
 - Status: Proposed / analysis only, 2026-11-27.
+- Later scoped implementation record: [NLF-A03, 2026-12-01](MODULE-ROUTING.md), preserving the historical baseline below.
 - Existing [foundation roadmap](README.md), [Core-product assessment](CORE-PRODUCT-ANALYSIS.md).
 - Evidence: [Framework README](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.md), [Core catalog](https://github.com/human-centered-computing/nextlife-framework/blob/main/Core/README.md), [personal NextLife](https://github.com/muratdelen/NextLife).
 
@@ -20,3 +21,7 @@ See [NLF-A02 — module responsibilities and integration boundaries](MODULE-RESP
 ## NextLedger integrity module (2026-11-30)
 
 Founder approved NextLedger. See [NLEDGER-A01](../NextLedger/ANALYSIS.md) and the dated supplement to [NLF-A02](MODULE-RESPONSIBILITIES.md). No runtime or production deployment is claimed.
+
+## 2026-12-01 routing and local pilot update
+
+See [NLF-A03 — canonical module routing and local delivery status](MODULE-ROUTING.md). It records later explicit authorization and tested local behavior, preserving this historical planning baseline. NextOrg institution management and initial NextVoice submission/own tracking are locally implemented; the feedback extensions and wider module/factory scope remain distinct. Development PRs and self-run tests are not independent acceptance or production release.

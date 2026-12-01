@@ -38,3 +38,7 @@ Record practical owners, reviewer availability, licenses, non-goals, measurable 
 - Existing roadmap decisions, independent products and proposed Council authority are preserved, not replaced. No new product repository is required for these notes.
 - A human reviewer confirms priorities and unresolved dependencies before implementation, and independent acceptance tests are defined before claiming operational safety.
 - Store future milestones and actual evidence in the relevant NextRoadmap project directory; implementation belongs in its separate repository. Reconcile any stale roadmap links after approval rather than create conflicting sources of truth.
+
+## 2026-12-01 routing and local pilot update
+
+See [NLF-A03 — canonical module routing and local delivery status](MODULE-ROUTING.md). It records later explicit authorization and tested local behavior, preserving this historical planning baseline. NextOrg institution management and initial NextVoice submission/own tracking are locally implemented; the feedback extensions and wider module/factory scope remain distinct. Development PRs and self-run tests are not independent acceptance or production release.
