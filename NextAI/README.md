@@ -13,3 +13,6 @@
 ## NA-02 — Local and hybrid operation (deferred)
 **What / why:** Enable local models where suitable and offline human work with no external AI dependency. Collaborate with [NextDeveloper](../NextDeveloper/README.md).
 **Acceptance:** Simulate provider unavailability, bounded retries, safe fallback or blocked state, human pause/approval, recorded provenance. No provider account, paid service or model install authorized.
+
+## Shared infrastructure and Analyst conversation
+See [2026-12-01 architecture supplement](ANALYSIS.md) and [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md): NextAI owns reusable text/voice and local inference services; independently containerized modules consume versioned APIs. The Analyst owns written and spoken requirement discussions and versioned analysis in NextDeveloper.
