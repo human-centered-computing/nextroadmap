@@ -51,3 +51,16 @@ Beş uygulama/yapılandırma deposunun tamamı `repository_guard.py` taramasınd
 
 - Tüm değişiklikler yerel dallardadır; bağımsız insan incelemesi olmadan `main` dalına birleştirilmemiştir.
 - `NextAI` güvenli kapalı kiptedir (`NEXTAI_PROVIDER_APPROVED=false`); yerel `Qwen3-8B` yalnızca yerel pilot testi için `NextHuman` ve `NextDeveloper` (`local-llm`) üzerine bağlanmıştır. Sentetik test sonuçları gerçek kullanıcı faydasının kanıtı değildir (`NextResult` gereklidir).
+
+
+## 6. Host CLI Bridge Doğrulaması (`codex-cli` ve `gemini-cli`, 2026-12-02)
+
+- **Commit'ler**:
+  - `nextdeveloper` (`feat/phase-a-java-factory-pilot`): `a8c7454f002007884f2003871358a5e7b99b5bac` (`repository_guard.py` geçti, `0` bulgu; `18/18` Maven testi, `4/4` `test_cli_bridge.py`, `9/9` `test_repository_guard.py`).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `7409c5d9d2d8d59d118076f005a0f1360f89bc87` (`repository_guard.py` geçti, `0` bulgu).
+- **Mimari**: Yalnızca loopback (`127.0.0.1:8215`) üzerinde çalışan Python Host CLI Bridge (`nextdeveloper/scripts/cli_bridge.py`), sertleştirilmiş `hcc-nextdeveloper-api-1` konteynerinden `http://host.docker.internal:8215` üzerinden sabit-zamanlı Bearer token (`NEXTDEVELOPER_CLI_BRIDGE_TOKEN`, Git dışı `harran.edu.tr/.runtime/secrets.env`) ile çağrılır; host CLI kimlik bilgileri konteynere kopyalanmaz.
+- **Canlı Tarayıcı Doğrulaması (`https://nextlife.harran.edu.tr/nextdeveloper/`)**:
+  - `GET /api/v1/integrations/status`: `cliBridge.status=UP`, `codex-cli` (`0.172.0`, `authenticated=true`, ChatGPT aboneliği), `gemini-cli` (`0.71.1`, `authenticated=false`, kullanıcının Terminal'de tek seferlik `gemini` girişi bekleniyor), `aiProviders.mode=HOST_CLI_BRIDGE_AND_LOCAL_LLM_CONFIGURED`.
+  - Güvenli kapalı (fail-closed) test (`task-8e90542b-4ae0-4770-a127-b780d893b492`): Oturumsuz `gemini-cli` çağrısı HTTP `422` (`CAPABILITY_UNSUPPORTED` / köprü HTTP `503`) ile temiz reddedildi; görev `SCOPED` durumunda korundu.
+  - Canlı abonelik testi (`task-8e90542b-4ae0-4770-a127-b780d893b492`, `run-5eee1c18-2b1`): Üretici `codex-cli` + Bağımsız İnceleyici `local-llm` (`Qwen3-8B-Q4_K_M.gguf`) `1/2` turda (`HTTP 200`) tamamlandı, izole Git commit `c9509d3fcca179d73cde8cf4cd296d689fc6ce6e` üretildi, `AUTOMATED_TESTS` ve `SECURITY_CHECK` (`0` bulgu) geçti ve zorunlu insan onayı için `INDEPENDENT_REVIEW` aşamasında durdu.
+  - Bilinen Faz A sınırı: `IsolatedGitWorkspaceWorker` şu an sağlayıcı çıktısını sentetik tek-betik şablona (`README.md` + `src/status.sh` + `tests/run_tests.sh`) gömmektedir ve host CLI boş salt-okunur geçici dizinde çalışır; gerçek hedef depolarda çok-dosyalı kod ve test üretimi bir sonraki fazın konusudur.

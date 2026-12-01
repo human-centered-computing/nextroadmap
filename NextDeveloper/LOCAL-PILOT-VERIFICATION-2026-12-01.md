@@ -69,3 +69,16 @@ All five implementation/configuration repositories passed `nextdeveloper/securit
 - All changes live on local feature branches and require independent human review before pushing or merging to `main`.
 - `NextAI` remains in unconfigured fail-closed `ASSIST` mode (`NEXTAI_PROVIDER_APPROVED=false`); local `Qwen3-8B` is wired to `NextHuman` and `NextDeveloper` (`local-llm`) for local pilot testing only.
 - Synthetic 24-case and 4-scenario tests verify local deterministic/integration contracts only and do not constitute population-level proof or observed human benefit (which belongs to `NextResult`).
+
+
+## 6. Host CLI Bridge Verification (`codex-cli` & `gemini-cli`, 2026-12-02)
+
+- **Commits**:
+  - `nextdeveloper` (`feat/phase-a-java-factory-pilot`): `a8c7454f002007884f2003871358a5e7b99b5bac` (`repository_guard.py` passed, `0` findings; `18/18` Maven tests, `4/4` `test_cli_bridge.py`, `9/9` `test_repository_guard.py`).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `7409c5d9d2d8d59d118076f005a0f1360f89bc87` (`repository_guard.py` passed, `0` findings).
+- **Architecture**: Loopback-only (`127.0.0.1:8215`) Python Host CLI Bridge (`nextdeveloper/scripts/cli_bridge.py`) reachable from hardened `hcc-nextdeveloper-api-1` via `http://host.docker.internal:8215` with constant-time Bearer token authentication (`NEXTDEVELOPER_CLI_BRIDGE_TOKEN` in gitignored `harran.edu.tr/.runtime/secrets.env`), keeping host CLI credentials outside Docker.
+- **Live Browser Verification (`https://nextlife.harran.edu.tr/nextdeveloper/`)**:
+  - `GET /api/v1/integrations/status`: `cliBridge.status=UP`, `codex-cli` (`0.172.0`, `authenticated=true`, ChatGPT subscription), `gemini-cli` (`0.71.1`, `authenticated=false`, awaiting user's one-time `gemini` Terminal login), `aiProviders.mode=HOST_CLI_BRIDGE_AND_LOCAL_LLM_CONFIGURED`.
+  - Fail-closed check (`task-8e90542b-4ae0-4770-a127-b780d893b492`): unauthenticated `gemini-cli` rejected cleanly with HTTP `422` (`CAPABILITY_UNSUPPORTED` / bridge HTTP `503`), preserving `SCOPED` state.
+  - Positive live run (`task-8e90542b-4ae0-4770-a127-b780d893b492`, `run-5eee1c18-2b1`): Producer `codex-cli` + Independent Reviewer `local-llm` (`Qwen3-8B-Q4_K_M.gguf`) completed `1/2` rounds (`HTTP 200`), produced isolated Git commit `c9509d3fcca179d73cde8cf4cd296d689fc6ce6e`, passed `AUTOMATED_TESTS` and `SECURITY_CHECK` (`0` findings), and halted at `INDEPENDENT_REVIEW` for mandatory human approval.
+  - Known Phase A boundary: `IsolatedGitWorkspaceWorker` currently embeds provider output into a synthetic single-script template (`README.md` + `src/status.sh` + `tests/run_tests.sh`) while host CLI runs in an empty read-only temp directory; multi-file workspace code generation on real target repositories is the next engineering step.
