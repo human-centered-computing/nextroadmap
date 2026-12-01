@@ -50,3 +50,8 @@ Her iş için amaç, faydalanan insanlar, etkilenebilecek gruplar, işlem/çıkt
 6. NextResult ile gerçekleşen insan faydasını, zararları, inceleme süresini, hataları, maliyeti ve yükü bağımsız ölç. Beklenen, gözlenen ve doğrulanmış faydayı ayır.
 
 Kaynaklar ve ayrıntılı kabul ölçütleri [İngilizce ana planda](LOCAL-AI-PILOT.md). Henüz kurulum, kod geliştirme, model indirme, test, ücretli API çağrısı veya gerçek fayda ölçümü yapılmadı.
+
+
+## Uygulanabilir iş listesi (NH-P02)
+
+[İş listesi](IMPLEMENTATION-BACKLOG.tr.md): 14 planlı iş, sorumlular, bağımlılıklar, sentetik denetim karşılaştırması ve üç kabul kapısı. NH-P01 korunur; uygulama yetkisi değildir.
