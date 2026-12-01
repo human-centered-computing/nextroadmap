@@ -60,3 +60,8 @@ Pilot öncesi faydalananları, örneklemi, süreyi, anlamlı ölçütleri ve eş
 ## 7. İnceleme ve karar
 
 Kurucu bağımsız NextHuman yapısını ve temel kişi profillerinin NextID içinde olmasını istedi. NextHuman yapısının mevcut NextHumanAI uzman araştırmasıyla ilişkisi onaya sunulan yorumdur, sessiz isim değişikliği veya tekrar değildir. Tarihsel NextPerson kanıtı korunur; gerekirse bağlantılı planlar ayrı kapsamlı incelemede ele alınır. Bu analizle ürün, depo, kimlik, yetki, insan ataması, eğitim, dağıtım veya uygulama değişikliği yapılmaz. İnceleme/birleştirme ve ilerideki uygulama yetkisi ayrı kararlardır.
+
+
+## 2026-12-01 — NH-P01
+
+NextHuman, iMac ve sunucu için aynı sürümlenmiş Docker Compose sözleşmesi ve donanım profilleriyle planlanır. Başlangıç motoru llama.cpp, model Qwen3-8B-GGUF Q4_K_M, isteğe bağlı arayüz AnythingLLM. Model ve motor değiştirilebilir; NextAI ve NextHumanAI sınırları korunur. Üç sağlayıcı, denetim, GPU kısıtı ve kabul ölçütleri [NH-P01 pilotunda](LOCAL-AI-PILOT.tr.md). Uygulama veya dağıtım yetkisi değildir.
