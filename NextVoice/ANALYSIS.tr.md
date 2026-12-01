@@ -1,5 +1,7 @@
 # NextVoice — mevcut durum ve gelecek analizleri
 
+Güncel uygulama (2026-12-01): [COMPLETION.md](COMPLETION.md), aşağıdaki eski pilot sınırlarını günceller. Kullanıcı ek bilgisi, yeniden inceleme, puan düzeltme/geri çekme ve alıcıya aktarım yerel Docker üzerinde doğrulandı. İlk gönderim metni değişmez; tam görev/proje yürütme ve otonom AI sonraki aşamalardır.
+
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
 - Plan kimliği: NV-A01 (analiz eki; mevcut uygulama kilometre taşlarının yerine geçmez)

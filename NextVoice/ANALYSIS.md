@@ -1,5 +1,7 @@
 # NextVoice — current state and future analysis
 
+Current delivery (2026-12-01): [COMPLETION.md](COMPLETION.md) supersedes the older pilot delivery limits below. Owner follow-up, renewed review, assessment correction/withdrawal and receiver propagation are implemented and verified locally. Original submission content remains immutable; full task/project execution and autonomous AI remain future stages.
+
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
 - Plan ID: NV-A01 (analysis supplement; does not supersede existing implementation milestones)

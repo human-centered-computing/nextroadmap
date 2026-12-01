@@ -75,4 +75,4 @@ Yeni NextProject/NextResult/NextAI servislerinde hata yanıtının Spring hata y
 
 ## Yerel uygulama sonucu
 
-[Çalışan pilot ve test kanıtları](LIFECYCLE-IMPLEMENTATION.md): 47 servis/veri geçişi testi, 65 arayüz testi ve gerçek HTTPS yaşam döngüsü kontrolü geçti. Yeni/mevcut taslak proje bağlantısı, hak sahibi kapatma/puan/yeniden inceleme ve kesinti sonrası NextResult aktarımı uygulandı. Tam proje yürütme, genel puan düzeltme/geri çekme ve otonom AI ileri aşamalardır. NextAI model bağlantısı kullanıcı seçimiyle bekliyor.
+[Çalışan pilot ve test kanıtları](LIFECYCLE-IMPLEMENTATION.md): 47 servis/veri geçişi testi, 65 arayüz testi ve gerçek HTTPS yaşam döngüsü kontrolü geçti. Yeni/mevcut taslak proje bağlantısı, hak sahibi kapatma/puan/yeniden inceleme ve kesinti sonrası NextResult aktarımı uygulandı. [Kullanıcı akışının tamamlanması](COMPLETION.md) ile puan düzeltme/geri çekme, özel sürüm geçmişi, ek bilgi ve yeniden inceleme uygulanıp doğrulandı. Tam proje yürütme, saklama/silme politikası ve otonom AI ileri aşamalardır. NextAI model bağlantısı kullanıcı seçimiyle bekliyor.

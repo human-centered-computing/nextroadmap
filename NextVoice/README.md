@@ -25,7 +25,7 @@ Existing architecture documentation reviewed. No code, service, configuration, a
 
 ## 2026-12-01 scoped delivery update
 
-The earlier “not started” description is the historical foundation baseline. [NV-A01 dated supplement](ANALYSIS.md#2026-12-01-authorized-pilot-and-updated-delivery-sequence) now records Verified local sign-in/submission/own tracking, Authorized / In progress appreciation/thanks and optional NextOrg selection with a central-pool default, then Planned response/task and transformation-project phases. Correction/editing, complete status progression, three-impact execution and outcome measurement are not delivered by the current pilot. [NLF-A03](../NextLife-Framework/MODULE-ROUTING.md) records shared paths and evidence. No independent acceptance, production release or new main merge is claimed.
+The earlier “not started” description is the historical foundation baseline. [NV-A01 dated supplement](ANALYSIS.md#2026-12-01-authorized-pilot-and-updated-delivery-sequence) now records Verified local sign-in/submission/own tracking, Authorized / In progress appreciation/thanks and optional NextOrg selection with a central-pool default, then Planned response/task and transformation-project phases. That paragraph describes the initial pilot. Current owner correction through immutable supplements, review/reopening and versioned usefulness revisions is recorded in [COMPLETION.md](COMPLETION.md); full task/project execution and independent outcome measurement remain future work. [NLF-A03](../NextLife-Framework/MODULE-ROUTING.md) records shared paths and evidence. No independent acceptance, production release or new main merge is claimed.
 
 ## NV-P02 execution stage
 
