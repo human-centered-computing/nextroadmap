@@ -32,3 +32,8 @@ Initial source/document review and candidate assessment only; no source checkout
 ## 2026-12-01 — NH-P01
 
 The founder directed planning for ChatGPT/Codex, Gemini and a local open-model worker on the personal iMac. Coordinate as interchangeable capability-scoped resources; e.g. Codex produces, Gemini challenges technically, independent NextHuman evaluates human benefit, rights and evidence. Routine reversible work may proceed under approved policy; human scope change, material risk and release gates remain. Use each module's independent workspace and stable provider contracts; no self-approval or autonomous deployment. See [NextHuman NH-P01](../NextHuman/LOCAL-AI-PILOT.md) for components, Docker portability, CPU/GPU limits, benchmark and independence. ND-01 and prior implementation order remain intact; planning only.
+
+
+## 2026-12-01 — actionable factory/oversight pilot planning
+
+The [NH-P02 backlog](../NextHuman/IMPLEMENTATION-BACKLOG.md) defines the local lab, evidence-based NextHuman evaluation and later three-resource factory integration. Existing ND-01–ND-10 sequence and separate implementation authorizations remain intact. The independent NextHuman and NextAI product repositories already exist; no new repository needed. This is planning only.
