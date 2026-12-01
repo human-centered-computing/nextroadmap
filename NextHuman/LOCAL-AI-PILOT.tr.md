@@ -20,6 +20,18 @@ NextDeveloper yazılım fabrikası, kullanıcının mevcut ChatGPT/Codex, Gemini
 
 İlk etapta en sade çözüm llama.cpp'nin dahili arayüzüdür; AnythingLLM ölçülebilir fayda sağlarsa eklenir. Ollama ve mevcut NextAI arayüzleri alternatif olarak korunur. Gelecekte model ve motor değişebilir, birden çok model eklenebilir. Eğitim veya ince ayar ancak ölçümle gerekçelendirilirse düşünülür. Sürüm, lisans, kaynak, bağımlılık, güvenlik, bakım, kaynak ve maliyet incelemesi yapılacaktır.
 
+## Teknoloji seçim raporu — bu üç bileşeni neden seçtik?
+
+01.12.2026 kurucu görüşmesinde netleştirildi: **Üç farklı bileşen, tek başlangıç yerel yapay zekâ modeli.** ChatGPT/Codex ve Gemini ayrı dış yapay zekâ kaynaklarıdır; yerel motorun parçaları değildir.
+
+| Katman | Ne işe yarar? | Neden seçildi? | Uzun vadede |
+|---|---|---|---|
+| Qwen3-8B-GGUF (Q4_K_M) | Yapay zekâ modelidir; verilen bağlam üzerinden metin üretir ve değerlendirme yapar. | Apache-2.0 lisanslı model ağırlıkları, yönetilebilir başlangıç boyutu ve iMac'te ölçüm yapmaya uygun ilk aday. İnsan merkezli denetim başarısı henüz doğrulanmadı. | Daha güçlü açık modellerle veya çoklu model yapısıyla değiştirilebilir; ürün yeniden yazılmaz. |
+| llama.cpp | Modeli çalıştıran, hesaplamayı yapan ve yerel API üzerinden sonuç veren motordur. | MIT lisansı, hafif yapı, CPU üzerinde ilk referans ölçümü, konteyner ve API desteği. | NextAI sağlayıcı arayüzü arkasında motor değişebilir; NextHuman'ın denetim mantığı korunur. |
+| AnythingLLM (isteğe bağlı) | Onaylı bilgi kaynaklarını ve kanıtları bağlamak, model ile etkileşmek ve sonuçları incelemek için arayüz/bilgi getirme katmanıdır. | MIT lisansı, yeniden kullanılabilir yerel çalışma alanı ve uyumlu API yapılandırması. | Katkısı ölçülmezse kullanılmayabilir; başlangıçta llama.cpp'nin dahili arayüzü yeterli olabilir. Gerektiğinde kendi özgün arayüzümüz geliştirilebilir. |
+
+NextHuman'ın asıl kalıcı değeri belirli bir model değil; bağımsız insan merkezli değerlendirme politikası, ölçülebilir kriterler, kanıt sözleşmeleri, otomatik kontroller, sürümlenmiş raporlar ve insan denetimine yönlendirme mekanizmasıdır. Docker Compose aynı modülü iMac'ten sunucuya taşımayı, sürüm yükseltmeyi ve geri almayı kolaylaştırır. Model, motor ve arayüz bağımsız değiştirilebilir. Kesin sürümler, lisanslar, kaynak ve gerçek performans/kalite ayrı kabul testleri ile doğrulanacaktır.
+
 ## Taşınabilirlik
 
 iMac ve Linux sunucu için bir sürümlenmiş Compose tanımı, standart ortam değişkenleri, sağlık kontrolü, yedekleme/geri yükleme ve güncelleme prosedürü. Model/kanıt/veri kalıcı hacimleri ayrılır. İlk çalışmada yerel erişim, kapalı ağ, en az yetki, gizli anahtarların Git dışında tutulması; ayrıcalıklı konteyner, Docker soketi ve açık dış port yok. CPU varsayılan profil, desteklenen GPU sunucusu için doğrulanmış hızlandırıcı profili. Donanım sürücüleri, RAM, gizli anahtarlar ve sunucu adresleri değişebilir; hedef sıfır yeniden tasarım, tüm konfigürasyonun yok olması değil. iMac'in bildirilen Radeon Pro 5700 XT 16 GB VRAM değeri sistem RAM'i değildir. macOS Docker Desktop AMD GPU'yu Linux konteynerlerine doğrudan vermez; önce CPU performansı ve doğruluk ölçülecek. Ayrı yetkiyle macOS yerel GPU denemesi veya uyumlu Linux GPU sunucusu değerlendirilebilir; Metal/AMD uyumluluğu kesin değil.
