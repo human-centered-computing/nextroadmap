@@ -61,3 +61,7 @@ No repository implementation, Docker installation, model download, benchmark, bi
 ## Actionable work list (NH-P02)
 
 See [implementation backlog](IMPLEMENTATION-BACKLOG.md) for 14 planned tasks, dependencies, owners, a synthetic evaluation proposal and three acceptance gates. This supplements NH-P01; no implementation is authorized.
+
+## Factory-first sequencing clarification
+
+The founder subsequently prioritized NextDeveloper: see [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md). This NextHuman pilot follows its independently tested minimum factory (Gate FA), then the human-value modules integrate under independent review. Technology choices and NH-P02 acceptance remain unchanged.
