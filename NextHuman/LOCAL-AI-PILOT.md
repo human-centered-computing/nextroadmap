@@ -65,3 +65,7 @@ See [implementation backlog](IMPLEMENTATION-BACKLOG.md) for 14 planned tasks, de
 ## Factory-first sequencing clarification
 
 The founder subsequently prioritized NextDeveloper: see [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md). This NextHuman pilot follows its independently tested minimum factory (Gate FA), then the human-value modules integrate under independent review. Technology choices and NH-P02 acceptance remain unchanged.
+
+## Shared runtime ownership clarification (2026-12-01)
+
+NextAI, not NextHuman, owns the common local model/runtime (Qwen3-8B via llama.cpp) and external provider adapters. NextHuman remains a separate independently deployed Docker Compose evaluation service with its own policy/evidence/report data and credentials, using the scoped versioned NextAI API. Optional AnythingLLM remains a replaceable interface/retrieval tool, not an oversight authority. NH-P02-03 is divided across the NextAI runtime Compose and NextHuman evaluation Compose; its original security and reproducibility acceptance criteria apply to both. NH-P02-04 measures the shared CPU runtime; NH-specific quality gates are unchanged. Reuse previously qualified NextAI components rather than duplicate them. Gate FA retains priority, and independent review, distinct actors and evidence remain mandatory. See [NextAI](../NextAI/ANALYSIS.md) and [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md). No implementation authorized.
