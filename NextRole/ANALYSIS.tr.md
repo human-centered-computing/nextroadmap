@@ -30,3 +30,11 @@ Rol ataması önerisi: `(güvenilen kimlik sağlayıcı, kimlik türü, kararlı
 
 ### Hazırlık ve insan faydası (test edilmedi)
 Keycloak/isteğe bağlı OPA adayları korunur; iki rakip yetki otoritesi yok. Rol kataloğu, kaynak/işlem, grup mirası/çelişki, devir/iptal, atama onayı, uygulama sözleşmesi, kurum sınırı ve denetim tanımlanır. Sentetik kullanıcı/grup/iş yükü, üyelikten çıkma, farklı kurumda aynı isim, yanlış uygulama/kaynak, süre/iptal, yetki yükseltme, yasak öz atama, insan/iş yükü ayrımı ve zorunlu bağımsız inceleme test edilir. İki kurulumda aynı yetki anlamı, sunucu denetimi, önbellek/iptal, kesinti davranışı doğrulanır. Erişim kurma/kurtarma süresi, yönetim işi, meşru erişim hatası, yetki aşımı, erişilebilirlik ve hak zararı başlangıçla karşılaştırılır; NextResult gerçek faydayı inceler. Teknoloji seçimi, çalışan ürün, dağıtım veya gerçek test sonucu iddia edilmez. Nihai birleştirme kurucuya aittir; bağımsız inceleyici/uygulama sahibi bekler. AI destekli analiz.
+
+## 01.12.2026 NROLE-A02 — tüm modüllerin rol ve izin kataloğu
+
+Kullanıcı tüm modüllerin kapsanmasını, Docker’da çalıştırmayı, GitHub’a yüklemeyi ve her aşamada analiz/kanıt güncellemesini açıkça istedi. 36 Framework ürünü ve dokuz ilgili çalışma alanı olmak üzere 45 modül için 229 izin sözleşmesi tanımlandı. Mevcut roller korunur; eksik tanımlar eklenir, kullanıcılara/gruplara otomatik yetki verilmez. Planlanan izinler uygulanmış işlem sayılmaz; tüm modüller aktif değildir. İzin haritası gerçek servis denetiminin yerine geçmez.
+
+Web istemcileri kanonik modül altında toplanır; gerçek istemci ve rol kimlikleri korunur. Yanlış modüle atama ve istemciler arası aynı rol adına göre yanlış kaldırma engellenir. Atama/kaldırma ayrıdır; portal rolü otomatik bütün modül yetkisi sayılmaz. 11 servis testi, ortak arayüzde 41 test ve üretim derlemesi geçti. Gerçek NextID/PKCE/MFA/SSO ile HTTPS üzerinden katalog ve sentetik kullanıcıda atama/kaldırma doğrulandı; test kullanıcısı temizlendi. Kişiye özel ayrıca onaylanmış NextOrg erişim düzeltmesi Git’e kullanıcı ataması olarak alınmadı.
+
+[Kaynak sürümleri, gereksinimler ve test kanıtları](DELIVERY-EVIDENCE.md). Bağımsız inceleme, her ürünün ayrıntılı izin/kapsam denetimi, süreli yetki, onay iş akışı, erişilebilirlik ve kurtarma kanıtı sonraki aşamalardadır. Ana dal birleştirmesi veya üretim yayını iddia edilmez.

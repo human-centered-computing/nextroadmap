@@ -38,3 +38,7 @@ NextRole/NextLog/NextSupport old browser roots redirect with HTTP 308 to the cor
 2. Independently review the submitted product/configuration PRs, authorization scope, usability/localization, privacy, multi-institution negatives, seed/manual-edit persistence and restore/rollback. No automatic privilege grants or self-approval.
 3. Implement reasoned feedback responses and justified NextTask links, then separately authorized transformation-project candidates through NextProject and actual outcome evaluation through NextResult. The three assessed tracks do not require three actions for every submission.
 4. Keep organizational membership/person records, automated grants, all other module implementations, the NextDeveloper factory and production rollout outside the completed pilot claim. Measure user effort, misrouting, access failures and accessibility against an agreed baseline before claiming benefit.
+
+## Later 2026-12-01 catalog expansion
+
+The all-module NextRole request expands the institution catalog from the earlier 32 prepared module entries to 44 module entries plus the portal home, covering the 36 Framework products and nine related workspaces already identified in NLF-A02. Their canonical paths follow the same policy; activation/health checks remain separate. [NROLE-A02](../NextRole/ANALYSIS.md) and [source/test evidence](../NextRole/DELIVERY-EVIDENCE.md) record the 45-module / 229-permission catalog, implementation boundaries and local verification. Preserve the earlier snapshot as dated evidence, not a conflicting current count.
