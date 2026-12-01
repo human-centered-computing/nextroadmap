@@ -6,6 +6,10 @@
 - Ana plan: [NH-P01](LOCAL-AI-PILOT.tr.md); [NH-A01](ANALYSIS.tr.md), [NextHumanAI değerlendirme yöntemi](../NextHumanAI/ANALYSIS.tr.md) ve [ND-01–ND-10](../NextDeveloper/README.md) korunur.
 - Doğrulandı: [NextHuman](https://github.com/human-centered-computing/nexthuman) ve [NextAI](https://github.com/human-centered-computing/nextai) bağımsız özel depoları mevcut; README'leri dokümantasyon başlangıcı olduğunu gösteriyor. Yeni depo açılmayacak. Sorumlu HCC insan karar sahibi; bağımsız inceleyici belirlenecek. Uygulama kendi ürün deposunda, analiz NextRoadmap'te yapılır.
 
+## Öncelik kararı (01.12.2026)
+
+Kurucu kararı: [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) kapsamında **önce NextDeveloper**. FA kabul kapısı (bağımsız test edilmiş asgari fabrika) sonrasında aşağıdaki NextHuman'a özgü işler başlar; aşama numaraları tüm projenin değil NH-P02'nin iç sırasıdır. 10 numaralı işteki ND-01/02/03/04/05 önce ND-P01 A aşamasında yapılır, burada kanıtı doğrulanır ve yeniden kullanılabilir. NextContribution ve NextResult bağımsız NextHuman kabulünden sonra eklenir. 14 iş ve kabul ölçütleri korunur.
+
 ## Aşama 1 — iMac'te yerel altyapı
 
 | İş | Yapılacak / sorumlu rol | Bağımlılık | Tamamlanma kanıtı |
@@ -43,4 +47,4 @@
 
 **G3:** Güvenlik, rol, gizlilik, bağımsız doğrulama ve yetki şartları karşılanmadan üretim/yayın yok; kritik kararlar insanda kalır.
 
-Durum: 14 iş planlandı, hiçbiri başlanmadı. İlk uygulama adayı, ayrı yetki sonrası NH-P02-01 envanteridir. Her işe sorumlu, kapsam, depo/PR, test edilen kesin revizyon, gerçek sonuç ve bağımsız inceleme kaydı eklenir. Mevcut ND-01 sırası korunur. Ayrıntılı kabul ve kaynaklar [İngilizce ana plan](IMPLEMENTATION-BACKLOG.md).
+Durum: 14 iş planlandı, hiçbiri başlanmadı. Genel ilk uygulama adayı ayrı yetki sonrası NextDeveloper ND-01'dir; NH-P02-01 envanteri FA sonrasında ilk NextHuman işidir. Her işe sorumlu, kapsam, depo/PR, test edilen kesin revizyon, gerçek sonuç ve bağımsız inceleme kaydı eklenir. Mevcut ND-01 sırası korunur. Ayrıntılı kabul ve kaynaklar [İngilizce ana plan](IMPLEMENTATION-BACKLOG.md).
