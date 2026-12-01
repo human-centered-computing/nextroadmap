@@ -7,6 +7,10 @@
 - Observed today: [NextHuman product repo](https://github.com/human-centered-computing/nexthuman) exists, private, main README blob `53c4f845fab661d76d3d96b467c75011a3e5ff8a`, initialized from Framework; [NextAI](https://github.com/human-centered-computing/nextai) private README blob `fef6768381b0fc39d64fceff5b6ab8be1e9acf05`, documentation scaffold. Do not create competing repositories. NextDeveloper is likewise design foundation, no operational workflow demonstrated.
 - Accountable owner: HCC human maintainer. Roles below describe responsibility, not named staff or authorization. Independent reviewer to be designated before pilot acceptance. Canonical planning stays in NextRoadmap; executable work belongs in the responsible independent product/workspace repository.
 
+## Sequencing decision (2026-12-01, supersedes the earlier global ordering only)
+
+The founder directs **NextDeveloper first** under [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md). Gate FA (independently tested minimal factory) is the prerequisite for launching the NextHuman-specific work below; Stage 1–3 are internal to NH-P02, not global project stages. The ND-01/02/03/04/05 factory work in task 10 is performed first as Phase A of ND-P01; task 10 here verifies/reuses its evidence, not repeats it. NextContribution and NextResult follow independent NextHuman acceptance. Preserve all 14 tasks and acceptance criteria.
+
 ## Stage 1 — Establish a reproducible local lab
 
 | ID | Task / owner | Dependency | Observable completion evidence |
@@ -46,4 +50,4 @@
 
 ## Work tracking
 
-All NH-P02 items are **Planned / not started**. First implementation candidate after separate authorization: NH-P02-01 inventory. Advance one work item at a time; record owner, scope, relevant repository/PR and exact tested revision, actual tests/limitations and human decision in the plan. Link records in the existing specialist repositories instead of duplicating their source. The backlog does not reorder ND-01 or change previously approved plans. No test or implementation has occurred.
+All NH-P02 items are **Planned / not started**. First overall implementation candidate after separate authorization: ND-01 in NextDeveloper; NH-P02-01 inventory follows Gate FA as the first NextHuman-specific task. Advance one work item at a time; record owner, scope, relevant repository/PR and exact tested revision, actual tests/limitations and human decision in the plan. Link records in the existing specialist repositories instead of duplicating their source. The backlog does not reorder ND-01 or change previously approved plans. No test or implementation has occurred.
