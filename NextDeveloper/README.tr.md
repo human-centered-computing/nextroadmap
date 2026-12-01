@@ -25,3 +25,6 @@ Yalnız planlama; her uygulama ayrı insan yetkisiyle. ND-00 gözlenen temel ve 
 - [NextAudit](../NextAudit/README.md)
 - [NextResult](../NextResult/README.md)
 - [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)
+## 01.12.2026 öncelik kararı
+
+Önce NextDeveloper: insan yalnızca ihtiyacını söyler; fabrika analiz, plan, görev dağıtımı, üretim, test ve düzeltmeyi yürütür. ND-01 ilk uygulama adayıdır. NextHuman, NextContribution ve NextResult sonraki aşamalarda bağımsız bağlanır. [ND-P01 ayrıntılı plan](FACTORY-FIRST-PLAN.tr.md). Uygulama için ayrı yetki gerekir.

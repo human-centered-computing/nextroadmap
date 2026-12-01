@@ -57,3 +57,7 @@ NextResult değerlendirmeyi yönetir; geri bildirim, görev, proje teslimatı, m
 - Gerçek etki, doğrulanmış ölçüt, gizlilik garantisi, kesin teknoloji veya yapılmış test iddia edilmez.
 
 **Sonraki adım:** Etkilenen insanlar ve yetkin inceleyicilerle gösterge kataloğu, kanıt gücü ölçütleri, rol matrisi, korumalı şema, entegrasyon/yayın sözleşmeleri, yöntem ve pilot eşikleri belirlenir. Spring Boot/PostgreSQL aday seçenek olarak kalır; sürüm/lisans, gizlilik/güvenlik incelenmelidir. Bağımsız inceleyici ve uygulama sahibi henüz belirlenmedi. Yapay zekâ destekli dokümantasyon; kurucu dört ilke ve roadmap değişikliklerini 29.11.2026 tarihinde onayladı.
+
+## 01.12.2026 öncelik ve denetim
+
+[ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) ile NextResult, çalışan NextDeveloper ve doğrulanmış bağımsız NextHuman sonrasında bağlanır. Gerçekleşen fayda/sonuç kanıtları NextResult'a aittir; NextHuman süreci ve sonucu, hakları, zarar ve belirsizlikleri bağımsız değerlendirir. Ölçümün veya insan kararının yerine geçmez. Önceki NR planları korunur; yalnız planlama.

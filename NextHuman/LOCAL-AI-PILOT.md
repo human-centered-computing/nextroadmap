@@ -56,3 +56,12 @@ NextHuman evaluates a structured request: exact task/artifact revision, author/p
 - [Docker GPU passthrough limits](https://docs.docker.com/desktop/features/gpu); [reported Intel/AMD Metal correctness problem](https://github.com/ggml-org/llama.cpp/issues/30702) is a risk to test, not a claim that this specific iMac fails.
 
 No repository implementation, Docker installation, model download, benchmark, billable API call, production deployment or human-benefit outcome has been completed. The design is intentionally model- and deployment-portable for long-term evolution.
+
+
+## Actionable work list (NH-P02)
+
+See [implementation backlog](IMPLEMENTATION-BACKLOG.md) for 14 planned tasks, dependencies, owners, a synthetic evaluation proposal and three acceptance gates. This supplements NH-P01; no implementation is authorized.
+
+## Factory-first sequencing clarification
+
+The founder subsequently prioritized NextDeveloper: see [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md). This NextHuman pilot follows its independently tested minimum factory (Gate FA), then the human-value modules integrate under independent review. Technology choices and NH-P02 acceptance remain unchanged.

@@ -83,3 +83,7 @@ The first-stage objective is to make human effort visible, not to award points. 
 - **Open questions:** Which evidence can AI collect and organize reliably? How can human, AI-assisted and shared contributions be distinguished fairly? Can quantitative indicators or a contextual score add useful information without misrepresenting value? How can unknowns, attribution errors, privacy, human correction and independent review be handled?
 - **Success direction:** An auditable, assistive collection and evaluation process that makes meaningful human work visible, preserves evidence and uncertainty, and supports human validation and correction without presuming that a numerical score measures actual contribution.
 - **Status:** Open research/design problem; no solution, scoring model, automation, evaluation outcome or implementation authorization is asserted. Initial recording remains descriptive while alternatives are investigated.
+
+## 2026-12-01 sequencing and oversight
+
+Under [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md), NextDeveloper first captures stable task/actor/evidence references; dedicated NextContribution follows working factory and independently validated NextHuman. NextContribution owns attribution, effort/contribution evidence and correction; NextHuman independently evaluates human-centeredness of the contribution process and conclusions, without assigning credit or owning authoritative records. Preserve NCT milestones; planning only.

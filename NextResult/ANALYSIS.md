@@ -77,3 +77,7 @@ NextResult owns assessment, not feedback intake, project delivery, task completi
 - No actual impact, validated metric, privacy guarantee, selected technology or executed test is claimed.
 
 **Next work:** Define indicator catalog and evidence-strength rubric with affected people and qualified reviewers, role matrix, protected schema, integration and release contracts, pilot methodology and decision thresholds. The proposed Spring Boot/PostgreSQL stack remains a candidate requiring exact version/licensing, privacy and security review. Independent reviewer and implementation owner remain unassigned. AI-assisted documentation; founder approved the four principles and roadmap changes on 2026-11-29.
+
+## 2026-12-01 sequencing and oversight
+
+Under [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md), NextResult follows initial working NextDeveloper and independently validated NextHuman. NextResult owns observed benefit/outcome evidence, compared with expected benefit and baseline; NextHuman independently reviews the process and conclusions, rights/harms, uncertainty and evidence. It does not replace empirical measurements or human review. Preserve NR milestones; planning only.
