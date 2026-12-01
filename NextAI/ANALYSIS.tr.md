@@ -34,3 +34,8 @@ NextDeveloper insan/yapay zekâ yazılım üretimi ve güvenli çalışma ortam�
 4. NextResult ile insan faydası: kullanıcı ve personelin kazandığı zaman, doğru tamamlanan iş, hata ve yeniden çalışma azalması, karar/denetim yükü, gizlilik ve hak riskleri. Başlangıç değeri, ölçüm penceresi, kesin eşik ve bağımsız inceleyici önceden belirlenir. Üretilen cevap veya token sayısı insan faydası sayılmaz; zararı ve belirsizliği kaydet, çözülememiş güvenlik/hak ihlali kabul etme.
 
 **Sonuç:** Eski kararlar ve mevcut Core korunarak tüm sistemin ortak AI katmanı tanımlanmıştır. Yalnız analiz; hiçbir model indirilmedi, sağlayıcı seçilmedi, hizmet/abonelik açılmadı, kod/izin/kurulum değişmedi; çalışma ve fayda doğrulanmadı.
+
+
+## 2026-12-01 — NH-P01
+
+ChatGPT/Codex, Gemini ve yerel llama.cpp/Qwen erişimi ortak NextAI sözleşmesinde değiştirilebilir sağlayıcılar olarak planlanır. Masaüstü uygulama erişimi otomatik API yetkisi değildir. NextHuman bağımsız denetim politikalarını ve raporlarını korur. Compose profilleri ve isteğe bağlı AnythingLLM için [NH-P01](../NextHuman/LOCAL-AI-PILOT.tr.md). Mevcut Core ve adaylar korunur; uygulama yetkisi verilmez.
