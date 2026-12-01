@@ -63,3 +63,7 @@ The founder requested an independent human-centered AI structure. [NextHuman](..
 ## 2026-12-01 — NH-P01
 
 Preserve this specialist research method and apply it to the proposed independent [NextHuman NH-P01](../NextHuman/LOCAL-AI-PILOT.md) Docker pilot. Initial local model Qwen3-8B-GGUF via llama.cpp; optional AnythingLLM is an interface/retrieval candidate. Model effectiveness is not demonstrated; research acceptance criteria remain unchanged. Benchmark against manual and deterministic checks; escalate missing evidence.
+
+## 2026-12-01 — NC-NH-01: Council reporting destination
+
+The specialist methodology is used by NextHuman as the AI system supporting NextCouncil. Every generated review report or specialist finding is kept in the appropriate NextCouncil case and contributes to a single consolidated, revision-linked report presented to the authorized human Council. Preserve source findings, uncertainty, counterevidence and checkpoint history; the human Council's own report and decision are distinct from AI recommendations. No AI-only approval or implementation authorization. See [NC-NH-01](../NextCouncil/ANALYSIS.md).

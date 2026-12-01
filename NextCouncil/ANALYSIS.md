@@ -22,3 +22,11 @@ Private requirements and synthetic pilot documents; no active service.
 
 ## Result and next step
 Source/documentation analysis only; no implementation, release, rights change, deployment or spending authorized. Review and refine this project-specific analysis; maintain historical decisions.
+
+## 2026-12-01 — NC-NH-01: Council AI and unified reporting
+
+Founder-directed architecture decision: **NextHuman is the human-centered AI system used by NextCouncil in its work**, including preparation, evidence review and follow-up. NextHuman remains an independently maintained AI module; [NextAI](../NextAI/ANALYSIS.md) remains the general technical AI layer, and [NextHumanAI](../NextHumanAI/ANALYSIS.md) supplies the specialist human-benefit evaluation method. The AI works for the human-led [Council](../Human-Centered-Review-Council/ANALYSIS.md); it does not become the Council.
+
+All NextHuman-generated oversight reports are recorded within **NextCouncil**, the authoritative case/report workspace. For each case, findings from analysis, development and post-deployment/observed-outcome checkpoints, including specialist checks, are consolidated into one versioned, evidence-linked report for the authorized human Council reviewer(s). Earlier findings, contradictions, revisions, evidence gaps, risks, expected versus observed benefit, and independent verification status must remain traceable; a consolidated report must not hide unresolved findings. The human Council records its own reasoned review, decision and report in NextCouncil, distinguishing AI findings from human judgment. Approved, appropriately anonymized outcomes may be published through NextResult where authorized; it is not a parallel authoritative oversight-report store.
+
+Acceptance for a future authorized pilot: all AI report sections are discoverable in the appropriate case; one consolidated report is presented to humans; evidence and versions remain traceable; unauthorized access and AI-only approval are rejected. Council members may use the AI to assist their work, but only authorized humans can decide, sign, approve or resolve an appeal. This decision updates the roadmap only; implementation, deployment and activation require separate authorization.
