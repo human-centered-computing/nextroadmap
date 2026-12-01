@@ -37,3 +37,7 @@ Test successful single-member ordinary review, rejected self-review, out-of-scop
 ## Result and next step
 
 The private implementation repository and this plan are founding documentation. No source application, integration, membership or operational authority is claimed. Propose the technical specification and synthetic test design for human review next; do not implement, deploy, spend, release publicly, or assign access without separate authorization.
+
+## NC-01E — Council AI and unified reporting (2026-12-01)
+
+[NextHuman](../NextHuman/ANALYSIS.md) is the Council's human-centered AI system, used in Council work. All of its review reports are maintained in NextCouncil and consolidated per case into one versioned evidence-linked report for authorized human reviewers, preserving findings from analysis, development and post-deployment checkpoints. The Council records its own report and reasoned human decision separately from AI findings. Approved and appropriately anonymized outcomes may be published via NextResult only when authorized. AI assistance confers no decision authority. See [NC-NH-01](ANALYSIS.md) for the authoritative report ownership and acceptance requirements.
