@@ -32,3 +32,7 @@ NextRole live catalog verification passed: 45 domain modules and 235 declared pe
 Final input-validation revision: NextVoice `2ebe3990c3a6fd437673d6f0155291d7c63b123b` requires explicit active state. The final Docker/HTTPS validation is recorded below.
 
 Final verification: 31 tests passed again in the Java 21 Docker build; updated HTTPS representative acceptance passed including missing active-state rejection. Canonical routes, active NextVoiceResponse registry entry and full-administrator data access passed. All synthetic membership/audit/case/client fixtures were cleaned; no production representatives were changed.
+
+## Targeted browser verification — 2026-12-01
+
+After the human reported the assignment area missing, the existing authorized administrator browser showed the Center representative heading and unit selector. The registered-person search/selector/add button are conditional on unit selection. Selecting an example unit visibly exposed those controls. No person was selected or appointed, and no membership was changed. This verifies that specific administrative view, not the previously pending full visual/accessibility audit.
