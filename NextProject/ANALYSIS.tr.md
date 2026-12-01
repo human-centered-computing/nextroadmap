@@ -57,3 +57,7 @@ Asgari alanlar: aday/proje kimliği, kurum, kaynaklar, sponsor/yönetici/inceley
 ## 01.12.2026 — NV-A02 geri bildirimden projeye sözleşme taslağı
 
 [NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md), merkezden yeni dönüşüm projesi adayı oluşturma ve mevcut yetkili projeye geri bildirim eklemeyi ayrı işlemler olarak tanımlar. NextProject aday/proje kaydının sahibidir. Aynı kurum, hedefi görme ve bağlama yetkileri doğrulanır; iç temsilci notları yerine gerekli özet ve kaynak referansları aktarılır. Çoklu bağlantılar, gerekçe, aktör/kaynak sürümü ve beklemede/doğrulanmış durumları korunur; kesinti/tekrar/düzeltme sürümlü ve idempotent sözleşmeyle yönetilir. Aday açılması proje onayı, başlangıcı veya bütçe yetkisi değildir. Yetkili durum bilgisi NextVoice'a döner; bireysel kapatma ayrıdır. Tek beyan projeler arasında mükerrer insan faydası sayılmaz. Bu arayüz taslağı uygulanmış entegrasyon veya proje başlangıcı değildir; NP-01/NP-02 ve onay kapıları korunur.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.

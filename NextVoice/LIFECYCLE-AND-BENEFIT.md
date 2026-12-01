@@ -1,10 +1,10 @@
 # NV-A02 — Feedback response, transformation and human benefit
 
-Date: 2026-12-01. Status: user-requested analysis update; the new project integration, user-confirmed closure/rating and AI automation below are not implemented. Existing milestones remain. [Detailed Turkish specification](LIFECYCLE-AND-BENEFIT.tr.md).
+Date: 2026-12-01. Status: the local draft-project/owner-closure/result-evidence pilot is implemented; AI is an ASSIST-only gateway with model deferred by the user. [Executed scope and remaining stages](LIFECYCLE-IMPLEMENTATION.md). Existing milestones remain. [Detailed Turkish specification](LIFECYCLE-AND-BENEFIT.tr.md).
 
 ## Current boundary and response paths
 
-The implemented local submission/owner tracking, Center responses/assignment and representative support are documented in [RESPONSE.md](RESPONSE.md). Existing direct resolution does not implement the proposed user-confirmed closure lifecycle. This turn changes documentation only.
+The implemented local submission/owner tracking, Center responses/assignment and representative support are documented in [RESPONSE.md](RESPONSE.md). Existing direct resolution does not implement the proposed user-confirmed closure lifecycle. That statement describes the original analysis turn; the human subsequently authorized implementation, whose actual pilot boundary is recorded separately.
 
 Center may respond directly with reasons/evidence, or request unit support through NextVoiceResponse and compose the final owner-visible response. Internal unit instructions and support notes remain separate from public replies. Center may also link the case to a new transformation project candidate or an existing authorized project, while continuing individual response/tracking. Preserve the three response/task/project assessments; do not create three artificial work items. Unit support is not a NextTask task, and one credible structural issue may justify a project candidate without a popularity threshold.
 

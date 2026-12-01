@@ -76,3 +76,7 @@ Minimum fields: candidate/project ID, institution, sources, accountable sponsor/
 ## 2026-12-01 — NV-A02 feedback-to-project contract proposal
 
 [NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.md) adds separate Center actions to create a transformation project candidate or attach feedback to an existing authorized project. NextProject remains the project/candidate system of record. Validate same institution, target visibility and linking authority; export necessary summaries/references rather than internal representative notes. Preserve many-to-many links with reasons, actor/source revisions and pending/confirmed states; authenticated idempotent contracts/outbox handle outages and correction. No candidate creation implies launch, approval or budget authority. Return permitted status to NextVoice, while individual closure remains separate. NextResult must not count one statement multiple times across linked projects. This is a proposed interface, not implemented integration or a project launch. Preserve NP-01/NP-02 and existing approval gates.
+
+## 2026-12-01 — authorized local implementation
+
+[Delivered pilot, source revisions and executed evidence](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.

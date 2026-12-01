@@ -4,7 +4,7 @@
 
 - Plan ID: NV-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
-- Current scoped status (2026-12-01): Local feedback/Center/representative support implemented; project linkage, owner-confirmed closure, benefit ratings and AI automation are analysis only. See [NV-A02](LIFECYCLE-AND-BENEFIT.md) and [implemented evidence](RESPONSE.md).
+- Current scoped status (2026-12-01): Local feedback/Center/representative support implemented; draft-project linkage, owner-confirmed closure and self-report evidence transfer have a local pilot; the AI gateway is assistance-only with model deferred. See [NV-A02](LIFECYCLE-AND-BENEFIT.md) and [implemented evidence](RESPONSE.md).
 - Proposed priority: P1 (dependency-driven, subject to human review; no deadline)
 - Decision owner: HCC human maintainer; accountable owner and independent reviewer to be recorded before implementation.
 - Evidence: [Framework specification](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice) · [Existing roadmap](README.md) · [surveyjs/survey-library](https://github.com/surveyjs/survey-library)
@@ -118,3 +118,7 @@ NextVoiceResponse: Center-appointed unit representatives now have a scoped suppo
 ## 2026-12-01 — NV-A02 lifecycle and benefit decision
 
 The user requested direct or unit-assisted Center response, new/existing NextProject linkage, an owner closure request with a 10-point usefulness response for NextResult, and later NextAI automation with reduced routine human work and accountable ethical oversight. [NV-A02](LIFECYCLE-AND-BENEFIT.md) defines proposed contracts, separate closure/rating states, privacy, self-report limitations and staged acceptance. This is analysis authorization; these new integrations are not implemented. Existing direct resolution is not yet owner-confirmed closure.
+
+## 2026-12-01 — authorized local implementation
+
+[Delivered pilot, source revisions and executed evidence](LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.

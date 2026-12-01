@@ -14,3 +14,7 @@ Müdahale öncesi insan merkezli başlangıç ve ölçülebilir sonuçlar belirl
 ## 01.12.2026 — NextVoice yaşam döngüsü bağı
 
 [Yanıt, dönüşüm projesi, kapatma/fayda ölçümü ve NextAI analizi](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md) bu modülün sözleşme ve kabul kapsamını tamamlar. Yeni arayüz/otomasyon henüz uygulanmadı; ayrıntılar güncel analiz ekindedir.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.

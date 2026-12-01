@@ -33,3 +33,7 @@ Mevcut mimari dokümantasyonu incelendi. Bu plan kod, servis, yapılandırma, er
 ## 01.12.2026 — NV-A02 güncel analiz
 
 [Yanıt, proje, kullanıcı onaylı kapatma, 1–10 fayda puanı ve NextAI yol haritası](LIFECYCLE-AND-BENEFIT.tr.md). NV-PR01, NV-CL01, NV-HB01 ve NV-AUTO01 yeni analiz teslimatlarıdır; henüz uygulanmadı. Çalışan yerel merkez/temsilci işlevleri [RESPONSE.md](RESPONSE.md) içindedir; önceki “başlanmadı” kayıtları tarihsel kapsamlardır.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.

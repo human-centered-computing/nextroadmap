@@ -1,8 +1,8 @@
 # NV-A02 — Yanıttan dönüşüme, kapatma ve insan faydası
 
-**Tarih:** 01.12.2026. **Durum:** Kullanıcının talebiyle analiz güncellendi; bu belgedeki yeni entegrasyonlar, kapatma/puanlama ve NextAI otomasyonu henüz uygulanmadı. Önceki kilometre taşlarını değiştirmez. [English](LIFECYCLE-AND-BENEFIT.md).
+**Tarih:** 01.12.2026. **Durum:** Proje adayı bağlantısı, kullanıcı onaylı kapatma/fayda beyanı ve NextResult aktarımının yerel pilotu uygulandı. NextAI yalnız öneri/insan onayı kapısıdır; kullanıcının kararıyla model bağlantısı sonraya bırakıldı. Gerçek kapsam ve ileri aşamalar [uygulama kanıtındadır](LIFECYCLE-IMPLEMENTATION.md). Önceki kilometre taşlarını değiştirmez. [English](LIFECYCLE-AND-BENEFIT.md).
 
-Yerelde çalışan gönderim, kişisel takip, merkez yanıtı/birim yönlendirmesi ve NextVoiceResponse temsilci desteği [uygulama kanıtlarında](RESPONSE.md) kayıtlıdır. Mevcut doğrudan çözme işlemi, aşağıdaki yeni kullanıcı onaylı kapatma akışının tamamlandığı anlamına gelmez. Bu tur analiz/dokümantasyon çalışmasıdır; uygulama, veri toplama veya NextAI çalıştırılması yapılmadı.
+Yerelde çalışan gönderim, kişisel takip, merkez yanıtı/birim yönlendirmesi ve NextVoiceResponse temsilci desteği [uygulama kanıtlarında](RESPONSE.md) kayıtlıdır. Mevcut doğrudan çözme işlemi, aşağıdaki yeni kullanıcı onaylı kapatma akışının tamamlandığı anlamına gelmez. Bu metnin başlangıcı analiz/dokümantasyon kaydıdır; daha sonra kullanıcı uygulamayı yetkilendirdi. Güncel uygulama alt kapsamı, testler ve kalan planlar ayrı kanıt belgesinde izlenir.
 
 ## 1. Merkezde değerlendirme ve yanıt seçenekleri
 
@@ -64,3 +64,15 @@ Her öneri/işlemde ilgili kaynak sürümleri, model/politika sürümü, aktör,
 | NV-AUTO01 | NextAI destek modu, sonra sınırlandırılmış otomasyon | Yetki/kurum sınırı, prompt injection, kaynak doğruluğu, model kesintisi, güvenli geri dönüş, insan durdurması, yüksek riskte eskalasyon ve bağımsız fayda değerlendirmesi. |
 
 NextProject aday/bağlantı sözleşmesi ve NextResult ölçüm sözleşmesi ilgili modüllerle birlikte sürümlenir. Her teslimatın analizi, kaynak değişikliği ve gerçek test kanıtı NextRoadmap'e bağlanır. Test planı test sonucu değildir; bu ek Docker'da yeni işlevlerin açıldığı anlamına gelmez.
+
+## Uygulama başlangıcı — 01.12.2026
+
+Kullanıcı “Uygulamaya al” diyerek geliştirmeyi yetkilendirdi. İlk çalışma kapatma isteği, hak sahibi değerlendirmesi ve kalıcı fayda aktarım kaydıdır. Yerel çalışma alanında NextProject/NextResult/NextAI çalıştırılabilir servisi bulunamadı; uzak depo durumu ayrıca denetleniyor. Entegrasyonun karşı tarafta kabul edildiği veya AI çalıştığı kanıtsız gösterilmeyecek. Her teslimatın gerçek kapsamı ve testleri ayrıca kaydedilecek.
+
+### Canlı doğrulama bulgusu
+
+Yeni NextProject/NextResult/NextAI servislerinde hata yanıtının Spring hata yönlendirmesinde yanlışlıkla 403 görünmesi canlı HTTP testinde bulundu; uygulama içi MockMvc testi bu ikinci yönlendirmeyi göstermemişti. NextVoice’un sınırlı ProblemDetail hata işleyicisi bu servislere de taşınıyor. Böylece model bağlı değilken doğru 503 ve geçersiz girdide doğru 400 korunacak; yetki kuralları gevşetilmeyecek. Proje, kapatma, puan ve gerçek kesinti sonrası sonuç aktarımı bu bulgudan önceki canlı adımlarda doğrulandı; son sürümle tüm akış yeniden koşulacak.
+
+## Yerel uygulama sonucu
+
+[Çalışan pilot ve test kanıtları](LIFECYCLE-IMPLEMENTATION.md): 47 servis/veri geçişi testi, 65 arayüz testi ve gerçek HTTPS yaşam döngüsü kontrolü geçti. Yeni/mevcut taslak proje bağlantısı, hak sahibi kapatma/puan/yeniden inceleme ve kesinti sonrası NextResult aktarımı uygulandı. Tam proje yürütme, genel puan düzeltme/geri çekme ve otonom AI ileri aşamalardır. NextAI model bağlantısı kullanıcı seçimiyle bekliyor.

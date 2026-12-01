@@ -38,3 +38,7 @@ NextVoiceResponse: Center-appointed unit representatives now have a scoped suppo
 ## NV-A02 — current lifecycle and benefit analysis
 
 [Response, projects, owner-confirmed closure, 1–10 usefulness and AI roadmap](LIFECYCLE-AND-BENEFIT.md). NV-PR01/CL01/HB01/AUTO01 are planned, not implemented. Existing local Center/representative evidence is in [RESPONSE.md](RESPONSE.md); older planning-only statements retain their historical scope.
+
+## 2026-12-01 — authorized local implementation
+
+[Delivered pilot, source revisions and executed evidence](LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.

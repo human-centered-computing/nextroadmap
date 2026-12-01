@@ -36,3 +36,7 @@ Final verification: 31 tests passed again in the Java 21 Docker build; updated H
 ## Targeted browser verification — 2026-12-01
 
 After the human reported the assignment area missing, the existing authorized administrator browser showed the Center representative heading and unit selector. The registered-person search/selector/add button are conditional on unit selection. Selecting an example unit visibly exposed those controls. No person was selected or appointed, and no membership was changed. This verifies that specific administrative view, not the previously pending full visual/accessibility audit.
+
+## Later lifecycle delivery — 2026-12-01
+
+[Owner closure/usefulness and cross-module pilot](LIFECYCLE-IMPLEMENTATION.md) extends the earlier Center-only resolution phase: Center proposes closure, the registered owner confirms or requests review. Representative views expose only closure state, not personal ratings/comments. Earlier source/test counts above are historical; the latest execution record contains current sources and checks.

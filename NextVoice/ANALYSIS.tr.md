@@ -4,7 +4,7 @@
 
 - Plan kimliği: NV-A01 (analiz eki; mevcut uygulama kilometre taşlarının yerine geçmez)
 - Durum: Öneri — yalnız analiz, 2026-11-27; 2026-11-29 karar eki aşağıdadır.
-- Güncel kapsam (01.12.2026): Yerel gönderim/takip, merkez ve temsilci desteği uygulandı. Proje bağlantısı, kullanıcı onaylı kapatma, fayda puanı ve AI otomasyonu analiz aşamasındadır. [NV-A02](LIFECYCLE-AND-BENEFIT.tr.md) · [Uygulama kanıtı](RESPONSE.md).
+- Güncel kapsam (01.12.2026): Yerel gönderim/takip, merkez ve temsilci desteği uygulandı. Taslak proje bağlantısı, kullanıcı onaylı kapatma ve fayda aktarımı yerel pilotta uygulandı. AI kapısı öneri/insan onayı modundadır; model bağlantısı ertelendi. [NV-A02](LIFECYCLE-AND-BENEFIT.tr.md) · [Uygulama kanıtı](RESPONSE.md).
 - Önerilen öncelik: P1 (bağımlılıklara göre, insan incelemesine tabi, son tarih yok)
 - Karar sahibi: HCC insan sorumlusu; uygulamadan önce hesap verebilir sorumlu ve bağımsız inceleyici kaydedilecektir.
 - Kanıtlar: [Framework tasarımı](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice) · [Mevcut yol haritası](README.md) · [surveyjs/survey-library](https://github.com/surveyjs/survey-library)
@@ -90,3 +90,7 @@ Mevcut canlı test gerçek NextID/PKCE/MFA, HTTPS gönderim, PostgreSQL kalıcı
 ## 01.12.2026 — NV-A02 yaşam döngüsü ve fayda kararı
 
 Kullanıcı; doğrudan/birim desteğiyle yanıt, yeni veya mevcut NextProject dönüşüm projesine bağlama, hak sahibine kapatma isteği ve 10 üzerinden fayda puanı, NextResult aktarımı ve ileride sorumlu insan gözetiminde NextAI otomasyonu istedi. [Ayrıntılı analiz](LIFECYCLE-AND-BENEFIT.tr.md); sözleşme taslağı, ayrı kapatma/değerlendirme durumları, mahremiyet, öz bildirim sınırları ve teslimat kabul planını içerir. Bu ek analiz yetkisidir; yeni entegrasyonlar uygulanmış sayılmaz. Mevcut doğrudan çözme işlemi kullanıcı onaylı kapatma akışının yerine geçmez.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
