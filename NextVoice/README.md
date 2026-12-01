@@ -32,3 +32,5 @@ The earlier “not started” description is the historical foundation baseline.
 The requesting human asked for analysis review followed by implementation. [NV-P02 implementation record](NV-P02-IMPLEMENTATION.md) specifies the current requirements, least-privilege integration, migration and planned checks before the next code changes. Status: Authorized / In progress; prior deployed source and pending broader phases remain as recorded above.
 
 Current delivery: NV-P02 and the authorized NextVoiceCenter slice are implemented in local Docker. See [executed evidence and scope](NV-P02-IMPLEMENTATION.md#executed-local-evidence--2026-12-01). Registered-user on-behalf creation, exact five Center permissions and owner-visible resolution history are included; task/project integrations remain pending.
+
+NextVoiceResponse: Center-appointed unit representatives now have a scoped support workspace. See [authorization and evidence](RESPONSE.md). Final user response/closure remains in Center.
