@@ -33,7 +33,21 @@ Beş uygulama/yapılandırma deposunun tamamı `repository_guard.py` taramasınd
 - Kimlik doğrulamasız `/nextdeveloper/api/v1/tasks` ve `/nextdeveloper/api/v1/roles` çağrıları `401` ile reddedildi.
 - Mevcut `https://nextlife.harran.edu.tr/home` ve `https://nextlife.harran.edu.tr/nextvoice` yolları HTTP `200` vermeye devam etti.
 
-## 4. Sınırlamalar
+## 4. Yerel `llama.cpp` + `Qwen3-8B-GGUF` CPU Kıyaslaması ve Canlı Bağlantı (`NH-P02-02` / `NH-P02-04`)
+
+- **Sabitlenmiş çıkarım imajı (MIT):** `ghcr.io/ggml-org/llama.cpp@sha256:11db9939fa0e13f9710791550f6f1b9601ebb9a4c70d63b6aae828d69bb82e6f`
+- **Doğrulanmış model ağırlığı (Apache-2.0, Git dışı `.runtime/models/`):**
+  - Dosya: `Qwen3-8B-Q4_K_M.gguf` (`5,027,783,488` bayt)
+  - SHA-256: `d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785`
+- **Sertleştirilmiş konteyner:** Yalnız CPU (`--threads 10`, `--ctx-size 4096`), `read_only`, `cap_drop: ALL`, `/models:ro`, `12g` bellek sınırı, yalnızca loopback `127.0.0.1:8210` ve iç ağ `hcc-llama-cpp:8080`.
+- **Ölçülen iMac (`i9-10910`, 128 GiB RAM) CPU sonuçları:**
+  - Tepe RAM kullanımı: `8.567 GiB / 12 GiB`
+  - Doğrudan `/v1/chat/completions` (65 Türkçe token): `12.93 sn` duvar gecikmesi, **`5.04 token/sn`** üretim (ilk önbelleksiz çağrı `15.88 sn`)
+- **Canlı `NextHuman` (`DETERMINISTIC_PLUS_LOCAL_LLM_ASSIST`):** Temiz vakada `SUITABLE` + canlı `Qwen3-8B` risk/soru yorumu üretti (`humanApprovalGranted: false`); prompt-injection vakasında `HB-05` -> `NOT_SUITABLE` kuralı model tarafından aşılamadı.
+- **Canlı tarayıcı uçtan uca akışı (`muratdelen` NextID PKCE):** `nextdeveloper-web` ve 64 KB başlık sınırı düzeltmesi sonrası `task-d7dca0dc-9045-443c-ae3f-9f1b9b50fc8d` görevi 2 turlu izole Git öz-düzeltmesini (`ec67f40b4f433f9843859874ace5a452b4bb7633`, `ALL FEATURE ACCEPTANCE CHECKS PASSED`, `findings: []`) tamamlayıp `INDEPENDENT_REVIEW` -> `HUMAN_APPROVED` aşamasına geçti ve her iki revizyonu canlı `NextContribution` PostgreSQL'e yazdı.
+- **Güncel yerel commit'ler (`repository_guard.py`: 0 bulgu):** `nextdeveloper` `78e5da9`, `nexthuman` `9e8bf94`, `nextconfig` `c22ba51`.
+
+## 5. Sınırlamalar
 
 - Tüm değişiklikler yerel dallardadır; bağımsız insan incelemesi olmadan `main` dalına birleştirilmemiştir.
-- Gerçek model ağırlıkları/canlı API anahtarları etkinleştirilmemiştir; sentetik test sonuçları gerçek kullanıcı faydasının kanıtı değildir (`NextResult` gereklidir).
+- `NextAI` güvenli kapalı kiptedir (`NEXTAI_PROVIDER_APPROVED=false`); yerel `Qwen3-8B` yalnızca yerel pilot testi için `NextHuman` ve `NextDeveloper` (`local-llm`) üzerine bağlanmıştır. Sentetik test sonuçları gerçek kullanıcı faydasının kanıtı değildir (`NextResult` gereklidir).

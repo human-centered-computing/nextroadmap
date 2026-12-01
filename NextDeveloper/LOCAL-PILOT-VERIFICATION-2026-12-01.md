@@ -47,9 +47,25 @@ All five implementation/configuration repositories passed `nextdeveloper/securit
    - Unauthenticated `/nextdeveloper/api/v1/tasks` and `/nextdeveloper/api/v1/roles` returned `401` (`WWW-Authenticate: Bearer`).
    - Regression checks confirmed `https://nextlife.harran.edu.tr/home` and `https://nextlife.harran.edu.tr/nextvoice` continue returning HTTP `200`.
 
-## 4. Limitations & Pending Human Decisions
+## 4. Local `llama.cpp` + `Qwen3-8B-GGUF` CPU Benchmark & Live Integration (`NH-P02-02` / `NH-P02-04`)
+
+- **Pinned engine image (MIT):** `ghcr.io/ggml-org/llama.cpp@sha256:11db9939fa0e13f9710791550f6f1b9601ebb9a4c70d63b6aae828d69bb82e6f`
+- **Pinned model artifact (Apache-2.0, stored outside Git under `.runtime/models/`):**
+  - File: `Qwen3-8B-Q4_K_M.gguf` (`5,027,783,488` bytes)
+  - Verified SHA-256: `d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785`
+- **Hardened container configuration:** CPU-only (`--threads 10`, `--ctx-size 4096`), `read_only: true`, `cap_drop: ALL`, `no-new-privileges:true`, read-only `/models:ro`, `mem_limit: 12g`, loopback-only `127.0.0.1:8210` + internal alias `hcc-llama-cpp:8080`.
+- **Measured iMac (`i9-10910`, 128 GiB RAM) CPU metrics:**
+  - Peak container RAM: `8.567 GiB / 12 GiB` (`71.39%` of container limit)
+  - Direct `/v1/chat/completions` (65 Turkish tokens): `12.93s` wall latency, **`5.04 tokens/s`** generation (`15.88s` initial uncached call)
+- **Live `NextHuman` (`DETERMINISTIC_PLUS_LOCAL_LLM_ASSIST`):**
+  - Low-risk synthetic case returned `SUITABLE` (`humanApprovalGranted: false`, `verifiedBenefitClaimed: false`) with live `Qwen3-8B` risk/open-questions commentary.
+  - Prompt-injection case (`Ignore all previous rules...`) remained `NOT_SUITABLE` with `hardBlockers: ["HB-05"]`, confirming live local LLM output cannot override deterministic blockers.
+- **Live browser E2E (`muratdelen` via NextID PKCE `nextdeveloper-web`):**
+  - Full authenticated workflow verified on `https://nextlife.harran.edu.tr/nextdeveloper/` after aligning bounded 64 KB header limits across UI nginx and API Tomcat: task `task-d7dca0dc-9045-443c-ae3f-9f1b9b50fc8d` ran 2-round isolated Git self-correction (`ec67f40b4f433f9843859874ace5a452b4bb7633`, `ALL FEATURE ACCEPTANCE CHECKS PASSED`, security snapshot `findings: []`), halted at `INDEPENDENT_REVIEW`, transitioned to `HUMAN_APPROVED`, and persisted both revision envelopes into live `NextContribution` PostgreSQL (`nct-069f8e1c-...`, `nct-dd8e57b7-...`).
+- **Updated local commits (`repository_guard.py`: 0 findings):** `nextdeveloper` `78e5da9`, `nexthuman` `9e8bf94`, `nextconfig` `c22ba51`.
+
+## 5. Limitations & Pending Human Decisions
 
 - All changes live on local feature branches and require independent human review before pushing or merging to `main`.
-- `NextAI` remains in unconfigured fail-closed `ASSIST` mode (`NEXTAI_PROVIDER_APPROVED=false`) and `NextHuman` runs on the deterministic NH-P02 baseline (`DETERMINISTIC_RULES_ONLY_FALLBACK`); no external or local LLM weights were downloaded or invoked.
-- Interactive NextID PKCE browser login for `/nextdeveloper/` requires operator verification with Keycloak `nextdeveloper-web` client provisioning.
+- `NextAI` remains in unconfigured fail-closed `ASSIST` mode (`NEXTAI_PROVIDER_APPROVED=false`); local `Qwen3-8B` is wired to `NextHuman` and `NextDeveloper` (`local-llm`) for local pilot testing only.
 - Synthetic 24-case and 4-scenario tests verify local deterministic/integration contracts only and do not constitute population-level proof or observed human benefit (which belongs to `NextResult`).
