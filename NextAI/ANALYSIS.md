@@ -65,3 +65,8 @@ Use existing compliant Open WebUI as optional separately identified interface if
 4. NextResult measures demonstrated human benefit for service users, staff and developers, not number of outputs or model tokens. Baseline, observation window, exact thresholds and independent review must be approved before pilot; disallow unresolved privacy/security/rights or unsupported critical evidence. Record costs, harms and uncertainty. Keep a versioned report and approval trail; model-generated work never proves its own benefit.
 
 This is a documentation consolidation only. Existing source, past conversation decisions and current configuration references retained. No build, model download, provider subscription, tool activation, production data processing, permission change, migration, deployment or measured benefit is claimed.
+
+
+## 2026-12-01 — NH-P01
+
+Plan interchangeable ChatGPT/Codex, Gemini and local llama.cpp/Qwen provider access under common NextAI contract. Desktop application access alone does not establish an authorized automation API. NextHuman retains independent oversight policies and reports. See [NH-P01](../NextHuman/LOCAL-AI-PILOT.md), including Compose profiles and optional AnythingLLM. Preserve existing Core and provider alternatives; no API calls, costs, installations or integration authorization.
