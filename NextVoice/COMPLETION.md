@@ -1,0 +1,27 @@
+# NextVoice completion — owner workspace
+
+Date: 2026-12-01. Authorized by the user's “Nextvoice kısmını tamamla”. Status: implemented and verified in local Docker; no public-server deployment or independent acceptance claimed.
+
+Complete the owner-facing scope: searchable/filterable own tracking ordered by last activity; owner-wide closure invitation counts and direct record links; immutable supplementary information on open cases; owner-requested reopening of resolved/confirmed cases; versioned usefulness correction/withdrawal and history propagated to NextResult. Preserve original submission, idempotency, ownership and internal-message privacy. Center and representatives retain their existing distinct authority. New assessment revisions must never reopen or confirm a case implicitly.
+
+Only the registered owner may amend/withdraw an answered assessment. Maintain private source revision history; NextResult stores the current revision and immutable receipt fingerprints, excludes withdrawn scores from aggregates, handles old and out-of-order events without downgrading evidence, and accepts only the existing dedicated producer. Legacy answers backfill revision 1 without new scores/consent. No new model, external messages, public release or new main merge is implied. The previously chosen AI model deferral remains.
+
+Plan: forward V8 source/V2 receiver migrations, meaningful permission/privacy/concurrency/backward-compatibility tests, four-language UI verification, private backup, fixed GitHub sources, Docker deployment and synthetic HTTPS completion check with scoped cleanup. Add executed results and revisions after validation. Full project execution and autonomous AI remain outside this owner-workspace objective; approved retention/deletion policy must precede destructive lifecycle automation.
+
+## Source verification
+
+- NextVoice `5ff63b7`: 38 API tests + 3 migration tests passed, including owner-only supplement/reopen, replay/stale conflicts, scoped search/counts and private assessment history.
+- NextResult `c8b18e8`: 5 API tests + 1 migration test passed, including legacy events, late/out-of-order delivery, correction, withdrawal and restoration.
+- NextLife `fa0f3eb`: 70 tests passed and production compilation passed. Owner screens, timeline origin and withdrawal labels cover TR/EN/DE/AR; shared menus remain canonical.
+- Source V8 / receiver V2 are forward-only. Original constrained rating columns remain compatibility mirrors (WITHDRAWN mirrors DECLINED with null score); canonical assessment status is authoritative. Legacy answers/history and pending outbox payloads remain intact. History retention is disclosed to the owner.
+- Private Voice/Result database backups taken before deployment; GitHub source commits pinned in NextConfig. Docker Java 21 verification passed (Voice 41 / Result 6). Canonical HTTPS completion and regression checks passed; no independent acceptance or full manual accessibility audit claimed.
+
+## Executed local acceptance
+
+- `check-nextvoice-completion.py`: registered human login/PKCE/SSO; owner-only immutable follow-up and replay; exact tracking/text/kind/state filters; pending counts; pending-close reopening rejected in favor of explicit review; owner confirmation; revision correction, stale rejection, withdrawal and private history; canonical NextResult revision 3 withdrawal transfer; confirmed-case reopening. Generated records/client removed after outbox drain. No comments or identity data in result events.
+- `check-nextvoice-lifecycle.py`: new/existing project linkage and source verification; owner-only closure/1–10 assessment, decline/review; actual NextResult stop/start with durable recovery; dedicated producer enforcement; unconfigured assistive AI remains human review. Synthetic fixtures cleaned.
+- `check-nextvoice-response.py`: registered membership, current-unit access, internal support privacy, reassignment/revocation and Center-only closure passed. Synthetic fixtures cleaned.
+- `check-module-routing.py`: canonical menu URLs, module shells, legacy 308 redirects, anonymous API denial and trusted issuer passed.
+- Source test coverage includes forward V7→V8 and V1→V2 migration preservation. Real PostgreSQL migrations applied in Docker without resetting volumes. An additional UI regression test verifies that opening a newly submitted record clears the previous assessment history.
+
+Entry: https://nextlife.harran.edu.tr/nextvoice. Center: `/nextvoicecenter`; representatives: `/nextvoiceresponse`. New assessment edits never change historical closure decisions; a separate owner review/reopening action controls work state. WITHDRAWN does not erase private source audit history. No email delivery, autonomous AI, full project execution or independently verified benefit measurement is implied. NextAI model connection remains explicitly deferred. Draft PRs updated; main branches are not merged by this completion task.

@@ -42,3 +42,5 @@ NextVoiceResponse: Center-appointed unit representatives now have a scoped suppo
 ## 2026-12-01 — authorized local implementation
 
 [Delivered pilot, source revisions and executed evidence](LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
+
+[Owner workspace completion: tracking, follow-up, reopening and assessment revisions](COMPLETION.md). This execution record distinguishes tested source from deployed acceptance.
