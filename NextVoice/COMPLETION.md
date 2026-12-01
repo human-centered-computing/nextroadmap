@@ -37,3 +37,11 @@ The user explicitly requested main integration after asking for visible ten-poin
 Merged releases: NextVoice `e796dee` (PRs #2 then #1), NextLife `fc647449` (#4), NextOrg `6cf8c26` (#1), NextRole `d3c088c` (#2), NextProject `c2d1bd0` (#1), NextResult `971ba1b` (#1), NextAI `7b6134f` (#1), NextConfig `d09c4a4` (#6). NextConfig pins these seven product main releases. Merge trees for the six unchanged backend/domain products match their previously tested source exactly; no new database migration or credential reset was needed.
 
 NextRoadmap #42 integrates the main branch's NextPerson/NextHuman/factory planning alongside local feedback delivery records. Seven append-section conflicts were resolved by preserving both decisions and correcting stale delivery-status descriptions, not discarding main analysis. This NextRoadmap evidence is included in the same authorized main integration. Local-only deployment and deferred AI provider remain unchanged.
+
+## Visible usefulness form correction
+
+User reported that the usefulness section showed explanatory copy without inputs. Pending closure scoring controls were located in a different section; answered assessments required an undiscoverable edit action. Move pending score/explanation and explicit confirm/review actions into My usefulness assessments, and automatically open the latest answered assessment editor. Before any solution is proposed show the score/text preview with a clear eligibility explanation; do not fabricate a solution, closure consent or outcome assessment. Preserve existing owner-only APIs, optional rating and versioned history.
+
+Verification for the form-visibility correction: NextLife `9380f9c`, 73 UI tests passed; production build passed. Tests cover pending inputs inside the named assessments section, automatic answered-assessment editing without clicking Edit, score 10 plus explanation submission, and explicit pre-solution eligibility without creating an assessment. Existing backend data contracts, migrations and permissions are unchanged.
+
+The corrected UI was deployed locally to both NextLife and the independent Voice UI. Current container-image identity and presence of the corrected form bundle were verified; canonical module routing check passed. No database migration was required.
