@@ -136,3 +136,17 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 
 
 Tüm proje adayları kesin sürüm/lisans ve bağımsız değerlendirme gerektirir. Mevcut proje yol haritaları onaylanmış kilometre taşları için geçerlidir; analiz bunları tamamlar, kararları sessizce değiştirmez.
+
+## 01.12.2026 güncellemesi
+
+Sonraki açık yetki kapsamında yerelde test edilen NextOrg yönetimi, NextVoice ilk pilotu ve ortak modül adresleri kaydedildi. Takdir/teşekkür, birim seçimi ve yanıt/görev/proje aşamalarının durumu ayrıca ayrıldı. Eski kararlar korunur; bağımsız kabul ve üretim yayını bekliyor.
+
+[NextOrg](NextOrg/README.tr.md) · [NextVoice](NextVoice/README.tr.md) · [NLF-A03: canonical routing and tested local status](NextLife-Framework/MODULE-ROUTING.md)
+
+AI-assisted translation; human language review pending.
+
+## Her aşamada analiz ve geliştirme kanıtı kuralı — 01.12.2026
+
+Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap analizini oku; karar, kapsam, varsayım veya analiz değiştiğinde aynı modül kaydını güncelle. Kararın nedenini ve yetki kaynağını, sabit kod/yapılandırma sürümlerini, ilgili testleri, gerçek sonucu ve kalan işleri ilişkilendir. Koddan öğrenilenlerle analiz ve sonraki kod iyileştirmelerini geliştir; geriye dönük kaydı önceden verilmiş onay gibi gösterme. Planlanan, uygulanmış, yerelde test edilmiş, bağımsız kabul edilmiş, birleştirilmiş ve yayımlanmış durumları ayır. Parola, belirteç, gerçek kullanıcı ataması ve özel çalışma raporu bu depoya girmez. Bu süreç otomatik yetki, main birleştirmesi ya da üretim yayını anlamına gelmez.
+
+[NextRole analiz/geliştirme kanıtı örneği](NextRole/DELIVERY-EVIDENCE.md) · [Kanonik çalışma kuralı](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01).

@@ -78,6 +78,16 @@ NextResult owns assessment, not feedback intake, project delivery, task completi
 
 **Next work:** Define indicator catalog and evidence-strength rubric with affected people and qualified reviewers, role matrix, protected schema, integration and release contracts, pilot methodology and decision thresholds. The proposed Spring Boot/PostgreSQL stack remains a candidate requiring exact version/licensing, privacy and security review. Independent reviewer and implementation owner remain unassigned. AI-assisted documentation; founder approved the four principles and roadmap changes on 2026-11-29.
 
+## 2026-12-01 — NV-A02 closure usefulness input
+
+[NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.md) proposes owner-confirmed closure and a separate versioned integer 1–10 usefulness statement. The owner, including the beneficiary of a Center-created case, supplies the answer; Center, representatives and AI cannot proxy it. Declined/cannot-assess/pending/nonresponse are distinct and never imputed as 0 or 10. Closure confirmation and rating are independent.
+
+NextVoice owns source statements; NextResult receives purpose-limited institution/case/assessment/solution-revision references, scale version, response method/time and rating or nonrating reason, with correction/withdrawal/retention propagation. Exclude unnecessary identity/contact details and internal unit notes. Linked projects reference the same assessment rather than duplicating people/evidence. Interpret it as self-reported usefulness, not causal or independently verified benefit. Combine baseline, recurrence, actual outcomes, harms, uncertainty and independent review; report distribution, response rate and missingness. AI/human/hybrid method is context, never self-certification. This is a planned input contract, not collected scores or a new validated scoring algorithm. Preserve NR-01 and prior evidence standards.
+
+## 2026-12-01 — authorized local implementation
+
+[Delivered pilot, source revisions and executed evidence](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
+
 ## 2026-12-01 sequencing and oversight
 
 Under [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md), NextResult follows initial working NextDeveloper and independently validated NextHuman. NextResult owns observed benefit/outcome evidence, compared with expected benefit and baseline; NextHuman independently reviews the process and conclusions, rights/harms, uncertainty and evidence. It does not replace empirical measurements or human review. Preserve NR milestones; planning only.

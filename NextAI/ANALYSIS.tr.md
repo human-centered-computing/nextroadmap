@@ -35,6 +35,15 @@ NextDeveloper insan/yapay zekâ yazılım üretimi ve güvenli çalışma ortam�
 
 **Sonuç:** Eski kararlar ve mevcut Core korunarak tüm sistemin ortak AI katmanı tanımlanmıştır. Yalnız analiz; hiçbir model indirilmedi, sağlayıcı seçilmedi, hizmet/abonelik açılmadı, kod/izin/kurulum değişmedi; çalışma ve fayda doğrulanmadı.
 
+## 01.12.2026 — NV-A02 sorumlu geri bildirim otomasyonu
+
+[NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md), merkez/temsilci desteğinden açıkça devredilmiş düşük riskli rutin otomasyona geçişi planlar; insanın sorumluluk, etik, istisna ve iyileştirmeye odaklanmasını amaçlar. Ortak NextAI API'si, kurum onaylı NextConfig politikası ve hedef modüllerde aktör/işlem/kaynak kontrolleri kullanılır. Önce sınıflandırma, benzer kayıt, birim/proje önerisi ve kaynaklı taslaklar; sonra doğruluk, fayda, inceleme yükü, itiraz, maliyet ve zarar ölçümlerine göre sınırlı yürütme değerlendirilir.
+
+Güvenilmeyen geri bildirim/ek/iç not araç kullanımı veya dış veri aktarımı yetkisi vermez. Hak/güvenlik riski, hassasiyet, belirsizlik, itiraz ve politika hataları sorumlu insana yükseltilir. Model yetki veremez, proje bütçesi/başlangıcını onaylayamaz, kullanıcı kapatma onayını taklit edemez, kullanıcı adına puan üretemez veya kendi faydasını doğrulayamaz. Rutin işlemlerde örneklem denetimi, insanın durdurma/değiştirme yetkisi, manuel geri dönüş ve bağımsız sonuç incelemesi gerekir. Kaynak/model/politika sürümü ve insan/AI/karma yöntem izlenir. Bu belge sağlayıcı, sayısal otonomi eşiği veya otomatik canlı işletim yetkisi değildir; ortak katman ve NextDeveloper geçiş sınırları korunur.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
 
 ## 2026-12-01 — NH-P01
 

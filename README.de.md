@@ -128,3 +128,15 @@ Jede Analyse im eigenen Projektordner nach Vorlage und HCC-Regeln. Register dien
 
 
 Alle Kandidaten benötigen genaue Versions-/Lizenzprüfung und unabhängige Bewertung. Ursprüngliche Projekt-Roadmaps bleiben für genehmigte Meilensteine maßgeblich; Analysen ergänzen sie ohne stilles Überschreiben.
+
+## Aktualisierung vom 01.12.2026
+
+Die später ausdrücklich autorisierte lokale NextOrg-Verwaltung, der erste NextVoice-Pilot und gemeinsame Moduladressen sind dokumentiert. Anerkennung/Dank, Zielauswahl sowie Antwort/Aufgabe/Projekt bleiben getrennte weitere Phasen. Frühere Entscheidungen bleiben erhalten; unabhängige Abnahme und Produktionsfreigabe stehen aus.
+
+[NextOrg](NextOrg/README.de.md) · [NextVoice](NextVoice/README.de.md) · [NLF-A03: canonical routing and tested local status](NextLife-Framework/MODULE-ROUTING.md)
+
+AI-assisted translation; human language review pending.
+
+## 2026-12-01 — analysis and code evidence
+
+[Stage-by-stage canonical working rule](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01): consult the existing analysis at each stage, record changed decisions and exact source/test evidence, distinguish implementation from independent acceptance/release, and improve analysis/code from the results. [NextRole evidence](NextRole/DELIVERY-EVIDENCE.md). No credentials or identifiable user-role records are included.

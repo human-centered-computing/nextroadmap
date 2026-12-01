@@ -140,6 +140,9 @@ Founder approved an independent **[NextLedger](https://github.com/human-centered
 
 [NLEDGER-A01](../NextLedger/ANALYSIS.md) records the preferred Fabric pilot direction, privacy-preserving off-chain design and independent-verification requirements; no production chain is established.
 
+## 2026-12-01 routing and local pilot update
+
+See [NLF-A03 — canonical module routing and local delivery status](MODULE-ROUTING.md). It records later explicit authorization and tested local behavior, preserving this historical planning baseline. NextOrg institution management and the [NextVoice lifecycle/owner workspace](../NextVoice/COMPLETION.md) are locally implemented; full task/project execution and wider module/factory scope remain distinct. Development PRs and self-run tests are not independent acceptance or production release.
 
 ## NLF-A02 supplement — NextPerson (2026-12-01)
 

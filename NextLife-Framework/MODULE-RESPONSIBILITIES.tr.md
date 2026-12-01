@@ -140,6 +140,9 @@ Kurucu kayıt bütünlüğü ve izinli blok zinciri için bağımsız **[NextLed
 
 [NLEDGER-A01](../NextLedger/ANALYSIS.tr.md) öncelikli Fabric pilot yönü, zincir dışı mahremiyet ve bağımsız doğrulama gereksinimlerini kaydeder; çalışan zincir kurulmamıştır.
 
+## 01.12.2026 — ortak adres ve yerel pilot eki
+
+[NLF-A03](MODULE-ROUTING.md), sonraki açık kullanıcı yetkisini ve yerelde test edilmiş durumu kaydeder. Modül girişleri NextLife adresi altında küçük harfli modül adıyla açılır; servisler bağımsız kalır. NextOrg yönetimi ve [NextVoice yaşam döngüsü/kullanıcı akışı](../NextVoice/COMPLETION.md) yerelde çalışır. Tam görev/proje yürütme ve geniş üyelik/fabrika işleri sonraki aşamalardır. Bu ek eski kapsam/envanter kayıtlarını silmez, bağımsız kabul ya da üretim yayını iddia etmez.
 
 ## NLF-A02 eki — NextPerson (01.12.2026)
 

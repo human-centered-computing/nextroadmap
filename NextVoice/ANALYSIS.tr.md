@@ -1,9 +1,12 @@
 # NextVoice — mevcut durum ve gelecek analizleri
 
+Güncel uygulama (2026-12-01): [COMPLETION.md](COMPLETION.md), aşağıdaki eski pilot sınırlarını günceller. Kullanıcı ek bilgisi, yeniden inceleme, puan düzeltme/geri çekme ve alıcıya aktarım yerel Docker üzerinde doğrulandı. İlk gönderim metni değişmez; tam görev/proje yürütme ve otonom AI sonraki aşamalardır.
+
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
 - Plan kimliği: NV-A01 (analiz eki; mevcut uygulama kilometre taşlarının yerine geçmez)
 - Durum: Öneri — yalnız analiz, 2026-11-27; 2026-11-29 karar eki aşağıdadır.
+- Güncel kapsam (01.12.2026): Yerel gönderim/takip, merkez ve temsilci desteği uygulandı. Taslak proje bağlantısı, kullanıcı onaylı kapatma ve fayda aktarımı yerel pilotta uygulandı. AI kapısı öneri/insan onayı modundadır; model bağlantısı ertelendi. [NV-A02](LIFECYCLE-AND-BENEFIT.tr.md) · [Uygulama kanıtı](RESPONSE.md).
 - Önerilen öncelik: P1 (bağımlılıklara göre, insan incelemesine tabi, son tarih yok)
 - Karar sahibi: HCC insan sorumlusu; uygulamadan önce hesap verebilir sorumlu ve bağımsız inceleyici kaydedilecektir.
 - Kanıtlar: [Framework tasarımı](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice) · [Mevcut yol haritası](README.md) · [surveyjs/survey-library](https://github.com/surveyjs/survey-library)
@@ -68,3 +71,28 @@ Alındı, değerlendirmede, görevlendirildi, karar bekliyor, yanıt iletildi, �
 - Tamamlanan müdahale: NextResult ile başlangıç/takip, sorunun tekrar etmesi, yanıt/çözüm süresi, erişilebilirlik, insanların fiilî zaman/maliyet yükü ve zararlar. Sınıflandırma hatası, yönlendirme gecikmesi, eksik değerlendirme, çözüm/yeniden açılma ve kullanıcı anlayışı ölçülür; hukuka ve yönteme uygun grup ayrımları yapılır. Eşikler, örneklem ve süreler testten önce belirlenir. Kapanan kayıt/görev/proje sayısı tek başına insan faydası değildir.
 
 **Sonraki çalışma:** Yetkili paydaşlarla rol matrisi, olay/arayüz sözleşmeleri, veri/gizlilik modeli, üst inceleme ve hizmete özgü ölçülebilir kriterler tanımlanacak; ayrı geliştirme yetkisi alınacak. Analiz yapay zekâ desteğiyle yazılmış, kurucu dokümantasyon onayı 29.11.2026 tarihinde verilmiştir. Bağımsız inceleyici ve uygulama sorumlusu henüz belirlenmedi; çalışan hizmet, dağıtım veya test sonucu iddiası yoktur.
+
+## 01.12.2026 — yetkilendirilmiş yerel pilot ve güncel sıra
+
+Önceki “yalnız analiz / başlanmadı” kayıtları tarihlendirilmiş başlangıç durumudur. Kullanıcı daha sonra ilk uygulamayı, yerel Docker çalıştırmayı, ortak NextLife arayüzünü ve GitHub’a yüklemeyi açıkça istedi. Aşağıdaki durum yalnız bu kapsam içindir; bağımsız kabul, üretim yayını veya yeni `main` birleştirmesi değildir.
+
+| Aşama | Kapsam | Güncel durum |
+|---|---|---|
+| NV-P01 | NextID ile giriş, geri bildirim gönderme, takip numarası, yalnız kendi kayıtlarını listeleme/ayrıntı | Yerelde teknik olarak test edildi; mevcut durum `RECEIVED` |
+| NV-P02 | Takdir ve teşekkür türleri; NextOrg birim/program seçimi; seçim yoksa kurumun merkezi geri bildirim havuzu | Yetkilendirildi / devam ediyor; henüz yayımlanan pilotta yok |
+| NV-P03 | Gerekçeli yanıt, gerektiğinde NextTask üzerinden görev | Planlandı / mevcut geliştirme kapsamından sonraya bırakıldı |
+| NV-P04 | Doğrulanmış yapısal sorunlardan NextProject proje adayı, NextResult ile gerçek sonuç ölçümü | Planlandı / mevcut pilotta yok; otomatik proje başlatılmaz |
+
+Üç etki değerlendirilir; her geri bildirim için üç işlem zorunlu değildir. Takdir/teşekkür nitel memnuniyet verisidir; sayıları tek başına memnuniyet puanı ya da temsilî kurum başarısı sayılmaz. Birim seçimi yetki vermez ve başkasının geri bildirimini açmaz. NextOrg, kurum/birim kayıtlarının tek kaynağıdır; Harran listesi NextConfig’te tutulur. Seçim yapılmadığında kuruma ait merkezi havuz kullanılır. Seçilen birim pasif/yanlış kuruma aitse reddedilir; katalog arızası seçilmiş hedefi sessizce merkeze çevirmemelidir. NextVoice’a açık birim hedeflerini vermek için dar kapsamlı servis kimliği hazırlanmalıdır; herkese NextOrg görüntüleme yetkisi verilmez.
+
+Mevcut canlı test gerçek NextID/PKCE/MFA, HTTPS gönderim, PostgreSQL kalıcılığı, tekrarda kopya oluşturmama, değiştirilmiş tekrarın reddi, sahiplik ve anonim/yanlış hedefli belirteç reddini doğruladı. Test kimliği ve sentetik kayıt temizlendi. Güncel 38 arayüz testi ortak uygulamaya aittir; hepsi NextVoice testi değildir. Kullanıcının kaydı düzeltmesi, yanıt/görev/proje akışı, tam durum geçişleri ve memnuniyet ölçümü henüz tamamlanmadı.
+
+[İngilizce güncel analiz, sabit kaynak sürümleri ve test kanıtları](ANALYSIS.md#2026-12-01-authorized-pilot-and-updated-delivery-sequence) · [Ortak adres kararı NLF-A03](../NextLife-Framework/MODULE-ROUTING.md). Kurum işletim sorumlusu ve bağımsız inceleyici atanmadı. Yapay zekâ destekli güncelleme; insan faydası ölçülmüş sayılmadı.
+
+## 01.12.2026 — NV-A02 yaşam döngüsü ve fayda kararı
+
+Kullanıcı; doğrudan/birim desteğiyle yanıt, yeni veya mevcut NextProject dönüşüm projesine bağlama, hak sahibine kapatma isteği ve 10 üzerinden fayda puanı, NextResult aktarımı ve ileride sorumlu insan gözetiminde NextAI otomasyonu istedi. [Ayrıntılı analiz](LIFECYCLE-AND-BENEFIT.tr.md); sözleşme taslağı, ayrı kapatma/değerlendirme durumları, mahremiyet, öz bildirim sınırları ve teslimat kabul planını içerir. Bu ek analiz yetkisidir; yeni entegrasyonlar uygulanmış sayılmaz. Mevcut doğrudan çözme işlemi kullanıcı onaylı kapatma akışının yerine geçmez.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.

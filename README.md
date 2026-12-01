@@ -136,3 +136,26 @@ Analysis is maintained **separately in each project directory**, following the p
 
 
 All project candidates require exact version/license and independent evaluation. The original per-project roadmaps remain authoritative for approved milestones; analysis supplements them and does not silently overwrite any decision.
+
+## 2026-12-01 authorized local delivery reconciliation
+
+The project-specific dated records below update earlier analysis-only baselines after later explicit human authorization. They distinguish executed local technical checks from pending work, independent review, main merges, production release and demonstrated human benefit. NextRoadmap itself remains the documentation/planning workspace, not an implemented runtime dependency.
+
+- [NextOrg institution/unit decisions, scoped CRUD and evidence](NextOrg/ANALYSIS.md).
+- [NextVoice initial pilot, positive feedback, central-pool/unit-routing decisions and remaining phases](NextVoice/ANALYSIS.md).
+- [NLF-A03 — shared module URL standard and independent backend boundaries](NextLife-Framework/MODULE-ROUTING.md).
+- [NextConfig authorized local configuration update](NextConfig/ANALYSIS.md).
+
+Current development evidence is in NextOrg PR #1, NextLife PR #4 and NextConfig PR #6; these are reviewable drafts, not new main merges. No private runtime reports or actual feedback/identity data are copied here. AI-assisted reconciliation; independent reviewer assignment remains open.
+
+## Stage-by-stage analysis and implementation evidence rule (2026-12-01)
+
+The requesting human requires NextRoadmap to be consulted at every delivery stage and updated when decisions, scope, assumptions or analysis change. This is an ongoing working rule, not a scheduled automation or automatic approval.
+
+1. Before a stage, read the existing module analysis, prior decisions, requirement IDs and known gaps. Preserve the stable project directory and dated history.
+2. When scope/design changes, record what changed, why, the human instruction or reviewed decision, authoritative owner, risks and acceptance criteria in that module's existing analysis. Analysis may be refined from observed code; distinguish an observed implementation fact from a new proposal. Do not fabricate earlier approval or pretend retrospective reconciliation preceded the code.
+3. Implement in the independent product repository. Link exact source/configuration revisions and reviewable PRs to the affected requirements; keep institutional settings in NextConfig. An analysis record is not source code or a runtime dependency.
+4. After validation, append actual checks, result, environment, synthetic-data cleanup and limitations to a module-local evidence record. Separate implemented, self-tested locally, independently accepted, merged and released. A planned role or repository does not mean an implemented service. Never copy credentials, bearer tokens, private runtime reports or identifiable user-role mappings here.
+5. Before closing the stage, reconcile analysis, implementation and evidence; retain unresolved discrepancies and the next improvement gate. Later improve both code and analysis from the evidence, with the existing human authority/review boundaries preserved. No new privilege grants, main merges or production rollout follow automatically.
+
+Current worked example: [NextRole analysis](NextRole/ANALYSIS.md) and [requirements-to-code/test evidence](NextRole/DELIVERY-EVIDENCE.md). AI assistance and pending independent review are disclosed in each scoped record.

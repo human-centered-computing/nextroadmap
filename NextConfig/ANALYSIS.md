@@ -3,6 +3,7 @@
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
 - Status: private documentation workspace created; proposed development and review, 2026-11-27.
+- Current scoped status (2026-12-01): authorized local deployment/configuration Verified for executed checks; production and independent review pending. See dated supplement.
 - Evidence: [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main), [NextID](https://github.com/human-centered-computing/nextid).
 - Owner/reviewer: to be assigned by the human maintainer. No live configuration or deployment is authorized by this record.
 
@@ -55,3 +56,17 @@ Deploy and maintain the same open-source product across institutions without cod
 - Measure time to prepare/apply a valid configuration, repetitive administrative effort, misconfiguration, service disruption, recovery time, accessibility and security/privacy failures versus baseline; specify targets and observation period before pilot. NextResult independently evaluates actual human benefit. No observed deployment, validation or human outcome claimed.
 
 **Next work:** Define synthetic manifest/schema, environment and tenant boundary, secret-reference conventions, approval contract, validation/dry-run and rollback workflow; align product and private configuration documentation separately. Founder retains final analysis merge decision; institution owner and independent reviewer pending. AI-assisted analysis.
+
+## 2026-12-01 authorized local institution configuration update
+
+Later explicit human authorization covered local Docker configuration and GitHub publication. The [f29c7c7 configuration revision](https://github.com/human-centered-computing/nextconfig/tree/f29c7c7402e2f36340e05845ea8bb7309949877b) and [PR #6](https://github.com/human-centered-computing/nextconfig/pull/6) now contain pinned independent product sources, institution Docker layers/commands, the canonical module URL policy and Harran schema-2 institution/unit metadata. This dated scope supersedes the original “no live setup” baseline only for this authorized local installation; production and independently operated institutional access remain separate decisions.
+
+Harran organizational seed data is stored under `harran.edu.tr/NextOrg/bootstrap`, with source URL hashes/provenance and explicit duplicate handling; it contains institution identity and public unit/program metadata, not staff/personal dossiers or credentials. NextOrg initializes persistent institutional records from it and keeps manual edits/deletion markers. The importer is explicit, not a live startup scrape. Existing institution runtime secrets, identity credentials and database volumes remain outside Git and are preserved. Folder structure still does not provide per-institution access isolation.
+
+Every module entry has a canonical NextLife URL. Module `links` and operational `serviceLinks` are separated; validators reject entry/menu mismatches; the registry exposes only healthy enabled modules. Native identity issuer endpoints remain unchanged. [NLF-A03](../NextLife-Framework/MODULE-ROUTING.md) records policy, source pins and executed routing/SSO tests. [NORG-A01](../NextOrg/ANALYSIS.md) records organization semantics and permissions. [NV-A01](../NextVoice/ANALYSIS.md) distinguishes the deployed feedback pilot from the pending positive-feedback/unit-selection extension.
+
+Validation is limited to the tested local configuration and synthetic workflows; broad cross-institution configuration-store isolation, production rollout approval, independent audit, complete drift/recovery/rollback and human-benefit measurement are not completed by these changes. HCC human maintainer retains review/merge authority; institutional operator and independent reviewer remain unassigned. AI-assisted update; no new main merge or public release claimed.
+
+## 2026-12-01 all-module authorization catalog supplement
+
+The requesting human explicitly authorized all agreed module/permission definitions and local NextRole activation. [NextConfig 1ed87f4](https://github.com/human-centered-computing/nextconfig/tree/1ed87f41848d52ac81c09d3d1d84ae57d71fc58c) adds the non-secret 45-module / 229-permission catalog, read-only service mount, source pins, canonical prepared entry links and an end-to-end synthetic check. Missing definitions are initialized without automatic user/group grants; existing assignment settings were compared unchanged. An independently authorized account-specific correction remains private identity state, never a Git mapping. [NROLE-A02 evidence](../NextRole/DELIVERY-EVIDENCE.md) distinguishes declared permissions, actual enforcement and remaining gates. The earlier 32-route deployment snapshot is historical; current prepared entries cover 44 modules plus portal home. No claim that all are active.
