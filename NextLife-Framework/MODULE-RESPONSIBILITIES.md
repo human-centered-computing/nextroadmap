@@ -20,7 +20,7 @@ Each product owns its domain state, contracts, code, release and authorization e
 | [NextID](https://github.com/human-centered-computing/nextid) | Authenticate people and workloads; stable identity, SSO, account/session lifecycle, technical users/groups and approved mappings. | No independent institutional authorization policy or consolidated personal dossier. |
 | [NextRole](https://github.com/human-centered-computing/nextrole) | Define assignable roles, scoped permissions, delegations, approval, expiry and revocation; authorization decisions. | Does not duplicate identity or organizational hierarchy. Enforce permissions in every product. |
 | [NextOrg](https://github.com/human-centered-computing/nextorg) | Institution/unit/department hierarchy and institutional membership/relationship history. | Institutional structure is not login groups or permission grants; map to approved technical groups. |
-| [NextPerson](https://github.com/human-centered-computing/next-person) | Permission-aware integrated person view from authorized personnel, student and other services; minimal profile, correction and relationships. | No duplicate identity, passwords or uncontrolled universal personal database; source remains authoritative. |
+| [NextPerson](https://github.com/human-centered-computing/next-person) | All person-related information brought together in a unified, permission-aware view from authorized institutional, module and service sources; self-access, provenance and correction. | No duplicate identity, passwords or uncontrolled universal personal database; source remains authoritative. |
 
 ## Data, knowledge and documents
 
@@ -139,3 +139,8 @@ Founder approved an independent **[NextLedger](https://github.com/human-centered
 | [NextLedger](https://github.com/human-centered-computing/nextledger) | Shared cryptographic commitments, signed receipts and independently verifiable, permissioned blockchain evidence for record revisions. | Not the owner of source data, human decisions or independent audit findings; keep personal data and secrets off-chain and distinguish integrity from truth. |
 
 [NLEDGER-A01](../NextLedger/ANALYSIS.md) records the preferred Fabric pilot direction, privacy-preserving off-chain design and independent-verification requirements; no production chain is established.
+
+
+## NLF-A02 supplement — NextPerson (2026-12-01)
+
+The founder reaffirmed that NextPerson is the independent module where all person-related information is brought together. See the [current NextPerson analysis](../NextPerson/ANALYSIS.md). NextID retains identity/account ownership, NextRole authorization policy, NextOrg organizational relationships and the source services authoritative domain data. All information describes the scope of the unified hub, not unrestricted storage or access. This supplement is not implementation/deployment authorization or a verified outcome.

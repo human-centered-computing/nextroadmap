@@ -82,6 +82,8 @@ NextID creates and manages users, groups and group membership, and distinct serv
 
 ## 2026-11-29 clarification — basic person profiles (proposed)
 
+> Historical decision, superseded by the independent NextPerson decision (2026-11-30; reaffirmed 2026-12-01). The wording below is retained for traceability.
+
 Following the founder's direction, NextID also owns the minimal identity-linked personal profile and its lifecycle; a separate active NextPerson identity/profile module is not planned. This clarifies historical references to NextPerson. Preserve the [previous analysis and requirements](../NextPerson/ANALYSIS.md) as historical evidence, not a second store. NextOrg owns institutional positions/relationships and NextRole scoped permissions. Domain-specific sensitive records stay with their authorized owners; neither NextID nor [NextHuman](../NextHuman/ANALYSIS.md) is a universal person dossier. Retain stable institution/issuer-scoped references, purpose limitation, self-correction and appropriate access, retention/export/deletion controls; verify both deployment modes, tenant isolation and profile correction without creating duplicate identity records. No migration or product change authorized.
 
 ## 2026-11-30 status supplement — desktop Codex integration
@@ -105,3 +107,8 @@ The founder clarified that the desktop work was performed today (30 November). T
 4. Define a human benefit baseline and approved pilot with NextResult (login completion/time, duplicate account burden, access/recovery, privacy and harm); report technical success, observed outcomes and independently verified benefit separately.
 
 **Scope of 30 November reconciliation:** roadmap/documentation only. No approval of product drafts, deployment, registry publication, new user migration or desktop workspace edit is implied.
+
+
+## 2026-12-01 — NextPerson responsibility boundary (current decision)
+
+NextID owns stable identity, accounts, authentication, sessions and approved technical group mappings. Minimal account attributes may remain in NextID for identity purposes; [NextPerson](../NextPerson/ANALYSIS.md) is the independent module where all information relating to a person is brought together. The earlier proposal to omit the independent module is superseded. NextRole owns authorization policy, NextOrg owns organizational membership, and source services retain authoritative domain records. NextPerson combines authorized information through verified issuer/tenant-scoped references in both NextID deployment modes without copying credentials or allowing unauthorized cross-institution access. This clarification does not change deployed software or authorize migration.

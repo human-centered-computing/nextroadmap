@@ -88,7 +88,7 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### مساحات عمل NextLife (31)
+### مساحات عمل NextLife (34)
 
 - [NextConfig](NextConfig/ANALYSIS.md) — [مساحة خاصة مستقلة لإعدادات المؤسسات](https://github.com/human-centered-computing/nextconfig)
 - [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
@@ -120,7 +120,7 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
 - [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
-- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextPerson](NextPerson/ANALYSIS.md) — مركز مستقل يجمع جميع معلومات الشخص من المصادر المصرح بها؛ الوصول الذاتي والمنشأ والتصحيح. · [next-person](https://github.com/human-centered-computing/next-person)
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
