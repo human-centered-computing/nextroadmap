@@ -67,3 +67,7 @@ Beyanın kaynağı NextVoice'tur. NextResult; amaçla sınırlı kurum/kayıt/de
 ## 01.12.2026 — yetkilendirilmiş yerel uygulama
 
 [Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
+
+## 01.12.2026 öncelik ve denetim
+
+[ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) ile NextResult, çalışan NextDeveloper ve doğrulanmış bağımsız NextHuman sonrasında bağlanır. Gerçekleşen fayda/sonuç kanıtları NextResult'a aittir; NextHuman süreci ve sonucu, hakları, zarar ve belirsizlikleri bağımsız değerlendirir. Ölçümün veya insan kararının yerine geçmez. Önceki NR planları korunur; yalnız planlama.

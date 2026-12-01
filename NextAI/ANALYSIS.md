@@ -75,3 +75,7 @@ Untrusted feedback/attachments/internal notes cannot authorize tools or provider
 ## 2026-12-01 — authorized local implementation
 
 [Delivered pilot, source revisions and executed evidence](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
+
+## 2026-12-01 — NH-P01
+
+Plan interchangeable ChatGPT/Codex, Gemini and local llama.cpp/Qwen provider access under common NextAI contract. Desktop application access alone does not establish an authorized automation API. NextHuman retains independent oversight policies and reports. See [NH-P01](../NextHuman/LOCAL-AI-PILOT.md), including Compose profiles and optional AnythingLLM. Preserve existing Core and provider alternatives; no API calls, costs, installations or integration authorization.

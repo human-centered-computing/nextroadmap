@@ -44,3 +44,7 @@ Güvenilmeyen geri bildirim/ek/iç not araç kullanımı veya dış veri aktarı
 ## 01.12.2026 — yetkilendirilmiş yerel uygulama
 
 [Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
+
+## 2026-12-01 — NH-P01
+
+ChatGPT/Codex, Gemini ve yerel llama.cpp/Qwen erişimi ortak NextAI sözleşmesinde değiştirilebilir sağlayıcılar olarak planlanır. Masaüstü uygulama erişimi otomatik API yetkisi değildir. NextHuman bağımsız denetim politikalarını ve raporlarını korur. Compose profilleri ve isteğe bağlı AnythingLLM için [NH-P01](../NextHuman/LOCAL-AI-PILOT.tr.md). Mevcut Core ve adaylar korunur; uygulama yetkisi verilmez.

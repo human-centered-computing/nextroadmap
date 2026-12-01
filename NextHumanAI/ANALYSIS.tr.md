@@ -58,3 +58,12 @@ Kullanıcı Next Human AI adını verdi ve yapay zekâ veya sistem tarafından y
 ## 29.11.2026 mimari açıklaması — NextHuman ile önerilen ilişki
 
 Kurucu bağımsız insan merkezli yapay zekâ yapısı istedi. [NextHuman](../NextHuman/ANALYSIS.tr.md) üst mimari ve koordinasyonu önerir; NHAI-A01 uzman insan faydası araştırma/değerlendirme yönteminin esas kaydıdır. Bu ilişki incelemeye sunulan öneridir; isim değiştirme, yerine geçme veya ikinci rakip uygulama değildir. NextAI ortak teknik yapay zekâ katmanı olarak kalır; karar yetkisi yetkin bağımsız insanlardadır. Mevcut araştırma kararları ve ayrı uygulama yetkisi gereksinimleri değişmez.
+
+
+## 2026-12-01 — NH-P01
+
+Uzmanlık araştırması korunarak [NextHuman NH-P01](../NextHuman/LOCAL-AI-PILOT.tr.md) Docker pilotuna uygulanır. İlk model Qwen3-8B-GGUF, motor llama.cpp; AnythingLLM isteğe bağlı arayüz/bilgi getirme adayıdır. Etkililik kanıtlanmadı; kabul ölçütleri değişmedi. Manuel ve deterministik kontrollerle kıyaslanır, eksik kanıt insana yönlendirilir.
+
+## 2026-12-01 — NC-NH-01: Kurul raporlarının hedefi
+
+Uzman değerlendirme yöntemi, NextCouncil’ı destekleyen yapay zekâ sistemi NextHuman tarafından kullanılır. Üretilen her denetim raporu ve uzman bulgusu ilgili NextCouncil vakasında tutulur ve yetkili insan kurul üyelerine sunulan tek, sürümlenmiş, kanıt bağlantılı rapora katkı sağlar. Kaynak bulgular, belirsizlik, karşı kanıtlar ve aşama geçmişi korunur; insan kurulunun kendi raporu ve kararı yapay zekâ önerilerinden ayrıdır. Yapay zekânın tek başına onayı veya uygulama yetkisi yoktur. Bkz. [NC-NH-01](../NextCouncil/ANALYSIS.md).

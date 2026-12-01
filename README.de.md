@@ -89,7 +89,7 @@ Jede Analyse im eigenen Projektordner nach Vorlage und HCC-Regeln. Register dien
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### NextLife-Arbeitsbereiche (31)
+### NextLife-Arbeitsbereiche (34)
 
 - [NextConfig](NextConfig/ANALYSIS.md) — [eigenständiger privater Konfigurationsbereich](https://github.com/human-centered-computing/nextconfig)
 - [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
@@ -121,7 +121,7 @@ Jede Analyse im eigenen Projektordner nach Vorlage und HCC-Regeln. Register dien
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
 - [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
-- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextPerson](NextPerson/ANALYSIS.md) — Eigenständige Stelle für alle Personeninformationen aus autorisierten Quellen; Eigenzugriff, Herkunft und Berichtigung. · [next-person](https://github.com/human-centered-computing/next-person)
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult

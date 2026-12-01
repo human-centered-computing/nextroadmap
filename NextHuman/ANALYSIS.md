@@ -60,3 +60,12 @@ Before any pilot, agree on beneficiaries, sample, time window, meaningful metric
 ## 7. Review and decision
 
 The founder requested independent NextHuman and basic person profiles within NextID. The separation of the NextHuman structure from its existing NextHumanAI specialist research is proposed for confirmation, not a silent rename or duplication. Keep historical NextPerson evidence; revisit dependent plans in a separately scoped review if necessary. No products, repositories, identities, permissions, human appointments, training, deployment or implementation are changed by this analysis. Review/merge decision and any future implementation approval are separate.
+
+
+## 2026-12-01 — NH-P01
+
+Founder-directed planning: NextHuman will be deployable as a Docker Compose module, first on the iMac and later on a server using the same versioned configuration contract and appropriate hardware profiles. Select llama.cpp as the initial replaceable inference engine, Qwen3-8B-GGUF Q4_K_M as the initial evaluation model and optional AnythingLLM for retrieval/UI. Preserve provider independence, NextAI integration and the NextHumanAI specialist methodology. See [NH-P01 local AI pilot](LOCAL-AI-PILOT.md) for the three-provider workflow (ChatGPT/Codex, Gemini and local worker), GPU limitations, safety, migration and measured acceptance. Starting technology decision, not a permanent model choice or deployment authorization.
+
+## 2026-12-01 — NC-NH-01: NextCouncil's AI system
+
+Founder clarified that NextHuman is the human-centered AI system used in NextCouncil's work. Its independently maintained architecture and specialist NextHumanAI method remain distinct from the shared NextAI infrastructure. All generated oversight reports belong in NextCouncil cases, where analysis, development and post-deployment findings are consolidated into one versioned evidence-linked report for authorized Council humans. The Council's own final report and decision are recorded separately from AI findings in the same workspace. No AI approval authority; preserve existing report-only starting scope, independent verification and separate implementation authorization. See [NC-NH-01](../NextCouncil/ANALYSIS.md).

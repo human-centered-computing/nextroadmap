@@ -20,7 +20,7 @@ Her ürün kendi alan verisi, sözleşmesi, kodu, sürümü ve yetki uygulaması
 | [NextID](https://github.com/human-centered-computing/nextid) | Kim, hangi hesap/grup? Kimlik, oturum, SSO ve teknik kullanıcı/grup kayıtları; onaylanan eşlemeleri uygular. | Kurumsal yetki politikasının veya birleşik kişi dosyasının sahibi değildir. |
 | [NextRole](https://github.com/human-centered-computing/nextrole) | Kişi ve grup hangi işlemi hangi kapsamda yapabilir? Rol, izin, atama, vekâlet, süre ve iptal yönetimi. | Kimliği ve kurum hiyerarşisini kopyalamaz; her ürün yetkiyi kendi sınırında uygular. |
 | [NextOrg](https://github.com/human-centered-computing/nextorg) | Kurum, birim, bölüm, kurumlar arası ilişki ve üyelik geçmişini yönetir. | Kurumsal yapı teknik oturum grubu veya yetki ataması değildir; onaylı eşlemeler kullanılır. |
-| [NextPerson](https://github.com/human-centered-computing/next-person) | Personel, öğrenci ve diğer yetkili sistemlerden kişiyle ilgili bilgileri yetkiye göre birleştirir; asıl kaynağa bağlantı ve düzeltme sağlar. | İkinci kimlik, parola veya sınırsız ortak kişi veri tabanı oluşturmaz; asıl kaynak otoritesi korunur. |
+| [NextPerson](https://github.com/human-centered-computing/next-person) | Yetkili kurum, modül ve servis kaynaklarındaki insanla ilgili tüm bilgileri tek noktada, yetkiye göre bir araya getirir; kişinin kendi bilgilerine erişimi, veri kaynağı ve düzeltme. | İkinci kimlik, parola veya sınırsız ortak kişi veri tabanı oluşturmaz; asıl kaynak otoritesi korunur. |
 
 ## Data, knowledge and documents
 
@@ -142,4 +142,8 @@ Kurucu kayıt bütünlüğü ve izinli blok zinciri için bağımsız **[NextLed
 
 ## 01.12.2026 — ortak adres ve yerel pilot eki
 
-[NLF-A03](MODULE-ROUTING.md), sonraki açık kullanıcı yetkisini ve yerelde test edilmiş durumu kaydeder. Modül girişleri NextLife adresi altında küçük harfli modül adıyla açılır; servisler bağımsız kalır. NextOrg yönetimi ve NextVoice ilk gönderim/takip akışı yerelde çalışır. Takdir/teşekkür, birim seçimi, yanıt/görev/proje akışı ve geniş üyelik/fabrika işleri ayrı kalan aşamalardır. Bu ek eski kapsam/envanter kayıtlarını silmez, bağımsız kabul ya da üretim yayını iddia etmez.
+[NLF-A03](MODULE-ROUTING.md), sonraki açık kullanıcı yetkisini ve yerelde test edilmiş durumu kaydeder. Modül girişleri NextLife adresi altında küçük harfli modül adıyla açılır; servisler bağımsız kalır. NextOrg yönetimi ve [NextVoice yaşam döngüsü/kullanıcı akışı](../NextVoice/COMPLETION.md) yerelde çalışır. Tam görev/proje yürütme ve geniş üyelik/fabrika işleri sonraki aşamalardır. Bu ek eski kapsam/envanter kayıtlarını silmez, bağımsız kabul ya da üretim yayını iddia etmez.
+
+## NLF-A02 eki — NextPerson (01.12.2026)
+
+Kurucu, NextPerson'un insanla ilgili tüm bilgilerin toplandığı bağımsız modül olduğunu teyit etti. [NextPerson güncel analizini](../NextPerson/ANALYSIS.md) esas alın. NextID yalnızca kimlik ve hesap sorumluluğunu, NextRole yetkilendirmeyi, NextOrg kurumsal ilişkileri, kaynak servisler esas alan kayıtlarını korur. Tüm bilgiler kapsam hedefini ifade eder; sınırsız veri depolamaya veya erişime izin verilmez. Bu ek uygulama/dağıtım yetkisi veya doğrulanmış sonuç değildir.
