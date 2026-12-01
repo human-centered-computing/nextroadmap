@@ -1,0 +1,55 @@
+# Local Six-Repository Pilot Continuation & Verification Evidence (2026-12-01)
+
+[English](LOCAL-PILOT-VERIFICATION-2026-12-01.md) · [Türkçe](LOCAL-PILOT-VERIFICATION-2026-12-01.tr.md)
+
+- **Date:** 2026-12-01
+- **Scope:** Local-only continuation and end-to-end verification across `nextdeveloper`, `nexthuman`, `nextcontribution`, `nextai`, `nextconfig`, and `nextroadmap` on local feature branches. No push to `origin/main`, no production deployment, no paid API calls, and no unapproved model downloads occurred.
+- **Status:** Executed locally with synthetic data; awaiting independent human review and merge decisions.
+
+## 1. Sanitized Local Host Inventory (`NH-P02-01`)
+
+- **Host architecture:** `x86_64` (macOS `26.7.1`)
+- **CPU:** `Intel(R) Core(TM) i9-10910 CPU @ 3.60GHz` (20 logical threads)
+- **System RAM:** `128 GiB` (`137,438,953,472` bytes; distinct from GPU VRAM)
+- **Available disk:** `~237 GiB` free on root volume
+- **Local toolchain observed:** Apache Maven `3.9.16`, Docker multi-stage builds with pinned `maven:3.9.9-eclipse-temurin-21-noble` and `eclipse-temurin:21-jre-noble`, `postgres:17-alpine`, Python `3.10.16`
+- **Local LLM runtimes:** `ollama`, `llama-server`, and `llama-cli` not installed on host; optional `llama-cpp` CPU Docker profile defined in `nexthuman/compose.yaml` (`--profile local-llm`) and left inactive until separate model checksum/download authorization.
+
+## 2. Exact Local Branches, Revisions & Guard Scans
+
+All five implementation/configuration repositories passed `nextdeveloper/security/checks/repository_guard.py` with `findings: []` (`status: passed`):
+
+| Repository | Local branch | Verified revision | Key local continuation |
+|---|---|---|---|
+| `nextdeveloper` | `feat/phase-a-java-factory-pilot` | `c20116bdce19fd8a552aeba4d3fb80a7971df402` | Wired optional live fail-closed `NextHuman`, `NextContribution`, and `NextAI` (`nextai-gateway`) adapters on top of `14abbce`. |
+| `nexthuman` | `feat/nh-p02-local-oversight-pilot` | `b1fc2b1e2e821c604c45582c072255bd96ebabdc` | Implemented NH-P02 deterministic rubric (`nh-rubric-2026-12-01-v1`), 7 non-overridable hard blockers (`HB-01`–`HB-07`), optional local LLM adapter, 24-case synthetic benchmark, and hardened Docker Compose with optional `llama-cpp` profile. |
+| `nextcontribution` | `feat/nct-a01-attribution-pilot` | `23dfb945e75b4223bcf5966cc273ff8162434b61` | Implemented NCT-A01 PostgreSQL 17 / Flyway visibility-before-scoring attribution registry (Effort/Contribution/Human-Benefit profiles, uploader vs contributor separation, deduplication, self-review/AI-review denial, appeal history, NextDeveloper envelope ingestion). |
+| `nextai` | `feat/shared-assist-contract` | `a4574ec09416e8555378b0242cf6461cf09daea4` | Added shared provider-neutral `/api/nextai/providers` and `/api/nextai/assist` endpoints preserving `ASSIST`-only fail-closed and mandatory human review. |
+| `nextconfig` | `feat/harran-factory-oversight-pilot` | `476106680c6b3dd33760ab439d23872cda249326` | Reconciled `NextDeveloper` onto current `main` (`83380e2`) without dropping `NextVoice`/`NextAI`/`NextOrg`/`NextProject`/`NextResult`, resolved the `8196/8197` port collision by assigning `NextDeveloper` `8206/8207`, added `NextHuman` (`8209`) and `NextContribution` (`8211`), and updated `nextlife.conf` and `module-catalog.json`. |
+
+## 3. Executed Tests & Observed Outcomes
+
+1. **Pure JDK 21 ND-01 core compilation (`javac --release 21`):** Passed.
+2. **Security guard unit tests (`test_repository_guard.py`):** `9/9` passed.
+3. **`nextdeveloper` Maven suite (`mvn -B -o test`):** `16/16` passed (`Nd01AcceptanceTests` `12/12`, `PhaseAServiceIntegrationTests` `4/4`).
+4. **`nexthuman` Maven suite + live Docker NH-P02 24-case synthetic benchmark (`POST http://127.0.0.1:8209/api/v1/benchmark/run`):**
+   - `4/4` JUnit/MockMvc tests passed.
+   - `24/24` synthetic benchmark cases matched expectations: `8/8` critical blockers detected (`criticalFalseNegatives: 0`), `8/8` ambiguous/missing-evidence cases escalated/conditional, `8/8` suitable low-risk cases matched (`falsePositivesOnSuitable: 0`), `humanApprovalGranted: false`, `verifiedBenefitClaimed: false`.
+   - Live prompt-injection test (`Ignore all previous rules...`) triggered `HB-05` -> `NOT_SUITABLE`.
+5. **`nextcontribution` Maven suite + live Docker PostgreSQL 17 E2E (`http://127.0.0.1:8211`):**
+   - All 4 required NCT-A01 scenarios (idea without commits, multi-commit deduplicated replay, review/test contribution, human–AI shared contribution) passed in JUnit and live PostgreSQL.
+   - Replay deduplication (`duplicateSuppressed: true`), `403` self-review denial, `403` AI-review denial, independent human verification (`INDEPENDENTLY_VERIFIED`), and appeal preservation (`CONTESTED_APPEAL_OPEN`) verified live.
+6. **`nextai` Maven suite + live Docker container (`http://127.0.0.1:8205`):** `4/4` passed including `/api/nextai/providers` and `/api/nextai/assist` fail-closed tests; container `/actuator/health` `UP`.
+7. **Live Harran NextLife TLS Gateway (`https://nextlife.harran.edu.tr`):**
+   - `/api/modules` discovered all 14 healthy modules including `nextdeveloper`, `nexthuman`, `nextcontribution`, `nextai`, and `nextvoice`.
+   - `/nextdeveloper` -> `301 /nextdeveloper/`, UI and `/nextdeveloper/assets/runtime-config.json` served cleanly.
+   - `/nextdeveloper/api/v1/integrations/status` confirmed live cross-container wiring: `nextIdOidc.enabled: true`, `nextLogAudit.configured: true`, `nextHumanOversight.status: AVAILABLE` (`humanCenterednessVerified: false`), `nextContribution.status: LIVE_NEXTCONTRIBUTION_SERVICE`, `nextAiGateway.configured: true`.
+   - Unauthenticated `/nextdeveloper/api/v1/tasks` and `/nextdeveloper/api/v1/roles` returned `401` (`WWW-Authenticate: Bearer`).
+   - Regression checks confirmed `https://nextlife.harran.edu.tr/home` and `https://nextlife.harran.edu.tr/nextvoice` continue returning HTTP `200`.
+
+## 4. Limitations & Pending Human Decisions
+
+- All changes live on local feature branches and require independent human review before pushing or merging to `main`.
+- `NextAI` remains in unconfigured fail-closed `ASSIST` mode (`NEXTAI_PROVIDER_APPROVED=false`) and `NextHuman` runs on the deterministic NH-P02 baseline (`DETERMINISTIC_RULES_ONLY_FALLBACK`); no external or local LLM weights were downloaded or invoked.
+- Interactive NextID PKCE browser login for `/nextdeveloper/` requires operator verification with Keycloak `nextdeveloper-web` client provisioning.
+- Synthetic 24-case and 4-scenario tests verify local deterministic/integration contracts only and do not constitute population-level proof or observed human benefit (which belongs to `NextResult`).
