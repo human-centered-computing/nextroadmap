@@ -37,3 +37,7 @@ The founder directed planning for ChatGPT/Codex, Gemini and a local open-model w
 ## 2026-12-01 — actionable factory/oversight pilot planning
 
 The [NH-P02 backlog](../NextHuman/IMPLEMENTATION-BACKLOG.md) defines the local lab, evidence-based NextHuman evaluation and later three-resource factory integration. Existing ND-01–ND-10 sequence and separate implementation authorizations remain intact. The independent NextHuman and NextAI product repositories already exist; no new repository needed. This is planning only.
+
+## 2026-12-01 decision — factory first
+
+[ND-P01](FACTORY-FIRST-PLAN.md) is the new cross-module execution priority: build the minimal independently reviewed NextDeveloper workflow from natural-language demand first; activate NextHuman and human-value modules afterward. The founder does not manually orchestrate workers or tests. Preserve previous plans and future evidence contracts; NextHuman independently reviews the factory, contribution and outcome evaluations without owning their records. ND-01 remains deferred until separately authorized.
