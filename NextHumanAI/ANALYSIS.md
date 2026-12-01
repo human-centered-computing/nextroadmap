@@ -58,3 +58,8 @@ The user named Next Human AI and established human-benefit oversight for work by
 ## 2026-11-29 architecture clarification — proposed relationship to NextHuman
 
 The founder requested an independent human-centered AI structure. [NextHuman](../NextHuman/ANALYSIS.md) proposes the umbrella architecture and orchestration; this NHAI-A01 remains the canonical specialist human-benefit research/evaluation method. This relationship is proposed for review, not a rename, replacement or second competing implementation. NextAI remains the shared technical AI layer; independent qualified humans retain decision authority. Existing research decisions and separate implementation authorization requirements are unchanged.
+
+
+## 2026-12-01 — NH-P01
+
+Preserve this specialist research method and apply it to the proposed independent [NextHuman NH-P01](../NextHuman/LOCAL-AI-PILOT.md) Docker pilot. Initial local model Qwen3-8B-GGUF via llama.cpp; optional AnythingLLM is an interface/retrieval candidate. Model effectiveness is not demonstrated; research acceptance criteria remain unchanged. Benchmark against manual and deterministic checks; escalate missing evidence.
