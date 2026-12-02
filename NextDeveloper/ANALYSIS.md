@@ -55,3 +55,23 @@ Proposed first analysis workflow: the Orchestrator receives the stable project i
 ## 2026-12-02 — Developer implementation stage
 
 The founder confirmed the sequence through NextOpenSource, NextArchitecture and NextDesign, followed by the Developer role. After the applicable human design/implementation authorization, the Developer consumes the exact reviewed application analysis, reuse decision, architecture and UX/UI design revisions. Implement only authorized scope in the target application's independent source repository; preserve upstream provenance/licensing and product ownership. Produce code, reproducible developer tests, documentation and a reviewable change with exact revision/evidence. Do not write competing product code into NextRoadmap or the factory repository, self-approve, merge or deploy autonomously. The Orchestrator routes the proposed change for independent verification. This records the requested design sequence, not implementation authorization or validated runtime behavior.
+
+## 2026-12-02 — consolidated founder-confirmed role sequence and contribution continuity
+
+The Orchestrator coordinates the complete workflow, routes corrections, tracks exact revisions and dependencies, and does not replace specialist outputs or human authorization. The agreed sequence is:
+
+1. Analyst (operator selects role; joins linked NextVoice evidence and operator report; canonical application folder in NextRoadmap).
+2. Human-Centered Transformation Architect (human needs, anticipated benefits/harms and measurement report); NextCouncil reviews and approves, returns for correction or rejects. NextHuman assists the Council independently; Council approval is for progression, not final release.
+3. NextOpenSource specialist confirms use/adaptation/native development before technical architecture.
+4. Architect (NextArchitecture technical design).
+5. UX/UI designer (NextDesign concept/prototype and design approval where applicable).
+6. Developer (authorized product-repository code and tests).
+7. Independent Test Specialist (NextSecurity; requirements, NextLog records and NextSupport feedback drive test coverage).
+8. Security Specialist (NextSecurity; independent risk and remediation).
+9. Auditor (NextAudit; end-to-end evidence and process conformance).
+10. DevOps (NextDevOps; reproducible release, environment, backup and rollback readiness).
+11. Human Approver (NextApproval; exact-revision release authorization); only then authorized DevOps deployment.
+
+Together with the Orchestrator this is the twelve-role catalog. NextCouncil is a separate governance module, not an extra factory role. Relevant specialists may iterate, and the Orchestrator must stop or return work on missing approvals, blocking risks and evidence gaps. A material change revisits affected review gates; nonsoftware needs need not enter the factory.
+
+**Cross-cutting throughout:** NextContribution records human/AI effort and output attribution at every stage with evidence, no person scoring; NextLedger provides authorized tamper-evident commitment history; NextResult later evaluates observed human outcomes independently. Neither NextContribution nor NextLedger is an additional sequential specialist role. Scoped local NextContribution/NextLedger pilots and foundation interfaces have GitHub evidence ([contribution analysis](../NextContribution/ANALYSIS.md), [ledger analysis](../NextLedger/ANALYSIS.md)); the founder reports local operation. Complete end-to-end execution of this newly agreed workflow and unpublished changes remain unverified. These are analysis/design decisions, not an implementation or deployment authorization.
