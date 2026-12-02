@@ -41,3 +41,7 @@ The [NH-P02 backlog](../NextHuman/IMPLEMENTATION-BACKLOG.md) defines the local l
 ## 2026-12-01 decision — factory first
 
 [ND-P01](FACTORY-FIRST-PLAN.md) is the new cross-module execution priority: build the minimal independently reviewed NextDeveloper workflow from natural-language demand first; activate NextHuman and human-value modules afterward. The founder does not manually orchestrate workers or tests. Preserve previous plans and future evidence contracts; NextHuman independently reviews the factory, contribution and outcome evaluations without owning their records. ND-01 remains deferred until separately authorized.
+
+## 2026-12-02 — project-driven factory and maintenance intake
+
+[ND-P02](PROJECT-DRIVEN-FACTORY.md) / [Türkçe](PROJECT-DRIVEN-FACTORY.tr.md) records the requested NextProject → natural-language need → twelve ordered roles → project-ID analysis file → real target product → local Docker / NextLife flow, with NextLog and NextSupport maintenance intake. The existing Java/persistent factory and local product integrations now exist; the older baseline above is historical. Live NextProject import, GitHub analysis publication, actual target checkout, durable twelve-stage orchestration and operational intake remain implementation gaps. No full pipeline delivery is claimed by this analysis.

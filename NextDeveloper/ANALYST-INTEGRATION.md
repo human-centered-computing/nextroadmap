@@ -13,3 +13,7 @@
 
 ## Acceptance
 Synthetic task locates existing project by ID, reads prior decisions, creates a scoped proposed revision without duplicate folder, links exact source and records attribution. A new authorized project can create one distinct folder. Deny cross-project writes, root modification without explicit permission, stale approval, raw sensitive evidence and automatic implementation. Independent reviewer can reproduce reasoning from recorded evidence and request correction.
+
+## 2026-12-02 project-ID filename extension
+
+[ND-P02](PROJECT-DRIVEN-FACTORY.md#5-canonical-analysis-filename-and-revision) proposes the requested `<CanonicalModule>/<NextProject UUID>.md` convention within the existing canonical module directory. Preserve the module overview and previous evidence; index a single canonical project analysis. Specialist project-ID directories may remain and link the exact file/commit. Runtime publication is still to be implemented and requires validated IDs, scoped broker access and conflict-safe writes.
