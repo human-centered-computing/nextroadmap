@@ -46,6 +46,7 @@ The founder completed the role-by-role workflow discussion. The canonical consol
 | Phase | Intended operation and authoritative record |
 |---|---|
 | Need and project | NextVoice collects feedback and evaluates information, operational assignment and transformation-project impacts. NextProject owns the verified candidate and feedback links. The operator can supply written reports/requirements in NextDeveloper. |
+| 1. Orchestrator (continuous) | NextDeveloper initializes authorized project context, controls the dependency-ordered sequence and evidence/approval gates, dispatches specialists and handles correction loops. See [explicit 12-role execution order](../NextDeveloper/ANALYSIS.md). |
 | Analysis and human-centered review | Analyst produces the application-specific analysis in NextRoadmap. HCTA supplies a human-centered report; NextCouncil (assisted by NextHuman) records independent human approval/corrections/rejection. |
 | Solution choice and design | NextOpenSource evaluates reuse/adaptation/native development before technical Architect finalizes NextArchitecture; NextDesign develops UX/UI concepts. |
 | Implementation and verification | Developer changes the independent target product repository; Test Specialist uses requirements, authorized NextLog evidence and NextSupport feedback; Security Specialist records independent risk/remediation; NextAudit reviews the complete evidence. |
