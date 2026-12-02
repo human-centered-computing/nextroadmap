@@ -27,3 +27,7 @@ Reject forged/replayed evidence, stale approval and self-review; measure review 
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-12-02 — independent Auditor stage in the factory
+
+The founder confirmed the Auditor stage after the Test and Security specialists. NextAudit independently reviews the traceable analysis, human-centered Council decision, reuse, architecture, design, implementation, tests and security evidence for the exact proposed revision. Check conformance to approved requirements, policy, attribution, reviewer independence and evidence integrity; distinguish verified facts, untested claims and unresolved findings. Record the independent conclusion and correction requests in the existing application's audit workspace. The Orchestrator returns deficiencies to the responsible stage; material revision changes invalidate affected checks and require re-review. Audit does not replace specialist tests, the Council's human-centered oversight or human release authorization; no self-approval, deployment or verified runtime integration is implied.
