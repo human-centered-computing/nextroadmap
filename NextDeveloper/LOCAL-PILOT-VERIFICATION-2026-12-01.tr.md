@@ -98,3 +98,18 @@ Beş uygulama/yapılandırma deposunun tamamı `repository_guard.py` taramasınd
     - `[local-llm/Qwen3-8B-Q4_K_M.gguf]` bağımsız teknik incelemesi kaydedildi
     - Görev otomatik onaylanmadan **`INDEPENDENT_REVIEW`** (`READY_FOR_HUMAN_APPROVAL`) aşamasında durdu
     - `Proje ZIP dosyasını indir` (`bundle.zip`): **HTTP 200** (`application/zip`, `5.972` bayt).
+
+
+## 9. 12 Kanonik Rol İçin Yönetişimli GitHub Çalışma Alanı Entegrasyonu (2026-12-02)
+
+- **Commit'ler**:
+  - `nextdeveloper` (`fix/codex-cli-bridge-reasoning-effort`): `e40bf668b7da7a3a5b310d0b0718b34fc2952ada` (`scripts/github_bridge.py`, `scripts/cli_bridge.py`, `GitHubWorkspaceClient.java`, `IntegrationController.java`, `FactoryController.java`, `FactoryPipelineOrchestrator.java`, `ui/public/index.html`, `ui/public/app.js`; `34/34` Maven, `4/4` `test_github_bridge.py`, `5/5` `test_cli_bridge.py`, `4/4` `test_runner_service.py`, `9/9` `test_repository_guard.py`, `repository_guard.py`: `0` bulgu).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `be7758613d4c58053c513a203feaa77fc1e8ab22` (`repository_guard.py`: `0` bulgu).
+- **Güvenlik ve Yönetişim Sınırları**:
+  - SSH anahtarları ve isteğe bağlı `gh` CLI oturumu yalnızca host üzerindeki loopback Bearer token köprüsünde (`127.0.0.1:8215`) kalır; Docker konteynerine asla kopyalanmaz.
+  - Yalnızca `human-centered-computing/*` organizasyon depoları izinli.
+  - GitHub yayınlama (`POST /api/v1/tasks/{taskId}/publish-github`) yalnızca insan operatörlere açıktır, `HUMAN_APPROVED` (veya `DELIVERED`) durumunu zorunlu kılar, yalnızca `nd/...` feature dallarına izin verir (`main`/`master` yasaklı), push öncesi kesin-commit `repository_guard.py` taramasından geçirir ve asla otomatik merge yapmaz.
+- **Canlı Tarayıcı Doğrulaması (`https://nextlife.harran.edu.tr/nextdeveloper/`)**:
+  - Sekme 2 (`12 Rol ve Çalışma Alanları`) ve `GET /api/v1/github/workspaces`: **`12/12` kanonik rol `CONNECTED`** (canlı `HEAD` SHA'larıyla birlikte `nextdeveloper`, `nextroadmap`, `nexthumancenteredtransformationarchitect`, `nextarchitecture`, `nextdesign`, `nextcode`, `nextopensource`, `nextsecurity`, `nextaudit`, `nextdevops`, `nextapproval`).
+  - Sekme 3 (`AI Sağlayıcılar ve Sözleşmeler`): **`GitHub 12-Workspace Bridge (SSH / gh)`** kartı **`UP`** (`roles: 12/12`).
+  - Sekme 1 (`Fabrika ve Görevler`): `Görev Hedefi Yap` rol ve depoyu otomatik doldurdu; `human-centered-computing/nextcode` için açılan görev (`task-465a2d2f-6ea4-404f-96bd-81fb2e62c24e`) canlı GitHub `HEAD` SHA'sı `fcb8858f9db40f6c4f3b03773132ee4843ed7ed9` ile otomatik eşlendi; `🐙 GitHub Dal & PR Gönder (nd/...)` butonunun `HUMAN_APPROVED` öncesinde kapalı olduğu doğrulandı.

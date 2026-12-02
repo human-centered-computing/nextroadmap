@@ -116,3 +116,18 @@ All five implementation/configuration repositories passed `nextdeveloper/securit
     - Independent Technical Review by `[local-llm/Qwen3-8B-Q4_K_M.gguf]` recorded
     - Task halted cleanly at **`INDEPENDENT_REVIEW`** (`READY_FOR_HUMAN_APPROVAL`, never auto-approved)
     - `GET /api/v1/tasks/task-14179130-9db6-4156-9465-238c8c8af874/runs/run-9a234aca-3b6/bundle.zip`: **HTTP 200** (`application/zip`, `5,972` bytes).
+
+
+## 9. 12-Role Canonical GitHub Workspace Integration via Governed Host SSH Bridge (2026-12-02)
+
+- **Commits**:
+  - `nextdeveloper` (`fix/codex-cli-bridge-reasoning-effort`): `e40bf668b7da7a3a5b310d0b0718b34fc2952ada` (`scripts/github_bridge.py`, `scripts/cli_bridge.py`, `GitHubWorkspaceClient.java`, `IntegrationController.java`, `FactoryController.java`, `FactoryPipelineOrchestrator.java`, `ui/public/index.html`, `ui/public/app.js`; `34/34` Maven tests, `4/4` `test_github_bridge.py`, `5/5` `test_cli_bridge.py`, `4/4` `test_runner_service.py`, `9/9` `test_repository_guard.py`, `repository_guard.py`: `0` findings).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `be7758613d4c58053c513a203feaa77fc1e8ab22` (`repository_guard.py`: `0` findings).
+- **Security & Governance Boundaries**:
+  - SSH keys and optional `gh` CLI credentials remain strictly on the host behind the loopback-only, Bearer-authenticated bridge (`127.0.0.1:8215`), never mounted into Docker.
+  - Organization allowlist strictly enforces `human-centered-computing/*`.
+  - GitHub publish (`POST /api/v1/tasks/{taskId}/publish-github`) is human-only (`AI_DECISION_FORBIDDEN`), requires `HUMAN_APPROVED` or `DELIVERED` state, allows `nd/...` feature branches ONLY (never `main`/`master`), runs exact-commit `repository_guard.py` BEFORE `git push`, and never auto-merges.
+- **Live Browser Verification (`https://nextlife.harran.edu.tr/nextdeveloper/`)**:
+  - Tab 2 (`12 Rol ve Çalışma Alanları`) & `GET /api/v1/github/workspaces`: **`12/12` canonical roles `CONNECTED`** via `SSH_HOST_BRIDGE` with exact live `HEAD` commit SHAs (`nextdeveloper`, `nextroadmap`, `nexthumancenteredtransformationarchitect`, `nextarchitecture`, `nextdesign`, `nextcode`, `nextopensource`, `nextsecurity`, `nextaudit`, `nextdevops`, `nextapproval`).
+  - Tab 3 (`AI Sağlayıcılar ve Sözleşmeler`): **`GitHub 12-Workspace Bridge (SSH / gh)`** card reports **`UP`** (`roles: 12/12`).
+  - Tab 1 (`Fabrika ve Görevler`): `Görev Hedefi Yap` pre-populates role & repo; `POST /api/v1/tasks` for `human-centered-computing/nextcode` (`task-465a2d2f-6ea4-404f-96bd-81fb2e62c24e`) automatically resolved real live GitHub `HEAD` SHA `fcb8858f9db40f6c4f3b03773132ee4843ed7ed9`; `🐙 GitHub Dal & PR Gönder (nd/...)` button confirmed **disabled** prior to `HUMAN_APPROVED`.
