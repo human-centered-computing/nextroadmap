@@ -79,3 +79,7 @@ Untrusted feedback/attachments/internal notes cannot authorize tools or provider
 ## 2026-12-01 — NH-P01
 
 Plan interchangeable ChatGPT/Codex, Gemini and local llama.cpp/Qwen provider access under common NextAI contract. Desktop application access alone does not establish an authorized automation API. NextHuman retains independent oversight policies and reports. See [NH-P01](../NextHuman/LOCAL-AI-PILOT.md), including Compose profiles and optional AnythingLLM. Preserve existing Core and provider alternatives; no API calls, costs, installations or integration authorization.
+
+## 2026-12-02 — Docker-first provider infrastructure
+
+See [NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md). NextAI remains the common provider-neutral API, not a model engine or generic chat clone. CPU container inference is the baseline on the reported Intel iMac (128 GB RAM, AMD 16 GB VRAM); native Metal is an optional tested API provider, not a Docker GPU assumption. Candidate runtimes, model sizes/context/licenses, RAG and isolated Jupyter analysis are evaluated progressively; preserve Qwen3-8B NH-P01 baseline and earlier deferred model-connection scope. No mandatory extra gateway/UI or unauthorized cloud fallback. Reported hardware, server gaps, restricted Open WebUI/3B licensing and benchmark gates are documented centrally. No installation or provider activation.
