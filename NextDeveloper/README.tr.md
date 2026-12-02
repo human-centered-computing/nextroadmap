@@ -6,6 +6,11 @@
 
 Yalnız planlama; her uygulama ayrı insan yetkisiyle. ND-00 gözlenen temel ve eksikler; ND-01 ilk sentetik Java rol/görev pilotu; ND-02 kalıcı Spring Boot iş akışı; ND-03 güvenilir güvenlik ve bağımsız inceleme; ND-04 sağlayıcıdan bağımsız AI; ND-05 özgün geliştirme; ND-06 upstream'i koruyan açık kaynak uyarlaması; ND-07 özgün UX/UI ve kalite; ND-08 NextContribution, NextAudit, NextResult; ND-09 Docker Local Git sürekliliği ertelendi; ND-10 entegrasyonlar, yayın ve evrim. Tam revizyon kanıtı, asgari yetki, bağımsız test, kendi onayının engellenmesi, insan yayın kararı, offline kurtarma ve ölçülen insan faydası. Mevcut taslak fabrika çalışıyor demek değildir.
 
+## 2026-12-02 — projeden başlayan fabrika
+
+[ND-P02 analizi ve uygulama sırası](PROJECT-DRIVEN-FACTORY.tr.md): NextProject’ten ihtiyaç aktarımı, Orkestratör → Analist ile başlayan 12 rol, proje kimliğiyle analiz dosyası, gerçek ürün deposu, yerel Docker/NextLife denetimi ve NextLog/NextSupport kaynaklı geliştirme. Çalışan parçalar ve eksikler ayrıdır. [Proje analiz şablonu](PROJECT-ANALYSIS.template.md).
+
+
 ## Kaynak belgedeki bağlantılar
 
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)

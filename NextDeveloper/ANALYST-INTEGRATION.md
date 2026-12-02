@@ -24,3 +24,7 @@ The founder described this concrete operating sequence during the role-by-role a
 4. Produce the structured analysis documentation in that directory before implementation; preserve earlier analysis and decisions. Return a link to the exact proposed revision to NextDeveloper for review and the next stage. Analysis alone does not authorize coding, approval, spending or release.
 
 Proposed acceptance: a synthetic project linked to multiple feedback items plus a written operator report produces one coherent, source-traceable analysis in the correct application's folder. The operator can inspect which inputs were used and correct omissions or contradictions; repeated analysis updates preserve history and reuse the directory. Reject unauthorized source access and unrelated application writes. The described workflow is a design clarification; unpublished local implementation and actual end-to-end behavior have not been verified here.
+
+## 2026-12-02 project-ID filename extension
+
+[ND-P02](PROJECT-DRIVEN-FACTORY.md#5-canonical-analysis-filename-and-revision) proposes the requested `<CanonicalModule>/<NextProject UUID>.md` convention within the existing canonical module directory. Preserve the module overview and previous evidence; index a single canonical project analysis. Specialist project-ID directories may remain and link the exact file/commit. Runtime publication is still to be implemented and requires validated IDs, scoped broker access and conflict-safe writes.

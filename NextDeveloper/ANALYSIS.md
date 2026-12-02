@@ -90,3 +90,7 @@ The consolidated sequence above is the intended workflow, not a claim that the l
 - Capture meaningful human/AI work in each applicable stage, verify duplicate-safe attribution and correction history; exercise NextLedger pending/committed states, outage recovery, previous-version linkage and independent cryptographic verification. No raw personal data on-chain or automatic score. Check NextResult baseline/actual benefit and harms as separate follow-up evidence.
 
 Reconcile the founder-reported unpublished local changes with GitHub once available. The presently documented pilots are the baseline, not an authorization to implement these additional gates. The independent review and production release remain pending.
+
+## 2026-12-02 — project-driven factory and maintenance intake
+
+[ND-P02](PROJECT-DRIVEN-FACTORY.md) / [Türkçe](PROJECT-DRIVEN-FACTORY.tr.md) records the requested NextProject → natural-language need → Orchestrator → Analyst and remaining ordered roles → project-ID analysis file → real target product → local Docker / NextLife flow, with NextLog and NextSupport maintenance intake. The existing Java/persistent factory and local product integrations now exist; the older baseline above is historical. Live NextProject import, GitHub analysis publication, actual target checkout, durable twelve-stage orchestration and operational intake remain implementation gaps. No full pipeline delivery is claimed by this analysis.

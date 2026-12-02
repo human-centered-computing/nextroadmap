@@ -6,6 +6,11 @@
 
 Nur Planung; jede Implementierung separat menschlich autorisieren. ND-00 Ausgangslage/Lücken; ND-01 erster synthetischer Java-Rollen-/Aufgabenpilot; ND-02 dauerhafter Spring-Boot-Workflow; ND-03 vertrauenswürdige Sicherheit und unabhängige Prüfung; ND-04 anbieterneutrale KI; ND-05 Eigenentwicklung; ND-06 Upstream-erhaltende Anpassung; ND-07 eigenständige UX/UI und Qualität; ND-08 NextContribution, NextAudit, NextResult; ND-09 Docker Local Git-Kontinuität zurückgestellt; ND-10 Integration, Release und Weiterentwicklung. Exakte Revisionsbelege, minimale Rechte, unabhängige Tests, keine Selbstfreigabe, menschliche Releaseentscheidung, Offline-Recovery und messbarer Nutzen. Entwurf ist keine laufende Fabrik.
 
+## 2026-12-02 — projektgesteuerte Fabrik
+
+[ND-P02 (Englisch)](PROJECT-DRIVEN-FACTORY.md): NextProject-Übernahme, zwölf geordnete Rollen, Analysedatei mit Projekt-ID, reales Produktrepository, lokale Docker-/NextLife-Prüfung und Wartung aus NextLog/NextSupport. Implementierte Grundlagen und offene Adapter sind getrennt ausgewiesen; der Gesamtprozess ist noch nicht implementiert.
+
+
 ## Verweise aus dem Original
 
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)

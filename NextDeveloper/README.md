@@ -6,6 +6,11 @@
 
 Implementation repository: [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper). Approved design: [architecture](https://github.com/human-centered-computing/nextdeveloper/blob/main/docs/ARCHITECTURE.md), [task and role contract](https://github.com/human-centered-computing/nextdeveloper/blob/main/core/TASK-ROLE-CONTRACT.md), [security status](https://github.com/human-centered-computing/nextdeveloper/blob/main/security/CONTROL-STATUS.md).
 
+## 2026-12-02 — project-driven factory
+
+[ND-P02 analysis and delivery backlog](PROJECT-DRIVEN-FACTORY.md) defines NextProject intake, twelve ordered roles (Orchestrator first, Analyst first specialist), project-ID Markdown analysis, actual target-repository delivery, local Docker/NextLife acceptance and NextLog/NextSupport maintenance. Current source evidence and unimplemented adapters are explicit. [Per-project analysis template](PROJECT-ANALYSIS.template.md).
+
+
 ## Founder priority decision — 2026-12-01
 
 **NextDeveloper first.** The human states the need in natural language; the factory analyzes, plans, assigns, executes, tests, independently reviews and corrects within scope. Implement ND-01 first, then the minimum end-to-end workflow with ND-02/03/04/05. NextHuman, NextContribution and NextResult follow after the working factory gate; their independent contracts are planned now, not runtime prerequisites. See [ND-P01 factory-first plan](FACTORY-FIRST-PLAN.md). Prior milestones and separate implementation authorization remain intact.
