@@ -70,3 +70,7 @@ Validation is limited to the tested local configuration and synthetic workflows;
 ## 2026-12-01 all-module authorization catalog supplement
 
 The requesting human explicitly authorized all agreed module/permission definitions and local NextRole activation. [NextConfig 1ed87f4](https://github.com/human-centered-computing/nextconfig/tree/1ed87f41848d52ac81c09d3d1d84ae57d71fc58c) adds the non-secret 45-module / 229-permission catalog, read-only service mount, source pins, canonical prepared entry links and an end-to-end synthetic check. Missing definitions are initialized without automatic user/group grants; existing assignment settings were compared unchanged. An independently authorized account-specific correction remains private identity state, never a Git mapping. [NROLE-A02 evidence](../NextRole/DELIVERY-EVIDENCE.md) distinguishes declared permissions, actual enforcement and remaining gates. The earlier 32-route deployment snapshot is historical; current prepared entries cover 44 modules plus portal home. No claim that all are active.
+
+## 2026-12-02 — portable environment overlays
+
+[NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md) requires shared product images with private institution/environment overlays for module/profile selection, pinned image/model references, resource caps, provider endpoint, authorized GPU/CPU modes, network/secret references and approved version. Preserve current desired-state and tenant isolation rules, canonical URLs and existing credentials/volumes. No live configuration changed.
