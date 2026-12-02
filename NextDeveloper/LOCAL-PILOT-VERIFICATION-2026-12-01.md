@@ -82,3 +82,17 @@ All five implementation/configuration repositories passed `nextdeveloper/securit
   - Fail-closed check (`task-8e90542b-4ae0-4770-a127-b780d893b492`): unauthenticated `gemini-cli` rejected cleanly with HTTP `422` (`CAPABILITY_UNSUPPORTED` / bridge HTTP `503`), preserving `SCOPED` state.
   - Positive live run (`task-8e90542b-4ae0-4770-a127-b780d893b492`, `run-5eee1c18-2b1`): Producer `codex-cli` + Independent Reviewer `local-llm` (`Qwen3-8B-Q4_K_M.gguf`) completed `1/2` rounds (`HTTP 200`), produced isolated Git commit `c9509d3fcca179d73cde8cf4cd296d689fc6ce6e`, passed `AUTOMATED_TESTS` and `SECURITY_CHECK` (`0` findings), and halted at `INDEPENDENT_REVIEW` for mandatory human approval.
   - Known Phase A boundary: `IsolatedGitWorkspaceWorker` currently embeds provider output into a synthetic single-script template (`README.md` + `src/status.sh` + `tests/run_tests.sh`) while host CLI runs in an empty read-only temp directory; multi-file workspace code generation on real target repositories is the next engineering step.
+
+
+## 7. Phase B Live Multi-File Software Production & ZIP Export Verification (2026-12-02)
+
+- **Commits**:
+  - `nextdeveloper` (`main`, PR #10 / `v0.1.0-rc.1`): `a281b9b7559df2392fda468ee2cf25a0f0219b81` (`34/34` Maven tests, `5/5` `test_cli_bridge.py`, `9/9` `test_repository_guard.py`, `repository_guard.py` `0` findings).
+  - `nextdeveloper` (`fix/codex-cli-bridge-reasoning-effort`, local host bridge tuning): `0bb36fb8b1f23022dd6a3c6ae5380765cb1da699` (adds `-c model_reasoning_effort="low"`, stateless no-tool-probing instruction, compact 3–5 file budget, raised timeout ceiling; `5/5` `test_cli_bridge.py`, `repository_guard.py` `0` findings).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `2e59d450954a64a96a938603e5942d895ba8893d` (pins `nextdeveloper` to `a281b9b`, `repository_guard.py` `0` findings; `NextDeveloper` rebuilt and healthy with Flyway `V3` and `/usr/bin/python3`).
+- **Live End-to-End Multi-File Production (`task-c9f7bf5a-45cc-411d-bed5-c063008e7e06`, `run-7c37dad1-0e4`, `codex-cli`)**:
+  - Produced real 4-file pure Python 3 project (`README.md`, `src/scheduler.py`, `src/cli.py`, `tests/test_scheduler.py`) committed at `d2223c5fe1adf1f2e141270fa1f57f22ee8d0461` on branch `nd/task-c9f7bf5a-45cc-411d-bed5-c063008e7e06-run-7c37`.
+  - Exact-commit security scan: `SECURITY_CHECK: PASSED` (`0` findings).
+  - Authenticated ZIP artifact download (`GET /api/v1/tasks/task-c9f7bf5a-45cc-411d-bed5-c063008e7e06/runs/run-7c37dad1-0e4/bundle.zip`): **HTTP 200**, `5.9 kB`.
+  - Credential-free isolated verification of the persisted generated files: `python3 -m unittest discover -s tests -v` -> **`Ran 14 tests in 0.754s — OK`**.
+  - **Fail-closed security boundary verified**: Inside `hcc-nextdeveloper-api-1`, `ND_EXECUTE_GENERATED_TESTS` defaults to `false` (`Generated tests require a disposable credential-free runner; execution disabled by default`), so the orchestrator refused to execute AI-generated code in the credential-bearing API container and safely escalated the task to `BLOCKED` after 2 bounded rounds without auto-approving. A dedicated credential-free, network-isolated test runner container is the proper next security step for automatic in-pipeline execution.

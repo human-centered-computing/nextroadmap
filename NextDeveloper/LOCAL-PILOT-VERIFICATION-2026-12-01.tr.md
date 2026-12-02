@@ -64,3 +64,17 @@ Beş uygulama/yapılandırma deposunun tamamı `repository_guard.py` taramasınd
   - Güvenli kapalı (fail-closed) test (`task-8e90542b-4ae0-4770-a127-b780d893b492`): Oturumsuz `gemini-cli` çağrısı HTTP `422` (`CAPABILITY_UNSUPPORTED` / köprü HTTP `503`) ile temiz reddedildi; görev `SCOPED` durumunda korundu.
   - Canlı abonelik testi (`task-8e90542b-4ae0-4770-a127-b780d893b492`, `run-5eee1c18-2b1`): Üretici `codex-cli` + Bağımsız İnceleyici `local-llm` (`Qwen3-8B-Q4_K_M.gguf`) `1/2` turda (`HTTP 200`) tamamlandı, izole Git commit `c9509d3fcca179d73cde8cf4cd296d689fc6ce6e` üretildi, `AUTOMATED_TESTS` ve `SECURITY_CHECK` (`0` bulgu) geçti ve zorunlu insan onayı için `INDEPENDENT_REVIEW` aşamasında durdu.
   - Bilinen Faz A sınırı: `IsolatedGitWorkspaceWorker` şu an sağlayıcı çıktısını sentetik tek-betik şablona (`README.md` + `src/status.sh` + `tests/run_tests.sh`) gömmektedir ve host CLI boş salt-okunur geçici dizinde çalışır; gerçek hedef depolarda çok-dosyalı kod ve test üretimi bir sonraki fazın konusudur.
+
+
+## 7. Faz B Canlı Çok-Dosyalı Yazılım Üretimi ve ZIP İndirme Doğrulaması (2026-12-02)
+
+- **Commit'ler**:
+  - `nextdeveloper` (`main`, PR #10 / `v0.1.0-rc.1`): `a281b9b7559df2392fda468ee2cf25a0f0219b81` (`34/34` Maven testi, `5/5` `test_cli_bridge.py`, `9/9` `test_repository_guard.py`, `repository_guard.py` `0` bulgu).
+  - `nextdeveloper` (`fix/codex-cli-bridge-reasoning-effort`, yerel köprü iyileştirmesi): `0bb36fb8b1f23022dd6a3c6ae5380765cb1da699` (`model_reasoning_effort="low"`, araç yoklaması kapalı, kompakt 3–5 dosya sınırı, artırılmış zaman aşımı tavanı; `5/5` `test_cli_bridge.py`, `repository_guard.py` `0` bulgu).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `2e59d450954a64a96a938603e5942d895ba8893d` (`nextdeveloper` `a281b9b` sürümüne sabitlendi, `repository_guard.py` `0` bulgu; `NextDeveloper` Flyway `V3` ve `/usr/bin/python3` ile yeniden derlendi).
+- **Canlı Çok-Dosyalı Üretim (`task-c9f7bf5a-45cc-411d-bed5-c063008e7e06`, `run-7c37dad1-0e4`, `codex-cli`)**:
+  - 4 dosyalı saf Python 3 yazılımı üretildi (`README.md`, `src/scheduler.py`, `src/cli.py`, `tests/test_scheduler.py`) ve `nd/task-c9f7bf5a-45cc-411d-bed5-c063008e7e06-run-7c37` dalında `d2223c5fe1adf1f2e141270fa1f57f22ee8d0461` commit'ine kaydedildi.
+  - Kesin-commit güvenlik taraması: `SECURITY_CHECK: PASSED` (`0` bulgu).
+  - Kimlik doğrulamalı ZIP indirme (`GET /api/v1/tasks/task-c9f7bf5a-45cc-411d-bed5-c063008e7e06/runs/run-7c37dad1-0e4/bundle.zip`): **HTTP 200**, `5.9 kB`.
+  - Üretilen dosyaların kimlik-bilgisiz izole geçici dizinde doğrulanması: `python3 -m unittest discover -s tests -v` -> **`Ran 14 tests in 0.754s — OK`**.
+  - **Doğrulanan güvenlik sınırı (fail-closed)**: `hcc-nextdeveloper-api-1` içinde `ND_EXECUTE_GENERATED_TESTS` varsayılan olarak `false` olduğundan, API konteyneri AI tarafından üretilen test kodunu kendi ortamında çalıştırmayı reddetti ve 2 sınırlı tur sonunda güvenli biçimde `BLOCKED` durumuna yükseltti. Hat içi otomatik test çalıştırma için sıradaki doğru güvenlik adımı kimlik-bilgisiz, ağsız (`network_mode: none`) izole test koşucu (runner) konteyneridir.
