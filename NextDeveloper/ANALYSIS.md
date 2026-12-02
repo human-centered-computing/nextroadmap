@@ -58,21 +58,24 @@ The founder confirmed the sequence through NextOpenSource, NextArchitecture and 
 
 ## 2026-12-02 — consolidated founder-confirmed role sequence and contribution continuity
 
-The Orchestrator coordinates the complete workflow, routes corrections, tracks exact revisions and dependencies, and does not replace specialist outputs or human authorization. The agreed sequence is:
+**Orchestrator execution order (founder clarification, 2026-12-02):** the Orchestrator is the first role and remains active throughout the workflow. It must execute the following dependency-ordered sequence, not merely display a list of roles:
 
-1. Analyst (operator selects role; joins linked NextVoice evidence and operator report; canonical application folder in NextRoadmap).
-2. Human-Centered Transformation Architect (human needs, anticipated benefits/harms and measurement report); NextCouncil reviews and approves, returns for correction or rejects. NextHuman assists the Council independently; Council approval is for progression, not final release.
-3. NextOpenSource specialist confirms use/adaptation/native development before technical architecture.
-4. Architect (NextArchitecture technical design).
-5. UX/UI designer (NextDesign concept/prototype and design approval where applicable).
-6. Developer (authorized product-repository code and tests).
-7. Independent Test Specialist (NextSecurity; requirements, NextLog records and NextSupport feedback drive test coverage).
-8. Security Specialist (NextSecurity; independent risk and remediation).
-9. Auditor (NextAudit; end-to-end evidence and process conformance).
-10. DevOps (NextDevOps; reproducible release, environment, backup and rollback readiness).
-11. Human Approver (NextApproval; exact-revision release authorization); only then authorized DevOps deployment.
+| Order | Role / workspace | Required output and next transition |
+|---:|---|---|
+| 1 | Orchestrator — NextDeveloper | Receive the authorized project and linked feedback context; establish application ID, scope, workflow state and permitted actor assignments; dispatch the selected Analyst. |
+| 2 | Analyst — NextRoadmap | Combine project-linked NextVoice evidence and operator report into the target application's canonical analysis folder; hand off its exact revision to HCTA. |
+| 3 | Human-Centered Transformation Architect — HCTA | Produce the human-centered report, expected benefits, harms and measurement criteria; submit to NextCouncil. **Gate:** independent authorized Council approval advances to NextOpenSource; correction returns to the responsible specialist; rejection stops progression. |
+| 4 | Open-source Specialist — NextOpenSource | Determine reuse, adaptation or native development before architecture; hand off reviewed recommendation and constraints. |
+| 5 | Architect — NextArchitecture | Produce technical architecture, interfaces, data boundaries, decisions and risks from the approved analysis and reuse recommendation. |
+| 6 | UX/UI Designer — NextDesign | Produce user experience/design/prototype and required concept approval, or documented not-applicable rationale. |
+| 7 | Developer — target product repository | Implement only separately authorized scope from exact approved analysis, architecture and design revisions; supply code and developer tests. |
+| 8 | Independent Test Specialist — NextSecurity | Test the exact revision against requirements and relevant authorized NextLog and NextSupport evidence; return failures for correction and retesting. |
+| 9 | Security Specialist — NextSecurity | Verify security, privacy, access and dependencies; return blocking risks for remediation and exact-revision retest. |
+| 10 | Auditor — NextAudit | Independently verify evidence, decisions and process conformance; return deficiencies for correction. |
+| 11 | DevOps — NextDevOps | Prepare reproducible release artifact, environment, monitoring, backup and rollback evidence; submit exact candidate to human approval. |
+| 12 | Human Approver — NextApproval | Record authorized human decision; only a valid approval of the exact candidate permits the Orchestrator to dispatch authorized deployment to NextDevOps. |
 
-Together with the Orchestrator this is the twelve-role catalog. NextCouncil is a separate governance module, not an extra factory role. Relevant specialists may iterate, and the Orchestrator must stop or return work on missing approvals, blocking risks and evidence gaps. A material change revisits affected review gates; nonsoftware needs need not enter the factory.
+This explicitly enumerates all twelve roles. NextCouncil is a separate governance gate within stage 3, not an extra factory role. NextContribution and NextLedger operate across all applicable stages, not after the final role. The Orchestrator must track project/stage ID, assigned actor and mode, input/output revisions, required approvals, status and evidence references at each handoff. Advance only when the current stage is complete, its output and required decision are recorded, and prerequisites of the next stage are satisfied. Waiting, failure, blocking risk, missing authority or unavailable services must not be silently marked complete. Return corrections to the responsible stage and re-run every affected downstream check; material scope or revision changes invalidate affected approvals. A non-applicable step requires recorded scope-based rationale, never an unrecorded skip. No autonomous self-approval or release. Technical implementation and runtime enforcement of this sequence remain subject to verification.
 
 **Cross-cutting throughout:** NextContribution records human/AI effort and output attribution at every stage with evidence, no person scoring; NextLedger provides authorized tamper-evident commitment history; NextResult later evaluates observed human outcomes independently. Neither NextContribution nor NextLedger is an additional sequential specialist role. Scoped local NextContribution/NextLedger pilots and foundation interfaces have GitHub evidence ([contribution analysis](../NextContribution/ANALYSIS.md), [ledger analysis](../NextLedger/ANALYSIS.md)); the founder reports local operation. Complete end-to-end execution of this newly agreed workflow and unpublished changes remain unverified. These are analysis/design decisions, not an implementation or deployment authorization.
 
