@@ -29,3 +29,7 @@ Verify exact revision, scope, evidence traceability, accessible bilingual naviga
 
 ## 7. Review
 Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.
+
+## 2026-12-02 — release preparation after independent audit
+
+The founder confirmed the DevOps stage after the Auditor. Consume the independently reviewed exact product revision; prepare reproducible build/package/container artifacts, integration and deployment configuration, compatible environment requirements, monitoring, backup/restore, rollback and evidence of release readiness. Keep institution-specific runtime settings in NextConfig, product build/source in its repository and operational evidence/plan in the application's stable NextDevOps workspace. Artifact/configuration changes require relevant retesting and re-review. NextDevOps presents the exact release candidate and risks to the authorized human approval gate; no production change or release before explicit authorization. This records the intended stage, not an executed deployment.

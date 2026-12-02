@@ -29,3 +29,11 @@ Verify exact revision, scope, evidence traceability, accessible bilingual naviga
 
 ## 7. Review
 Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.
+
+## 2026-12-02 — UX/UI design stage
+
+The founder confirmed the stage after the technical Architect: the NextDesign specialist consumes the reviewed human-centered requirements, Council decision and technical design references, and designs the user-facing experience, screens, navigation, interactions, responsive behavior, accessibility and localized flows. Record original wireframes/prototypes, alternatives, design rationale and usability/acceptance criteria under the application's existing NextDesign workspace directory, with revision links to NextRoadmap. A non-UI project may document why this work is not applicable. The human design-concept review and existing authorization boundaries remain; no product code implementation is implied. An open-source specialist should assess reusable alternatives before coding (and may inform analysis/architecture/design earlier); this sequencing recommendation is pending further founder discussion. No runtime integration is established.
+
+### Confirmed sequencing refinement (2026-12-02)
+
+The founder confirmed that NextOpenSource precedes the technical Architect, and NextDesign follows that technical design; the earlier pending sequencing recommendation is resolved. Preserve the design-concept review and implementation authorization gates.

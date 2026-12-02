@@ -96,3 +96,7 @@ Kullanıcı; doğrudan/birim desteğiyle yanıt, yeni veya mevcut NextProject d�
 ## 01.12.2026 — yetkilendirilmiş yerel uygulama
 
 [Uygulanan alt kapsam, kaynaklar ve gerçek testler](LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
+
+## 02.12.2026 — geri bildirimden yazılım fabrikası analizine
+
+Kurucu üç etki modelini ve ilgili geri bildirimlerin NextProject projesinde ilişkilendirilmesini yeniden ifade etti. Yazılımla ilgili dönüşüm ihtiyacında sonraki aşamada yetkili proje bağlamı NextDeveloper Analist rolüne girdi olur; kalıcı analiz NextRoadmap'te tutulur. Her geri bildirim otomatik olarak bir yazılım işi değildir; özgün kayıtlar, bireysel yanıtlar ve kayıt sahipliği NextVoice'ta korunur. [Genel sistem analizi](../NextLife-Framework/ANALYSIS.md) ve [NextProject analizi](../NextProject/ANALYSIS.tr.md), test edilmiş proje bağlantısı pilotunu kurucunun tarif ettiği fabrika aktarımından ve henüz yayımlanmamış yerel değişikliklerden ayırır. Yeni uygulama ya da bağımsız doğrulama iddiası yoktur.
