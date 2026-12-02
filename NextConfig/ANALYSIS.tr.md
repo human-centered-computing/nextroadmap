@@ -49,3 +49,7 @@ Sonraki açık kullanıcı talebiyle yerel Docker kurulumu ve GitHub yüklemesi 
 Tüm modül girişleri `https://nextlife.harran.edu.tr/moduladi` biçimindedir. `entryUrl` ve menü doğrulanır; `links` modül girişini, `serviceLinks` açıkça çağrılan servis uçlarını taşır. Sağlıksız veya etkinleştirilmemiş modül menüde aktif gösterilmez. NextID imza/kimlik doğrulama adresi korunur. Bu durum yerel kurulum içindir; farklı kurumların depoya erişim izolasyonu, tam kurtarma/geri alma ve üretim onayı tamamlandı sayılmaz.
 
 [Güncel İngilizce kayıt ve sabit kaynak kanıtı](ANALYSIS.md) · [NLF-A03](../NextLife-Framework/MODULE-ROUTING.md) · [NextOrg](../NextOrg/ANALYSIS.md) · [NextVoice](../NextVoice/ANALYSIS.tr.md). Önceki analiz başlangıç durumu ve yetki sınırları korunmuştur; bağımsız inceleme bekliyor.
+
+## 02.12.2026 — taşınabilir ortam yapılandırması
+
+[NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.tr.md): ortak ürün imajları, özel kurum/ortam override'leri, profil, sabit imaj/model, kaynak sınırı, izinli sağlayıcı uçları ve sır referansı. Mevcut URL, kimlik, yetki, veri hacmi ve izolasyon standardı korunur. Canlı ayar değişmedi.
