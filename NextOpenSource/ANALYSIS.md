@@ -29,3 +29,7 @@ Verify exact revision, scope, evidence traceability, accessible bilingual naviga
 
 ## 7. Review
 Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.
+
+## 2026-12-02 — confirmed pre-architecture open-source evaluation
+
+The founder agreed on the sequence Analyst → HCTA → NextCouncil review/approval → NextOpenSource → NextArchitecture → NextDesign. The Open-source Specialist evaluates the approved need before technical architecture is finalized: is an appropriate open-source solution available, is it preferable to reuse/adapt it, or is native development justified? Compare already registered Core, upstream alternatives, and native/no-build options against functional fit, human benefit, accessibility, license, exact version/provenance, security, maintenance, interoperability, costs and risks. Record reasoned use/partial-use/no-use recommendation and adaptation boundaries in the target application's existing NextOpenSource project folder, with links in NextRoadmap. Preserve existing independent review and human authority requirements. The Architect consumes the reviewed recommendation; material changes to the approved purpose/scope return to the applicable review gate. This is confirmed sequencing for the proposed workflow, not a runtime integration or selected dependency.
