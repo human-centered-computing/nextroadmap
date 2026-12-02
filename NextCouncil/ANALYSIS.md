@@ -42,3 +42,7 @@ Design review report registered in [NextCouncil issue #3](https://github.com/hum
 ### Founder-confirmed transition after Council review
 
 On 2026-12-02 the founder confirmed this stage sequence: **approve** the analysis-stage transformation report → Orchestrator advances the project to the technical Architect; **request corrections** → route to the relevant Analyst/HCTA (or other responsible specialist), preserve reasons, revise and resubmit; **reject** → stop the proposed progression and record reasons. The approval must be tied to the reviewed report/analysis revision, scope and authorized human reviewer. Pending or insufficient review is not approval. This gate is for the next design stage only; it does not grant implementation or release authorization. Operational enforcement remains proposed until the Council is formally active and the integration is tested.
+
+### Revised sequencing confirmed by the founder (2026-12-02)
+
+The approved human-centered report now advances through the Orchestrator to **NextOpenSource first**, then NextArchitecture and NextDesign. This supersedes only the earlier direct Council-to-Architect routing; the review, correction, rejection, scope and human authority rules above remain unchanged.
