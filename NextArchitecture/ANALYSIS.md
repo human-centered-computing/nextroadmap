@@ -37,3 +37,7 @@ As confirmed in the founder's workflow discussion, the Orchestrator advances an 
 ### Revised dependency (2026-12-02)
 
 The founder agreed that open-source evaluation must precede the finalized technical architecture, avoiding a design that must be rebuilt around a subsequently selected component. After the Council gate, the Orchestrator first routes to NextOpenSource, then the Architect uses its reviewed reuse/adaptation/native-development recommendation alongside the approved human-centered analysis. Architectural iteration may request further open-source research. The earlier direct handoff is superseded; other boundaries are unchanged.
+
+## 2026-12-02 — API-first, Docker-first design constraint
+
+The founder's portability direction is recorded in [NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md). Architecture must define independent containerized product services and portable API/event contracts, configurable provider endpoints, CPU default and reviewed accelerator overrides, explicit state ownership, health and security boundaries. Avoid coupling a module to local GPU or host paths. Preserve reviewed reuse-before-architecture sequencing and existing NextLife canonical module routing. No mandatory extra runtime or implementation authorization.
