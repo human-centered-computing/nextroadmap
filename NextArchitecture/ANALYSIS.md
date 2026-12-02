@@ -29,3 +29,7 @@ Verify exact revision, scope, evidence traceability, accessible bilingual naviga
 
 ## 7. Review
 Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.
+
+## 2026-12-02 — technical design after human-centered review
+
+As confirmed in the founder's workflow discussion, the Orchestrator advances an analysis-stage project to the Architect after its human-centered transformation report has received the relevant NextCouncil approval. The Architect consumes the reviewed application analysis in NextRoadmap, approved scope and exact HCTA/Council references, then designs how the system will work technically: software/service boundaries, data ownership and databases, interfaces/APIs/events, integration and dependency choices, security/access and resilience constraints, alternatives and trade-offs. Record diagrams, ADRs and versioned technical design in the application-specific folder of the independent NextArchitecture workspace; link the exact revision back into NextRoadmap. This is technical architecture, not UX/UI design (NextDesign), code implementation or release authorization. Any material change to the human-centered purpose or approved scope returns to the applicable review gate. Proposed workflow only, not tested integration.
