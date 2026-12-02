@@ -21,7 +21,7 @@ only after selecting an authorized real NextProject project. Do not use this tem
 
 ## Twelve ordered role outputs and exact artifact revisions
 
-Follow ND-P02; begin with ANALYST. Link specialist records, actual source and check evidence.
+Follow ND-P02: ORCHESTRATOR coordinates at stage 1; ANALYST is the first specialist at stage 2. Preserve the HCTA/NextCouncil gate and contribution/ledger evidence across all applicable stages. Link specialist records, actual source and check evidence.
 Record failures, retries and downstream invalidation; no invented approval or silently omitted role.
 
 ## Measurable acceptance, intended benefit, possible harms and unknowns

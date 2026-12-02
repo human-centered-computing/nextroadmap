@@ -124,3 +124,7 @@ The user requested direct or unit-assisted Center response, new/existing NextPro
 ## 2026-12-01 — authorized local implementation
 
 [Delivered pilot, source revisions and executed evidence](LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
+
+## 2026-12-02 — feedback-to-factory analysis handoff
+
+The founder reaffirmed the three-impact feedback model and the grouping/linkage of relevant feedback in NextProject. For software-related transformation needs, the next stage uses authorized project context as the input to the NextDeveloper Analyst, whose canonical output belongs in NextRoadmap. This is not an automatic conversion of every feedback into software; original submissions, individual responses and ownership remain in NextVoice. The [system-wide analysis](../NextLife-Framework/ANALYSIS.md) and [NextProject analysis](../NextProject/ANALYSIS.md) separate the already tested linkage pilot from the founder-described factory handoff and unpublished local changes. No new implementation or independent verification is claimed.

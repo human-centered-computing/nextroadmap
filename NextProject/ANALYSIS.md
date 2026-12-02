@@ -80,3 +80,7 @@ Minimum fields: candidate/project ID, institution, sources, accountable sponsor/
 ## 2026-12-01 — authorized local implementation
 
 [Delivered pilot, source revisions and executed evidence](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
+
+## 2026-12-02 — project context as the input to NextDeveloper
+
+The founder described the next stage of the feedback-driven workflow: related NextVoice feedback is linked to the NextProject candidate, and NextDeveloper uses the authorized project context during analysis. Project/candidate and source-link ownership stay in NextProject; original protected feedback stays in NextVoice, and the analysis stays in NextRoadmap. The [system-wide analysis](../NextLife-Framework/ANALYSIS.md) records the handoff and evidence boundary. The pilot [NextProject main revision c2d1bd0](https://github.com/human-centered-computing/nextproject/commit/c2d1bd042175e9dc1edcd9ecfbbeffbd1b3c9a80) is verified as merged, but local changes and the end-to-end handoff to the factory are not independently verified here. A draft candidate can inform analysis; it does not authorize execution, budget or development. Preserve the earlier project approval/closure gates.

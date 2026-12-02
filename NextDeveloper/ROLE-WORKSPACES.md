@@ -22,4 +22,4 @@ The dedicated specialist repositories, including [Next Human-Centered Transforma
 
 ## Project-driven execution order
 
-The responsibility table above is not an execution order. [ND-P02](PROJECT-DRIVEN-FACTORY.md#4-twelve-role-stages-beginning-with-analysis) proposes the explicit twelve-stage sequence beginning with ANALYST. The Orchestrator coordinates throughout; its plan-freezing stage is step 6. This order is a design contract, not proof of a live twelve-role pipeline.
+The responsibility table above is not an execution order. [ND-P02](PROJECT-DRIVEN-FACTORY.md#4-twelve-role-stages-beginning-with-analysis) proposes the explicit twelve-stage sequence with ORCHESTRATOR first and ANALYST as the first specialist at step 2, aligned with the concurrently merged founder-approved system analysis. The Orchestrator coordinates throughout; NextCouncil remains the gate inside step 3. This order is a design contract, not proof of a live twelve-role pipeline.

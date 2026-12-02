@@ -14,7 +14,7 @@
 
 A person creates a project in NextProject and describes the problem once. NextDeveloper imports
 that project, lets the person select the intended module/repository and authorized execution
-settings, runs the twelve role stages starting with analysis, records analysis under the real
+settings, runs the twelve role stages with Orchestrator coordination before specialist analysis, records analysis under the real
 project ID in NextRoadmap, produces changes in the actual target product repository, validates
 an isolated local Docker deployment and its NextLife integration, then reports exact evidence.
 After delivery, NextLog defects and NextSupport reports feed the same project's maintenance cycle.
@@ -84,24 +84,34 @@ The service verifies every selection and records the approved scope. UI selectio
 
 ## 4. Twelve role stages, beginning with analysis
 
-Intake validation and dispatch are coordination, not a thirteenth specialist. The Orchestrator
-coordinates the whole run; its numbered stage below freezes the executable task/dependency plan.
-Roles are responsibilities, not twelve separate model brands. Existing human/AI/hybrid contracts remain.
+The concurrently merged founder-approved system sequence in [the consolidated analysis](ANALYSIS.md)
+remains authoritative: **ORCHESTRATOR is role 1 and coordinates throughout; ANALYST is the first
+specialist at stage 2.** “Begin with analysis” does not move coordination behind architecture/design.
+This supplement preserves that order. Roles are responsibilities, not twelve model brands.
 
 | Order | Canonical role | Required output / exit check | Workspace |
 |---|---|---|---|
-| 1 | ANALYST | Evidence-based need, current state, alternatives, scoped acceptance and project-ID analysis PR. | NextRoadmap |
-| 2 | HUMAN_CENTERED_TRANSFORMATION_ARCHITECT | Affected people, participation, rights/accessibility, benefits/harms and measurable outcomes. | Existing HCTA workspace, linked from analysis |
-| 3 | OPEN_SOURCE_SPECIALIST | Reuse/no-build alternatives, source/license/maintenance evidence and ownership boundaries. | NextOpenSource |
-| 4 | ARCHITECT | Architecture, data/API contracts, boundaries, ADRs and real target repository binding. | NextArchitecture |
-| 5 | UX_UI_DESIGNER | User flow, original module UI within the NextLife shell, four languages and RTL. | NextDesign |
-| 6 | ORCHESTRATOR | Revision-bound implementation tasks, dependencies, actor scopes, budgets, rollback and checkpoints. | NextDeveloper |
-| 7 | DEVELOPER | Real target-checkout changes on a scoped branch; no fabricated source baseline. | Target product repository; NextDeveloper/NextCode references |
-| 8 | TEST_SPECIALIST | Independent acceptance/regression checks, reproducible outputs and failure evidence. | NextSecurity references; trusted test runner |
+| 1 | ORCHESTRATOR | Authorized project/context, target application, scope, actor assignments and initial dependency plan; dispatch Analyst. | NextDeveloper |
+| 2 | ANALYST | Evidence-based need, combined source/operator report, alternatives, scoped acceptance and project-ID analysis PR. | NextRoadmap |
+| 3 | HUMAN_CENTERED_TRANSFORMATION_ARCHITECT | Affected people, rights/accessibility, benefits/harms and outcome criteria. Submit exact report to independent authorized NextCouncil review; approval advances, correction returns, rejection stops. | Existing HCTA workspace; NextCouncil gate assisted by NextHuman |
+| 4 | OPEN_SOURCE_SPECIALIST | Reuse/no-build alternatives, source/license/maintenance evidence and constraints before architecture. | NextOpenSource |
+| 5 | ARCHITECT | Architecture, data/API contracts, boundaries, ADRs and real target repository binding. | NextArchitecture |
+| 6 | UX_UI_DESIGNER | User flow, original module UI within the NextLife shell, four languages/RTL and applicable concept decision. | NextDesign |
+| 7 | DEVELOPER | Real target-checkout changes on a scoped branch from exact authorized analysis, reuse, architecture and design revisions. | Target product repository; NextDeveloper/NextCode references |
+| 8 | TEST_SPECIALIST | Independent acceptance/regression checks, authorized NextLog/NextSupport evidence, reproducible outputs and failure evidence. | NextSecurity references; trusted test runner |
 | 9 | SECURITY_SPECIALIST | Threat/privacy/license/dependency/secret checks of exact artifacts; findings and remediation. | NextSecurity |
 | 10 | AUDITOR | Independent traceability review of source, analysis, tests, attribution and unresolved findings. | NextAudit |
-| 11 | DEVOPS | Reproducible image/Compose, migrations, isolated local start, NextLife integration checks and rollback evidence. | NextDevOps; institution changes in NextConfig |
-| 12 | HUMAN_APPROVER | Authenticated human decision bound to source, analysis and deployment evidence revisions. | NextApproval decision reference / current human-gate contract |
+| 11 | DEVOPS | Reproducible candidate image/Compose, migrations, authorized isolated local validation, monitoring and rollback evidence; prepare exact release for human decision. | NextDevOps; institution changes in NextConfig |
+| 12 | HUMAN_APPROVER | Authenticated human decision bound to source, analysis and deployment-readiness evidence. Valid approval permits Orchestrator to dispatch only the authorized deployment to DevOps. | NextApproval decision reference / current human-gate contract |
+
+NextCouncil is a governance gate inside stage 3, not a thirteenth role. NextHuman assists the
+independent assessment and cannot decide for the human Council. Missing required Council/approval
+readiness blocks progression; no mock success or silent waiver of a required human decision.
+**Across every applicable stage**, NextContribution records distinct human/AI effort, outputs,
+provenance, corrections and evidence; NextLedger anchors eligible minimized revision commitments.
+These are continuous services, not stages after Human Approver. Pending ledger outbox entries
+remain visible during outages; pending delivery cannot be relabelled as a committed proof.
+NextResult later measures human outcomes independently.
 
 Stages advance in this order. A failing stage returns to the responsible earlier stage and records
 a new attempt; changed artifacts invalidate affected downstream checks. Each stage is persisted
@@ -228,14 +238,14 @@ Repository content, logs and support text are untrusted inputs, not permission i
 |---|---|---|
 | P0 / PD-01 | NextProject typed origins + versioned export; selector and need import. | Authorized project populates the exact source need. Cross-institution, stale, missing-project and forged-ID cases fail. |
 | P0 / PD-02 | Project-ID analysis GitHub broker and canonical index. | A real selected project's one filename is created/updated by PR; duplicate/replayed requests do not duplicate files; stale writes conflict. |
-| P0 / PD-03 | Twelve persisted role stages and invalidation. | Recorded stage 1 is ANALYST; all twelve roles produce required evidence. Failure, restart, cancellation and self-review negatives pass. |
+| P0 / PD-03 | Twelve persisted role stages, the HCTA/Council gate, continuous contribution evidence and invalidation. | Recorded stage 1 is ORCHESTRATOR and stage 2 ANALYST; all twelve roles produce required evidence. Failure, restart, cancellation and self-review negatives pass. |
 | P0 / PD-04 | Actual target checkout and controlled publisher. | Candidate is a diff against verified source SHA; existing files/history survive. Unknown repo, changed SHA, traversal and prohibited push are denied. |
 | P1 / PD-05 | Trusted build/test and local deployment broker. | Exact image starts safely and passes the authenticated NextLife acceptance above; failed migrations/health roll back. |
 | P1 / PD-06 | NextLog/NextSupport development inbox. | A linked incident/ticket causes one scoped change run; repeated/forged/stale/self-origin events do not trigger extra runs. Acknowledgement follows verified fix evidence. |
 | P1 / PD-07 | Traceable contribution and operator status. | Human/AI segments, roles, source/analysis/code/image revisions, budgets and unresolved findings are inspectable without personal scores. |
 
 Minimum synthetic walkthroughs before claiming delivery: (A) authorized project→analysis→real
-candidate product→Docker→NextLife; (B) one NextLog-linked NextSupport error→single verified repair;
+candidate product→Docker→NextLife with required decisions; (B) one NextLog-linked NextSupport error→single verified repair;
 (C) failure/restart/replay/cross-project/stale-approval cases. Each needs reproducible evidence and
 an independent verifier. Current tests of existing modules do not pass these new scenarios by implication.
 

@@ -58,23 +58,31 @@ geçersizse başlatma kapalıdır; örnek veriyle devam edilmez.
 
 ## Analizden başlayan 12 rol
 
-Orkestratör bütün süreci yönetir; 6. aşaması uygulanabilir görev planını sabitler. Başlangıçtaki
-kimlik/proje doğrulaması ayrıca bir 13. uzman rol değildir. Roller model markası değil sorumluluktur.
+Aynı sırada main’e birleştirilen onaylı sistem kararı esas alınır: **1. rol Orkestratör,
+2. rol Analisttir.** Analiz ilk uzmanlık çalışmasıdır; koordinasyon mimari/tasarımın arkasına
+alınmaz. Roller 12 farklı model markası değil sorumluluktur.
 
 | Sıra | Rol | Somut çıktı |
 |---|---|---|
-| 1 | Analist | Mevcut durum, ihtiyaç, alternatifler, kabul ölçütleri ve NextRoadmap analiz önerisi. |
-| 2 | İnsan Merkezli Dönüşüm Mimarı | Etkilenen insanlar, haklar, erişilebilirlik, katılım, fayda/zarar ölçütleri. |
-| 3 | Açık Kaynak Uzmanı | Yeniden kullanım seçenekleri, lisans, bakım ve kaynak kanıtı. |
-| 4 | Mimar | Mimari, veri/API sözleşmeleri, ADR’ler ve gerçek hedef depo bağlantısı. |
-| 5 | UX/UI Tasarımcısı | Kullanıcı akışı, özgün ürün ekranları, ortak NextLife yapısı ve dört dil/RTL. |
-| 6 | Orkestratör | Görevler, bağımlılıklar, kaynak/aktör sınırları, bütçe, kontrol noktaları ve geri dönüş. |
-| 7 | Geliştirici | Gerçek kaynak sürümü üzerinde hedef ürün dalındaki kod ve belgeler. |
-| 8 | Test Uzmanı | Bağımsız kabul/regresyon kontrolleri ve tekrar üretilebilir sonuçlar. |
+| 1 | Orkestratör | Yetkili proje, hedef uygulama, kapsam, görev planı ve aktör atamaları; Analisti başlatır. |
+| 2 | Analist | Kaynak kanıtı ve operatör raporunu birleştiren ihtiyaç/alternatif/kabul analizi ve NextRoadmap önerisi. |
+| 3 | İnsan Merkezli Dönüşüm Mimarı | İnsanlar, haklar, erişilebilirlik, fayda/zarar ve ölçüm raporu. NextHuman desteğiyle NextCouncil’in bağımsız yetkili insan incelemesine gider; onay ilerletir, düzeltme geri döner, ret durdurur. |
+| 4 | Açık Kaynak Uzmanı | Mimariden önce yeniden kullanım, lisans, bakım ve kaynak kanıtı. |
+| 5 | Mimar | Mimari, veri/API sözleşmeleri, ADR’ler ve gerçek hedef depo bağlantısı. |
+| 6 | UX/UI Tasarımcısı | Kullanıcı akışı, özgün ürün ekranları, NextLife yapısı, dört dil/RTL ve ilgili tasarım kararı. |
+| 7 | Geliştirici | Tam onaylı analiz/yeniden kullanım/mimari/tasarım sürümlerinden gerçek ürün dalındaki kod ve belgeler. |
+| 8 | Test Uzmanı | NextLog/NextSupport kanıtlarını da kullanan bağımsız kabul/regresyon kontrolleri. |
 | 9 | Güvenlik Uzmanı | Gizlilik, tehdit, bağımlılık/lisans ve sır kontrolleri; bulgular. |
-| 10 | Denetçi | Analizden kaynağa, teste, katkıya ve kalan bulgulara kadar bağımsız izlenebilirlik denetimi. |
-| 11 | DevOps | Tam sürümden imaj, güvenli yerel Docker, NextLife entegrasyon denetimi ve geri dönüş kanıtı. |
-| 12 | İnsan Onaylayıcı | Kaynak, analiz ve dağıtım kanıtının tam sürümüne bağlı gerçek insan kararı. |
+| 10 | Denetçi | Kaynak, karar, test, katkı ve kalan bulguların bağımsız izlenebilirlik denetimi. |
+| 11 | DevOps | Tekrarlanabilir imaj/Compose, göçler, yetkili izole yerel doğrulama, izleme ve geri dönüş; tam adayı insan kararına hazırlar. |
+| 12 | İnsan Onaylayıcı | Tam adaya bağlı gerçek insan kararı. Geçerli onaydan sonra Orkestratör yalnız yetkili dağıtımı DevOps’a yönlendirir. |
+
+NextCouncil 3. aşamanın yönetişim kapısıdır, 13. rol değildir. NextHuman insan kararının yerine
+geçmez. Gerekli Konsey veya insan kararı yoksa süreç durur; örnek onayla ilerlemez.
+**Uygun bütün aşamalarda** NextContribution insan/AI emeğini, çıktıyı, kanıtı ve düzeltmeleri kaydeder;
+NextLedger yetkili, küçültülmüş revizyon taahhütlerini bütünlük kaydı olarak işler. Bunlar finalden
+sonra çalışan ek roller değildir. Zincir kesintisinde bekleyen kuyruk görünür kalır; işlem yapılmış
+kanıt diye sunulmaz. NextResult daha sonra gerçek insani sonuçları bağımsız değerlendirir.
 
 Başarısız aşama sorumlu önceki role döner; etkilenen sonraki kanıtlar yeniden üretilir. Süreç
 veritabanına kaydedilir ve kesintiden sonra kontrol noktasından devam eder. Atlanan rol başarılı
@@ -137,7 +145,7 @@ webhook metni yetki talimatı değildir. Kayıt ancak düzeltmenin test edilip d
 |---|---|---|
 | PD-01 / P0 | NextProject kaynak tipleri, sürümlü aktarım ve proje seçimi. | Doğru ihtiyaç gelir; eski/yabancı/yetkisiz proje reddedilir. |
 | PD-02 / P0 | Proje kimliğiyle kanonik GitHub analiz dosyası ve indeks. | Tek dosya/PR, tekrarda mükerrer yok; eski sürüm yazımı çakışır. |
-| PD-03 / P0 | 12 rolün kalıcı sırası ve kanıt geçersizleştirme. | Analistle başlar; hata/kesinti/iptal ve öz inceleme retleri kanıtlanır. |
+| PD-03 / P0 | 12 rolün kalıcı sırası ve kanıt geçersizleştirme. | Orkestratör → Analist sırası, HCTA/Konsey kapısı, katkı sürekliliği ve hata/kesinti/öz inceleme retleri kanıtlanır. |
 | PD-04 / P0 | Gerçek hedef depo sürümü ve kontrollü yayıncı. | Gerçek tabana diff; eski içerik korunur; yetkisiz depo/yol/push reddedilir. |
 | PD-05 / P1 | Güvenilir test ve yerel dağıtım. | Tam imaj, gerçek NextLife görevi, hata durumunda geri dönüş. |
 | PD-06 / P1 | NextLog/NextSupport geliştirme gelen kutusu. | Aynı hata tek iş; sahte/tekrar/kendi ürettiği olay yeni iş açmaz. |

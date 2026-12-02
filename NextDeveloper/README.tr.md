@@ -8,7 +8,7 @@ Yalnız planlama; her uygulama ayrı insan yetkisiyle. ND-00 gözlenen temel ve 
 
 ## 2026-12-02 — projeden başlayan fabrika
 
-[ND-P02 analizi ve uygulama sırası](PROJECT-DRIVEN-FACTORY.tr.md): NextProject’ten ihtiyaç aktarımı, analizden başlayan 12 rol, proje kimliğiyle analiz dosyası, gerçek ürün deposu, yerel Docker/NextLife denetimi ve NextLog/NextSupport kaynaklı geliştirme. Çalışan parçalar ve eksikler ayrıdır. [Proje analiz şablonu](PROJECT-ANALYSIS.template.md).
+[ND-P02 analizi ve uygulama sırası](PROJECT-DRIVEN-FACTORY.tr.md): NextProject’ten ihtiyaç aktarımı, Orkestratör → Analist ile başlayan 12 rol, proje kimliğiyle analiz dosyası, gerçek ürün deposu, yerel Docker/NextLife denetimi ve NextLog/NextSupport kaynaklı geliştirme. Çalışan parçalar ve eksikler ayrıdır. [Proje analiz şablonu](PROJECT-ANALYSIS.template.md).
 
 
 ## Kaynak belgedeki bağlantılar

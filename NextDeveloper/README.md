@@ -8,7 +8,7 @@ Implementation repository: [NextDeveloper](https://github.com/human-centered-com
 
 ## 2026-12-02 — project-driven factory
 
-[ND-P02 analysis and delivery backlog](PROJECT-DRIVEN-FACTORY.md) defines NextProject intake, twelve ordered roles, project-ID Markdown analysis, actual target-repository delivery, local Docker/NextLife acceptance and NextLog/NextSupport maintenance. Current source evidence and unimplemented adapters are explicit. [Per-project analysis template](PROJECT-ANALYSIS.template.md).
+[ND-P02 analysis and delivery backlog](PROJECT-DRIVEN-FACTORY.md) defines NextProject intake, twelve ordered roles (Orchestrator first, Analyst first specialist), project-ID Markdown analysis, actual target-repository delivery, local Docker/NextLife acceptance and NextLog/NextSupport maintenance. Current source evidence and unimplemented adapters are explicit. [Per-project analysis template](PROJECT-ANALYSIS.template.md).
 
 
 ## Founder priority decision — 2026-12-01
