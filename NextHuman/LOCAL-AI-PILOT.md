@@ -65,3 +65,7 @@ See [implementation backlog](IMPLEMENTATION-BACKLOG.md) for 14 planned tasks, de
 ## Factory-first sequencing clarification
 
 The founder subsequently prioritized NextDeveloper: see [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md). This NextHuman pilot follows its independently tested minimum factory (Gate FA), then the human-value modules integrate under independent review. Technology choices and NH-P02 acceptance remain unchanged.
+
+## 2026-12-02 — confirmed cross-platform direction and reported hardware update
+
+See [NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md): founder reports Intel i9-10910 (10c/20t), 128 GB RAM, AMD 5700 XT 16 GB VRAM, approximately 228 GB free SSD; OS and runtime compatibility, VM allocation and throughput still require measurement. CPU-only container baseline and optional native API acceleration remain; Qwen3-8B remains the first manageable model. Server hardware unknown. Factory-first remains unchanged. No benchmark or deployment performed.
