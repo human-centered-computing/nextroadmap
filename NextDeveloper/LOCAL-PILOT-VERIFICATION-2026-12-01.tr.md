@@ -78,3 +78,23 @@ Beş uygulama/yapılandırma deposunun tamamı `repository_guard.py` taramasınd
   - Kimlik doğrulamalı ZIP indirme (`GET /api/v1/tasks/task-c9f7bf5a-45cc-411d-bed5-c063008e7e06/runs/run-7c37dad1-0e4/bundle.zip`): **HTTP 200**, `5.9 kB`.
   - Üretilen dosyaların kimlik-bilgisiz izole geçici dizinde doğrulanması: `python3 -m unittest discover -s tests -v` -> **`Ran 14 tests in 0.754s — OK`**.
   - **Doğrulanan güvenlik sınırı (fail-closed)**: `hcc-nextdeveloper-api-1` içinde `ND_EXECUTE_GENERATED_TESTS` varsayılan olarak `false` olduğundan, API konteyneri AI tarafından üretilen test kodunu kendi ortamında çalıştırmayı reddetti ve 2 sınırlı tur sonunda güvenli biçimde `BLOCKED` durumuna yükseltti. Hat içi otomatik test çalıştırma için sıradaki doğru güvenlik adımı kimlik-bilgisiz, ağsız (`network_mode: none`) izole test koşucu (runner) konteyneridir.
+
+
+## 8. Kimlik-Bilgisiz Ağsız Test Runner ve Tek Tuşla Uçtan Uca Canlı Yazılım Üretimi (2026-12-02)
+
+- **Commit'ler**:
+  - `nextdeveloper` (`fix/codex-cli-bridge-reasoning-effort`): `5f56b6deb7f9103176964ead85d107d4a289df4d` (kimlik-bilgisiz `runner/test_runner.py` + sabitlenmiş `runner/Dockerfile`, `RemoteTestRunnerClient.java`, arayüzde akıllı canlı sağlayıcı varsayılanları, ilerleme göstergesi, üretilen dosya etiketleri ve `300 sn` zaman aşımı; `34/34` Maven, `4/4` `test_runner_service.py`, `5/5` `test_cli_bridge.py`, `9/9` `test_repository_guard.py`, `repository_guard.py`: `0` bulgu).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `afc47d10782be63b2b9c3635fe99012f4a551ff9` (`internal: true` `runner_net` üzerinde `read_only`, `cap_drop: ALL`, `no-new-privileges`, `pids_limit: 64`, `mem_limit: 256m`, sıfır gizli bilgiyle sertleştirilmiş `test-runner` konteyneri ve `/nextdeveloper/` gateway `300 sn` zaman aşımı; `repository_guard.py`: `0` bulgu).
+- **Test Runner İzolasyon Kanıtı (`hcc-nextdeveloper-test-runner-1`)**:
+  - `db:5432` (`gaierror`), `host.docker.internal:8215` (`gaierror`) ve dış internet `1.1.1.1:443` (`OSError`) erişimleri kapalı; çocuk test süreçleri yalnızca temizlenmiş asgari ortam değişkenleri alır.
+  - `GET /api/v1/integrations/status`: `isolatedTestRunner.status=UP`, `credentialFree=true`.
+- **Tam Uçtan Uca Canlı Üretim (`https://nextlife.harran.edu.tr/nextdeveloper/`)**:
+  - Görev: `task-14179130-9db6-4156-9465-238c8c8af874` (*Harran Campus Study Room Scheduler v2*, `INTERNAL`).
+  - Akıllı varsayılanlar Üretici=`codex-cli`, Bağımsız İnceleyici=`local-llm`, Azami Tur=`2` olarak otomatik seçildi.
+  - Tek tıkla `▶ Fabrikayı Çalıştır` `1/2` turda tamamlandı (`HTTP 200`, `run-9a234aca-3b6`, commit `f7522a06c8079ee46179ed3718b3920d07b48059`, dal `nd/task-14179130-9db6-4156-9465-238c8c8af874-run-9a23`):
+    - Üretilen dosyalar: `README.md`, `src/scheduler.py`, `tests/test_scheduler.py`
+    - `AUTOMATED_TESTS: PASSED` (`hcc-nextdeveloper-test-runner-1` içinde): `$ python3 -m unittest discover -s tests -v` -> **`Ran 11 tests in 2.727s — OK`**
+    - `SECURITY_CHECK: PASSED`: kesin commit `f7522a06c8079ee46179ed3718b3920d07b48059` üzerinde `0` bulgu
+    - `[local-llm/Qwen3-8B-Q4_K_M.gguf]` bağımsız teknik incelemesi kaydedildi
+    - Görev otomatik onaylanmadan **`INDEPENDENT_REVIEW`** (`READY_FOR_HUMAN_APPROVAL`) aşamasında durdu
+    - `Proje ZIP dosyasını indir` (`bundle.zip`): **HTTP 200** (`application/zip`, `5.972` bayt).

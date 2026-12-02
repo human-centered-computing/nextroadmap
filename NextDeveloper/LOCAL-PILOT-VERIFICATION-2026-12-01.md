@@ -96,3 +96,23 @@ All five implementation/configuration repositories passed `nextdeveloper/securit
   - Authenticated ZIP artifact download (`GET /api/v1/tasks/task-c9f7bf5a-45cc-411d-bed5-c063008e7e06/runs/run-7c37dad1-0e4/bundle.zip`): **HTTP 200**, `5.9 kB`.
   - Credential-free isolated verification of the persisted generated files: `python3 -m unittest discover -s tests -v` -> **`Ran 14 tests in 0.754s — OK`**.
   - **Fail-closed security boundary verified**: Inside `hcc-nextdeveloper-api-1`, `ND_EXECUTE_GENERATED_TESTS` defaults to `false` (`Generated tests require a disposable credential-free runner; execution disabled by default`), so the orchestrator refused to execute AI-generated code in the credential-bearing API container and safely escalated the task to `BLOCKED` after 2 bounded rounds without auto-approving. A dedicated credential-free, network-isolated test runner container is the proper next security step for automatic in-pipeline execution.
+
+
+## 8. Credential-Free Network-Isolated Test Runner & Complete Single-Click E2E Software Production (2026-12-02)
+
+- **Commits**:
+  - `nextdeveloper` (`fix/codex-cli-bridge-reasoning-effort`): `5f56b6deb7f9103176964ead85d107d4a289df4d` (adds credential-free `runner/test_runner.py` + pinned `runner/Dockerfile`, `RemoteTestRunnerClient.java`, smart live provider defaults in `ui/public/app.js`, progress indicator, produced file chips, and `300s` timeouts; `34/34` Maven tests, `4/4` `test_runner_service.py`, `5/5` `test_cli_bridge.py`, `9/9` `test_repository_guard.py`, `repository_guard.py`: `0` findings).
+  - `nextconfig` (`feat/harran-factory-oversight-pilot`): `afc47d10782be63b2b9c3635fe99012f4a551ff9` (adds hardened `test-runner` container on `internal: true` `runner_net` with `read_only`, `cap_drop: ALL`, `no-new-privileges`, `pids_limit: 64`, `mem_limit: 256m`, zero secrets; raises `/nextdeveloper/` gateway timeout to `300s`; `repository_guard.py`: `0` findings).
+- **Runner Isolation Verified (`hcc-nextdeveloper-test-runner-1`)**:
+  - Blocked from `db:5432` (`gaierror`), `host.docker.internal:8215` (`gaierror`), and external `1.1.1.1:443` (`OSError`); child test processes receive scrubbed minimal environment only.
+  - `GET /api/v1/integrations/status`: `isolatedTestRunner.status=UP`, `credentialFree=true`.
+- **Complete Live End-to-End Run (`https://nextlife.harran.edu.tr/nextdeveloper/`)**:
+  - Task: `task-14179130-9db6-4156-9465-238c8c8af874` (*Harran Campus Study Room Scheduler v2*, `INTERNAL`).
+  - Smart defaults auto-selected Producer=`codex-cli`, Independent Reviewer=`local-llm`, Max Rounds=`2`.
+  - Single-click `▶ Fabrikayı Çalıştır` completed `1/2` rounds (`HTTP 200`, `run-9a234aca-3b6`, commit `f7522a06c8079ee46179ed3718b3920d07b48059`, branch `nd/task-14179130-9db6-4156-9465-238c8c8af874-run-9a23`):
+    - Produced files: `README.md`, `src/scheduler.py`, `tests/test_scheduler.py`
+    - `AUTOMATED_TESTS: PASSED` inside `hcc-nextdeveloper-test-runner-1`: `$ python3 -m unittest discover -s tests -v` -> **`Ran 11 tests in 2.727s — OK`**
+    - `SECURITY_CHECK: PASSED`: `0` findings on exact commit `f7522a06c8079ee46179ed3718b3920d07b48059`
+    - Independent Technical Review by `[local-llm/Qwen3-8B-Q4_K_M.gguf]` recorded
+    - Task halted cleanly at **`INDEPENDENT_REVIEW`** (`READY_FOR_HUMAN_APPROVAL`, never auto-approved)
+    - `GET /api/v1/tasks/task-14179130-9db6-4156-9465-238c8c8af874/runs/run-9a234aca-3b6/bundle.zip`: **HTTP 200** (`application/zip`, `5,972` bytes).
