@@ -48,3 +48,7 @@ Güvenilmeyen geri bildirim/ek/iç not araç kullanımı veya dış veri aktarı
 ## 2026-12-01 — NH-P01
 
 ChatGPT/Codex, Gemini ve yerel llama.cpp/Qwen erişimi ortak NextAI sözleşmesinde değiştirilebilir sağlayıcılar olarak planlanır. Masaüstü uygulama erişimi otomatik API yetkisi değildir. NextHuman bağımsız denetim politikalarını ve raporlarını korur. Compose profilleri ve isteğe bağlı AnythingLLM için [NH-P01](../NextHuman/LOCAL-AI-PILOT.tr.md). Mevcut Core ve adaylar korunur; uygulama yetkisi verilmez.
+
+## 02.12.2026 — Docker öncelikli sağlayıcı altyapısı
+
+[NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.tr.md): NextAI ortak sağlayıcı bağımsız API'dir; Intel iMac 128 GB RAM ve AMD 16 GB VRAM bildirilmiş, Docker CPU varsayılan; native Metal yalnız doğrulanırsa API istisnası. Model, RAG, belge ve izole Jupyter adayları merkezi analizde; NH-P01 Qwen3-8B ilk benchmark korunur. Sunucu envanteri ve lisans incelemesi bekliyor; model bağlantısı açılmadı, izinsiz bulut fallback yok.
