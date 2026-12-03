@@ -48,3 +48,12 @@ Implementation moves the existing Angular 21 operational screens into `nextdesig
 One verified OCI image supplies eight frontend deployments: NextLife, NextRole, NextLog, NextSupport, NextVoice, NextDeveloper, NextContribution and NextLedger. Other Angular application pages are included in the portal image. GitHub Actions tests/publishes the central image; the optional trusted deployment runner applies an immutable image digest using NextConfig's UI-only release/rollback script.
 
 Source implementation is prepared. Activation requires the first published image, a configured Docker-capable deployment runner and live checks. Do not report the automation as active until a deployment run and runtime version checks have succeeded. External open-source product themes need separate adapters.
+
+
+### 2026-12-03 — Complete application design pass
+
+Browser audit of 18 portal/module pages found the new Angular shell active, with old inner surfaces in NextLog/NextRole/NextSupport and legacy standalone shells in NextDeveloper, NextContribution and NextLedger. NextHuman remains a placeholder; this design work does not implement its planned business features. NextCode uses Forgejo.
+
+The follow-up introduces a shared application surface layer, readable neutral page headers, consistent cards/inputs/tabs/tables and responsive layouts. The three standalone applications adopt the common shell through a DOM adapter preserving all existing form/element IDs and application handlers; shared theme preferences use validated values. A Forgejo adapter changes presentation through its custom header without replacing repository views. The generic prototype banner is off by default; application-specific pilot and governance notices remain.
+
+The local update command now builds once and updates all active frontend consumers, including the independently deployed ledger UI, followed by a NextCode theme-only update. Runtime deployment and live post-deployment checks remain pending while the editing session cannot access Docker.
