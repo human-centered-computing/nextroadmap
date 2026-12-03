@@ -136,3 +136,27 @@ Expected benefit: fast access to recent information without leaving current work
 | R04-T5 | User changes/reset preferences or changes language | Settings persist, reset only on explicit action, remain understandable and accessibly operable; the user can correct suggestions. |
 
 Evaluate using R03: compare perceived control, irrelevant-notice rate, avoidable interruptions, time to manage settings and missed important actions before/after a permission-reviewed pilot. Improvement must not come at the cost of inaccessible essential information or compulsory profiling. No measured outcome or runtime implementation is claimed.
+
+
+## 2026-12-03 — evaluation feedback via NextSupport (clarifies R03)
+
+- Requirement ID: NNOT-A01-R05. Source: user instruction/question on 2026-12-03 that evaluations of the existing system are collected through [NextSupport](https://nextlife.harran.edu.tr/nextsupport).
+- Status: proposed, AI-assisted; independent review and separate implementation authorization pending. This dated clarification supersedes R03's proposed direct NextVoice collection route for **existing software/module evaluation**, while preserving its human-benefit measures and prior history.
+- Evidence: [NextSupport product documentation](https://github.com/human-centered-computing/nextsupport/blob/main/README.md) (observed blob SHA `34feee198544d191a0999e2fc5859f86cb2846b7`) describes an independent authenticated support-ticket service, API and UI; its documented local validation is not proof of this proposed measurement integration. The current evaluation intake role is user-reported; no live intake or structured satisfaction API has been tested here.
+
+### Ownership and flow
+
+- NextSupport is the single intake for user evaluations of current software experience, including NextNotify usefulness, timing, missing or unnecessary notices, customization, accessibility, problems and improvement suggestions. Reuse existing categories/forms or propose a minimal module-specific category and optional short survey only after checking the existing support schema. Any feedback entry point in NextNotify should lead to or submit through the authorized NextSupport workflow, preselecting the module and optionally safe context with user consent; do not create a second feedback database.
+- NextVoice retains its broader institutional feedback and human-impact data role; it does not duplicate NextSupport's software evaluation intake. Any future cross-module linkage must preserve provenance and avoid double counting.
+- NextNotify supplies privacy-minimized operational aggregates (target-open success, duplicate/failed deliveries, relevant navigation measures under approved pilot conditions); opening a notification is not satisfaction or task completion. NextSupport supplies appropriately authorized evaluation aggregates and qualitative issues; differentiate self-selected support reports from representative voluntary pilot feedback.
+- NextResult combines these distinct evidence streams into anonymized before/after human-benefit evaluation; include denominators, response bias, time window, accessibility and adverse effects. NextHuman may review methodology, tradeoffs and harms; NextDeveloper uses actionable findings for improvement and testing, and the responsible human/NextCouncil reviews decisions. No individual-level performance ranking or compulsory satisfaction prompts.
+- For R04, include optional NextSupport questions such as: Did this alert help you reach the right information? Was it timely? Could you control when/how to receive it? Were unnecessary alerts reduced? Did you miss an important notice? Keep text feedback optional and independently accessible; no continuous individual monitoring. No raw private notifications or identity data should enter public reports.
+
+### Acceptance criteria (proposed; not executed)
+
+- R05-T1: A user selects feedback from NextNotify and reaches NextSupport with NextNotify selected; can submit or cancel, and no duplicate evaluation record is created.
+- R05-T2: Existing software-related feedback is routed to NextSupport with module/category attribution; unrelated institutional feedback retains the appropriate NextVoice workflow.
+- R05-T3: Authorized aggregated support feedback and operational evidence can be distinguished in a NextResult report without duplicating records, leaking private details, or treating complaint counts as population-wide satisfaction.
+- R05-T4: A recurring problem is traceable to a reviewable improvement item; a later comparable evaluation checks whether the change actually improved people's experience.
+
+Expected benefit: one familiar feedback channel for existing software, less reporting friction and more defensible human-impact evidence. This is a design clarification, not demonstrated integration or human benefit.
