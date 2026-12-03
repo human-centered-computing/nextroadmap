@@ -63,3 +63,7 @@ Kaynaklar ve ayrıntılı kabul ölçütleri [İngilizce ana planda](LOCAL-AI-PI
 ## Ortak çalışma motoru sahipliği (01.12.2026)
 
 Ortak yerel model/motor (llama.cpp üzerinden Qwen3-8B) ve harici sağlayıcı adaptörleri NextHuman değil NextAI sorumluluğundadır. NextHuman kendi politika/kanıt/rapor verileri ve kimlik bilgileriyle ayrı Docker Compose değerlendirme servisi olarak çalışır, kapsamı sınırlı sürümlü NextAI API'sini kullanır. İsteğe bağlı AnythingLLM değiştirilebilir arayüz/bilgi erişimi aracıdır, denetim yetkisi değildir. NH-P02-03 NextAI çalışma motoru Compose'u ve NextHuman değerlendirme Compose'u arasında bölünür; özgün güvenlik ve yeniden üretilebilirlik ölçütleri ikisine de uygulanır. NH-P02-04 ortak CPU motorunu ölçer; NextHuman'a özgü kalite kapıları değişmez. Daha önce doğrulanmış NextAI bileşenleri çoğaltılmadan kullanılır. FA kapısı önceliğini, bağımsız inceleme, aktör ayrımı ve kanıt zorunluluğu geçerliliğini korur. Bkz. [NextAI](../NextAI/ANALYSIS.tr.md) ve [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md). Uygulama yetkisi verilmemektedir.
+
+## 02.12.2026 — taşınabilir kurulum ve donanım güncellemesi
+
+[NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.tr.md): kurucu iMac i9-10910 (10/20), 128 GB RAM, AMD 5700 XT 16 GB VRAM, yaklaşık 228 GB boş SSD bildirdi. OS/runtime, Docker VM kaynakları ve hız ölçümleri henüz doğrulanmadı. CPU Docker varsayılan, native GPU yalnız doğrulanırsa API istisnası; Qwen3-8B ilk model ve factory-first sırası korunur. Sunucu kapasitesi doğrulanmadı; kurulum veya benchmark yapılmadı.

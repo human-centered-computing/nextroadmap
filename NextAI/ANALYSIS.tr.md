@@ -35,6 +35,15 @@ NextDeveloper insan/yapay zekâ yazılım üretimi ve güvenli çalışma ortam�
 
 **Sonuç:** Eski kararlar ve mevcut Core korunarak tüm sistemin ortak AI katmanı tanımlanmıştır. Yalnız analiz; hiçbir model indirilmedi, sağlayıcı seçilmedi, hizmet/abonelik açılmadı, kod/izin/kurulum değişmedi; çalışma ve fayda doğrulanmadı.
 
+## 01.12.2026 — NV-A02 sorumlu geri bildirim otomasyonu
+
+[NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md), merkez/temsilci desteğinden açıkça devredilmiş düşük riskli rutin otomasyona geçişi planlar; insanın sorumluluk, etik, istisna ve iyileştirmeye odaklanmasını amaçlar. Ortak NextAI API'si, kurum onaylı NextConfig politikası ve hedef modüllerde aktör/işlem/kaynak kontrolleri kullanılır. Önce sınıflandırma, benzer kayıt, birim/proje önerisi ve kaynaklı taslaklar; sonra doğruluk, fayda, inceleme yükü, itiraz, maliyet ve zarar ölçümlerine göre sınırlı yürütme değerlendirilir.
+
+Güvenilmeyen geri bildirim/ek/iç not araç kullanımı veya dış veri aktarımı yetkisi vermez. Hak/güvenlik riski, hassasiyet, belirsizlik, itiraz ve politika hataları sorumlu insana yükseltilir. Model yetki veremez, proje bütçesi/başlangıcını onaylayamaz, kullanıcı kapatma onayını taklit edemez, kullanıcı adına puan üretemez veya kendi faydasını doğrulayamaz. Rutin işlemlerde örneklem denetimi, insanın durdurma/değiştirme yetkisi, manuel geri dönüş ve bağımsız sonuç incelemesi gerekir. Kaynak/model/politika sürümü ve insan/AI/karma yöntem izlenir. Bu belge sağlayıcı, sayısal otonomi eşiği veya otomatik canlı işletim yetkisi değildir; ortak katman ve NextDeveloper geçiş sınırları korunur.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
 
 ## 2026-12-01 — NH-P01
 
@@ -49,3 +58,7 @@ NextAI model/sağlayıcı kaydı, çıkarım, yetenek bazlı yönlendirme, polit
 Sıralama: NextDeveloper ND-01 sahte adaptörlerle korunur. Asgari NextAI sözleşmesi/sağlayıcı servisi daha sonraki gerçek sağlayıcılı fabrika adımlarını destekler; ilk sentetik pilot ses veya canlı sağlayıcıya bağımlı değildir. Uyumluluk testleriyle tek sağlayıcı sözleşmesinde birleşilir. FA kapısından sonra NextHuman bağımsız bağlanır; ardından katkı ve sonuç servisleri gelir. Uygulama veya dağıtım yetkisi verilmemektedir.
 
 NextDeveloper Analist aynı kalıcı görüşmede yazılı ve isteğe bağlı çift yönlü sesli etkileşimi destekler: yazılı/yazıya çevrilen girdi, okunabilir/sesli yanıt. NextAI değiştirilebilir ses yeteneklerini sağlar; ses motoru, lisans, dil kalitesi, mahremiyet ve donanım uygunluğu ayrıca değerlendirilecektir. Varsayılan olarak ses kaydı saklanmaz; transkript düzeltme, açık rıza, iptal, yalnız yazılı devam ve erişilebilirlik sağlanır. Kanonik kayıt sürümlü yazılı analizdir; sesli ifade otomatik onay değildir. Analiz ile gerçekleşen yazılımın uyum kontrolü için [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md).
+
+## 02.12.2026 — Docker öncelikli sağlayıcı altyapısı
+
+[NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.tr.md): NextAI ortak sağlayıcı bağımsız API'dir; Intel iMac 128 GB RAM ve AMD 16 GB VRAM bildirilmiş, Docker CPU varsayılan; native Metal yalnız doğrulanırsa API istisnası. Model, RAG, belge ve izole Jupyter adayları merkezi analizde; NH-P01 Qwen3-8B ilk benchmark korunur. Sunucu envanteri ve lisans incelemesi bekliyor; model bağlantısı açılmadı, izinsiz bulut fallback yok.

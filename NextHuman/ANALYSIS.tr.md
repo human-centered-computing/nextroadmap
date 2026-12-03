@@ -65,3 +65,7 @@ Kurucu bağımsız NextHuman yapısını ve temel kişi profillerinin NextID iç
 ## 2026-12-01 — NH-P01
 
 NextHuman, iMac ve sunucu için aynı sürümlenmiş Docker Compose sözleşmesi ve donanım profilleriyle planlanır. Başlangıç motoru llama.cpp, model Qwen3-8B-GGUF Q4_K_M, isteğe bağlı arayüz AnythingLLM. Model ve motor değiştirilebilir; NextAI ve NextHumanAI sınırları korunur. Üç sağlayıcı, denetim, GPU kısıtı ve kabul ölçütleri [NH-P01 pilotunda](LOCAL-AI-PILOT.tr.md). Uygulama veya dağıtım yetkisi değildir.
+
+## 2026-12-01 — NC-NH-01: NextCouncil’ın yapay zekâ sistemi
+
+Kurucu, NextHuman’ın NextCouncil çalışmalarında kullanılan insan merkezli yapay zekâ sistemi olduğunu belirledi. Bağımsız mimarisi ve uzman NextHumanAI yöntemi, ortak NextAI altyapısından ayrıdır. Üretilen tüm denetim raporları NextCouncil vakalarında tutulur; analiz, geliştirme ve dağıtım sonrası bulgular yetkili insan kurul üyelerine sunulan tek bir sürümlenmiş, kanıt bağlantılı raporda toplanır. Kurulun kendi nihai raporu ve kararı, aynı çalışma alanında yapay zekâ bulgularından ayrı kaydedilir. Yapay zekâ onay yetkisine sahip değildir; ilk aşamadaki yalnız raporlama kapsamı, bağımsız doğrulama ve ayrı uygulama yetkisi korunur. Bkz. [NC-NH-01](../NextCouncil/ANALYSIS.md).

@@ -66,6 +66,15 @@ Use existing compliant Open WebUI as optional separately identified interface if
 
 This is a documentation consolidation only. Existing source, past conversation decisions and current configuration references retained. No build, model download, provider subscription, tool activation, production data processing, permission change, migration, deployment or measured benefit is claimed.
 
+## 2026-12-01 — NV-A02 accountable feedback automation
+
+[NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.md) proposes progressing from Center/representative assistance to explicitly delegated low-risk routine automation, so humans focus on accountability, ethics, exceptions and improvement. Use the shared NextAI API, institution-approved NextConfig policy and actor/action/resource checks in target modules. Start with classification, related cases, unit/project suggestions and source-linked drafts; validate correctness, benefit, review burden, appeals, cost and harms before delegated execution.
+
+Untrusted feedback/attachments/internal notes cannot authorize tools or provider egress. High-risk/rights/safety/sensitive or uncertain cases, objections and policy failures escalate to designated humans. Models cannot grant permissions, authorize project budgets/launch, counterfeit owner closure consent, submit owner ratings or approve their own human-benefit evidence. Support sampling audit for routine delegated work, human stop/override, safe manual fallback and independent outcome evaluation. Record safe source/model/policy revisions and human/AI/hybrid method. No provider, numerical autonomy threshold or automatic operational deployment is authorized by this documentation update; existing common-layer and NextDeveloper transition boundaries remain.
+
+## 2026-12-01 — authorized local implementation
+
+[Delivered pilot, source revisions and executed evidence](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
 
 ## 2026-12-01 — NH-P01
 
@@ -80,3 +89,7 @@ NextAI owns model/provider registry, inference, capability routing, configurable
 Sequence: preserve NextDeveloper ND-01 with mocks; minimal NextAI contract/provider service supports later real-provider factory milestones, without making the first synthetic pilot dependent on live providers or voice. NextAI and NextDeveloper must converge on one provider contract through compatibility tests. After Gate FA, NextHuman attaches independently and later contribution and result services. No implementation or deployment authorization.
 
 NextDeveloper's Analyst supports both text and optional two-way speech in the same persistent conversation, with typed/transcribed input and readable/spoken responses. NextAI supplies replaceable speech capabilities; exact speech engines, licenses, language quality, privacy and hardware feasibility remain to be evaluated. No audio retention by default; authorized transcript correction, explicit consent, cancellation, text-only fallback and inaccessible/unavailable-device handling. Written, versioned analysis is canonical and voice never implies approval. See [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md) for the evolving analysis/implementation consistency gate.
+
+## 2026-12-02 — Docker-first provider infrastructure
+
+See [NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md). NextAI remains the common provider-neutral API, not a model engine or generic chat clone. CPU container inference is the baseline on the reported Intel iMac (128 GB RAM, AMD 16 GB VRAM); native Metal is an optional tested API provider, not a Docker GPU assumption. Candidate runtimes, model sizes/context/licenses, RAG and isolated Jupyter analysis are evaluated progressively; preserve Qwen3-8B NH-P01 baseline and earlier deferred model-connection scope. No mandatory extra gateway/UI or unauthorized cloud fallback. Reported hardware, server gaps, restricted Open WebUI/3B licensing and benchmark gates are documented centrally. No installation or provider activation.

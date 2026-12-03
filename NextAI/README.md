@@ -16,3 +16,11 @@
 
 ## Shared infrastructure and Analyst conversation
 See [2026-12-01 architecture supplement](ANALYSIS.md) and [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md): NextAI owns reusable text/voice and local inference services; independently containerized modules consume versioned APIs. The Analyst owns written and spoken requirement discussions and versioned analysis in NextDeveloper.
+
+## 2026-12-01 — NextVoice lifecycle dependency
+
+[Response, transformation, closure/usefulness and AI analysis](../NextVoice/LIFECYCLE-AND-BENEFIT.md) supplements this module's proposed contracts and acceptance. New integration/automation is not implemented; see the dated analysis supplement.
+
+## 2026-12-01 — authorized local implementation
+
+[Delivered pilot, source revisions and executed evidence](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.

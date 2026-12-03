@@ -33,6 +33,7 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 | NextContribution | [التحقق من المساهمات وسلسلة الكتل](NextContribution/README.md) |
 | NextAudit | [التحقق المستقل](NextAudit/README.md) |
 | NextResult | [تقييم المنفعة البشرية](NextResult/README.md) |
+| NextSupport | [التقييم المشترك المتمحور حول الإنسان للبرمجيات القائمة؛ NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [الحوكمة المستقلة والإشراف على المنفعة (مخطط)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [سير المراجعة والقرار الرقمي (مقترح)](NextCouncil/README.md) |
 
@@ -88,7 +89,7 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### مساحات عمل NextLife (31)
+### مساحات عمل NextLife (34)
 
 - [NextConfig](NextConfig/ANALYSIS.md) — [مساحة خاصة مستقلة لإعدادات المؤسسات](https://github.com/human-centered-computing/nextconfig)
 - [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
@@ -120,10 +121,22 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
 - [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
-- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextPerson](NextPerson/ANALYSIS.md) — مركز مستقل يجمع جميع معلومات الشخص من المصادر المصرح بها؛ الوصول الذاتي والمنشأ والتصحيح. · [next-person](https://github.com/human-centered-computing/next-person)
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
 
 
 جميع الخيارات تحتاج تحققاً من الإصدار والترخيص وتقييماً مستقلاً. تظل خرائط المشاريع الأصلية مرجع المراحل المعتمدة؛ التحليل يكملها دون استبدال صامت للقرارات.
+
+## 2026-12-01
+
+تم تحديث حالة NextOrg وNextVoice وعناوين الوحدات المشتركة. تبقى القرارات السابقة محفوظة والمراجعة المستقلة والنشر الإنتاجي قيد الانتظار.
+
+[NextOrg](NextOrg/README.ar.md) · [NextVoice](NextVoice/README.ar.md) · [NLF-A03: canonical routing and tested local status](NextLife-Framework/MODULE-ROUTING.md)
+
+AI-assisted translation; human language review pending.
+
+## 2026-12-01 — analysis and code evidence
+
+[Stage-by-stage canonical working rule](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01): consult the existing analysis at each stage, record changed decisions and exact source/test evidence, distinguish implementation from independent acceptance/release, and improve analysis/code from the results. [NextRole evidence](NextRole/DELIVERY-EVIDENCE.md). No credentials or identifiable user-role records are included.

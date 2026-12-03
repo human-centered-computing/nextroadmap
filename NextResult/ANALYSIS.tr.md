@@ -58,6 +58,31 @@ NextResult değerlendirmeyi yönetir; geri bildirim, görev, proje teslimatı, m
 
 **Sonraki adım:** Etkilenen insanlar ve yetkin inceleyicilerle gösterge kataloğu, kanıt gücü ölçütleri, rol matrisi, korumalı şema, entegrasyon/yayın sözleşmeleri, yöntem ve pilot eşikleri belirlenir. Spring Boot/PostgreSQL aday seçenek olarak kalır; sürüm/lisans, gizlilik/güvenlik incelenmelidir. Bağımsız inceleyici ve uygulama sahibi henüz belirlenmedi. Yapay zekâ destekli dokümantasyon; kurucu dört ilke ve roadmap değişikliklerini 29.11.2026 tarihinde onayladı.
 
+## 01.12.2026 — NV-A02 kapatma sonrası fayda beyanı
+
+[NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md), kullanıcı onaylı kapatma ile ayrı, sürümlü 1–10 tam sayı fayda beyanı önerir. Başkası adına açılmış kayıtta da hak sahibi yanıtlar; merkez, temsilci veya AI vekâleten puan veremez. Puan vermeme, değerlendirememe, bekleyen ve yanıtsız durumlar ayrıdır; 0 veya 10 olarak doldurulmaz. Kapatma onayı ile puan birbirine koşul olmaz.
+
+Beyanın kaynağı NextVoice'tur. NextResult; amaçla sınırlı kurum/kayıt/değerlendirme/çözüm sürümü, ölçek sürümü, yöntem/zaman ve puan veya puanlamama nedenini alır. Düzeltme, geri çekme ve saklama/silme politikaları yansıtılır; gereksiz kimlik/iletişim ve iç notlar aktarılmaz. Projeler aynı değerlendirmeye referans verir; insan veya kanıt mükerrer sayılmaz. Puan öz bildirilen yarardır; nedensel veya bağımsız doğrulanmış fayda değildir. Başlangıç durumu, sorun tekrarı, gerçek sonuçlar, zarar, belirsizlik ve bağımsız incelemeyle birlikte değerlendirilir; dağılım, yanıt oranı ve eksik veri gösterilir. İnsan/AI/karma yöntem bağlamdır, kendi başarısını onaylama değildir. Bu planlanan veri sözleşmesidir; puan toplandığı veya yeni puanlama algoritması doğrulandığı iddia edilmez. NR-01 ve önceki kanıt standartları korunur.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
+
 ## 01.12.2026 öncelik ve denetim
 
 [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) ile NextResult, çalışan NextDeveloper ve doğrulanmış bağımsız NextHuman sonrasında bağlanır. Gerçekleşen fayda/sonuç kanıtları NextResult'a aittir; NextHuman süreci ve sonucu, hakları, zarar ve belirsizlikleri bağımsız değerlendirir. Ölçümün veya insan kararının yerine geçmez. Önceki NR planları korunur; yalnız planlama.
+
+
+## 03.12.2026 — Mevcut yazılımların değerlendirilmesi
+
+[NSUP-A01](../NextSupport/ANALYSIS.md) kapsamında NextSupport, mevcut yazılımlara ilişkin gönüllü kullanıcı deneyimi değerlendirmesinin ortak giriş noktasıdır; NextVoice ve NextVote mevcut kurumsal/toplumsal katılım görevlerini korur. NextResult, yetkili toplulaştırılmış değerlendirmeler ile teknik ve bağımsız kanıtları ayrı tutarak önce/sonra karşılaştırması yapar. Ölçüm sürümü, yanıt sayısı/oranı, eksik yanıtlar, örneklem yanlılığı, erişilebilirlik ve zararlar belirtilir. Kayıt kapanması ya da puan tek başına insan faydası kanıtı değildir; kişisel performans sıralaması yapılmaz. NextNotify önerilen pilottur. Önceki NR planları ve NextVoice fayda beyanı ölçeği değişmez. Yapay zekâ destekli analiz; bağımsız inceleme ve uygulama yetkisi bekleniyor.
+
+
+## 03.12.2026 — Değerlendirme nesnelerinin ayrımı
+
+[NSUP-R06](../NextSupport/ANALYSIS.md) uyarınca NextSupport sistemin kullanımı için destek, yazılım deneyimi ve teknik destek deneyimini (birbirinden ayrı) değerlendirir. NextVoice ise gönderilen geri bildirime verilen ilgili cevap/çözümün faydasını değerlendirir (NV-A02 kapsamında gönüllü mevcut 1–10 beyanı; kapatma onayından bağımsız). NextResult, bu farklı ölçümleri ve bağımsız gerçek sonuç kanıtını kaynak, nesne, sürüm, ölçek, örneklem ve eksik yanıtlarıyla ayrı tutar. Puanlar tek bir skor olarak birleştirilmez; destek kaydının kapanması kurumsal geri bildirim çözümü veya doğrulanmış insan faydası anlamına gelmez. Yalnızca analiz güncellemesi.
+
+
+## 03.12.2026 — Ölçüm ile anonim raporlamanın ayrımı
+
+NextResult gerçek insan faydasını ölçen, kanıtları değerlendiren ve doğrulama durumunu kaydeden yapıdır. NextReport, yetkili ve anonimleştirme incelemesinden geçmiş sonuçları veri, grafik ve rapor olarak akademik kullanıcılara, insan merkezli kurula ve ayrı onaylanmış diğer kitlelere sunar. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) erişim kapsamı, amaç, yöntem/ölçek/sürüm/örneklem, belirsizlik, olumsuz sonuç, ifşa riski, yayın onayı ve düzeltme/geri çekme akışını tanımlar. NextResult korumalı değerlendirme ve kanıt kayıtlarını saklar; ham kişisel veri rapor alanına açılmaz, puan tek başına doğrulanmış fayda değildir. Kamu yayını ayrı onaya bağlıdır. Yalnızca analiz; yeni ölçüm veya yayın gerçekleştirilmedi.

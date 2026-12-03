@@ -20,7 +20,7 @@ Each product owns its domain state, contracts, code, release and authorization e
 | [NextID](https://github.com/human-centered-computing/nextid) | Authenticate people and workloads; stable identity, SSO, account/session lifecycle, technical users/groups and approved mappings. | No independent institutional authorization policy or consolidated personal dossier. |
 | [NextRole](https://github.com/human-centered-computing/nextrole) | Define assignable roles, scoped permissions, delegations, approval, expiry and revocation; authorization decisions. | Does not duplicate identity or organizational hierarchy. Enforce permissions in every product. |
 | [NextOrg](https://github.com/human-centered-computing/nextorg) | Institution/unit/department hierarchy and institutional membership/relationship history. | Institutional structure is not login groups or permission grants; map to approved technical groups. |
-| [NextPerson](https://github.com/human-centered-computing/next-person) | Permission-aware integrated person view from authorized personnel, student and other services; minimal profile, correction and relationships. | No duplicate identity, passwords or uncontrolled universal personal database; source remains authoritative. |
+| [NextPerson](https://github.com/human-centered-computing/next-person) | All person-related information brought together in a unified, permission-aware view from authorized institutional, module and service sources; self-access, provenance and correction. | No duplicate identity, passwords or uncontrolled universal personal database; source remains authoritative. |
 
 ## Data, knowledge and documents
 
@@ -139,3 +139,31 @@ Founder approved an independent **[NextLedger](https://github.com/human-centered
 | [NextLedger](https://github.com/human-centered-computing/nextledger) | Shared cryptographic commitments, signed receipts and independently verifiable, permissioned blockchain evidence for record revisions. | Not the owner of source data, human decisions or independent audit findings; keep personal data and secrets off-chain and distinguish integrity from truth. |
 
 [NLEDGER-A01](../NextLedger/ANALYSIS.md) records the preferred Fabric pilot direction, privacy-preserving off-chain design and independent-verification requirements; no production chain is established.
+
+## 2026-12-01 routing and local pilot update
+
+See [NLF-A03 — canonical module routing and local delivery status](MODULE-ROUTING.md). It records later explicit authorization and tested local behavior, preserving this historical planning baseline. NextOrg institution management and the [NextVoice lifecycle/owner workspace](../NextVoice/COMPLETION.md) are locally implemented; full task/project execution and wider module/factory scope remain distinct. Development PRs and self-run tests are not independent acceptance or production release.
+
+## NLF-A02 supplement — NextPerson (2026-12-01)
+
+The founder reaffirmed that NextPerson is the independent module where all person-related information is brought together. See the [current NextPerson analysis](../NextPerson/ANALYSIS.md). NextID retains identity/account ownership, NextRole authorization policy, NextOrg organizational relationships and the source services authoritative domain data. All information describes the scope of the unified hub, not unrestricted storage or access. This supplement is not implementation/deployment authorization or a verified outcome.
+
+
+## 2026-12-03 — clarification of software evaluation intake (NSUP-A01)
+
+[NextSupport analysis](../NextSupport/ANALYSIS.md) now defines the proposed common intake for evaluation of **existing software** (including usefulness, usability, accessibility, preferences and improvement suggestions), alongside technical/operational support. This clarifies the earlier responsibility table without superseding NextVoice's broader participation and established outcome inputs. NextResult retains independent human-benefit assessment; use authorized, provenance-linked aggregate evidence, not duplicate raw records or ticket/ratings as proof. NextDeveloper uses relevant NextSupport evidence within existing authorized delivery gates. The dated earlier source baseline remains historical; the new analysis records observed independent service code. Implementation and runtime verification pending.
+
+
+## 2026-12-03 — evaluation object boundary (NSUP-R06 / NV-A02)
+
+NextSupport = system-use help, technical support and evaluation of existing module/feature or technical assistance. NextVoice = feedback on a human/institutional need and evaluation of the specific answer/solution received, including owner review/reopening and voluntary usefulness under NV-A02. Software errors in the NextVoice UI itself belong to NextSupport. Where both needs occur, use authorized links, no duplicate record/evidence or forced re-entry. NextResult separately labels software experience, support quality, response/solution usefulness and objectively observed outcomes; none alone proves actual benefit. [Detailed analysis](../NextSupport/ANALYSIS.md).
+
+
+## 2026-12-03 — institutional service and participatory project clarification
+
+NextVoice also provides individual information, assistance with institutional business processes (NextTask/NextFlow/authoritative service for warranted actions), formation/linkage of transformation candidates, and individual feedback on existing projects (NextProject owns project and change approvals; NextVoice owns feedback/response). Four contexts do not replace the three-impact assessment. NextSupport owns software-use help/evaluation, NextVoice assesses substantive answers/solutions, NextResult independently evaluates outcome evidence. [NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md) details scope and proposed acceptance. No runtime claim.
+
+
+## 2026-12-03 — outcome publication and institutional/academic access
+
+NextResult owns measurement/evidence and verified human-benefit status; NextReport owns anonymized, approved report/dataset definitions, visualization and export delivery with scope/purpose/role and disclosure checks. NextView supplies presentation components over approved data only. Researchers and human-centered Council access approved report versions within permissions; NextCouncil retains protected oversight reports and decisions. Public release requires separate human approval; safe reporting never grants raw source access. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) clarifies earlier responsibility table without changing historical evidence; analysis only.

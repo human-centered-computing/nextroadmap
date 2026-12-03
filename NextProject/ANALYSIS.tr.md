@@ -53,3 +53,15 @@ Asgari alanlar: aday/proje kimliği, kurum, kaynaklar, sponsor/yönetici/inceley
 5. Doğrulanmış ihtiyaçtan karara ve uygulamaya süre, sorunun tekrarında azalma, erişim, insanın zaman/maliyet yükü, sonuç dağılımı, zarar, bakım maliyeti ve kalıcılık ölçülür. Hizmete özgü gösterge, başlangıç, karşılaştırma, örneklem, hedef ve gözlem süresi pilot öncesi belirlenir. Beklenen, gözlenen, bağımsız doğrulanan fayda ayrıdır; proje sayısı, harcama ve tamamlanma yüzdesi fayda ölçüsü değildir.
 
 **Sonraki çalışma:** Yetkili paydaşlarla rol matrisi, aday/onay/kapanış geçişleri, proje/olay şemaları, kapsam/bütçe değişimi, kaynak bağlantıları ve pilot testleri belirlenir. Teknoloji, kurumsal karar sahipleri ve bağımsız inceleyici henüz onaylanmadı. Yapay zekâ destekli dokümantasyon; uygulama veya doğrulanmış gerçek iyileşme iddiası yoktur.
+
+## 01.12.2026 — NV-A02 geri bildirimden projeye sözleşme taslağı
+
+[NextVoice NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.tr.md), merkezden yeni dönüşüm projesi adayı oluşturma ve mevcut yetkili projeye geri bildirim eklemeyi ayrı işlemler olarak tanımlar. NextProject aday/proje kaydının sahibidir. Aynı kurum, hedefi görme ve bağlama yetkileri doğrulanır; iç temsilci notları yerine gerekli özet ve kaynak referansları aktarılır. Çoklu bağlantılar, gerekçe, aktör/kaynak sürümü ve beklemede/doğrulanmış durumları korunur; kesinti/tekrar/düzeltme sürümlü ve idempotent sözleşmeyle yönetilir. Aday açılması proje onayı, başlangıcı veya bütçe yetkisi değildir. Yetkili durum bilgisi NextVoice'a döner; bireysel kapatma ayrıdır. Tek beyan projeler arasında mükerrer insan faydası sayılmaz. Bu arayüz taslağı uygulanmış entegrasyon veya proje başlangıcı değildir; NP-01/NP-02 ve onay kapıları korunur.
+
+## 01.12.2026 — yetkilendirilmiş yerel uygulama
+
+[Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
+
+## 02.12.2026 — NextDeveloper analizine proje bağlamı
+
+Kurucunun tarif ettiği sonraki aşamada ilgili NextVoice geri bildirimleri NextProject'teki aday projeye bağlanır; NextDeveloper yetkili proje bağlamını analiz aşamasında kullanır. Proje/adaya ait kayıtlar ve kaynak bağlantıları NextProject'te, özgün korumalı geri bildirimler NextVoice'ta, analiz NextRoadmap'te kalır. [Genel sistem analizi](../NextLife-Framework/ANALYSIS.md) geçişi ve kanıt sınırlarını kaydeder. [NextProject c2d1bd0](https://github.com/human-centered-computing/nextproject/commit/c2d1bd042175e9dc1edcd9ecfbbeffbd1b3c9a80) ana dalda doğrulandı; yayımlanmamış yerel değişiklikler ve NextDeveloper'a uçtan uca aktarım burada doğrulanmadı. Taslak proje analize girdi olabilir; yürütme, bütçe ve geliştirme yetkisi vermez. Önceki onay ve kapatma kuralları korunur.

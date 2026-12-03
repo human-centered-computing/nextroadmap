@@ -27,3 +27,9 @@ NLF-01, 26 Kasım 2026 tarihli temel analiz; öneri/ertelendi. O tarihte NextDev
 - [Contribution](../NextContribution/README.md)
 - [Local continuity](../NextCode/README.md)
 - [NextLife repository](https://github.com/human-centered-computing/nextlife-framework)
+
+## 01.12.2026 güncellemesi
+
+Sonraki açık yetki kapsamında yerelde test edilen NextOrg yönetimi, NextVoice ilk pilotu ve ortak modül adresleri kaydedildi. Takdir/teşekkür, birim seçimi ve yanıt/görev/proje aşamalarının durumu ayrıca ayrıldı. Eski kararlar korunur; bağımsız kabul ve üretim yayını bekliyor.
+
+[NLF-A03](MODULE-ROUTING.md).

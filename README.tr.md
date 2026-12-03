@@ -37,6 +37,7 @@ Bağımsız NextDeveloper fabrikasının [Analist rolü](https://github.com/huma
 | NextContribution | [Katkı doğrulaması ve blokzinciri](NextContribution/README.md) |
 | NextAudit | [Bağımsız doğrulama](NextAudit/README.md) |
 | NextResult | [İnsan faydası değerlendirmesi](NextResult/README.md) |
+| NextSupport | [mevcut yazılımların ortak insan merkezli değerlendirmesi; NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [Bağımsız yönetişim ve insan faydası gözetimi (planlanan)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [Dijital inceleme ve karar iş akışı (önerilen)](NextCouncil/README.md) |
 
@@ -97,10 +98,10 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### Önerilen NextLife çalışma alanları (31)
+### Önerilen NextLife çalışma alanları (34)
 
 - [NextConfig](NextConfig/ANALYSIS.md) — [bağımsız gizli kurum yapılandırma alanı](https://github.com/human-centered-computing/nextconfig)
-- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextLog
+- [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
 - [NextRole](NextRole/ANALYSIS.md) — NextID, NextApproval, NextAudit
 - [NextApproval](NextApproval/ANALYSIS.md) — NextID, NextRole, NextFlow, NextLog
 - [NextTask](NextTask/ANALYSIS.md) — NextID, NextRole, NextVoice, NextProject
@@ -128,13 +129,25 @@ Analiz, planlama şablonu ve mevcut HCC kurallarıyla **her projenin ayrı klas�
 - [NextKnowledge](NextKnowledge/ANALYSIS.md) — NextSearch, NextDocs, NextAI
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
-- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole
+- [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
+- [NextPerson](NextPerson/ANALYSIS.md) — İnsanla ilgili tüm bilgileri yetkili kaynaklardan tek noktada birleştiren bağımsız merkez; kişinin kendi bilgilerine erişimi, kaynak ve düzeltme. · [next-person](https://github.com/human-centered-computing/next-person)
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
 
-### Tarihsel analizler
-
-- [NextPerson](NextPerson/ANALYSIS.md) — temel kişi profillerinin NextID içinde birleştirilmesi önerisi; tarihsel analiz korunur (29.11.2026).
 
 Tüm proje adayları kesin sürüm/lisans ve bağımsız değerlendirme gerektirir. Mevcut proje yol haritaları onaylanmış kilometre taşları için geçerlidir; analiz bunları tamamlar, kararları sessizce değiştirmez.
+
+## 01.12.2026 güncellemesi
+
+Sonraki açık yetki kapsamında yerelde test edilen NextOrg yönetimi, NextVoice ilk pilotu ve ortak modül adresleri kaydedildi. Takdir/teşekkür, birim seçimi ve yanıt/görev/proje aşamalarının durumu ayrıca ayrıldı. Eski kararlar korunur; bağımsız kabul ve üretim yayını bekliyor.
+
+[NextOrg](NextOrg/README.tr.md) · [NextVoice](NextVoice/README.tr.md) · [NLF-A03: canonical routing and tested local status](NextLife-Framework/MODULE-ROUTING.md)
+
+AI-assisted translation; human language review pending.
+
+## Her aşamada analiz ve geliştirme kanıtı kuralı — 01.12.2026
+
+Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap analizini oku; karar, kapsam, varsayım veya analiz değiştiğinde aynı modül kaydını güncelle. Kararın nedenini ve yetki kaynağını, sabit kod/yapılandırma sürümlerini, ilgili testleri, gerçek sonucu ve kalan işleri ilişkilendir. Koddan öğrenilenlerle analiz ve sonraki kod iyileştirmelerini geliştir; geriye dönük kaydı önceden verilmiş onay gibi gösterme. Planlanan, uygulanmış, yerelde test edilmiş, bağımsız kabul edilmiş, birleştirilmiş ve yayımlanmış durumları ayır. Parola, belirteç, gerçek kullanıcı ataması ve özel çalışma raporu bu depoya girmez. Bu süreç otomatik yetki, main birleştirmesi ya da üretim yayını anlamına gelmez.
+
+[NextRole analiz/geliştirme kanıtı örneği](NextRole/DELIVERY-EVIDENCE.md) · [Kanonik çalışma kuralı](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01).
