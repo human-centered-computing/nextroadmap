@@ -106,3 +106,8 @@ Acceptance (proposed, not executed): classify the above examples correctly; inde
 ## 2026-12-03 — development roadmap
 
 [NSUP-P01](IMPLEMENTATION-ROADMAP.md) defines the proposed dependency-ordered development stages for system-use assistance, distinct module/assistance evaluations, NextVoice boundary regression, authorized NextResult evidence integration and a measured improvement pilot. Existing requirements and evidence remain unchanged; no implementation authorized.
+
+
+## 2026-12-03 — institutional process help is distinct from software support
+
+[NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md) clarifies that helping a person navigate an institutional service, explain a required procedure, or route an actual institutional action is NextVoice's substantive response context; help operating NextLife software and technical assistance remains NextSupport. A digital service may raise both, e.g. inaccessible login versus delayed institutional decision; handle via distinct authorized linked records without duplicating content. Existing NextSupport and NextVoice separate evaluation objects remain unchanged.
