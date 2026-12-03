@@ -37,3 +37,14 @@ The founder confirmed the stage after the technical Architect: the NextDesign sp
 ### Confirmed sequencing refinement (2026-12-02)
 
 The founder confirmed that NextOpenSource precedes the technical Architect, and NextDesign follows that technical design; the earlier pending sequencing recommendation is resolved. Preserve the design-concept review and implementation authorization gates.
+
+
+## Accepted frontend ownership change — 2026-12-03
+
+The user designated NextDesign as the frontend implementation repository for NextLife and its applications. NextDesign now owns the shared shell, design tokens, application screens, service adapters and retained native frontends. Product repositories continue to own backend contracts and business logic; NextConfig owns institution runtime settings and image selection. This supersedes the earlier statement that all frontend implementation must remain in individual product repositories.
+
+Implementation moves the existing Angular 21 operational screens into `nextdesign/platform/src` and combines them with the new NextDesign shell. The preview session is replaced with the validated platform NextID session. NextRole route permissions and backend authorization remain in effect. NextDeveloper, NextContribution and NextLedger native frontend sources also move under NextDesign, retaining their working API integrations and consuming common theme tokens.
+
+One verified OCI image supplies eight frontend deployments: NextLife, NextRole, NextLog, NextSupport, NextVoice, NextDeveloper, NextContribution and NextLedger. Other Angular application pages are included in the portal image. GitHub Actions tests/publishes the central image; the optional trusted deployment runner applies an immutable image digest using NextConfig's UI-only release/rollback script.
+
+Source implementation is prepared. Activation requires the first published image, a configured Docker-capable deployment runner and live checks. Do not report the automation as active until a deployment run and runtime version checks have succeeded. External open-source product themes need separate adapters.
