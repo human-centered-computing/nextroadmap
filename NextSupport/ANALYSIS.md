@@ -81,3 +81,23 @@ Use baseline prior to change, comparable follow-up, same instrument/units/eligib
 ## 7. Review status
 
 Documentation analysis only, all proposed tests unexecuted. Live NextSupport workflow and institution catalog are gaps; actual operational baseline and benefit are not measured. Independent human review, role/owner assignment, approved privacy and accessibility review, exact interface decisions and explicit implementation authorization required. NextRoadmap stays private; no raw case data, credentials or protected records included.
+
+
+## 2026-12-03 — evaluation-object boundary with NextVoice (NSUP-R06)
+
+User clarified: **NextSupport is for help using the system and evaluating the system itself; NextVoice is for submitting feedback and evaluating the response to that feedback.** This supplements R01–R05 without redefining NextVoice's existing 1–10 response/solution benefit statement. The key distinction is the object of evaluation, not whether both applications accept comments or scores.
+
+| Dimension | NextSupport | NextVoice |
+|---|---|---|
+| Human intent | Obtain system-use assistance, report a software defect/barrier, request guidance or improve/evaluate an existing application. | Express an institutional/social need, problem, proposal, request, appreciation or other feedback; receive a substantive response. |
+| Object assessed | Existing module/feature/release and, separately where relevant, the quality of technical assistance (clarity, resolution, timeliness). | The actual response or solution to the specific feedback; whether it met the person's need and whether any linked intervention helped. |
+| Trigger | User chooses help or module evaluation at any point in use; a support resolution assessment may follow a support case. A voluntary system evaluation does not require a ticket. | User submits feedback; after the relevant Center response/solution, the owner may confirm/reject closure and separately declare usefulness. |
+| Ownership | NextSupport support case, optional module-experience instrument and support-service assessment, each with distinct purpose and identifiers. | NextVoice feedback, response/solution revision, owner closure decision and optional 1–10 benefit assessment; NextTask/NextProject own actual delivery where justified. |
+| Meaning of score | Software usability/usefulness or support experience; optional proposed anchored 1–5 instrument; no equivalent to resolution or verified benefit. | Existing optional 1–10 self-reported usefulness of the feedback response/solution; distinct from closure confirmation, software usability or verified benefit. |
+| NextResult evidence | Authorized module-level experience and support-quality aggregates, separate from technical metrics and each other. | Provenance-linked response/solution assessment and independent evidence of the actual intervention's outcome, following the existing contract. |
+
+Examples: "How do I set quiet hours in NextNotify?" is NextSupport assistance; "NextNotify sends too many unnecessary alerts" is NextSupport software evaluation; "I cannot submit my NextVoice feedback due to a login error" is NextSupport, even though the affected module is NextVoice. "Our campus accessibility needs improvement" is NextVoice feedback, and "the response or implemented ramp met/did not meet my need" is assessment of the NextVoice response/solution. A poor response to a NextVoice submission belongs to NextVoice's review/reopen path, not a software support ticket unless a distinct software malfunction or support need is present.
+
+Route mixed cases by intended outcome, with a human-confirmed reference to the other workflow when necessary; do not automatically copy confidential content or require users to resubmit. If a recurring support issue justifies a transformation project, link it through authorized NextProject/NextDeveloper workflows; it does not retroactively become a NextVoice record. If a NextVoice case reveals a software issue, keep the substantive response assessment with NextVoice and link a scoped technical support record only if needed. Provide clear localized labels distinguishing "Help using the system / Evaluate this module" from "Submit feedback / Evaluate the response".
+
+Acceptance (proposed, not executed): classify the above examples correctly; independently submit a module assessment without ticket; rate technical support separately from module quality; only feedback owner rates specific response/solution revision under NV-A02; closure and rating remain independent; mixed-case links do not duplicate evidence; NextResult never blends the two instruments or recasts software satisfaction as feedback-response benefit. No implementation change or new score scale approved.
