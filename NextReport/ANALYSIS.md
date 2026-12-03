@@ -27,3 +27,8 @@ Report provenance and role access; no personal-data leakage; check time to produ
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+
+## 2026-12-03 — anonymous outcome publication and academic/Council reporting
+
+Founder clarified that NextResult measures actual human benefit and NextReport publishes authorized anonymized reports, visualizations, charts and datasets serving academics, the human-centered Council and other approved audiences. [NREP-A02](ANONYMOUS-OUTCOME-PUBLICATION.md) records current product evidence, exact responsibilities, role/purpose/tenant and release controls, disclosure-risk mitigation, accessible views/exports, reproducible research metadata, correction/withdrawal, proposed development sequence and acceptance tests. NextReport is not a measurement authority or raw evidence register. NextView provides reusable rendering over approved snapshots only; NextCouncil retains authoritative oversight findings and decisions. Existing NextResult publication policy remains mandatory. Source/deployment and privacy validation pending; no new implementation, data access or publication authorized.
