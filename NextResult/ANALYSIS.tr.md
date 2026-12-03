@@ -71,3 +71,8 @@ Beyanın kaynağı NextVoice'tur. NextResult; amaçla sınırlı kurum/kayıt/de
 ## 01.12.2026 öncelik ve denetim
 
 [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) ile NextResult, çalışan NextDeveloper ve doğrulanmış bağımsız NextHuman sonrasında bağlanır. Gerçekleşen fayda/sonuç kanıtları NextResult'a aittir; NextHuman süreci ve sonucu, hakları, zarar ve belirsizlikleri bağımsız değerlendirir. Ölçümün veya insan kararının yerine geçmez. Önceki NR planları korunur; yalnız planlama.
+
+
+## 03.12.2026 — Mevcut yazılımların değerlendirilmesi
+
+[NSUP-A01](../NextSupport/ANALYSIS.md) kapsamında NextSupport, mevcut yazılımlara ilişkin gönüllü kullanıcı deneyimi değerlendirmesinin ortak giriş noktasıdır; NextVoice ve NextVote mevcut kurumsal/toplumsal katılım görevlerini korur. NextResult, yetkili toplulaştırılmış değerlendirmeler ile teknik ve bağımsız kanıtları ayrı tutarak önce/sonra karşılaştırması yapar. Ölçüm sürümü, yanıt sayısı/oranı, eksik yanıtlar, örneklem yanlılığı, erişilebilirlik ve zararlar belirtilir. Kayıt kapanması ya da puan tek başına insan faydası kanıtı değildir; kişisel performans sıralaması yapılmaz. NextNotify önerilen pilottur. Önceki NR planları ve NextVoice fayda beyanı ölçeği değişmez. Yapay zekâ destekli analiz; bağımsız inceleme ve uygulama yetkisi bekleniyor.
