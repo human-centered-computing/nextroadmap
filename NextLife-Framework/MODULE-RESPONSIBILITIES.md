@@ -147,3 +147,8 @@ See [NLF-A03 — canonical module routing and local delivery status](MODULE-ROUT
 ## NLF-A02 supplement — NextPerson (2026-12-01)
 
 The founder reaffirmed that NextPerson is the independent module where all person-related information is brought together. See the [current NextPerson analysis](../NextPerson/ANALYSIS.md). NextID retains identity/account ownership, NextRole authorization policy, NextOrg organizational relationships and the source services authoritative domain data. All information describes the scope of the unified hub, not unrestricted storage or access. This supplement is not implementation/deployment authorization or a verified outcome.
+
+
+## 2026-12-03 — clarification of software evaluation intake (NSUP-A01)
+
+[NextSupport analysis](../NextSupport/ANALYSIS.md) now defines the proposed common intake for evaluation of **existing software** (including usefulness, usability, accessibility, preferences and improvement suggestions), alongside technical/operational support. This clarifies the earlier responsibility table without superseding NextVoice's broader participation and established outcome inputs. NextResult retains independent human-benefit assessment; use authorized, provenance-linked aggregate evidence, not duplicate raw records or ticket/ratings as proof. NextDeveloper uses relevant NextSupport evidence within existing authorized delivery gates. The dated earlier source baseline remains historical; the new analysis records observed independent service code. Implementation and runtime verification pending.
