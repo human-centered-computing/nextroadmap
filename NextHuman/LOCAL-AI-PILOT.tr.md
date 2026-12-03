@@ -59,3 +59,7 @@ Kaynaklar ve ayrıntılı kabul ölçütleri [İngilizce ana planda](LOCAL-AI-PI
 ## Fabrika önceliği
 
 [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.tr.md) kararıyla önce bağımsız test edilmiş asgari NextDeveloper (FA), sonra NextHuman pilotu ve insan değeri modülleri. Teknoloji seçimleri ve NH-P02 kabul ölçütleri değişmez.
+
+## 02.12.2026 — taşınabilir kurulum ve donanım güncellemesi
+
+[NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.tr.md): kurucu iMac i9-10910 (10/20), 128 GB RAM, AMD 5700 XT 16 GB VRAM, yaklaşık 228 GB boş SSD bildirdi. OS/runtime, Docker VM kaynakları ve hız ölçümleri henüz doğrulanmadı. CPU Docker varsayılan, native GPU yalnız doğrulanırsa API istisnası; Qwen3-8B ilk model ve factory-first sırası korunur. Sunucu kapasitesi doğrulanmadı; kurulum veya benchmark yapılmadı.

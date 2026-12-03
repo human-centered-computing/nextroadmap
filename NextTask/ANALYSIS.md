@@ -72,3 +72,8 @@ Stable task ID; source type/ID and approved scope; linked feedback/project/paren
 - Verify integrations with synthetic data and failure scenarios; investigate OpenProject Core/app version, modifications, licensing, accessibility, security, migration and portability before selecting an implementation approach.
 
 **Next work:** Define the role matrix, permitted transitions, priority/escalation rules, event schemas and pilot acceptance thresholds. Founder retains the final analysis/merge decision; AI-assisted drafting. Responsible implementation owner and independent reviewer remain to be assigned. No deployed service, source migration or real-world outcome is claimed.
+
+
+## 2026-12-03 — institutional process assistance boundary
+
+[NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md): a person's institutional-process question may need guidance alone, scoped unit support or actual operational action. Generate/link NextTask only if justified and authorized; authoritative institutional systems retain transaction and decision ownership, NextVoice retains feedback and beneficiary-visible response. Return permitted progress/evidence and assess whether the person could complete the process, not task counts. Technical help using software remains NextSupport. Full NextTask integration is proposed, not verified or authorized here.

@@ -6,6 +6,11 @@
 
 تخطيط فقط؛ كل تنفيذ بتفويض بشري منفصل. ND-00 الأساس والفجوات؛ ND-01 تجربة Java اصطناعية للأدوار والمهام؛ ND-02 سير Spring Boot دائم؛ ND-03 أمن موثوق ومراجعة مستقلة؛ ND-04 تنفيذ ذكاء اصطناعي محايد للمزود؛ ND-05 تطوير أصيل؛ ND-06 تكييف يحفظ المصدر؛ ND-07 تجربة وتصميم أصيلان وجودة؛ ND-08 NextContribution وNextAudit وNextResult؛ ND-09 استمرارية Docker Local Git مؤجلة؛ ND-10 تكامل وإصدار وتطور. أدلة إصدار دقيقة وأقل صلاحيات واختبار مستقل ومنع الاعتماد الذاتي وقرار إصدار بشري وتعافٍ دون اتصال ومنفعة مقاسة. التصميم ليس مصنعاً عاملاً.
 
+## 2026-12-02 — مصنع برمجيات تقوده المشاريع
+
+[تحليل ND-P02 بالإنجليزية](PROJECT-DRIVEN-FACTORY.md): استيراد الحاجة من NextProject، واثنا عشر دورًا بالترتيب، وملف تحليل بمعرّف المشروع، ومستودع المنتج الحقيقي، والتحقق المحلي عبر Docker وNextLife، والصيانة من NextLog وNextSupport. تُفصل الأجزاء العاملة عن الموصلات غير المنفذة؛ لا يُدّعى اكتمال المسار كله.
+
+
 ## روابط المصدر
 
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
@@ -27,4 +32,5 @@
 - [existing Local Git templates](https://github.com/human-centered-computing/nextdeveloper/tree/main/integrations/local/git)
 ## قرار الأولوية في 01.12.2026
 
-الأولوية لـ NextDeveloper: يحدد الإنسان الحاجة، وينسق المصنع التحليل والتخطيط وتوزيع المهام والتنفيذ والاختبار والتصحيح. ND-01 أول خطوة تنفيذ مقترحة. تأتي NextHuman وNextContribution وNextResult لاحقاً بوصفها وحدات مستقلة. [خطة ND-P01 الإنجليزية](FACTORY-FIRST-PLAN.md). يلزم تفويض منفصل للتنفيذ.
+الأولوية لـ NextDeveloper: يحدد الإنسان الحاجة، وينسق المصنع التحليل والتخطيط وتوزيع المهام والتنفيذ والاختبار والتصحيح. تم تنفيذ التجربة المحلية للمرحلة A1 + A2 + A3-mock عبر Docker في [NextDeveloper PR #10](https://github.com/human-centered-computing/nextdeveloper/pull/10) (`59e33a749d83bf9451cccfb2c21742eb014eb679`) مع اجتياز الاختبارات الاصطناعية، وهي بانتظار المراجعة البشرية المستقلة وقرار الدمج. تأتي NextHuman وNextContribution وNextResult لاحقاً بوصفها وحدات مستقلة. [خطة ND-P01 الإنجليزية](FACTORY-FIRST-PLAN.md).
+

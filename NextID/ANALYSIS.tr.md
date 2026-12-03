@@ -50,6 +50,8 @@ NextID kullanıcıları, grupları ve üyelikleri, ayrı servis/iş yükü kimli
 
 ## 29.11.2026 açıklaması — temel kişi profilleri (önerilen)
 
+> Tarihsel karar: Bağımsız NextPerson kararıyla (30.11.2026; 01.12.2026 tarihinde teyit edildi) yürürlükten kalkmıştır. Aşağıdaki önceki ifade tarihçe için korunur.
+
 Kurucunun yönlendirmesi doğrultusunda NextID, kimlikle ilişkili asgari kişi profilini ve yaşam döngüsünü de yönetir; bağımsız etkin bir NextPerson kimlik/profil modülü planlanmaz. Önceki NextPerson atıfları bu şekilde açıklığa kavuşturulur. [Önceki analiz ve gereksinimler](../NextPerson/ANALYSIS.md) ikinci veri deposu değil, tarihsel kanıt olarak korunur. Kurum içi konum/ilişkiler NextOrg'un, kapsamlı izinler NextRole'un sorumluluğundadır. Alana özgü hassas kayıtlar yetkili sahiplerinde kalır; NextID ve [NextHuman](../NextHuman/ANALYSIS.tr.md) evrensel kişi dosyası değildir. Kurum/sağlayıcı kapsamlı kararlı referanslar, amaç sınırlaması, kişinin kendi profilini düzeltmesi ve uygun erişim/saklama/dışa aktarma/silme kontrolleri korunur. İkinci kimlik kaydı oluşturmadan iki kurulum biçimi, kurum izolasyonu ve profil düzeltme doğrulanır. Taşıma veya ürün değişikliği yetkisi yoktur.
 
 ## 30.11.2026 durum eki — masaüstü Codex entegrasyonu
@@ -73,3 +75,8 @@ Kurucu masaüstü çalışmasının bugün (30 Kasım) yapıldığını açıkla
 4. NextResult ile insan faydası başlangıç ölçümlerini ve onaylı pilotu tanımla (giriş başarısı/süresi, yinelenen hesap yükü, erişim/kurtarma, gizlilik ve zarar); teknik başarıyı, gözlenen sonucu ve bağımsız doğrulanan faydayı ayrı kaydet.
 
 **30 Kasım uzlaştırma kapsamı:** yalnızca yol haritası/belge. Ürün taslaklarının onaylanması, dağıtım, registry yayını, yeni kullanıcı taşıma veya masaüstü çalışma alanı değişikliği yapılmamıştır.
+
+
+## 01.12.2026 — NextPerson sorumluluk sınırı (güncel karar)
+
+NextID tekil kimlik, hesap, kimlik doğrulama, oturum ve onaylı teknik grup eşlemelerini yönetir. Asgari hesap öznitelikleri bu amaçla NextID'de kalabilir; insanla ilgili tüm bilgilerin bir araya getirildiği bağımsız modül [NextPerson](../NextPerson/ANALYSIS.md)'dur. Önceki bağımsız modül olmaması önerisi yürürlükten kalkmıştır. NextRole yetki politikası, NextOrg kurumsal üyelik, kaynak servisler esas alan kayıtlarından sorumludur. NextPerson her iki NextID kurulum biçiminde de doğrulanmış sağlayıcı/kurum kapsamlı referanslar ile yetkili verileri bütünleştirir; kimlik bilgisi kopyalamaz ve kurumlar arası yetkisiz erişime izin vermez. Bu açıklama dağıtım veya kaynak kod değişikliği değildir.

@@ -34,6 +34,7 @@ Die [Analyst-Rolle](https://github.com/human-centered-computing/nextdeveloper/bl
 | NextContribution | [Beitragsverifikation und Blockchain](NextContribution/README.md) |
 | NextAudit | [Unabhängige Verifikation](NextAudit/README.md) |
 | NextResult | [Bewertung menschlichen Nutzens](NextResult/README.md) |
+| NextSupport | [gemeinsame menschenzentrierte Bewertung bestehender Software; NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [Unabhängige Governance und Nutzenaufsicht (geplant)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [Digitale Prüf- und Entscheidungsabläufe (Vorschlag)](NextCouncil/README.md) |
 
@@ -89,7 +90,7 @@ Jede Analyse im eigenen Projektordner nach Vorlage und HCC-Regeln. Register dien
 - [PII-Shield](PII-Shield/ANALYSIS.md)
 - [NextLife-Framework](NextLife-Framework/ANALYSIS.md)
 
-### NextLife-Arbeitsbereiche (31)
+### NextLife-Arbeitsbereiche (34)
 
 - [NextConfig](NextConfig/ANALYSIS.md) — [eigenständiger privater Konfigurationsbereich](https://github.com/human-centered-computing/nextconfig)
 - [NextID](NextID/ANALYSIS.md) — NextRole, NextOrg, NextPerson, NextLog
@@ -121,10 +122,22 @@ Jede Analyse im eigenen Projektordner nach Vorlage und HCC-Regeln. Register dien
 - [NextMessage](NextMessage/ANALYSIS.md) — NextID, NextRole, NextOrg, NextNotify
 - [NextNotify](NextNotify/ANALYSIS.md) — NextIntegration, NextMessage, NextID
 - [NextOrg](NextOrg/ANALYSIS.md) — NextID, NextRole, NextPerson
-- [NextPerson](NextPerson/ANALYSIS.md) — NextID, NextOrg, NextRole
+- [NextPerson](NextPerson/ANALYSIS.md) — Eigenständige Stelle für alle Personeninformationen aus autorisierten Quellen; Eigenzugriff, Herkunft und Berichtigung. · [next-person](https://github.com/human-centered-computing/next-person)
 - [NextReport](NextReport/ANALYSIS.md) — NextView, NextData, NextResult, NextAudit
 - [NextSearch](NextSearch/ANALYSIS.md) — NextDocs, NextStorage, NextData, NextRole
 - [NextView](NextView/ANALYSIS.md) — NextRole, NextData, NextReport, NextResult
 
 
 Alle Kandidaten benötigen genaue Versions-/Lizenzprüfung und unabhängige Bewertung. Ursprüngliche Projekt-Roadmaps bleiben für genehmigte Meilensteine maßgeblich; Analysen ergänzen sie ohne stilles Überschreiben.
+
+## Aktualisierung vom 01.12.2026
+
+Die später ausdrücklich autorisierte lokale NextOrg-Verwaltung, der erste NextVoice-Pilot und gemeinsame Moduladressen sind dokumentiert. Anerkennung/Dank, Zielauswahl sowie Antwort/Aufgabe/Projekt bleiben getrennte weitere Phasen. Frühere Entscheidungen bleiben erhalten; unabhängige Abnahme und Produktionsfreigabe stehen aus.
+
+[NextOrg](NextOrg/README.de.md) · [NextVoice](NextVoice/README.de.md) · [NLF-A03: canonical routing and tested local status](NextLife-Framework/MODULE-ROUTING.md)
+
+AI-assisted translation; human language review pending.
+
+## 2026-12-01 — analysis and code evidence
+
+[Stage-by-stage canonical working rule](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01): consult the existing analysis at each stage, record changed decisions and exact source/test evidence, distinguish implementation from independent acceptance/release, and improve analysis/code from the results. [NextRole evidence](NextRole/DELIVERY-EVIDENCE.md). No credentials or identifiable user-role records are included.

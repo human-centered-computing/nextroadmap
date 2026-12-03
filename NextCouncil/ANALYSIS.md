@@ -30,3 +30,28 @@ Founder-directed architecture decision: **NextHuman is the human-centered AI sys
 All NextHuman-generated oversight reports are recorded within **NextCouncil**, the authoritative case/report workspace. For each case, findings from analysis, development and post-deployment/observed-outcome checkpoints, including specialist checks, are consolidated into one versioned, evidence-linked report for the authorized human Council reviewer(s). Earlier findings, contradictions, revisions, evidence gaps, risks, expected versus observed benefit, and independent verification status must remain traceable; a consolidated report must not hide unresolved findings. The human Council records its own reasoned review, decision and report in NextCouncil, distinguishing AI findings from human judgment. Approved, appropriately anonymized outcomes may be published through NextResult where authorized; it is not a parallel authoritative oversight-report store.
 
 Acceptance for a future authorized pilot: all AI report sections are discoverable in the appropriate case; one consolidated report is presented to humans; evidence and versions remain traceable; unauthorized access and AI-only approval are rejected. Council members may use the AI to assist their work, but only authorized humans can decide, sign, approve or resolve an appeal. This decision updates the roadmap only; implementation, deployment and activation require separate authorization.
+
+## 2026-12-02 — HCTA analysis-stage report intake
+
+The founder requested that the Human-Centered Transformation Architect produce a report after the Analyst stage and notify NextCouncil. The [HCTA analysis](../NextHumanCenteredTransformationArchitect/ANALYSIS.md) defines its contents and provenance. NextCouncil receives the scoped project identifier, exact source revision and authorized assessment evidence as an analysis-stage review item. NextHuman is the Council's AI assistant under NC-NH-01 and may synthesize that specialist evidence with other checkpoints in the single case report. The producer's assessment and the Council's independent review/decision must remain distinguishable.
+
+The Council records receipt, review status, any reasoned recommendations, corrective requests and authorized human decisions; return references/status to NextDeveloper's Orchestrator and relevant NextRoadmap analysis. Receipt alone is not approval. The existing rules on qualified independent humans, serious-risk scrutiny and separate authorization remain unchanged. No operational Council or member appointment is claimed. Until activation and validated interfaces, the private GitHub documentation workspace can record a nonbinding design review request only, not a real case, delivered notification to a human, or binding approval.
+
+Design review report registered in [NextCouncil issue #3](https://github.com/human-centered-computing/nextcouncil/issues/3), open and unassigned. This is a recorded GitHub review request, not an operational Council decision or evidence that a human received a notification.
+
+### Founder-confirmed transition after Council review
+
+On 2026-12-02 the founder confirmed this stage sequence: **approve** the analysis-stage transformation report → Orchestrator advances the project to the technical Architect; **request corrections** → route to the relevant Analyst/HCTA (or other responsible specialist), preserve reasons, revise and resubmit; **reject** → stop the proposed progression and record reasons. The approval must be tied to the reviewed report/analysis revision, scope and authorized human reviewer. Pending or insufficient review is not approval. This gate is for the next design stage only; it does not grant implementation or release authorization. Operational enforcement remains proposed until the Council is formally active and the integration is tested.
+
+### Revised sequencing confirmed by the founder (2026-12-02)
+
+The approved human-centered report now advances through the Orchestrator to **NextOpenSource first**, then NextArchitecture and NextDesign. This supersedes only the earlier direct Council-to-Architect routing; the review, correction, rejection, scope and human authority rules above remain unchanged.
+
+## 2026-12-03 — NC-01 synthetic decision kernel implementation draft
+
+[NextCouncil PR #4](https://github.com/human-centered-computing/nextcouncil/pull/4), exact candidate `4d05f103801a6c365a0f0926ae977cd8e08e677b`: isolated Python/SQLite advisory kernel; eight local synthetic tests passed. See [ND-A06 evidence](../NextDeveloper/ND-A06-IMPLEMENTATION-EVIDENCE-2026-12-03.md). Real appointments, evidence, NextID/NextRole authorization, conditions, complete review and appeal workflow, multilingual UI and independent live integration remain open. No active Council or binding NextDeveloper gate; no deployment or real decisions.
+
+
+## 2026-12-03 — NextReport evidence for human-centered Council review
+
+[NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) defines authorized anonymized outcome reports, chart views and datasets produced from NextResult. Council members may cite approved release versions to compare actual benefit, harms, uncertainty and expected outcomes in reasoned review. NextCouncil retains the authoritative case/NextHuman oversight report and human decision; NextReport is the reporting/distribution layer, not a substitute or a raw-data gateway. Confidential case-level evidence remains separately authorized and restricted. No automatic approval, disclosure or new deployment.

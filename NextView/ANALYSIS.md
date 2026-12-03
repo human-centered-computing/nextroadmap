@@ -27,3 +27,8 @@ Verify row-level authorization, keyboard access, data correctness; measure compr
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+
+## 2026-12-03 — rendering boundary for NextReport
+
+[NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) defines NextReport's authorized anonymous report/dataset release and academic/Council workspace. NextView supplies reusable accessible chart/table rendering from already approved audience-specific snapshots and safe filter combinations; it must not bypass release policy, expose protected tooltip/metadata or create unreviewed raw queries or exports. NextResult owns measurement, NextReport owns report definitions/access/releases, NextView owns presentation components. Candidate reuse and exact version/license/security review remain proposed; no new integration or release.
