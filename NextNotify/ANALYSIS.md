@@ -160,3 +160,8 @@ Evaluate using R03: compare perceived control, irrelevant-notice rate, avoidable
 - R05-T4: A recurring problem is traceable to a reviewable improvement item; a later comparable evaluation checks whether the change actually improved people's experience.
 
 Expected benefit: one familiar feedback channel for existing software, less reporting friction and more defensible human-impact evidence. This is a design clarification, not demonstrated integration or human benefit.
+
+
+## 2026-12-03 — development roadmap
+
+[NNOT-P01](IMPLEMENTATION-ROADMAP.md) defines the proposed sequence from inventory and reviewed architecture through persistent in-app notifications, shared drawer/center, preferences, one source integration, optional external channels and NextSupport/NextResult outcome evaluation. No implementation authorization or verified benefit.
