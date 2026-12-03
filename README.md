@@ -37,6 +37,7 @@ The [Analyst role](https://github.com/human-centered-computing/nextdeveloper/blo
 | NextContribution | [Contribution verification and blockchain](NextContribution/README.md) |
 | NextAudit | [Independent verification](NextAudit/README.md) |
 | NextResult | [Human-benefit evaluation](NextResult/README.md) |
+| NextSupport | [common evaluation of existing software; see NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [Independent governance and human-benefit oversight (planned)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [Digital review and decision workflow (proposed)](NextCouncil/README.md) |
 
