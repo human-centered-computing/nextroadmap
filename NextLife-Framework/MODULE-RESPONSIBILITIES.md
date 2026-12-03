@@ -157,3 +157,8 @@ The founder reaffirmed that NextPerson is the independent module where all perso
 ## 2026-12-03 — evaluation object boundary (NSUP-R06 / NV-A02)
 
 NextSupport = system-use help, technical support and evaluation of existing module/feature or technical assistance. NextVoice = feedback on a human/institutional need and evaluation of the specific answer/solution received, including owner review/reopening and voluntary usefulness under NV-A02. Software errors in the NextVoice UI itself belong to NextSupport. Where both needs occur, use authorized links, no duplicate record/evidence or forced re-entry. NextResult separately labels software experience, support quality, response/solution usefulness and objectively observed outcomes; none alone proves actual benefit. [Detailed analysis](../NextSupport/ANALYSIS.md).
+
+
+## 2026-12-03 — institutional service and participatory project clarification
+
+NextVoice also provides individual information, assistance with institutional business processes (NextTask/NextFlow/authoritative service for warranted actions), formation/linkage of transformation candidates, and individual feedback on existing projects (NextProject owns project and change approvals; NextVoice owns feedback/response). Four contexts do not replace the three-impact assessment. NextSupport owns software-use help/evaluation, NextVoice assesses substantive answers/solutions, NextResult independently evaluates outcome evidence. [NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md) details scope and proposed acceptance. No runtime claim.
