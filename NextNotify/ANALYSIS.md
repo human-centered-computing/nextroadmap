@@ -55,3 +55,30 @@ Initial source/document review and candidate assessment only; no source checkout
 | R01-T6 | Keyboard activation and screen reader | Destination is reachable and updated unread state is announced accessibly. |
 
 Expected human benefit: less time searching for the relevant item and fewer stale notifications; measure successful target-open rate, navigation time, unread-count consistency and mistaken clearing during a permission-reviewed or synthetic pilot. No runtime validation, code change, release, or demonstrated human benefit is claimed by this analysis.
+
+
+## 2026-12-03 — shared notification drawer and detailed notification center
+
+- Requirement ID: NNOT-A01-R02; extends R01. Source: user instruction on 2026-12-03.
+- Status: Proposed for implementation; independent review and separate implementation authorization pending. AI-assisted analysis.
+- Baseline (user-reported): the existing header notification icon opens a right-side panel. Reuse that shared shell surface rather than introducing a second notification drawer. The detailed route is [NextNotify](https://nextlife.harran.edu.tr/nextnotify); observed previously as a placeholder. Drawer behavior and integration have not been tested in this analysis.
+
+### UI responsibilities
+
+1. **Shared header bell and right drawer (all modules using the shared shell):** badge for the current user's total unread notifications; show recent unread items with source module, concise title, safe preview, time and priority. Order by recency with clearly indicated critical priority. Open/close without navigating away. Provide an empty state (No new notifications), loading/error states, and a **View all notifications** link to `/nextnotify`. Preserve other existing panel features unless separately approved.
+2. **Full NextNotify center (`/nextnotify`):** show authorized notification history including read and unread items; search/filter by status, module, date and priority; display notification details, source and read timestamp, and navigation to the exact source record. Offer a separate preferences area for channel/category choices. Delivery diagnostics and template administration belong only in permission-gated administrative views.
+3. Both surfaces consume the same per-recipient server state and unread count, not separate notification stores. Opening the drawer or the center alone does not mark notifications read. Selecting an item follows R01: after authorized target load and persisted read state, it disappears from the unread drawer and unread filter, the shared count updates, and history is retained. Opening a detailed preview alone must not clear an actionable notification.
+4. Respect shared NextLife theme, localization (EN canonical/default/fallback, TR/DE/AR selectable including RTL), accessibility, and shared navigation conventions. The existing NextCode-specific shell is not changed by this requirement; any integration there needs its own review. Keyboard operation, focus management, accessible badge labels and live update announcements are required. Avoid exposing sensitive detail in compact previews.
+
+### Acceptance tests (proposed; not executed)
+
+| ID | Scenario | Expected result |
+|---|---|---|
+| R02-T1 | Open the header drawer from two shared-shell modules | The same user's unread items and count are shown; opening the panel does not clear them. |
+| R02-T2 | Select a drawer item and successfully load its authorized source | Item leaves the drawer, badge decreases once, and the history view retains it as read. |
+| R02-T3 | Select View all notifications | Full NextNotify center opens with authorized history and filters; unread state is preserved. |
+| R02-T4 | New event arrives or read state changes in another view | Drawer, badge and center converge to server state without duplicate notices. |
+| R02-T5 | No unread items, service error or restricted content | Clear and accessible empty/error states; no sensitive preview or false zero count. |
+| R02-T6 | Keyboard and RTL use | Drawer opening, item navigation, closing, focus restoration and detailed center remain usable. |
+
+Expected benefit: fast access to recent information without leaving current work, with a separate detailed history for later retrieval. Measure time to relevant record, drawer-to-target success rate and count consistency in the pilot. No implementation or runtime verification is claimed.
