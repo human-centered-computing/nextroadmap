@@ -1,0 +1,109 @@
+# NREP-A02 — anonymous human-benefit reporting, research access and publication
+
+- Date: 2026-12-03; status **Proposed — analysis only**.
+- Decision source: founder clarified that NextResult measures actual human benefit and NextReport publishes anonymized visualizations, charts, data and reports accessible according to authorization, supporting academics and the human-centered council.
+- Product owner: independent [NextReport](https://github.com/human-centered-computing/nextreport); accountable human, privacy/data controller, academic/domain reviewers and independent reviewer to be recorded. AI-assisted.
+- Related: [NREP-A01](ANALYSIS.md), [NextResult](../NextResult/ANALYSIS.md), [NextView](../NextView/ANALYSIS.md), [NextCouncil](../NextCouncil/ANALYSIS.md), [Human-Centered Review Council](../Human-Centered-Review-Council/ANALYSIS.md), [existing NextResult publication policy](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/PUBLICATION_POLICY.md) (reviewed blob `c4e61e3eaf63a9530bf16a0ae6cd2f4cc184d4b0`). The existing privacy and human approval gates remain authoritative; no collection, processing, disclosure, release, budget or development authorization follows from this analysis.
+
+## 1. Human need and goal
+
+Affected people, researchers and independent human-centered reviewers need trustworthy, interpretable evidence of whether an institutional action actually improved people's lives. NextResult owns the measurement, evidence synthesis, uncertainty, harms and verification state. NextReport turns authorized outcome evidence into reproducible, disclosure-reviewed anonymous reports, readable charts and permitted structured datasets; it supports transparent scientific study and informed governance without exposing individuals or turning operational metrics into human-benefit findings.
+
+Scope includes individually submitted feedback/response outcomes, institutional service/task/project results, approved collective measures, and existing software/support assessments. The latter remain distinct constructs (NSUP-A01/NV-A03); no forced aggregation into one score. Non-goals: raw case register, personal profiling, ranking students/employees, research surveillance, unreviewed public export, replacing NextResult's evaluation algorithm or NextCouncil's oversight records.
+
+## 2. Observed baseline, gaps and reuse
+
+- [NextReport main d4adf06c](https://github.com/human-centered-computing/nextreport/commit/d4adf06c7f00f21b692f2e554b849f783efec3a4) and [README](https://github.com/human-centered-computing/nextreport/blob/d4adf06c7f00f21b692f2e554b849f783efec3a4/README.md): documentation scaffold; no migrated application implementation reported. The [Framework spec](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextReport/README.md) (blob `7d79045fb5201c40dabb23ba8e946c479b700984`) defines reports, analytics and exports, not a running pipeline.
+- [NextResult main 971ba1ba](https://github.com/human-centered-computing/nextresult/commit/971ba1ba1393bf434d97e9da9191f6333cd63625) records merged versioned NextVoice usefulness evidence and withdrawals. [NextVoice completion](../NextVoice/COMPLETION.md) documents local pilot checks. The NextResult README's architecture-only description is older than the scoped merged pilot; neither source establishes an implemented anonymous publication pipeline or independently verified real human benefit. Current deployment and data availability have not been checked here.
+- [NextView main 068bf27b](https://github.com/human-centered-computing/nextview/commit/068bf27bf22f83515ba6dab0b394a086e63854e9) is a documentation scaffold commit. Prior [NextView analysis](../NextView/ANALYSIS.md) identifies a personal Superset Core candidate. Native charts/tables and reusable report rendering or the existing NextView/Superset candidate may be evaluated; no new analytics platform selected. Review exact versions/source/license/transitive dependencies, accessibility, export quality, query isolation, maintenance, storage/compute/cost and rollback. A simple approved static-report or no-build synthetic pilot may validate need before richer tooling.
+
+## 3. Separation of responsibilities
+
+| Module / actor | Authoritative role |
+|---|---|
+| NextVoice | Individual feedback, response/solution usefulness and contextual project outcome inputs. |
+| NextSupport | Software experience and technical assistance assessments as distinct constructs. |
+| NextVote | Authorized collective measures; preserve ballot secrecy. |
+| NextTask / NextProject | Actual intervention and delivery evidence, not independently verified benefit. |
+| NextResult | Define and perform human-benefit assessment with evidence, baseline/follow-up, indicator definitions, uncertainty, harms, rights, evaluation version and status; maintain protected records and produce purpose-limited candidate aggregates or approved safe release packages. |
+| NextReport | Own report definitions, safe datasets/snapshots, disclosure review workflow, audience/access policy enforcement, report versioning, visualization/export and publication lifecycle. Never change scientific findings or independently certify the outcome. |
+| NextView | Reusable accessible visualization and presentation components over approved datasets; not an independent data-release bypass or raw-query service. |
+| NextData / NextStorage | Governed data/storage services where appropriate; no raw protected evidence in report storage, no public access to private source zones. |
+| NextID / NextRole / NextOrg / NextConfig | Identity, authorized roles/institution scope, institution-specific data policy and configuration. |
+| HCTA / NextHuman | Human-centered and methodological scrutiny; AI assistance is not final authorization. |
+| NextAudit / NextApproval | Independently verify provenance/access/disclosure; authorized human records release decision and exact version. |
+| Human-Centered Review Council / NextCouncil | Use authorized anonymous NextReport evidence in reasoned review; NextCouncil remains authoritative for oversight cases and council/NextHuman reports and decisions. NextReport may distribute a separately approved anonymous summary; does not replace Council records or grant raw access. |
+| Academic users | Research approved datasets/reports with methods and data dictionary; propose follow-up within applicable authorization. Access level and ethical/legal review are not inferred from title alone. |
+
+### Data flow and separation
+
+```
+NextVoice / NextSupport / NextVote / NextTask / NextProject / authorized facts
+  -> NextResult protected outcome evaluation (not public)
+  -> candidate safe aggregate + evaluation version + evidence metadata
+  -> NextReport disclosure-risk/quality checks, authorized human approval
+  -> immutable approved audience-specific dataset + report version
+  -> NextReport catalog / accessible chart & data views / approved exports
+     (NextView components may render only the approved data)
+  -> academic study / Council review / authorized institutional learning
+  -> proposals and corrections to NextRoadmap or appropriate source owner
+```
+
+## 4. Proposed NextReport functional requirements
+
+- **NREP-R01 — report catalog and discovery.** Search and filter by approved institution, service/project category, time interval, outcome dimension, assessment status and release version. Only safe approved dimensions can be offered; catalog metadata, counts and search previews also enforce audience scopes. No protected project/case identifier in public documents.
+- **NREP-R02 — visualization and export.** Show time-series, distributions, before/after comparisons, accessible tables, uncertainty, denominators and clearly labeled insufficient/mixed/negative results and harms. Use alternative text, table equivalents, keyboard navigation, non-color-only meaning and EN canonical/default/fallback with TR/DE/AR including RTL. Approved export formats proposed: aggregate CSV/JSON with data dictionary and metadata, accessible PDF/report, charts; all formats use same approved snapshot and risk checks. No arbitrary unreviewed SQL, raw drilling, hidden tooltip data or metadata leakage.
+- **NREP-R03 — reproducible academic package.** Dataset ID/version, safe release ID, period, scope, units, indicator and method/algorithm version, survey/instrument version, sampling design, baseline/comparison, counts/denominators, missing/excluded values, distribution/uncertainty, suppression markers, known confounding/limitations, provenance and approval status. Provide stable citation and revision/correction notice; license/use conditions after appropriate review. Pseudonymized or row-level research requests are outside the anonymous report catalog and need separately authorized controlled research protocol and secure environment; never label such data anonymous by default.
+- **NREP-R04 — Council and institutional workspace.** Council members and authorized analysts may view approved outcomes and trends appropriate to their remit, compare needs vs expected/observed/verified benefit, review harm and evidence quality, cite released snapshot in NextCouncil decisions and initiate reviewed improvements/requests through established workflows. NextReport does not manufacture a Council decision, approve a project or automatically grant confidential evidence access.
+- **NREP-R05 — release management.** Versioned report template, candidate→disclosure review→substantive review→authorized approval→published for explicitly approved audience→corrected/withdrawn. Every release pins approved snapshot, source evaluation version, definition/transformation policy, audience, reviewer decision, date, uncertainty and audit references. Freeze versions; changes or expanded access require new review. Invalid/stale approvals block publication. Withdraw online artifacts and caches where feasible, mark citations and explain redistributions cannot be recalled. Propagate corrections/withdrawals from NextResult without silently overwriting history. Do not publish protected evidence IDs or raw notes.
+
+## 5. Access and anonymization policy
+
+| Access level | Dataset / report access |
+|---|---|
+| Public | Only expressly public-approved, independently risk-reviewed safe aggregates and their matching exports; public release is optional, not default. |
+| Academic research | Authenticated approved researcher with specific institutional/purpose scope; approved anonymous reports and aggregate dataset packages within that scope. No blanket raw-data access. |
+| Council / authorized institutional reviewer | Authenticated role, remit and explicit institution/report scope; approved anonymous reporting workspace. Protected case-level evidence, if genuinely necessary and separately authorized, stays in NextResult/source or NextCouncil protected case workspace, not anonymous report views. |
+| Publisher / privacy reviewer | Scoped candidate preparation/review and release permissions; separate author/reviewer/authorized approver; no self-approval; protected access only when required under source policy. |
+
+Authorization is enforced server-side for every list, view, filter, export and signed download; role alone is insufficient (tenant/purpose/release audience/current permission). Revocation denies positive and negative probes equally; audit downloads/release events with minimal metadata. Cache keys include policy/audience and scope; do not share restricted artifacts through public URLs. NextReport's ordinary serving layer has no access to raw NextVoice cases, individual vote choices, NextSupport attachments or NextResult protected evidence.
+
+Anonymization must be evaluated, not assumed: removal of names, hashes and pseudonyms alone insufficient. Broaden categories/time/geography, suppress rare/small cells and complementary totals as necessary, constrain approved filter combinations, guard repeated differencing and cross-release linkage/inference, avoid text quotes and precise identifiers/timestamps, apply query limits or formal privacy techniques where warranted and reviewed. There is no universal group-size guarantee; choose contextual thresholds/release policy with privacy specialists. Do not expose unsafe data via CSV, PDF, labels, filenames, tooltip, chart hidden columns, API, browser cache or logs. Restrict access even for anonymous reports when purpose/approval requires. Fail closed when residual disclosure risk is unacceptable: broader aggregate or no publication. Preserve minority/negative findings by safe higher-level summaries where possible, do not disguise exclusion. Actual lawful basis, data rights, institutional research protocol, privacy/security and ethics review are prerequisites; this is not a legal compliance determination.
+
+## 6. Human benefit and report quality
+
+Report creation does not itself prove human benefit. NextResult provides expected/observed/independently verified status, evidence quality and uncertainty, not an opaque ranking. Show separately:
+- NextVoice feedback response/solution (existing voluntary 1–10 usefulness), information and institutional process outcomes;
+- NextSupport software and assistance experience;
+- NextVote authorized group measures, without identifying ballots;
+- project/task actual outcomes, before/after time/effort, accessibility, recurrence, life-quality or other approved domain indicators and adverse impacts;
+- missing results and limitations.
+
+Report quality and benefit may be measured with a consent-reviewed pilot: time for an academic/council reviewer to locate and correctly interpret an approved result, reproducibility of report totals, comprehension of uncertainty and suppression, accessible use, and evidence-based corrective decisions. Define baseline, representative tasks, thresholds and independent reviewer before pilot; count downloads only as usage, not human benefit. No unsafe disclosure permitted regardless of usefulness.
+
+## 7. Development sequence (proposed, not authorized)
+
+| Phase | Deliverable and prerequisites |
+|---|---|
+| REP-00 | Inventory exact NextResult, NextReport/NextView/legacy source and current deployment versions. Define candidate sources, audience, controller/purpose, ethics/privacy risks, data dictionary and outcome baseline. HCTA, independent reviewers and human owner review. |
+| REP-01 | Architecture/reuse decision: versioned NextResult results→candidate aggregate contract (separate protected IDs and safe publication IDs), safe snapshots, per-audience authorization, immutable provenance/reviewer controls. Synthetic schema and access tests. No direct raw BI connection. |
+| REP-02 | MVP NextReport catalog, safe approved snapshots, accessible table/chart, one export package and reviewer/approval workflow; reuse NextView components only against safe data. First fixture entirely synthetic. |
+| REP-03 | Academic scoped access/data dictionary, Council report links, approved broader formats, audit, corrections/withdrawal, caching and revocation tests; review usability/accessibility/uncertainty. |
+| REP-04 | Permission-reviewed pilot on one approved real result only after source owner and privacy/ethics/human sign-off. Independent re-identification testing, quality/benefit evaluation; expand only with adequate evidence. Any public release separately authorized. |
+
+Follow existing NextDeveloper review/role sequence, product repo boundaries, NextConfig institutional settings, four-language UI, source/test revision record, backup/rollback and human release gate. No calendar deadline, new dependency, public visibility or budget approved.
+
+## 8. Proposed acceptance checks
+
+| ID | Acceptance |
+|---|---|
+| REP-T01 | Snapshot faithfully matches the approved NextResult evaluation version, units, counts, denominator, uncertainty, negative/insufficient state; independent reproduction on synthetic source. |
+| REP-T02 | Public, researcher, Council and publisher scopes enforced at catalog, chart, API, export and cache; wrong tenant/purpose/role denied; revocation invalidates access. |
+| REP-T03 | Small/rare-group and complementary/differencing/linkage probes cannot expose protected values; raw case IDs, free text, identities and ballots absent from all formats and metadata. Unsafe release is blocked/suppressed. |
+| REP-T04 | Chart/table/CSV/JSON/PDF outputs reflect same approved version, with accessible equivalence and localization; no hidden unapproved data or precision. |
+| REP-T05 | Missing baseline, no response, changed instrument and mixed/negative outcomes remain labeled; ratings/closure not converted to verified benefit. |
+| REP-T06 | Independent reviewers can reproduce a reported indicator using approved aggregate, definition and method; no access to source identity required. |
+| REP-T07 | Separate author/reviewer/approver; stale or unapproved version cannot publish; correction/withdrawal propagates to catalog, exports and caches with clear history. |
+| REP-T08 | NextCouncil references approved report version while retaining authoritative decision; academic use respects approved scope; user testing with synthetic data before any lawful real release. |
+
+Current status: analysis and proposed roadmap; no live UI, publication workflow, privacy guarantee, legal opinion, implementation or measured benefit verified. Responsible owner and independent reviewer pending. Existing NextResult publication principles are preserved and technically separated from report delivery.
