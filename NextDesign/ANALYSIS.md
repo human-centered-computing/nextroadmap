@@ -37,3 +37,23 @@ The founder confirmed the stage after the technical Architect: the NextDesign sp
 ### Confirmed sequencing refinement (2026-12-02)
 
 The founder confirmed that NextOpenSource precedes the technical Architect, and NextDesign follows that technical design; the earlier pending sequencing recommendation is resolved. Preserve the design-concept review and implementation authorization gates.
+
+
+## Accepted frontend ownership change — 2026-12-03
+
+The user designated NextDesign as the frontend implementation repository for NextLife and its applications. NextDesign now owns the shared shell, design tokens, application screens, service adapters and retained native frontends. Product repositories continue to own backend contracts and business logic; NextConfig owns institution runtime settings and image selection. This supersedes the earlier statement that all frontend implementation must remain in individual product repositories.
+
+Implementation moves the existing Angular 21 operational screens into `nextdesign/platform/src` and combines them with the new NextDesign shell. The preview session is replaced with the validated platform NextID session. NextRole route permissions and backend authorization remain in effect. NextDeveloper, NextContribution and NextLedger native frontend sources also move under NextDesign, retaining their working API integrations and consuming common theme tokens.
+
+One verified OCI image supplies eight frontend deployments: NextLife, NextRole, NextLog, NextSupport, NextVoice, NextDeveloper, NextContribution and NextLedger. Other Angular application pages are included in the portal image. GitHub Actions tests/publishes the central image; the optional trusted deployment runner applies an immutable image digest using NextConfig's UI-only release/rollback script.
+
+Source implementation is prepared. Activation requires the first published image, a configured Docker-capable deployment runner and live checks. Do not report the automation as active until a deployment run and runtime version checks have succeeded. External open-source product themes need separate adapters.
+
+
+### 2026-12-03 — Complete application design pass
+
+Browser audit of 18 portal/module pages found the new Angular shell active, with old inner surfaces in NextLog/NextRole/NextSupport and legacy standalone shells in NextDeveloper, NextContribution and NextLedger. NextHuman remains a placeholder; this design work does not implement its planned business features. NextCode uses Forgejo.
+
+The follow-up introduces a shared application surface layer, readable neutral page headers, consistent cards/inputs/tabs/tables and responsive layouts. The three standalone applications adopt the common shell through a DOM adapter preserving all existing form/element IDs and application handlers; shared theme preferences use validated values. A Forgejo adapter changes presentation through its custom header without replacing repository views. The generic prototype banner is off by default; application-specific pilot and governance notices remain.
+
+The local update command now builds once and updates all active frontend consumers, including the independently deployed ledger UI, followed by a NextCode theme-only update. Runtime deployment and live post-deployment checks remain pending while the editing session cannot access Docker.
