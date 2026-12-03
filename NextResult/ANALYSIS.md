@@ -91,3 +91,8 @@ NextVoice owns source statements; NextResult receives purpose-limited institutio
 ## 2026-12-01 sequencing and oversight
 
 Under [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md), NextResult follows initial working NextDeveloper and independently validated NextHuman. NextResult owns observed benefit/outcome evidence, compared with expected benefit and baseline; NextHuman independently reviews the process and conclusions, rights/harms, uncertainty and evidence. It does not replace empirical measurements or human review. Preserve NR milestones; planning only.
+
+
+## 2026-12-03 — software experience evidence through NextSupport
+
+Per founder instruction, [NSUP-A01](../NextSupport/ANALYSIS.md) defines NextSupport as the common intake for voluntary existing-software evaluation, while NextVoice and NextVote retain their established broader institutional/individual/collective roles. NextResult compares versioned before/after evidence: authorized evaluation aggregates, separate technical metrics and independent evidence. Preserve instrument/version, denominators, missing/declined responses, sampling bias, accessibility, harms, and source provenance; suppress small cells and prevent double counting. Ticket closure or ratings alone do not demonstrate benefit; no personal performance ranking. NextNotify is a proposed pilot (pending its separate review). Existing NR plans and NextVoice declaration scale remain unchanged. AI-assisted planning, independent review and implementation authorization pending.
