@@ -81,3 +81,8 @@ Beyanın kaynağı NextVoice'tur. NextResult; amaçla sınırlı kurum/kayıt/de
 ## 03.12.2026 — Değerlendirme nesnelerinin ayrımı
 
 [NSUP-R06](../NextSupport/ANALYSIS.md) uyarınca NextSupport sistemin kullanımı için destek, yazılım deneyimi ve teknik destek deneyimini (birbirinden ayrı) değerlendirir. NextVoice ise gönderilen geri bildirime verilen ilgili cevap/çözümün faydasını değerlendirir (NV-A02 kapsamında gönüllü mevcut 1–10 beyanı; kapatma onayından bağımsız). NextResult, bu farklı ölçümleri ve bağımsız gerçek sonuç kanıtını kaynak, nesne, sürüm, ölçek, örneklem ve eksik yanıtlarıyla ayrı tutar. Puanlar tek bir skor olarak birleştirilmez; destek kaydının kapanması kurumsal geri bildirim çözümü veya doğrulanmış insan faydası anlamına gelmez. Yalnızca analiz güncellemesi.
+
+
+## 03.12.2026 — Ölçüm ile anonim raporlamanın ayrımı
+
+NextResult gerçek insan faydasını ölçen, kanıtları değerlendiren ve doğrulama durumunu kaydeden yapıdır. NextReport, yetkili ve anonimleştirme incelemesinden geçmiş sonuçları veri, grafik ve rapor olarak akademik kullanıcılara, insan merkezli kurula ve ayrı onaylanmış diğer kitlelere sunar. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) erişim kapsamı, amaç, yöntem/ölçek/sürüm/örneklem, belirsizlik, olumsuz sonuç, ifşa riski, yayın onayı ve düzeltme/geri çekme akışını tanımlar. NextResult korumalı değerlendirme ve kanıt kayıtlarını saklar; ham kişisel veri rapor alanına açılmaz, puan tek başına doğrulanmış fayda değildir. Kamu yayını ayrı onaya bağlıdır. Yalnızca analiz; yeni ölçüm veya yayın gerçekleştirilmedi.
