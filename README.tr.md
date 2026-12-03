@@ -37,6 +37,7 @@ Bağımsız NextDeveloper fabrikasının [Analist rolü](https://github.com/huma
 | NextContribution | [Katkı doğrulaması ve blokzinciri](NextContribution/README.md) |
 | NextAudit | [Bağımsız doğrulama](NextAudit/README.md) |
 | NextResult | [İnsan faydası değerlendirmesi](NextResult/README.md) |
+| NextSupport | [mevcut yazılımların ortak insan merkezli değerlendirmesi; NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [Bağımsız yönetişim ve insan faydası gözetimi (planlanan)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [Dijital inceleme ve karar iş akışı (önerilen)](NextCouncil/README.md) |
 
