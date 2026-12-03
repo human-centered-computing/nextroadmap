@@ -128,3 +128,8 @@ The user requested direct or unit-assisted Center response, new/existing NextPro
 ## 2026-12-02 — feedback-to-factory analysis handoff
 
 The founder reaffirmed the three-impact feedback model and the grouping/linkage of relevant feedback in NextProject. For software-related transformation needs, the next stage uses authorized project context as the input to the NextDeveloper Analyst, whose canonical output belongs in NextRoadmap. This is not an automatic conversion of every feedback into software; original submissions, individual responses and ownership remain in NextVoice. The [system-wide analysis](../NextLife-Framework/ANALYSIS.md) and [NextProject analysis](../NextProject/ANALYSIS.md) separate the already tested linkage pilot from the founder-described factory handoff and unpublished local changes. No new implementation or independent verification is claimed.
+
+
+## 2026-12-03 — software evaluation intake boundary
+
+[NSUP-A01](../NextSupport/ANALYSIS.md) clarifies the founder's decision to collect evaluations of existing NextLife software through NextSupport. NextVoice retains broader institutional/social feedback, its three-impact assessment and its existing voluntary benefit declaration. Route software-operation/experience feedback through the appropriate support workflow using authorized source references without duplicates; do not suppress concerns or auto-transfer confidential case data. NextResult can combine distinct authorized evidence streams without double counting. No change to the existing NextVoice workflow or implementation authorization is implied.
