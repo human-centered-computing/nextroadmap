@@ -84,3 +84,33 @@ After authorized use, **NextResult** compares the HCTA's expected benefit, basel
 ## 2026-12-02 — Docker-first portability (NLF-A04)
 
 The founder directed Docker-based deployment to facilitate cross-platform reuse. See [NLF-A04 — portable infrastructure and local AI](DOCKER-FIRST-INFRASTRUCTURE.md) · [Türkçe](DOCKER-FIRST-INFRASTRUCTURE.tr.md) for the reported iMac hardware, unknown server capacity, component/model register, CPU-default and conditional accelerator profiles, independent service/API and configuration boundaries, licensing gates and acceptance sequence. Existing NLF-A03 routing, module ownership and factory-first sequence remain unchanged. Architecture direction only, no new implementation/deployment authorization.
+
+
+## 2026-12-03 — cross-module evaluation of existing software (NSUP-A01)
+
+The founder asked to standardize software experience evaluation through [NextSupport](../NextSupport/ANALYSIS.md), rather than use a second feedback channel for each module. NextSupport owns existing-software evaluations and support; NextVoice retains broader institutional/social participation, the three-impact model and its established benefit declarations. NextResult owns actual human-benefit assessment using authorized NextSupport evaluation aggregates, independent operational evidence, and relevant NextVoice/NextVote evidence for their established scopes. NextHuman/HCTA scrutinize rights, harms and methodology; NextAudit verifies evidence independently; NextCouncil/authorized humans review decisions. NextDeveloper routes justified improvement proposals through the existing project/task, analysis, review, test and release workflow. After release repeat comparable voluntary evaluation and report anonymized before/after results. No automatic project, deployment or employee scoring. The canonical NSUP-A01 includes shared entry, optional questions, versioned data/provenance, proposed pilot thresholds, privacy, acceptance tests and observed source gaps. NextNotify is a proposed pilot; see [R05 review](https://github.com/human-centered-computing/nextroadmap/pull/55). This is AI-assisted analysis, not implementation authorization or demonstrated benefit.
+
+
+## 2026-12-03 — distinguish system evaluation from feedback-response evaluation
+
+The founder clarified a cross-module rule: NextSupport helps people use the system and collects evaluations of existing software and, separately, technical assistance. NextVoice receives substantive feedback and evaluates the answer/solution to that feedback after intervention. The same module can be the object of a NextSupport software evaluation while its domain action is evaluated in NextVoice; e.g., NextVoice submission UX vs. whether the response addressed a campus issue. Use [NSUP-R06](../NextSupport/ANALYSIS.md) and [NV-A02](../NextVoice/LIFECYCLE-AND-BENEFIT.md) for separate workflows, data ownership and instruments. NextResult combines evidence without collapsing distinct constructs or double counting; existing factory and institutional transformation workflows remain unchanged. No implementation authorization.
+
+
+## 2026-12-03 — coordinated development roadmap
+
+See [NSUP-P01](../NextSupport/IMPLEMENTATION-ROADMAP.md) for the common system-use assistance/evaluation stages and [NNOT-P01 in the related NextNotify review](https://github.com/human-centered-computing/nextroadmap/pull/55) for the notification MVP. Both begin with source/contract inventory and human-centered review; independently develop only authorized work packages. Preserve the existing NextVoice response/solution evaluation and NextResult producer boundaries; validate them by regression rather than rebuild them. NextSupport can deliver basic intake independently; NextNotify MVP can use one synthetic/authorized source independently; pilot evaluation joins the two only after accepted contracts. Expand after measured outcomes, privacy/accessibility and independent review. Existing factory-first priorities and release gates remain; no new implementation/deployment authority.
+
+
+## 2026-12-03 — NextVoice as individual participation in institutional services and transformation
+
+The founder clarified four NextVoice use contexts in [NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md): provide information to people, guide their institutional procedures and route justified operational work, create/link transformation projects from validated institutional deficiencies, and obtain individual feedback on existing projects before/during/after milestones. All use the established three independently assessed effects; no automatic project or new mandatory impact. NextSupport is help and evaluation of existing software, not institutional response; NextVoice evaluates the specific response/solution. NextResult measures real outcomes from separate evidence streams. Preserve existing local pilot and approval gates; proposed extension only.
+
+
+## 2026-12-03 — actual human benefit and anonymous scientific/governance reporting
+
+Founder clarified a two-layer model: NextResult measures/verifies actual human outcomes and records protected evidence/status/methods/harms; NextReport produces and publishes separately approved anonymized report snapshots, charts and data for academics, the human-centered council and other authorized audiences. NextView is reusable presentation; NextCouncil owns oversight cases and decisions, not duplicate report datasets. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) defines safe data flow, roles and audience, disclosure-risk checks, citation/reproducibility, correction/withdrawal and proposed roadmap. Public release is optional and separately approved; no source identities or raw secret ballots. Distinct evidence inputs from NextVoice/NextSupport/NextVote/NextTask/NextProject remain separate. No implementation, data release or proven outcome.
+
+
+## 2026-12-03 — transparency through NextReport
+
+Founder identified transparent reporting as a system-wide human-centered objective: NextResult provides actual human-benefit evidence, NextReport publishes approved anonymized results with balanced findings, limitations, corrective follow-up and traceable versions; academics and the Council can scrutinize them within authorization. [NREP-R06](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) protects privacy and rights while avoiding selective reporting. No automatic disclosure or unverified benefit claim.

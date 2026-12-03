@@ -91,3 +91,23 @@ NextVoice owns source statements; NextResult receives purpose-limited institutio
 ## 2026-12-01 sequencing and oversight
 
 Under [ND-P01](../NextDeveloper/FACTORY-FIRST-PLAN.md), NextResult follows initial working NextDeveloper and independently validated NextHuman. NextResult owns observed benefit/outcome evidence, compared with expected benefit and baseline; NextHuman independently reviews the process and conclusions, rights/harms, uncertainty and evidence. It does not replace empirical measurements or human review. Preserve NR milestones; planning only.
+
+
+## 2026-12-03 — software experience evidence through NextSupport
+
+Per founder instruction, [NSUP-A01](../NextSupport/ANALYSIS.md) defines NextSupport as the common intake for voluntary existing-software evaluation, while NextVoice and NextVote retain their established broader institutional/individual/collective roles. NextResult compares versioned before/after evidence: authorized evaluation aggregates, separate technical metrics and independent evidence. Preserve instrument/version, denominators, missing/declined responses, sampling bias, accessibility, harms, and source provenance; suppress small cells and prevent double counting. Ticket closure or ratings alone do not demonstrate benefit; no personal performance ranking. NextNotify is a proposed pilot (pending its separate review). Existing NR plans and NextVoice declaration scale remain unchanged. AI-assisted planning, independent review and implementation authorization pending.
+
+
+## 2026-12-03 — separate evaluation objects and measurement instruments
+
+Per founder clarification [NSUP-R06](../NextSupport/ANALYSIS.md), distinguish (A) NextSupport existing-software usefulness/usability, (B) NextSupport technical-assistance experience, (C) NextVoice feedback-response/solution usefulness (existing voluntary 1–10 under NV-A02), and (D) independently measured actual human outcomes. Keep source, object ID/type and revision, instrument/scale version, response distribution, denominator, missingness and collection method separate; do not normalize and blend them into an opaque single score. Use evidence linkage for related interventions without double counting or equating technical support resolution with institutional response success. NextResult still evaluates outcome evidence and harms independently. No new data collection, tested measurement or implementation authorization claimed.
+
+
+## 2026-12-03 — evidence by NextVoice institutional context
+
+[NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md) differentiates information usefulness and search effort, institutional process completion and burden, structural transformation baseline/follow-up, and contextual individual experience about an existing project before/during/after delivery. Preserve NextVoice response/solution 1–10 usefulness as its own self-reported construct; separate project-impact observations and independent evidence, software/support assessments from NextSupport, task/project completion and NextVote collective evidence. Track revision, sample, denominators, missingness and harms; no multi-project double counting or causal claims from scores alone. Proposed evidence extensions, not verified new measurement.
+
+
+## 2026-12-03 — separate outcome evaluation from anonymous report delivery
+
+Founder clarified that NextResult is the authoritative **actual human-benefit measurement/evaluation** layer; NextReport is the publication/reporting layer for authorized anonymous data, charts and analytical reports used by researchers and the human-centered Council. Preserve protected source assessment and existing safe-publication policy; NextResult produces purpose-limited candidate aggregates/approved safe packages with outcome status, version, method, baseline, uncertainty and harm, not direct raw public access. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) defines release review, audience-specific approved snapshots, access controls, accessible exports and correction. NextReport cannot alter findings or certify benefit, and no public release or direct raw-data access follows from measurement. Protect evidence and distinct constructs; separate human approval. Existing NextVoice usefulness pilot stays self-reported evidence. No new implementation or empirical finding.

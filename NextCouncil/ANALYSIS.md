@@ -50,3 +50,8 @@ The approved human-centered report now advances through the Orchestrator to **Ne
 ## 2026-12-03 — NC-01 synthetic decision kernel implementation draft
 
 [NextCouncil PR #4](https://github.com/human-centered-computing/nextcouncil/pull/4), exact candidate `4d05f103801a6c365a0f0926ae977cd8e08e677b`: isolated Python/SQLite advisory kernel; eight local synthetic tests passed. See [ND-A06 evidence](../NextDeveloper/ND-A06-IMPLEMENTATION-EVIDENCE-2026-12-03.md). Real appointments, evidence, NextID/NextRole authorization, conditions, complete review and appeal workflow, multilingual UI and independent live integration remain open. No active Council or binding NextDeveloper gate; no deployment or real decisions.
+
+
+## 2026-12-03 — NextReport evidence for human-centered Council review
+
+[NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) defines authorized anonymized outcome reports, chart views and datasets produced from NextResult. Council members may cite approved release versions to compare actual benefit, harms, uncertainty and expected outcomes in reasoned review. NextCouncil retains the authoritative case/NextHuman oversight report and human decision; NextReport is the reporting/distribution layer, not a substitute or a raw-data gateway. Confidential case-level evidence remains separately authorized and restricted. No automatic approval, disclosure or new deployment.

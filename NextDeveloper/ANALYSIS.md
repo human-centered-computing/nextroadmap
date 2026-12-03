@@ -127,3 +127,8 @@ Joint source inspection of the exact ND-A04 draft heads identifies four P0 risks
 [English](ND-A06-IMPLEMENTATION-EVIDENCE-2026-12-03.md) · [Türkçe](ND-A06-IMPLEMENTATION-EVIDENCE-2026-12-03.tr.md).
 
 The approved development request produced draft code in NextDeveloper #14, NextProject #2 and NextCouncil #4. Security corrections and an opt-in canonical NextRoadmap proposal broker have passing CI; Council has an isolated advisory pilot with passing local tests. ND-A06 records precise SHA/test evidence and explicit remaining project membership, durable authority, real canonical review handover, actual Council gate and full institutional delivery acceptance. Previous dated findings remain historical; no merge or live deployment.
+
+
+## 2026-12-03 — evidence-driven improvement of existing modules
+
+[NSUP-A01](../NextSupport/ANALYSIS.md) records the founder's request to use NextSupport as the intake for current software evaluations across NextLife. Relevant support and voluntary experience evidence becomes an additional authorized Analyst input, distinct from NextVoice's broader institutional needs and the operator report. Group issues with justified provenance, link existing tasks/projects or propose new ones when warranted; no automatic development authority. The Test Specialist uses relevant authorized support evidence to verify the corrected user scenario. Preserve all twelve-role review/release gates. After release, comparable follow-up via NextSupport and independent NextResult outcome assessment close the improvement loop. This is analysis only; no new integration or verified benefit.
