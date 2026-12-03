@@ -152,3 +152,8 @@ The founder reaffirmed that NextPerson is the independent module where all perso
 ## 2026-12-03 — clarification of software evaluation intake (NSUP-A01)
 
 [NextSupport analysis](../NextSupport/ANALYSIS.md) now defines the proposed common intake for evaluation of **existing software** (including usefulness, usability, accessibility, preferences and improvement suggestions), alongside technical/operational support. This clarifies the earlier responsibility table without superseding NextVoice's broader participation and established outcome inputs. NextResult retains independent human-benefit assessment; use authorized, provenance-linked aggregate evidence, not duplicate raw records or ticket/ratings as proof. NextDeveloper uses relevant NextSupport evidence within existing authorized delivery gates. The dated earlier source baseline remains historical; the new analysis records observed independent service code. Implementation and runtime verification pending.
+
+
+## 2026-12-03 — evaluation object boundary (NSUP-R06 / NV-A02)
+
+NextSupport = system-use help, technical support and evaluation of existing module/feature or technical assistance. NextVoice = feedback on a human/institutional need and evaluation of the specific answer/solution received, including owner review/reopening and voluntary usefulness under NV-A02. Software errors in the NextVoice UI itself belong to NextSupport. Where both needs occur, use authorized links, no duplicate record/evidence or forced re-entry. NextResult separately labels software experience, support quality, response/solution usefulness and objectively observed outcomes; none alone proves actual benefit. [Detailed analysis](../NextSupport/ANALYSIS.md).
