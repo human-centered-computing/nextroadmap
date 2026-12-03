@@ -28,7 +28,7 @@ Implementation repository: [NextDeveloper](https://github.com/human-centered-com
 
 ## ND-01 — Java task and role pilot (first implementation)
 
-**Detailed plan:** [ND-01 — Java task and role pilot](ND-01-java-task-role-pilot.md). Status: deferred; planning only. No implementation authorized.
+**Detailed plan:** [ND-01 — Java task and role pilot](ND-01-java-task-role-pilot.md). Status: Phase A1 + A2 + A3-mock local Docker pilot implemented in [NextDeveloper PR #10](https://github.com/human-centered-computing/nextdeveloper/pull/10) (`59e33a749d83bf9451cccfb2c21742eb014eb679`); awaiting independent human review and merge decision (synthetic data and mock AI providers only; no live credentials or production deployment).
 
 **What:** Build a small dependency-light Java domain prototype. Begin with stable synthetic task, project, actor, role, assignment, source revision, evidence and decision identifiers. Distinguish human, AI and hybrid actors/participants from roles. Use explicit states (proposed, scoped, assigned, in progress, submitted, independent review, human approved, delivered; changes requested, blocked, cancelled). A changed revision invalidates previous approval. Scope, expiry and project constrain grants.
 
