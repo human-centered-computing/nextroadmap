@@ -76,3 +76,8 @@ Yeni NextProject/NextResult/NextAI servislerinde hata yanıtının Spring hata y
 ## Yerel uygulama sonucu
 
 [Çalışan pilot ve test kanıtları](LIFECYCLE-IMPLEMENTATION.md): 47 servis/veri geçişi testi, 65 arayüz testi ve gerçek HTTPS yaşam döngüsü kontrolü geçti. Yeni/mevcut taslak proje bağlantısı, hak sahibi kapatma/puan/yeniden inceleme ve kesinti sonrası NextResult aktarımı uygulandı. [Kullanıcı akışının tamamlanması](COMPLETION.md) ile puan düzeltme/geri çekme, özel sürüm geçmişi, ek bilgi ve yeniden inceleme uygulanıp doğrulandı. Tam proje yürütme, saklama/silme politikası ve otonom AI ileri aşamalardır. NextAI model bağlantısı kullanıcı seçimiyle bekliyor.
+
+
+## 03.12.2026 — Kurumsal işlem ve proje bağlamı
+
+[NV-A03](INSTITUTIONAL-PARTICIPATION.md) kişiyi bilgilendirme, kurum iş süreçlerinde yardımcı olma, dönüşüm projesi oluşturma ve mevcut projeye ilişkin geri bildirim alma bağlamlarını ayrıntılandırır. Üç etki değerlendirmesi, kullanıcı onaylı kapatma ve cevabın/çözümün gönüllü 1–10 fayda beyanı değişmez. Proje bağlamı, kapatma veya proje yetkisi anlamına gelmez. Yazılım kullanımı ve teknik destek NextSupport'a aittir; kurumsal işlemlere yönelik ihtiyaç NextVoice'ta değerlendirilir. Yeni kapsam analiz önerisidir.
