@@ -162,3 +162,8 @@ NextSupport = system-use help, technical support and evaluation of existing modu
 ## 2026-12-03 — institutional service and participatory project clarification
 
 NextVoice also provides individual information, assistance with institutional business processes (NextTask/NextFlow/authoritative service for warranted actions), formation/linkage of transformation candidates, and individual feedback on existing projects (NextProject owns project and change approvals; NextVoice owns feedback/response). Four contexts do not replace the three-impact assessment. NextSupport owns software-use help/evaluation, NextVoice assesses substantive answers/solutions, NextResult independently evaluates outcome evidence. [NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md) details scope and proposed acceptance. No runtime claim.
+
+
+## 2026-12-03 — outcome publication and institutional/academic access
+
+NextResult owns measurement/evidence and verified human-benefit status; NextReport owns anonymized, approved report/dataset definitions, visualization and export delivery with scope/purpose/role and disclosure checks. NextView supplies presentation components over approved data only. Researchers and human-centered Council access approved report versions within permissions; NextCouncil retains protected oversight reports and decisions. Public release requires separate human approval; safe reporting never grants raw source access. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) clarifies earlier responsibility table without changing historical evidence; analysis only.
