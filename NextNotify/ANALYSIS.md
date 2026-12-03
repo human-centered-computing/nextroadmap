@@ -82,3 +82,29 @@ Expected human benefit: less time searching for the relevant item and fewer stal
 | R02-T6 | Keyboard and RTL use | Drawer opening, item navigation, closing, focus restoration and detailed center remain usable. |
 
 Expected benefit: fast access to recent information without leaving current work, with a separate detailed history for later retrieval. Measure time to relevant record, drawer-to-target success rate and count consistency in the pilot. No implementation or runtime verification is claimed.
+
+
+## 2026-12-03 — human-centered outcome evaluation proposal
+
+- Requirement ID: NNOT-A01-R03; complements R01/R02 without altering earlier decisions. User asked for a human-centered evaluation approach on 2026-12-03; the measures and thresholds below are analyst proposals, not approved results or implementation authorization. AI-assisted; accountable owner and independent reviewer pending.
+- Human need: students, academic and administrative staff should receive relevant information at the right time, reach the correct record with minimal effort, avoid missing important actions, and retain control over their attention and communication preferences. Accessibility must be evaluated with affected people, not inferred from feature completion.
+
+### Human benefit and harm indicators
+
+| Dimension | Proposed measure | Evidence and interpretation |
+|---|---|---|
+| Time saved | Median time to locate the correct record from awareness; before vs. after | Comparable pilot tasks using old navigation versus the notification deep link; report change and spread, not invented savings. |
+| Task success | Correct target reached / attempted notification navigations; important actions completed before deadline / eligible actions | Source confirmation via R01; source module supplies aggregated completion outcomes, not notification read status. |
+| Relevance and burden | Voluntary useful/not useful feedback; optional survey of missed information and perceived interruption; duplicate notices and notifications per person/day in aggregate | NextVoice feedback plus minimal operational counters; lower volume is not automatically beneficial if important information is missed. |
+| User agency | Opt-out/preference rules honored / tested rules; ease of finding and changing preferences | Synthetic tests and voluntary usability sessions; distinguish required service/security notices from optional notices and explain exceptions. |
+| Inclusion and safety | Task success and accessibility defects by tested language/device/accessibility scenario; cross-user disclosure, incorrect target or premature clearing | Consent-based usability test, including TR/EN/DE/AR and RTL, keyboard and screen reader; no sensitive subgroup profiling or publication of small cells. |
+
+### Pilot and evaluation lifecycle
+
+1. Define the beneficiary groups, comparable scenarios, observation window, baseline and sample limitations before pilot authorization; include people with varied access needs. Example scenario: a student finds a NextVoice response or a staff member reaches an approval item. Use synthetic data first; permission-reviewed real pilot only after separate approval.
+2. Technical gate (proposed): 100% of authorized synthetic target cases reach the correct record and clear only after confirmed opening; zero unauthorized disclosures, duplicate unread transitions and silently lost unread notifications; all preference and critical accessibility acceptance cases pass. These are acceptance targets, not measurements.
+3. Outcome gate (proposed pilot targets for human review): at least 20% lower median navigation time compared with baseline and at least 80% of voluntary rated notices found useful, without increasing missed important actions or reported notification fatigue. A small or biased sample is inconclusive; report denominator, response rate, uncertainty and counterexamples. Do not treat opens or clicks as a proxy for benefit, or combine harms and benefits into an opaque score.
+4. NextVoice gathers optional feedback (useful, unnecessary, late, missing, inaccessible, with optional comment); feedback prompts should be sparse and easily dismissed. NextNotify retains only data necessary for delivery and per-user read-state; NextLog captures minimal operational events. NextResult combines authorized aggregate indicators and user feedback into anonymized before/after results with method, date, limitations and adverse effects. NextHuman may assess evidence for human-centeredness and identify risks; NextCouncil/independent human reviewers scrutinize findings and approve revisions, not automatically authorize them.
+5. Minimize collected telemetry; do not track screen activity, rank employees/students, infer productivity from read timing, or disclose identifiable behavior. Set purpose-specific retention and access controls; publish only aggregates with small-cell protection. Permit feedback refusal without disadvantage. Decide whether each optional metric is necessary before collection.
+6. Review evidence to reduce duplicate or irrelevant notices, improve access and timing, and fix failed source navigation; retest. Report status as expected, observed, or independently verified human benefit. No current runtime measurement, pilot, or human-benefit result exists in this analysis.
+
