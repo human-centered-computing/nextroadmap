@@ -108,3 +108,31 @@ Expected benefit: fast access to recent information without leaving current work
 5. Minimize collected telemetry; do not track screen activity, rank employees/students, infer productivity from read timing, or disclose identifiable behavior. Set purpose-specific retention and access controls; publish only aggregates with small-cell protection. Permit feedback refusal without disadvantage. Decide whether each optional metric is necessary before collection.
 6. Review evidence to reduce duplicate or irrelevant notices, improve access and timing, and fix failed source navigation; retest. Report status as expected, observed, or independently verified human benefit. No current runtime measurement, pilot, or human-benefit result exists in this analysis.
 
+
+
+## 2026-12-03 — person-centered notification preferences
+
+- Requirement ID: NNOT-A01-R04; extends R02 and R03. User proposed personal customization in NextNotify on 2026-12-03. The following design is an AI-assisted proposal pending independent review and implementation authorization.
+- Human need: different people have different roles, schedules, accessibility needs and preferred communication channels. Give each person understandable control over attention and information delivery without making access to essential services conditional on accepting optional notifications.
+
+### Personal settings in the NextNotify center
+
+- Per module and event category: immediate, periodic summary, or off for optional notifications; separate information, action-required and critical categories. First-run defaults should be conservative, comprehensible and editable.
+- Per channel: in-app, email, web/mobile push or SMS where available and authorized. Separate opt-in and verified contact destination for external channels as appropriate. Do not silently fall back to a channel the person disabled.
+- Time preferences: local time zone, quiet hours, selected days, digest timing and frequency. Queue routine alerts for the next appropriate delivery window; respect expiry and deadlines; avoid delivering stale notices or duplicate alerts across channels.
+- Priority, language and accessible presentation: adjustable treatment of routine vs. action-required notifications, language preference with shared HCC fallback, concise previews, accessible text and non-color-only indicators.
+- Preferences are easy to find, change, reset to explainable defaults and preview before saving. Explain why each notification was received. Preserve explicit user choices; offer optional suggestions only with user control, never silently infer preferences from read activity, impose behavior profiling or override settings through AI.
+- Institutional minimums or essential service/security notices require a narrowly defined, independently approved policy; explain category, reason and any non-configurable delivery. No blanket critical classification; respect quiet hours wherever compatible with genuine urgency. Source tasks remain available even if optional delivery is disabled.
+- NextNotify owns notification preferences and per-recipient delivery/read state; consult NextID/NextOrg/NextRole for identity and context and NextConfig for institutional policy. Do not duplicate authoritative identity or contact records. Use a single policy evaluation for drawer, center and channel dispatch; enforce preference changes at dispatch time and prevent cross-user or cross-institution access. Define migration, retention, consent and audit boundaries before implementation.
+
+### Acceptance and human benefit (proposed)
+
+| ID | Scenario | Expected result |
+|---|---|---|
+| R04-T1 | Different users choose different modules, channels and timing | Each receives only the eligible notices in their selected manner; settings do not leak across accounts. |
+| R04-T2 | A routine event arrives during quiet hours or digest interval | No interruptive delivery in the blocked window; eligible notices are available or delivered as configured without duplicates. |
+| R04-T3 | User disables an optional channel before a queued send | Dispatch rechecks policy and does not use the disabled channel. |
+| R04-T4 | A narrowly approved essential notice cannot be disabled | UI explains the policy and uses the least disruptive authorized method appropriate to urgency. |
+| R04-T5 | User changes/reset preferences or changes language | Settings persist, reset only on explicit action, remain understandable and accessibly operable; the user can correct suggestions. |
+
+Evaluate using R03: compare perceived control, irrelevant-notice rate, avoidable interruptions, time to manage settings and missed important actions before/after a permission-reviewed pilot. Improvement must not come at the cost of inaccessible essential information or compulsory profiling. No measured outcome or runtime implementation is claimed.
