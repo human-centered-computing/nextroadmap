@@ -1,5 +1,7 @@
 # ND-A03 — NextDeveloper GitHub review and ChatGPT Desktop development plan
 
+> **Latest status:** see section 5 (ND-A04, PR #14 / NextProject PR #2); sections 1–4 record the earlier main baseline.
+
 [English](GITHUB-REVIEW-CHATGPT-DESKTOP-2026-12-03.md) · [Türkçe](GITHUB-REVIEW-CHATGPT-DESKTOP-2026-12-03.tr.md)
 
 - **Review date:** 2026-12-03 (Europe/Istanbul).
@@ -57,3 +59,38 @@ Evidence sources: [repository README](https://github.com/human-centered-computin
 The first credible “desktop ChatGPT develops NextDeveloper” milestone is **not** an unattended integration. It is a traceable, bounded Codex-authored PR created on an authorized Mac checkout, independently reviewed, with recorded failing/passing tests and zero unapproved production actions. The first credible “NextDeveloper delivers software” milestone is a separately reviewed small product end-to-end evidence chain across the 12 ordered specialist roles. The two are distinct.
 
 Current decision: **Proceed with analysis and task planning. Do not assert production readiness or auto-activate real delivery.** Independent human review and any code/deployment authorization remain separate.
+
+## 5. ND-A04 — 2026-12-03 follow-up: project workspace repair (draft PR)
+
+**Current status, superseding only the earlier status/backlog assessments:** NextDeveloper `main` remains [18efb27](https://github.com/human-centered-computing/nextdeveloper/commit/18efb27f0145fd8ceab959835fda719915e7176d); the new code is in **open draft** [PR #14](https://github.com/human-centered-computing/nextdeveloper/pull/14), [cd7843e2](https://github.com/human-centered-computing/nextdeveloper/commit/cd7843e2a49cd22b38e3f69c083a834f1d6cab23), one commit ahead, 37 files (+1,202/-101), opened 05:38 TRT. Companion NextProject [draft PR #2](https://github.com/human-centered-computing/nextproject/pull/2), [d1c2f744](https://github.com/human-centered-computing/nextproject/commit/d1c2f74451f2667dd69ec4e22fd000ba8c4bc116), must be reviewed jointly; neither is merged. No institution containers were restarted, per upstream report.
+
+### What changed and what still needs proof
+
+| Area | Observed in the draft source / validation | Remaining |
+|---|---|---|
+| Authoritative project intake | NextProject server-side factory-export, institution scope, source digest/version, manual projects without invented feedback. NextDeveloper ProjectIntakeService stores original need independently of clarification, explicit repo/module/directory, request-key replay and freshness check when enqueueing. V7 tables. | Verify project membership/target repository authorization beyond institution-level claims and stable source digest; recheck source and revoked authority at delayed dispatch and subsequent decision boundaries. Manual-project UI still uses previous feedback selection. |
+| Recoverable jobs | PipelineJobService persists jobs, HTTP 202, polling, bounded human delegation without storing bearer, duplicate prevention, interruption state instead of silent replay. | Prove task-specific least privilege (grant contains project ID), revocation/expiry during execution, cancellation API/cooperative stop, multi-instance lease/restart correctness and aggregate budgets. Code inspection: recovery marks RUNNING jobs of a different owner INTERRUPTED; test rolling restarts and live concurrent owners. Job SUCCEEDED is operation completion, not release. |
+| Real product development | CODE_ONLY avoids premature release configuration. Scoped text source and incremental Git bundle keep sibling products intact; path/symlink guard and external exact-candidate tests. | Existing file/byte limits still apply within scope, large/binary sources and NextDeveloper self-change not proved. Verify sibling integrity and build dependencies across scopes; no direct merge/deploy. |
+| Security / integrations | Disabled providers rejected before start; OIDC human JWT no longer lends grants to AI; view-only role separated; institution-bound authorization; reads use cached NextHuman status; NextLog contract corrected. | Independent NextID/NextRole membership, pilot credential disabling, real provider policies and NextLog/NextSupport maintenance inbox, NextHuman real oversight. |
+| Governance / release | Existing exact-revision gates remain. CODE_ONLY requires operator-controlled profile before release; changed profile invalidates DevOps evidence. | Canonical NextRoadmap `<Module>/<project UUID>.md` publication, distinct Council decision after HCTA, remaining five stages, stateful rollback and institutional deployment still missing/unverified. |
+
+Source: [repair report](https://github.com/human-centered-computing/nextdeveloper/blob/cd7843e2a49cd22b38e3f69c083a834f1d6cab23/docs/PROJECT-WORKSPACE-REPAIR.md), [intake](https://github.com/human-centered-computing/nextdeveloper/blob/cd7843e2a49cd22b38e3f69c083a834f1d6cab23/service/src/main/java/org/hcc/nextdeveloper/service/application/ProjectIntakeService.java), [jobs](https://github.com/human-centered-computing/nextdeveloper/blob/cd7843e2a49cd22b38e3f69c083a834f1d6cab23/service/src/main/java/org/hcc/nextdeveloper/service/application/PipelineJobService.java), [workspace acceptance harness](https://github.com/human-centered-computing/nextdeveloper/blob/cd7843e2a49cd22b38e3f69c083a834f1d6cab23/tests/acceptance/project_workspace.py).
+
+**Evidence:** exact candidate [Java CI](https://github.com/human-centered-computing/nextdeveloper/actions/runs/47021300122) and [repository guard](https://github.com/human-centered-computing/nextdeveloper/actions/runs/47021300185) succeeded; optional Docker CI job skipped. Upstream documents 61 NextDeveloper Java tests, 33 Python tests, example HTTP test, UI syntax and 5 NextProject API tests passed locally. No matching NextProject Actions runs retrieved for the candidate SHA; its reported local tests/guard are not independent CI confirmation. The reported isolated PostgreSQL/Java/Docker runner acceptance covered stages 1–7 with independent human decisions and actual approved local NextAI generation of calculator candidate `72c27383524f1fea15b4556b53d3a513c84100f4` and passing unittest. Planning and oversight used explicit fixtures. That demonstrates intake-to-tested-candidate in a disposable fixture, **not** full 12-stage production delivery, merge, live Council/NextHuman, release or human benefit. No tests or deployment were independently executed by this analysis.
+
+### Revised desktop Codex backlog (do not erase prior IDs)
+
+| ID | Status and next acceptance |
+|---|---|
+| ND-D01 P0 | In progress: Codex branch and draft PR observable; confirm authorized workstation setup and independent review; no direct main push. |
+| ND-D02 P0 | Partial, draft: verify project/repository authorization, narrow job delegation to exact task/revision, revocation/expiry, cross-institution and view/AI negative cases; required CI/reviewer and pilot auth disabled outside lab. |
+| ND-D03 P0 | Partial, draft: intake-to-tested candidate reported; jointly review both drafts, reproduce exact evidence, then complete stages 8–12 with real independent checks and human decisions on unchanged SHA, publication to reviewable branch/PR only (no merge/deploy of target). |
+| ND-D04 P0 | Next priority: real NextRoadmap broker for canonical project UUID Markdown, append/version/conflict protection, scoped read/write and exact analysis handoff; preserve original project source and linked NextVoice evidence. |
+| ND-D05 P0 | Still open: HCTA → NextCouncil decision bound to exact report digest, approved human identity and scope; reject/rework/stale/missing blocks stage 4. |
+| ND-D06 P1 | Partial: real local NextAI producer validation reported, disabled route fixed; prove actual policies, workload identity, quotas, offline/HUMAN and independent providers. |
+| ND-D07 P1 | Partial: scoped transport fixes multi-product repositories; test large/complex/binary and self-change on authorized NextDeveloper scope without silent truncation. |
+| ND-D08 P1 | Reproduce staging from reviewed exact revisions: backup & restore, matching NextProject backend first, then NextDeveloper API/UI/trusted host bridge, Flyway V5–V7, health/integration status and project-workspace-v1. Track CODE_ONLY vs delivery and release gate; no institution restart/deploy until authorized. |
+| ND-D09 P2 | Cached NextHuman read fix, but real independent evaluation, verified NextContribution/NextLedger and NextResult measurements still open. |
+| ND-D10 P1 | Partial: durable jobs implemented in draft; test multi-instance fencing, cancellation, stale authorization/source after enqueue, failure recovery and aggregate budget, accessibility/four languages. |
+
+**Next Codex work order:** (1) independently review #14 and #2, reproduce code-only acceptance and negative security/job tests; (2) obtain human decision on the drafts and record exact accepted SHAs; (3) implement ND-D04 and ND-D05 on separate reviewed branches before declaring the canonical factory workflow complete; (4) validate remaining specialist/release evidence independently, then controlled staging with backup/rollback plan. Prioritize running the factory with a small real project; do not confuse code-only success with production. Workstation development stays Codex, runtime AI stays NextAI. Analysis only: do not merge, deploy, or alter product repos from this review.
