@@ -109,3 +109,8 @@ The founder clarified four NextVoice use contexts in [NV-A03](../NextVoice/INSTI
 ## 2026-12-03 — actual human benefit and anonymous scientific/governance reporting
 
 Founder clarified a two-layer model: NextResult measures/verifies actual human outcomes and records protected evidence/status/methods/harms; NextReport produces and publishes separately approved anonymized report snapshots, charts and data for academics, the human-centered council and other authorized audiences. NextView is reusable presentation; NextCouncil owns oversight cases and decisions, not duplicate report datasets. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) defines safe data flow, roles and audience, disclosure-risk checks, citation/reproducibility, correction/withdrawal and proposed roadmap. Public release is optional and separately approved; no source identities or raw secret ballots. Distinct evidence inputs from NextVoice/NextSupport/NextVote/NextTask/NextProject remain separate. No implementation, data release or proven outcome.
+
+
+## 2026-12-03 — transparency through NextReport
+
+Founder identified transparent reporting as a system-wide human-centered objective: NextResult provides actual human-benefit evidence, NextReport publishes approved anonymized results with balanced findings, limitations, corrective follow-up and traceable versions; academics and the Council can scrutinize them within authorization. [NREP-R06](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) protects privacy and rights while avoiding selective reporting. No automatic disclosure or unverified benefit claim.
