@@ -76,3 +76,8 @@ Beyanın kaynağı NextVoice'tur. NextResult; amaçla sınırlı kurum/kayıt/de
 ## 03.12.2026 — Mevcut yazılımların değerlendirilmesi
 
 [NSUP-A01](../NextSupport/ANALYSIS.md) kapsamında NextSupport, mevcut yazılımlara ilişkin gönüllü kullanıcı deneyimi değerlendirmesinin ortak giriş noktasıdır; NextVoice ve NextVote mevcut kurumsal/toplumsal katılım görevlerini korur. NextResult, yetkili toplulaştırılmış değerlendirmeler ile teknik ve bağımsız kanıtları ayrı tutarak önce/sonra karşılaştırması yapar. Ölçüm sürümü, yanıt sayısı/oranı, eksik yanıtlar, örneklem yanlılığı, erişilebilirlik ve zararlar belirtilir. Kayıt kapanması ya da puan tek başına insan faydası kanıtı değildir; kişisel performans sıralaması yapılmaz. NextNotify önerilen pilottur. Önceki NR planları ve NextVoice fayda beyanı ölçeği değişmez. Yapay zekâ destekli analiz; bağımsız inceleme ve uygulama yetkisi bekleniyor.
+
+
+## 03.12.2026 — Değerlendirme nesnelerinin ayrımı
+
+[NSUP-R06](../NextSupport/ANALYSIS.md) uyarınca NextSupport sistemin kullanımı için destek, yazılım deneyimi ve teknik destek deneyimini (birbirinden ayrı) değerlendirir. NextVoice ise gönderilen geri bildirime verilen ilgili cevap/çözümün faydasını değerlendirir (NV-A02 kapsamında gönüllü mevcut 1–10 beyanı; kapatma onayından bağımsız). NextResult, bu farklı ölçümleri ve bağımsız gerçek sonuç kanıtını kaynak, nesne, sürüm, ölçek, örneklem ve eksik yanıtlarıyla ayrı tutar. Puanlar tek bir skor olarak birleştirilmez; destek kaydının kapanması kurumsal geri bildirim çözümü veya doğrulanmış insan faydası anlamına gelmez. Yalnızca analiz güncellemesi.
