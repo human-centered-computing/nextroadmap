@@ -101,3 +101,8 @@ Examples: "How do I set quiet hours in NextNotify?" is NextSupport assistance; "
 Route mixed cases by intended outcome, with a human-confirmed reference to the other workflow when necessary; do not automatically copy confidential content or require users to resubmit. If a recurring support issue justifies a transformation project, link it through authorized NextProject/NextDeveloper workflows; it does not retroactively become a NextVoice record. If a NextVoice case reveals a software issue, keep the substantive response assessment with NextVoice and link a scoped technical support record only if needed. Provide clear localized labels distinguishing "Help using the system / Evaluate this module" from "Submit feedback / Evaluate the response".
 
 Acceptance (proposed, not executed): classify the above examples correctly; independently submit a module assessment without ticket; rate technical support separately from module quality; only feedback owner rates specific response/solution revision under NV-A02; closure and rating remain independent; mixed-case links do not duplicate evidence; NextResult never blends the two instruments or recasts software satisfaction as feedback-response benefit. No implementation change or new score scale approved.
+
+
+## 2026-12-03 — development roadmap
+
+[NSUP-P01](IMPLEMENTATION-ROADMAP.md) defines the proposed dependency-ordered development stages for system-use assistance, distinct module/assistance evaluations, NextVoice boundary regression, authorized NextResult evidence integration and a measured improvement pilot. Existing requirements and evidence remain unchanged; no implementation authorized.
