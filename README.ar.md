@@ -33,6 +33,7 @@ NextRoadmap المرجع الوحيد لتحليل المشاريع. مجلد ث
 | NextContribution | [التحقق من المساهمات وسلسلة الكتل](NextContribution/README.md) |
 | NextAudit | [التحقق المستقل](NextAudit/README.md) |
 | NextResult | [تقييم المنفعة البشرية](NextResult/README.md) |
+| NextSupport | [التقييم المشترك المتمحور حول الإنسان للبرمجيات القائمة؛ NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [الحوكمة المستقلة والإشراف على المنفعة (مخطط)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [سير المراجعة والقرار الرقمي (مقترح)](NextCouncil/README.md) |
 
