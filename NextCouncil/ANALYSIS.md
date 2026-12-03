@@ -46,3 +46,7 @@ On 2026-12-02 the founder confirmed this stage sequence: **approve** the analysi
 ### Revised sequencing confirmed by the founder (2026-12-02)
 
 The approved human-centered report now advances through the Orchestrator to **NextOpenSource first**, then NextArchitecture and NextDesign. This supersedes only the earlier direct Council-to-Architect routing; the review, correction, rejection, scope and human authority rules above remain unchanged.
+
+## 2026-12-03 — NC-01 synthetic decision kernel implementation draft
+
+[NextCouncil PR #4](https://github.com/human-centered-computing/nextcouncil/pull/4), exact candidate `4d05f103801a6c365a0f0926ae977cd8e08e677b`: isolated Python/SQLite advisory kernel; eight local synthetic tests passed. See [ND-A06 evidence](../NextDeveloper/ND-A06-IMPLEMENTATION-EVIDENCE-2026-12-03.md). Real appointments, evidence, NextID/NextRole authorization, conditions, complete review and appeal workflow, multilingual UI and independent live integration remain open. No active Council or binding NextDeveloper gate; no deployment or real decisions.

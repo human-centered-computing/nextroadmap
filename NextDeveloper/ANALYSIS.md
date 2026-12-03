@@ -121,3 +121,9 @@ Updated P0: review both drafts jointly, test membership and job least privilege/
 [English](ND-A05-JOINT-DRAFT-REVIEW-2026-12-03.md) · [Türkçe](ND-A05-JOINT-DRAFT-REVIEW-2026-12-03.tr.md).
 
 Joint source inspection of the exact ND-A04 draft heads identifies four P0 risks: job delegation is project-wide rather than task/revision-specific; freshness checks are bypassed at job execution and some direct endpoints; interruption recovery lacks stale-owner lease fencing; module report authorization bypasses the centralized institution check for retained grants. One P1 NextProject consistency/provenance/validation finding is also documented. All have concrete acceptance/negative scenarios. Advisory CI is verified; local acceptance was not rerun. Correct and independently review these before advancing to ND-D04 (canonical analysis persistence) and ND-D05 (HCTA → Council decision). No merge, deployment or human approval is implied; past analyses remain intact.
+
+## 2026-12-03 — ND-A06: draft implementation and exact evidence
+
+[English](ND-A06-IMPLEMENTATION-EVIDENCE-2026-12-03.md) · [Türkçe](ND-A06-IMPLEMENTATION-EVIDENCE-2026-12-03.tr.md).
+
+The approved development request produced draft code in NextDeveloper #14, NextProject #2 and NextCouncil #4. Security corrections and an opt-in canonical NextRoadmap proposal broker have passing CI; Council has an isolated advisory pilot with passing local tests. ND-A06 records precise SHA/test evidence and explicit remaining project membership, durable authority, real canonical review handover, actual Council gate and full institutional delivery acceptance. Previous dated findings remain historical; no merge or live deployment.
