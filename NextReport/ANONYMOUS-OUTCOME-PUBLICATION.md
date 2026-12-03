@@ -107,3 +107,15 @@ Follow existing NextDeveloper review/role sequence, product repo boundaries, Nex
 | REP-T08 | NextCouncil references approved report version while retaining authoritative decision; academic use respects approved scope; user testing with synthetic data before any lawful real release. |
 
 Current status: analysis and proposed roadmap; no live UI, publication workflow, privacy guarantee, legal opinion, implementation or measured benefit verified. Responsible owner and independent reviewer pending. Existing NextResult publication principles are preserved and technically separated from report delivery.
+
+
+## 2026-12-03 — transparency and institutional accountability (NREP-R06)
+
+The founder explicitly identified transparency as a core purpose of NextReport. Transparency means people can understand what the institution did, why, what actually changed for affected people and where evidence is insufficient. NextReport makes independently evaluated NextResult findings accessible to approved audiences; it is not a promotional dashboard.
+
+- Include expected vs observed/independently verified outcome, baseline and comparison, method, evidence coverage, limitations/uncertainty, positive, mixed and negative outcomes, unresolved harms, planned corrective action and follow-up status. Do not cherry-pick only successful projects or silently remove adverse results. Publish safe aggregate status and reasons when data is incomplete or cannot be released, where even such metadata is non-identifying and authorized.
+- Maintain versioned publication history, safe coverage indicators, release/withholding/correction decisions and reason categories; allow correction/challenge via appropriate source workflow. Propose a reviewed publication schedule/completeness policy to prevent selective disclosure; no automatic publication.
+- Academic readers and the human-centered Council may independently inspect authorized anonymized evidence, question methodology and recommend corrections. NextCouncil/human reviewers and competent privacy/legal authorities retain decision authority; disclose aggregate decision reasons where safe. Transparency does not mean unlimited access to raw records, identities or private deliberations.
+- Apply the existing privacy-preserving publication policy, audience-specific approval and re-identification review to all releases. If safe publication is not possible, suppress/generalize or withhold rather than compromise human rights. Do not use transparency as a reason to expose identifiable people.
+
+Proposed acceptance: synthetic mixed/negative/insufficient outcomes visible with appropriate interpretation; withheld data clearly distinguished from zero/no problem; publication version and safe correction history traceable; unauthorized audience and re-identification probes fail closed; independent reader can identify what changed, what is uncertain and which corrective actions remain. Measure accessible comprehension and accountability/follow-up, not number of published reports. No actual release, disclosure authorization or empirical outcome claimed.
