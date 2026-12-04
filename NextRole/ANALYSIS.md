@@ -71,3 +71,38 @@ The institution-owned non-secret catalog is in NextConfig and mounted read-only.
 **Validation:** 11 synthetic service regressions, 41 shared frontend tests and production UI build passed. The pinned local Docker API is healthy. Real NextID PKCE/MFA/SSO and TLS-verified API checks confirm declared module/permission coverage, grouping, planned/implemented labels and temporary-user assignment/revocation; the temporary user is removed. [The source/requirement/test matrix](DELIVERY-EVIDENCE.md) contains exact revisions and limitations. The named human's separately approved NextOrg access correction remains private identity state, not a Git user mapping or automatic superadmin exception.
 
 **Remaining gates:** independent review; complete per-product operation/scope enforcement; institution/tenant management policy; composite-role semantics and explicit inherited grants; delegation, expiry and independent approval workflow; localization/usability and backup/rollback evidence. The current map displays assignment metadata, not a complete substitute for authoritative runtime authorization. Refine the analysis from this code evidence before the next implementation stage. No production release, main merge or measured human benefit is claimed.
+
+## 2026-12-04 — NextApproval delegation administration scope
+
+Define a proposed **Delegation Administrator** role for explicitly scoped institution/application assignment and revocation on another person's behalf in [NextApproval](../NextApproval/ANALYSIS.md). The principal may also appoint their own delegate for their existing delegable actions, without the administration role. Administration does not confer the underlying operational approval, unrestricted authority, self-grant, personal-data access or a Next Ethics delegation. NextRole is responsible for policy and role assignments; NextApproval maintains and enforces the effective delegation record. No role or user grant was applied.
+
+## 2026-12-04 — Module Operator role
+
+Define **Module Operator** (TR: **Modül Operatörü**) as a separately assignable role for [module availability](../NextLife-Framework/PORTAL-AND-NAVIGATION.md), scoped to an institution, environment and explicit module set. Model activate, enter maintenance, end maintenance and deactivate as distinct actions which can be granted only as needed. An ordinary developer does not receive these rights automatically; the role does not imply super-admin, release approval, data access, service shutdown or self-grant. Review assignment/expiry/revocation and log actions. Test that an operator scoped to one module cannot change another module or another institution, and that a disabled or unpublished module cannot be reactivated on an unauthorized artifact. No live role or permission was created.
+
+## Monitoring roles for NextMonitor
+
+Define **Monitoring Viewer**, **Monitoring Responder** and **Monitoring Policy Administrator** as separate NextRole bundles, scoped by institution, environment and explicit modules. Viewer reads allowed health views; Responder handles and escalates assigned alerts; Policy Administrator configures approved checks, thresholds, routing and limited silences. Define independent privileges for read, acknowledge/escalate, configure and suppress. **Service Owner** is a designated responsibility, not a blanket grant. Reuse the separate **Module Operator** and **Independent Auditor** roles for operational transitions and evidence review respectively. Monitoring collectors use limited workload identities with no admin or operator authority. See the [NextMonitor preliminary report](../NextMonitor/PRELIMINARY-ANALYSIS.md). Test separation, revocation and cross-module/institution denial; no live role was created or assigned.
+
+## NextVote — scoped participation and operations roles
+
+Record the [NextVote role matrix](../NextVote/WORKFLOWS-AND-ARCHITECTURE.md#10-business-roles-and-separation-of-responsibilities) as proposed bundles: **Event Organizer**, **Questionnaire Editor**, **Survey Participant**, **Eligible Voter**, **Meeting Chair**, **Meeting Secretary**, **Election/Tally Officer**, **Result Authority**, **Objection Reviewer**, and **Report Analyst**. Reuse **Independent Auditor** under NextAudit's authority. Keep actions distinct: draft editing, event opening, submitting a response/ballot, attendance/minutes, tally operations, independent result confirmation, objection review and aggregate reporting. Limit by institution, workflow, exact event, effective dates and declared confidentiality.
+
+NextID identifies people and group membership; NextRole defines permissions; NextVote validates the event's eligibility, timing and policy. A title, organizer assignment or report role does not automatically confer voting eligibility, access to raw responses, the ability to publish or permission to approve a formal decision. Preserve Next Ethics, NextApproval and NextReport ownership of their decisions. Deny conflicts where mandatory, delegated Next Ethics decisions, revoked and cross-event rights; no role reveals identity-to-secret-ballot mappings. No live role or grant was assigned.
+
+## Project Orchestrator and Orchestrator role definitions
+
+| NextRole role | Scope | Allowed responsibilities when assigned |
+| --- | --- | --- |
+| **Project Orchestrator** (Project Orkestratör) | NextProject, authorized institution and project | Coordinate the overall project plan, phases, owners and handoffs; send an authorized software work package to NextDeveloper and track status. |
+| **Orchestrator** (Orkestratör) | NextDeveloper, authorized institution, project/work package and workflow instance | Coordinate the software stages beginning with Analyst; apply the approved input/version/gate checks, pause and resume within policy, and request authorized local/GitHub Git actions through NextCode. Return status and evidence. |
+
+Use two distinct grants, scoped and revocable; neither inherits the other. No authority to approve one's own work, change approved scope/budget, provision permissions, bypass quality gates, merge or deploy by default. A person may receive both only if independently assigned and policy permits; separate actual human decisions from workload actions. Check separation of duties against the same work item even if a person holds multiple roles. See the [Orchestrator role matrix](../NextDeveloper/ORCHESTRATOR-ROLE.md). Analysis only; no live role created or assigned.
+
+## NextDeveloper Analyst role
+
+Define **Analyst** as a separate role scoped to the institution, approved software work package and allowed source revisions. It can read permitted inputs, request clarification and propose revisions in the matching NextRoadmap analysis. It does not confer broad repository access, authority to change approved scope, merge, develop, release or approve the same analysis. Human and AI/workload identities remain distinguishable; authorize any workload narrowly and retain human-only decision gates. See [Analyst workflow](../NextDeveloper/ANALYST-INTEGRATION.md). No live assignment.
+
+### Hybrid Analyst permissions
+
+The human and AI collaborator are distinct NextID principals. The human Analyst can edit and confirm submission of the scoped draft; the AI workload, when independently authorized, can read only permitted sources and propose edits in that work package through NextDeveloper and the approved NextAI connection. Neither mode changes authorization. The workload does not impersonate the human, submit as them or independently approve the analysis. See [Hybrid Analyst workspace](../NextDeveloper/ANALYST-INTEGRATION.md#hybrid-analyst-workspace-nextid-text-and-voice).

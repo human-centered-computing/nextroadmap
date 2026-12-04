@@ -29,3 +29,19 @@ Verify exact revision, scope, evidence traceability, accessible bilingual naviga
 
 ## 7. Review
 Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.
+
+## 2026-12-02 — release preparation after independent audit
+
+The founder confirmed the DevOps stage after the Auditor. Consume the independently reviewed exact product revision; prepare reproducible build/package/container artifacts, integration and deployment configuration, compatible environment requirements, monitoring, backup/restore, rollback and evidence of release readiness. Keep institution-specific runtime settings in NextConfig, product build/source in its repository and operational evidence/plan in the application's stable NextDevOps workspace. Artifact/configuration changes require relevant retesting and re-review. NextDevOps presents the exact release candidate and risks to the authorized human approval gate; no production change or release before explicit authorization. This records the intended stage, not an executed deployment.
+
+## 2026-12-02 — Docker-first release standard
+
+[NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md) specifies Linux containers, amd64 first and validated arm64/Windows compatibility, CPU-default plus reviewed GPU profiles, pinned versions/digests, health/readiness, resource limits, private networks, persistent volumes, environment overlays in NextConfig and tested backup/restore/rollback. Native inference is an optional host-specific endpoint, not a prerequisite. Server inventory and exact compatibility remain unverified. NextDevOps verifies portability of exact approved artifacts and records failure/limitations before the human gate; no installation or production change.
+
+## DevOps: release preparation versus execution
+
+Take the exact audited source revision and its approved evidence. Build or retrieve the reproducible Docker artifact through the authorized pipeline, verify that its digest is bound to the reviewed source, and pin the institution's NextConfig revision separately. Rehearse startup, health and critical user workflows in an isolated environment, including rollback and backup/restore where applicable. Document target institution/environment, migration, release window, post-release verification and operational owner. Do not copy credentials or real user data into the release package. NextCode supplies the exact version; NextMonitor observes health and NextLog retains accountable execution records.
+
+Submit the candidate digest, configuration revision and target environment with evidence to the **Human Approver in NextApproval**. Changing the candidate or material configuration invalidates the previous approval. Before explicit valid approval, DevOps may prepare and rehearse but may not deploy to production, activate a module or treat a GitHub merge as permission. After approval, the Orchestrator can dispatch only the approved action and target. Verify health and acceptance after execution; if the approved rollback conditions are met, follow the reviewed rollback plan, preserve evidence and notify the responsible operator. Health and exposure remain distinct: the scoped Module Operator controls activation where required.
+
+Optional DevOps-AI from NextAI may draft a checklist, compare configuration or summarize evidence. The human role owns the preparation and executes only authorized operations; AI cannot approve or release.

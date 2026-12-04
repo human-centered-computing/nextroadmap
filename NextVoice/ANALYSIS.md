@@ -124,3 +124,22 @@ The user requested direct or unit-assisted Center response, new/existing NextPro
 ## 2026-12-01 — authorized local implementation
 
 [Delivered pilot, source revisions and executed evidence](LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
+
+## 2026-12-02 — feedback-to-factory analysis handoff
+
+The founder reaffirmed the three-impact feedback model and the grouping/linkage of relevant feedback in NextProject. For software-related transformation needs, the next stage uses authorized project context as the input to the NextDeveloper Analyst, whose canonical output belongs in NextRoadmap. This is not an automatic conversion of every feedback into software; original submissions, individual responses and ownership remain in NextVoice. The [system-wide analysis](../NextLife-Framework/ANALYSIS.md) and [NextProject analysis](../NextProject/ANALYSIS.md) separate the already tested linkage pilot from the founder-described factory handoff and unpublished local changes. No new implementation or independent verification is claimed.
+
+
+## 2026-12-03 — software evaluation intake boundary
+
+[NSUP-A01](../NextSupport/ANALYSIS.md) clarifies the founder's decision to collect evaluations of existing NextLife software through NextSupport. NextVoice retains broader institutional/social feedback, its three-impact assessment and its existing voluntary benefit declaration. Route software-operation/experience feedback through the appropriate support workflow using authorized source references without duplicates; do not suppress concerns or auto-transfer confidential case data. NextResult can combine distinct authorized evidence streams without double counting. No change to the existing NextVoice workflow or implementation authorization is implied.
+
+
+## 2026-12-03 — feedback response evaluation versus software support
+
+The user explicitly distinguished NextVoice feedback and evaluation of **the answer or solution received** from NextSupport's assistance using existing software and evaluation of the software/support experience. [NSUP-R06](../NextSupport/ANALYSIS.md#2026-12-03--evaluation-object-boundary-with-nextvoice-nsup-r06) defines the routing and evidence boundary. NextVoice retains the original feedback, response versions, response/task/project assessments, owner acceptance/reopening and optional 1–10 usefulness statement of the specific response/solution under [NV-A02](LIFECYCLE-AND-BENEFIT.md). A defect or usability assessment of the NextVoice application itself goes to NextSupport, not the NextVoice response-rating workflow. A mixed case uses authorized references without duplicates. Preserve the distinct scales, denominators and meaning in NextResult. No change to implementation or existing closure semantics; analysis only.
+
+
+## 2026-12-03 — information, institutional process assistance and project participation
+
+Founder clarification: [NV-A03](INSTITUTIONAL-PARTICIPATION.md) defines four use contexts: inform the person; help with institutional work processes (including actual warranted operational action through NextTask); form transformation projects from validated deficiencies; and collect individual feedback about existing projects before/during/after delivery. These are contexts, not a fourth mandatory impact. Preserve the three independent response/task/project assessments and NV-A02 owner-confirmed closure, optional response/solution usefulness and corrections. Institutional process guidance is not technical software help (NextSupport). Existing project linking is documented in the local pilot, but direct project-context intake and invitation/measurement extensions require separate verification and authorization. The supplement includes scope, requirements, acceptance tests and development sequence, preserving completed evidence.

@@ -89,3 +89,9 @@ Sabit upstream kaynak: [önerici seçimi](https://github.com/cometbft/cometbft/b
 ## Uygulama yol haritası
 
 [NLEDGER-R01 — CometBFT açık kaynak temelli yol haritası](COMETBFT-ROADMAP.tr.md): sabit sürümün hazır yetenekleri, NextLedger'a özgü geliştirmeler, dört düğümlü pilot aşamaları ve ölçülebilir kabul şartları. Kurucu planlama yönünü onayladı; canlı kurulum onayı değildir.
+
+## 02.12.2026 — yazılım fabrikasının tüm aşamalarında katkı bütünlüğü ve yerel pilot
+
+Kurucu, NextContribution'ın her aşamadaki katkıyı kaydetmesini; NextLedger'ın uygun kayıt sürümlerinin blockchain üzerinden bütünlüğünü korumasını doğruladı. Katkı, atıf, inceleme, düzeltme ve itiraz kayıtlarının kaynağı NextContribution'dır. NextLedger ham kişisel kayıtlar değil, imzalı ve asgari kriptografik taahhüt/makbuzları işler. Düzeltme yeni bağlantılı sürüm ekler. Bekleyen, kesinleşen ve bağımsız doğrulanan kanıt ayrıdır; bütünlük ilk kaydın doğruluğunu veya insan faydasını ispatlamaz.
+
+[NextLedger ana dal 39dd370](https://github.com/human-centered-computing/nextledger/commit/39dd370fcaad3c7c9bf9e21f60d84fdf5a4e35d9) ve [yerel pilot analizi](https://github.com/human-centered-computing/nextledger/blob/39dd370fcaad3c7c9bf9e21f60d84fdf5a4e35d9/docs/LOCAL-PILOT-ANALYSIS.md), tek makinede dört CometBFT düğümü, kalıcı işlem kuyruğu, imzalı işlemler ve yeniden başlatma toparlanmasını belgeliyor. [NextContribution sürüm kanıtı](https://github.com/human-centered-computing/nextcontribution/blob/5040907523dcc743dbdb5c35394b4670554cf34d/docs/RELEASE-0.2.0-rc.1.md) yerel entegrasyon testlerini bildiriyor; kurucu yerel çalışmayı doğruladı. Düğümler gerçek bağımsız kurumlar değildir; makbuzlarda proof_verified=false bildiriliyor; bağımsız ispat doğrulaması ile anahtar/kurum/yayın güvenliği açık. Önceki dört doğrulayıcı ve çoğunluk kararı korunur. Mutlak değiştirilemezlik veya yeni uçtan uca akışın doğrulanması iddia edilmez.

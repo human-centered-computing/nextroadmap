@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "REPLACE_WITH_CANONICAL_MODULE_ID",
+  "scope": "REPLACE_WITH_RELEASE_OR_MILESTONE_SCOPE",
+  "assessmentStatus": "not_assessed",
+  "assessedOn": null,
+  "stage": "not_assessed",
+  "ownerRole": null,
+  "items": [],
+  "blockers": [],
+  "nextStep": null,
+  "futureWork": []
+}

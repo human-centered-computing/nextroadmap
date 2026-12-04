@@ -61,3 +61,7 @@ Asgari alanlar: aday/proje kimliği, kurum, kaynaklar, sponsor/yönetici/inceley
 ## 01.12.2026 — yetkilendirilmiş yerel uygulama
 
 [Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
+
+## 02.12.2026 — NextDeveloper analizine proje bağlamı
+
+Kurucunun tarif ettiği sonraki aşamada ilgili NextVoice geri bildirimleri NextProject'teki aday projeye bağlanır; NextDeveloper yetkili proje bağlamını analiz aşamasında kullanır. Proje/adaya ait kayıtlar ve kaynak bağlantıları NextProject'te, özgün korumalı geri bildirimler NextVoice'ta, analiz NextRoadmap'te kalır. [Genel sistem analizi](../NextLife-Framework/ANALYSIS.md) geçişi ve kanıt sınırlarını kaydeder. [NextProject c2d1bd0](https://github.com/human-centered-computing/nextproject/commit/c2d1bd042175e9dc1edcd9ecfbbeffbd1b3c9a80) ana dalda doğrulandı; yayımlanmamış yerel değişiklikler ve NextDeveloper'a uçtan uca aktarım burada doğrulanmadı. Taslak proje analize girdi olabilir; yürütme, bütçe ve geliştirme yetkisi vermez. Önceki onay ve kapatma kuralları korunur.

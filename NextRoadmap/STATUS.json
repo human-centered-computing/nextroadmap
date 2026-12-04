@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "NextRoadmap",
+  "scope": "NextLife module progress summary and detail pages",
+  "assessmentStatus": "not_assessed",
+  "assessedOn": null,
+  "stage": "analysis",
+  "ownerRole": "NextRoadmap maintainer",
+  "items": [
+    {
+      "id": "status-format",
+      "title": "Document status file contract and provide examples",
+      "status": "documented",
+      "weight": null,
+      "evidence": [
+        "./ANALYSIS.md#standard-module-status-and-progress-summary"
+      ]
+    },
+    {
+      "id": "collector",
+      "title": "Read and validate module status files against the existing catalog",
+      "status": "not_started",
+      "weight": null,
+      "evidence": []
+    },
+    {
+      "id": "overview",
+      "title": "Render overall module list and per-module status details",
+      "status": "not_started",
+      "weight": null,
+      "evidence": []
+    }
+  ],
+  "blockers": [],
+  "nextStep": "Review this format, then verify a collector against the existing catalog using fixture files.",
+  "futureWork": [
+    {
+      "id": "catalog-wide-status",
+      "title": "Expand reviewed status records to the whole module catalog",
+      "status": "planned",
+      "dependsOn": [
+        "collector",
+        "overview"
+      ],
+      "targetMilestone": null
+    },
+    {
+      "id": "progress-history",
+      "title": "Add progress history across assessed baseline revisions",
+      "status": "proposed",
+      "dependsOn": [
+        "overview"
+      ],
+      "targetMilestone": null
+    }
+  ]
+}

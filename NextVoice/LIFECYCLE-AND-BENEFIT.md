@@ -52,3 +52,13 @@ Record safe source/model/policy revisions, actor, rationale, human intervention 
 | NV-AUTO01 | AI assistance then bounded automation | Scope/tool enforcement, prompt injection, source accuracy, outage/fallback, human stop, risk escalation and independent benefit assessment. |
 
 Version the NextProject and NextResult contracts with their owners. Link analysis, implementation revisions and executed evidence at each delivery stage. Planned tests are not passed tests; no new deployment or measurement result is claimed.
+
+
+## 2026-12-03 — clarification of what is evaluated
+
+The existing owner-confirmed closure and voluntary 1–10 declaration concern the individual feedback response/solution and its benefit to the beneficiary, not satisfaction with using the NextVoice software. System-use questions, application defects, module usability/preferences and technical support experience belong to NextSupport ([NSUP-A01/R06](../NextSupport/ANALYSIS.md)). A response judged inadequate may be rejected/reopened in NextVoice; it is not automatically a support incident. Preserve the independently sourced statement, solution revision, nonrating choices and existing test/approval requirements. Analysis clarification only; no change to previously executed pilot evidence.
+
+
+## 2026-12-03 — institutional service and project context
+
+[NV-A03](INSTITUTIONAL-PARTICIPATION.md) explicitly covers information, help navigating institutional procedures, structural transformation and feedback about an already existing project. These entry contexts use the existing three-impact assessment and response/solution evaluation; project milestone participation is not an automatic closure or extra impact. Preserve current owner/revision/privacy contracts and independently verify any new target-context and workflow integration.

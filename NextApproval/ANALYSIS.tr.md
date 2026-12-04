@@ -53,3 +53,7 @@ Talep kimliği, kurum, kaynak/nesne türü ve kimliği, değişmez sürüm/kapsa
 - Anlamlı karar süresi, önlenebilir bekleme, tekrar başvuru, yeniden iş, yetkisiz/tutarsız karar, erişim, başvuru sahibi anlayışı ve zarar ölçülür; pilot öncesi başlangıç ve kapsam hedefleri belirlenir. Gerçek faydayı NextResult ölçer; hız ve onay sayısı tek başına fayda değildir.
 
 **Sonraki iş:** Onay kuralı/rol matrisi, görev ayrılığı, grup yetkisi, sürüme bağlı onay sözleşmesi, iptal/süre sonu, denetim/itiraz ve sentetik testler. Flowable'ın kesin sürümü ve NextFlow ortak motor seçenekleri karşılaştırılır; teknoloji seçilmedi. Uygulama sahibi ve bağımsız inceleyici atanmadı. Yapay zekâ destekli analiz; çalışan motor, dağıtılmış onay kapısı, test sonucu veya yetki değişimi iddiası yoktur.
+
+## 02.12.2026 — yazılım fabrikasının son yayın onayı
+
+Kurucu, bağımsız denetim ve NextDevOps yayın hazırlığından sonra son İnsan Onaylayıcı aşamasını doğruladı. NextApproval; yetkili insanın kesin aday paket/yapılandırma sürümü, raporlar, riskler, kapsam ve koşullara ilişkin kararını kaydeder. Yalnız belirtilen dağıtım kapsamında onay verildikten sonra orkestratör NextDevOps'a dağıtımı iletir. Düzeltilebilir eksikler sorumlu uzmana döner; ret yayın sürecini durdurur. Bekleyen, değişmiş, koşulu sağlanmamış veya iptal edilen onayla dağıtım yapılamaz. NextCouncil'ın analiz aşaması onayı ayrı olup son yayın yetkisi değildir. Bu tasarım kararıdır; çalışan kapı veya herhangi bir yayın yetkilendirmesi iddiası yoktur.

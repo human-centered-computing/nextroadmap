@@ -27,3 +27,15 @@ Synthetic hold prevents deletion; authorized retention and restoration tested; m
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-12-04 — First proposed records-archive scenario
+
+See the [design decision and proposed acceptance checks](../NextLife-Framework/ANALYSIS-GAPS.md#3-first-useful-slice-for-the-preliminary-modules). This update does not authorize implementation or deployment.
+
+## 2026-12-04 — First-release scope: archive a closed project
+
+- **Entry point:** NextProject exposes “Archive” for an authorized archive operator after project closure and confirmation of the exact final decision and document versions. Preview them and the retention policy before confirmation. If a version cannot be preserved or verified, explain why and do not mark the archive complete. Drafts are not eligible.
+- **Archive record:** Save institution, project, exact NextStorage object/version references and checksums, final decision reference, retention and access policy, operator and timestamp. Keep file bytes in NextStorage, not in a second store. Protect the referenced revision under the approved retention or hold. Repeating a request does not create a duplicate or overwrite the original; corrections create a traceable new revision.
+- **Read path:** Authorized users can open an archive register, find the closed project and retrieve its exact archived version via NextStorage. Check access server-side for each request. Do not mark an unavailable artifact as available.
+- **Non-goals:** No automatic permanent deletion, public sharing, bulk migration or new storage engine. No retention period is approved by this analysis.
+- **Acceptance (proposed):** Archive an eligible synthetic project, reject drafts and cross-institution access, replay without duplication, amend an active document without altering the archived version, and verify retrieval after backup restore. No implementation or test execution is claimed.

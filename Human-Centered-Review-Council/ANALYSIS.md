@@ -47,3 +47,8 @@ Source/documentation analysis only; no implementation, release, rights change, d
 ## 2026-12-01 — NC-NH-01: AI assistance to the Council
 
 The founder designated [NextHuman](../NextHuman/ANALYSIS.md) as the human-centered AI system for NextCouncil's work, with NextHumanAI as the specialist evaluation method. NextCouncil is the authoritative workspace for all generated AI oversight reports, consolidated into one case report for authorized human Council reviewers. The Council's own reasoned report and decision remain human-owned and recorded separately from AI findings in NextCouncil. Evidence, unresolved disagreements and version history remain inspectable; no autonomous approval or operational activation is authorized. See [NC-NH-01](../NextCouncil/ANALYSIS.md). Existing research questions remain open until tested.
+
+
+## 2026-12-03 — anonymous evidence and reporting
+
+The founder identified [NextReport](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) as the proposed authorized anonymous evidence, charts and datasets workspace for the Council as well as academics. The Council examines actual outcome evidence/status from NextResult, distributions, limitations, adverse effects and independently reviewed provenance; documented decisions remain in NextCouncil and human authority is unchanged. No unrestricted source access, automatic public release, independent validation or implementation is implied.

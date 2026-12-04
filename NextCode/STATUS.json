@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "NextCode",
+  "scope": "GitHub–NextCode sync pilot for NextAgora and NextRoadmap",
+  "assessmentStatus": "not_assessed",
+  "assessedOn": null,
+  "stage": "analysis",
+  "ownerRole": "NextCode maintainer",
+  "items": [
+    {
+      "id": "sync-design",
+      "title": "Sync design and staged local rollout",
+      "status": "documented",
+      "weight": null,
+      "evidence": [
+        "./ANALYSIS.md#forgejo-based-local-implementation-plan"
+      ]
+    },
+    {
+      "id": "local-baseline",
+      "title": "Verify installed local baseline and isolated Compose setup",
+      "status": "not_started",
+      "weight": null,
+      "evidence": []
+    },
+    {
+      "id": "inbound",
+      "title": "Verify GitHub-to-NextCode synchronization",
+      "status": "not_started",
+      "weight": null,
+      "evidence": []
+    },
+    {
+      "id": "outbound",
+      "title": "Verify scoped review-branch delivery",
+      "status": "not_started",
+      "weight": null,
+      "evidence": []
+    },
+    {
+      "id": "continuity",
+      "title": "Verify offline recovery and conflict handling",
+      "status": "not_started",
+      "weight": null,
+      "evidence": []
+    }
+  ],
+  "blockers": [],
+  "nextStep": "Verify the running local installation and agree the pilot acceptance criteria and weights.",
+  "futureWork": [
+    {
+      "id": "signed-event-trigger",
+      "title": "Evaluate signed GitHub events to accelerate sync after polling pilot",
+      "status": "proposed",
+      "dependsOn": [
+        "continuity"
+      ],
+      "targetMilestone": null
+    },
+    {
+      "id": "additional-repositories",
+      "title": "Extend sync to other repositories after operational approval",
+      "status": "planned",
+      "dependsOn": [
+        "continuity"
+      ],
+      "targetMilestone": null
+    },
+    {
+      "id": "discussion-metadata",
+      "title": "Evaluate separate sync for GitHub-native discussion metadata",
+      "status": "proposed",
+      "dependsOn": [],
+      "targetMilestone": null
+    }
+  ]
+}

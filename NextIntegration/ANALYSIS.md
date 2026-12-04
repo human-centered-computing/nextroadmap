@@ -68,3 +68,9 @@ Registry: connector ID/version, institution/environment, responsible owner, sour
 - No real connector, network access to institutional systems, selected engine, data exchange, tested privacy/security or human benefit is claimed.
 
 **Next work:** establish connector catalog and ownership, versioned contracts and field scopes, reference mappings, threat/tenant model, consent/authority and secret references, recovery/reconciliation, synthetic pilot and candidate comparison ADR. Founder retains final merge decision; implementation owner and independent reviewer remain unassigned. AI-assisted documentation.
+
+## 2026-12-04 — external dataset connectors for NextData and eligibility proofs
+
+NextIntegration maintains approved connectors and transport contracts; [NextData](../NextData/ANALYSIS.md) owns the governed catalog/access surface, and the external source remains authoritative. Connectivity never grants business access. Use distinct workload identity per connector and source-approved authorization. Register data purpose, dataset or attribute versions, minimal fields, refresh/freshness, source owner, replay and outage semantics. Do not expose connector credentials or give applications raw connection access.
+
+Where an approved external identity integration can verify a restricted NextVote or NextReport condition, prefer a minimal verified assertion instead of copying birth dates, identity profiles or answers. e-Devlet sign-in does not prove that those attributes are available. Missing, unverified or stale data must remain unresolved; do not silently permit or deny a person based on a connector outage. Proposed tests: unauthorized scope denied, a replay cannot duplicate a dataset refresh, source corrections reach permitted snapshots, timeouts remain distinguishable from absence, audit metadata is routed to NextLog without records or secrets. Analysis only, no external connection or data access.

@@ -16,6 +16,10 @@ NextProject manages authorized project execution; NextDeveloper coordinates soft
 
 English is the canonical language for all plans, technical requirements, milestones and decisions. The root README and its Turkish, German and Arabic translations follow the [HCC four-language documentation standard](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md#bilingual-repository-documentation).
 
+## Software standards
+
+See [Software Standards](SOFTWARE-STANDARDS.md) for NextLife defaults, observed versions, upstream versions and upgrade rules.
+
 ## Analysis standards and project directories
 
 NextRoadmap is the **single source of truth for project analysis**. Use one stable, canonical project/module directory per project; reuse it for revisions. Create a new top-level directory only when a genuinely new project or independently owned module is identified. Preserve existing names and identifiers, add a navigation link in this README, and use [the analysis template](templates/ANALYSIS.md). Keep implementation in its independently owned repository. Optional topic/evidence/decision files may be added within the same project directory, not as duplicate projects.
@@ -37,8 +41,14 @@ The [Analyst role](https://github.com/human-centered-computing/nextdeveloper/blo
 | NextContribution | [Contribution verification and blockchain](NextContribution/README.md) |
 | NextAudit | [Independent verification](NextAudit/README.md) |
 | NextResult | [Human-benefit evaluation](NextResult/README.md) |
+| NextSupport | [common evaluation of existing software; see NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [Independent governance and human-benefit oversight (planned)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [Digital review and decision workflow (proposed)](NextCouncil/README.md) |
+| NextEthics | [Ethics case and review analysis (proposed)](NextEthics/ANALYSIS.md) |
+
+## Link analyzed decisions to ongoing discussion
+
+Record the scoped conclusion, rationale, authority/status and what remains open in the relevant NextRoadmap analysis. Link back to the specific NextAgora discussion; that topic links forward to the canonical analysis or decision record. Discussion continues independently and may raise new evidence or objections. Revise the analysis through a reviewed, versioned update when a conclusion changes; do not overwrite history, duplicate the full debate, or publish protected discussion across audiences. An open question does not become a decision merely because it is linked.
 
 ## Planning workflow
 
@@ -159,3 +169,7 @@ The requesting human requires NextRoadmap to be consulted at every delivery stag
 5. Before closing the stage, reconcile analysis, implementation and evidence; retain unresolved discrepancies and the next improvement gate. Later improve both code and analysis from the evidence, with the existing human authority/review boundaries preserved. No new privilege grants, main merges or production rollout follow automatically.
 
 Current worked example: [NextRole analysis](NextRole/ANALYSIS.md) and [requirements-to-code/test evidence](NextRole/DELIVERY-EVIDENCE.md). AI assistance and pending independent review are disclosed in each scoped record.
+
+## NextArticle proposal
+
+[NextArticle](NextArticle/ANALYSIS.md) is the proposed academic manuscript workspace, separate from living analysis and institutional reporting.

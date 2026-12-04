@@ -29,3 +29,31 @@ Verify exact revision, scope, evidence traceability, accessible bilingual naviga
 
 ## 7. Review
 Documentation was AI-assisted. The human maintainer authorized establishing the specialist workspace; task-specific implementation and operational permissions require separate review and authorization.
+
+## 2026-12-02 — confirmed pre-architecture open-source evaluation
+
+The founder agreed on the sequence Analyst → HCTA → NextCouncil review/approval → NextOpenSource → NextArchitecture → NextDesign. The Open-source Specialist evaluates the approved need before technical architecture is finalized: is an appropriate open-source solution available, is it preferable to reuse/adapt it, or is native development justified? Compare already registered Core, upstream alternatives, and native/no-build options against functional fit, human benefit, accessibility, license, exact version/provenance, security, maintenance, interoperability, costs and risks. Record reasoned use/partial-use/no-use recommendation and adaptation boundaries in the target application's existing NextOpenSource project folder, with links in NextRoadmap. Preserve existing independent review and human authority requirements. The Architect consumes the reviewed recommendation; material changes to the approved purpose/scope return to the applicable review gate. This is confirmed sequencing for the proposed workflow, not a runtime integration or selected dependency.
+
+## 2026-12-02 — portable infrastructure candidate review
+
+Refer to [NLF-A04 component/model register](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md). Screen existing Core and no-build reuse first; compare overlapping runtimes, retrieval stores, UI and Git/CI alternatives rather than install all. Distinguish open-source engine, open-core/branding-restricted edition, open model weights and Docker Desktop terms. Explicitly review Open WebUI branding, Qwen2.5-Coder-3B Research License, exact model and dependency provenance, native platform support, image architecture, security and maintenance. Candidates are not authorized dependencies; exact versions/license decisions remain pending.
+
+## Open-source specialist: verify the approved direction
+
+After the applicable Council gate, take the exact Analyst recommendation and project scope. Check NextOpenSource Core for an already registered and compatible component first; then compare official upstream candidates against it and against native or hybrid alternatives when relevant. Verify the exact version and source provenance, license and redistribution obligations, current security and maintenance evidence, accessibility and relevant functional fit, Docker/institutional integration, data boundaries and exit costs. Prove critical unknowns with a scoped disposable test only when authorized; do not install into live environments.
+
+Record the evidence and recommendation in NextOpenSource and link the exact revision to NextRoadmap. State **reuse as-is, adapt, build internally, or defer pending evidence**, which components belong in reusable Core and which adaptations stay in the product repository, and any integration and exit conditions. The Orchestrator passes reviewed constraints to the Technical Architect. Return material changes in direction, risk or scope to the Analyst and appropriate Council review before proceeding. A recommendation alone does not authorize installation, a dependency upgrade, merge or release.
+
+## Default review, conditional research and Next Core setup
+
+For every project, the Open-source Specialist records two independent findings by default: (1) whether the product or specific outputs are appropriate for open-source release, including what must remain private; and (2) whether a suitable open-source component should be reused. Neither finding automatically authorizes public release. If none is selected, record the rationale and hand off without component setup.
+
+When a component is selected and the applicable authorization is in place, the specialist produces a research and development report: sources and alternatives, exact upstream version/provenance, reuse versus adaptation, license obligations, configuration and tests, known limits, and reproducible setup/upgrade/rollback steps. Register or reuse the pinned component in **Next Core** (the reusable Core in NextOpenSource), set it up in an isolated Core environment and verify that it builds or runs as applicable. Record exact artifacts and test evidence, and link the report and Core revision from NextRoadmap. Reuse the existing Core entry where suitable; keep product-specific changes in the product repository. Core setup does not by itself publish a product or deploy changes to a live institution.
+
+## Reference pattern: NextCode
+
+Use the founder's NextCode example as the reuse pattern: register and verify the upstream reusable component in NextOpenSource Core; keep the NextLife interface and integration adaptations in the independent NextCode product repository. The Open-source Specialist documents the intended adaptations and may validate authorized Core setup or an isolated integration proof. The Technical Architect defines the boundary, Designer handles the user experience, and authorized product development delivers the adaptations. Retain the upstream version and traceability so the product can upgrade without losing its local changes.
+
+## Map Core selections back to module technology records
+
+NextOpenSource is authoritative for upstream provenance and reviewed Core snapshots. The [NextRoadmap module technology index](../TECHNOLOGY-VERSIONS.md) records what each product actually consumes, along with its observed version, latest verified upstream release, license, Core link and proposed next action. A newer upstream release does not authorize swapping a product's pinned source or publishing a Core update.
