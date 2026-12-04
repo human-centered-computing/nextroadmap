@@ -127,3 +127,21 @@ Before a real event, approve case eligibility, deadlines and institution time zo
 Before an organizer creates a publishable survey or formal vote, NextVote loads the institution-approved, versioned default rule profile from Next Ethics for the selected workflow. This is the general workflow, not limited to a pilot example. The profile supplies baseline settings for privacy, eligibility, participation/response, attachments, results and publication, and objection/disposition rules; each flow only shows applicable fields. Mandatory institutional/formal constraints are referenced in the profile and retain their designated authority.
 
 In **NextVote Rules**, show each inherited value, its source/version and whether it is locked or editable. An authorized organizer can adjust editable values within allowed bounds, for example the objection window, designated route and allowed response changes. Broader exceptions require a new scoped review where policy permits; locked safeguards cannot be removed locally. Validate the merged rule set and required review before publishing; preserve a frozen version of the effective rules for that event. Later profile updates do not silently alter an open event. If no approved profile or mandatory rule can be verified, hold publication and show the gap. Analysis only.
+
+## 10. Business roles and separation of responsibilities
+
+| Role | Scope and boundary |
+| --- | --- |
+| **Event Organizer** | Creates and configures a scoped consultation, election or meeting vote; requests required review and proposes dates/audience. Does not gain authority to approve their own high-risk event or alter a live ballot. |
+| **Questionnaire Editor** | Edits draft questions and approved instructions only. No event launch, eligibility changes, raw-response access or after-open edits by default. |
+| **Survey Participant** | Submits an advisory response only if the event's enrollment and eligibility rules permit. Sees own confirmation and authorized report, not other responses. |
+| **Eligible Voter** | Casts a formal ballot in the exact event and window if the approved roster/rules permit. A voter, candidate or chair title is not approval, scrutiny or certificate authority. |
+| **Meeting Chair** | Opens/closes the authorized meeting or agenda vote under its rules. No ability to reveal secret choices or certify own work where independent review is required. |
+| **Meeting Secretary** | Maintains permitted roster/attendance references, agenda and minutes; links the validated result to the agenda item. Does not silently change the rules, votes or approved decision. |
+| **Election/Tally Officer** | Administers the approved tally procedure or receives the permitted result from the independent ballot service. Specialized cryptographic trustee duties, if selected, require separate scoped assignments and review. No private identity-to-vote view. |
+| **Result Authority** | Independently validates/finalizes the result or records the competent authority's formal disposition, within assigned scope. Required approvals stay in NextApproval. |
+| **Objection Reviewer** | Reviews an assigned challenge and gathers authorized evidence without reviewing a conflicted decision. Refer evidence verification to independent NextAudit where required. Cannot reveal a secret ballot or automatically cancel an event. |
+| **Report Analyst** | Uses approved aggregates for analysis and NextReport handoff; separately scoped access required for protected source responses. This role does not publish or grant report access. |
+| **Independent Auditor** | Reads purpose-limited evidence under NextAudit authority; no rule editing, ballot changes or effective approval. Reuse the existing auditor role rather than create a competing authority. |
+
+Coarse role assignments are not eligibility. Scope event-level actions by institution, workflow, exact event and effective date; derive ballot eligibility from the approved roster/rule and validate in the product. Reuse directly assigned Next Ethics reviewers, NextApproval approvers and NextReport publishers for their own separate authorities. Prevent prohibited combinations and conflicts; no raw vote access is implied by administration, audit or result approval. These are proposed roles, not live assignments.
