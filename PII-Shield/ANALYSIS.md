@@ -22,3 +22,6 @@ Repository contains README and LICENSE only, describing proposed browser archite
 
 ## Result and next step
 Source/documentation analysis only; no implementation, release, rights change, deployment or spending authorized. Review and refine this project-specific analysis; maintain historical decisions.
+
+## Updated source verification — 2026-12-05
+The 2026-11-27 baseline that this repository had only README/LICENSE is now **historical and superseded**. The current `pii-shield` repository contains Angular application code, `src/app/services/pii-shield.service.ts`, Web Worker, file processing/OCR, optional browser NER, tests, Docker and deployed Pages configuration. This independent upstream remains the reference for the rich browser UI. For the planned NextLife API adaptation and separately staged FastAPI prototype see [NextShield architecture](../NextShield/ANALYSIS.md). Neither source guarantees detection of every personal attribute; production security review remains outstanding.
