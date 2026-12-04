@@ -51,3 +51,7 @@ The deliverable is a reviewable human-centered assessment with an outcome baseli
 ## NextCouncil review of open-source direction
 
 At the human-centered stage, carry forward the exact Next Analyst report's [reuse recommendation](ANALYST-INTEGRATION.md#open-source-reuse-recommendation-in-every-analysis) to NextCouncil as an explicit review item, including conditions or unknowns. The subsequent Open-source Specialist verifies concrete candidate details; this does not remove the earlier Council review of whether reuse, internal development or a hybrid is the right direction.
+
+## Next Council Report handoff
+
+At stage 3, an authorized human submits the **Next Council Report** for the exact analysis revision, including human-centered assessment and the Analyst's open-source direction. The Orchestrator receives the overall Council outcome and separate settled/disputed items. Route requested corrections to the responsible role and open questions to NextAgora when appropriate; link finalized decisions to NextRoadmap. An item-level decision alone does not release the entire work package. See [the Next Council Report](../NextCouncil/ANALYSIS.md#next-council-report-and-item-level-decisions).
