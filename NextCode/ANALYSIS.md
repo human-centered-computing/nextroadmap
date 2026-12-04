@@ -27,3 +27,13 @@ Restore Git/LFS and project metadata, offline build, conflict resolution; measur
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-12-04 — orchestrated local Git and GitHub synchronization
+
+**Founder direction:** the NextDeveloper Delivery Orchestrator coordinates saving and synchronizing the approved software work through NextCode to an institution-local Git repository and the configured GitHub remote. NextCode performs Git operations; NextProject remains the project/work-package authority. For the project-defined publication boundary, record the local branch, exact commit, approved remote/branch, permitted operation, status, and associated review evidence.
+
+1. Save the candidate using scoped NextCode local Git, preserve source history, and bind validation/review to the exact commit. Exclude runtime credentials, personal exports and unrelated files.
+2. Push the same authorized commit to the configured GitHub branch and open or update a PR where the approved workflow requires it. Local save, GitHub push, PR creation, merge and production deployment are distinct actions; do not infer permission for one from another.
+3. Verify the remote branch commit, then return references to NextDeveloper and permitted status to NextProject. If GitHub is unavailable, approved local work continues and synchronization is explicitly pending; retry idempotently under valid authority. Divergent histories, a changed destination or unavailable authorization block the sync for review; no blind overwrite or force-push.
+
+Acceptance: one synthetic candidate is committed locally, tested, synchronized with matching revision after authorization, and traced to its project. Offline retry does not duplicate or overwrite history; scope change invalidates stale publication authorization. A successful Git synchronization does not imply a merged PR or deployment. Analysis only.
