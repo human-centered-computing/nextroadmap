@@ -1,6 +1,6 @@
 # NextLife — analysis gaps and first decisions
 
-Date: 2026-12-04. Design only. The founder confirmed configurable monitoring/notification preferences, immediate critical alerts, and visibility into the handoff from NextMonitor to NextNotify. The thresholds, roles, fallback routes and first-use scenarios below are proposals for independent review, not new production permissions or implementation authorization.
+Date: 2026-12-04. Design only. The founder confirmed configurable monitoring/notification preferences, immediate critical alerts, and visibility into the handoff from NextMonitor to NextNotify. The founder also confirmed the default escalation path: notify the module owner first; if that owner does not acknowledge within the institution's configured window, notify the institution's on-call technical team. The exact timing thresholds, channel choices, roles and first-use scenarios below are proposals for independent review, not new production permissions or implementation authorization.
 
 ## 1. NextMonitor → NextNotify
 
@@ -8,7 +8,7 @@ Date: 2026-12-04. Design only. The founder confirmed configurable monitoring/not
 
 | Severity | Starting proposal | Handling |
 |---|---|---|
-| Critical | A trusted signal confirms widespread inability to sign in, an essential service interruption, or a critical incident referred by the authorized security team. Lack of data alone does not prove outage. | Dispatch immediately upon classification, without digest/quiet-hour delay, using the institution's authorized duty route. Start with module owner by default; institutions may route first to their technical/on-call team. |
+| Critical | A trusted signal confirms widespread inability to sign in, an essential service interruption, or a critical incident referred by the authorized security team. Lack of data alone does not prove outage. | Dispatch immediately upon classification, without digest/quiet-hour delay, using the institution's authorized duty route. Default: notify the module owner immediately, then escalate to the institution's on-call technical team if the owner does not acknowledge within the configured window. If no authorized module owner is configured or the primary route cannot deliver, use the institution's authorized on-call fallback; authorized institutions may configure their primary duty route. |
 | High | Essential journey degraded for multiple users or the error threshold repeatedly exceeded, but service remains available. | Configurable window, channel and escalation; batch repetitive symptoms. |
 | Normal / informational | Single-user failure without systemic evidence, nonessential degradation or planned status event. | Use recipient settings; individual issues may belong in NextSupport. |
 | Unknown | Metrics are stale, absent or unverifiable. | Display unknown; flag monitoring loss separately and escalate if its own scope/window qualifies. |
