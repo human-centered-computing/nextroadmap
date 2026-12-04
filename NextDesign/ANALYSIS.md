@@ -83,3 +83,7 @@ NextDesign and Design AI use the authorized NextDesign repository in NextCode fo
 ## Shared footer: Contributions for the current module
 
 Use the same localized **Contributions** link in the shared footer for a module. It opens a NextContribution view already scoped to the current module. The NextProject detail may open the same view with the selected project as an additional filter. The view labels only approved institution and contributor attribution and links to accessible institutional summaries from NextReport. It must never fall back to the historical raw registry on service failure. [NextDesign draft #5](https://github.com/human-centered-computing/nextdesign/pull/5) proposes the UI and contracts, not an implemented disclosure or report service.
+
+## 2026-12-04 — NextStorage file workspace
+
+Build the Next Life Files view in Next Design over the NextStorage API. MVP: permitted file list, upload, preview and download, with per-file status such as uploading, quarantined, ready or failed. Validate access on the server for each action. Do not embed the SeaweedFS administrator console or disclose storage credentials. Keep aggregate capacity, backup/restore and service health in NextMonitor. This is design only.
