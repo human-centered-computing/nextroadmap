@@ -2,7 +2,7 @@
 
 - Plan ID: NETHICS-A01
 - Status: Proposed; module direction requested by the founder. Analysis only.
-- Canonical English product name: **NextEthics**. Proposed English menu label: **Ethics**.
+- Canonical identifier: **NextEthics**. English product display name and matching menu label: **Next Ethics**.
 - Maintenance and independent reviewer: to be designated before implementation.
 
 ## 1. Human need and goal
@@ -25,7 +25,7 @@ Compare a lightweight shared case workflow using existing NextFlow and NextAppro
 | NextEthics | Proposed lifecycle of a scoped ethics case: referral, purpose, affected groups, benefit/harms, alternatives, safeguards, conflicts, independent review, findings, conditions, escalation and reassessment. |
 | NextData and other source modules | Enforce approved limits in their own actions; keep protected records in the authoritative source and provide only justified references or data. |
 | NextHuman / NextAI, NextAudit and NextCouncil | AI may assist analysis; NextAudit corroborates and inspects evidence; NextCouncil or another competent human body reviews escalated matters and retains decision authority where assigned. |
-| NextApproval / NextLog / NextReport | Formal authorization where required; attributable activity logs; separately approved audience-specific reports, respectively. |
+| NextApproval / NextLog / NextReport | Shared approval primitives and formal authorization records where required (invoked from the Next Ethics workspace for ethics cases); attributable activity logs; separately approved audience-specific reports, respectively. |
 
 ## 5. Proposed sequence
 
@@ -40,3 +40,7 @@ A review can explain the decision, affected groups, safeguard owner and follow-u
 ## 7. Review and decision
 
 Open questions include the exact decision and appeal authorities, case categories, service boundaries and first authorized pilot. This record adds NextEthics to the NextLife analysis only. It creates no product repository, automation, permission, live menu, case or operational approval.
+
+### Founder clarification: approvals in the Next Ethics workspace
+
+The **Next Ethics** menu is where designated people review and act on personal-data sharing and other referrals requiring ethics review. For a sharing request, show the declared purpose, necessary fields and source, authorized recipient, duration, alternatives, risks and proposed safeguards. The designated authorized reviewer may approve with limits, request changes, defer or deny, with reasons and an audit trail. Reuse NextApproval decision primitives where needed without sending users to a separate approval workflow; competent institutional authority and any additional required approvals still apply. NextData, NextReport or the responsible source system enforces the exact approved scope before releasing data. Filing a case, opening its menu or approving a different purpose does not release any data. Analysis only; no live menu, grant or approval was created.
