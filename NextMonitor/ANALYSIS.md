@@ -85,3 +85,7 @@ No build, production configuration, provider selection, access change, deploymen
 | Ready to reopen | Intended approved version, required dependencies and readiness checks verified | Notify the scoped operator and record evidence; authorized action ends maintenance. A returning health check or elapsed estimate alone never performs the reopening. |
 
 Measure a basic health/readiness check and, where justified, a synthetic user journey without real personal data. For high-impact modules identify dependencies (e.g. NextVote's storage path only when uploads are enabled) so a downstream outage is not reported as healthy service. NextNotify delivers alerts, NextLog records correlated observations and operator changes, and NextTask tracks authorized remediation. Before rollout, test planned maintenance, failed dependency, stale monitoring, restoration without reopening, and scope across institutions. No monitoring/alert rule was enabled through this analysis.
+
+## Preliminary analysis report
+
+See the [NextMonitor preliminary analysis report](PRELIMINARY-ANALYSIS.md) for initial scope, role separation and validation priorities.
