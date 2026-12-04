@@ -135,3 +135,7 @@ At work start, show the human Developer and Developer AI the same exact revision
 ## Test Specialist: independent verification of the delivered revision
 
 The Orchestrator assigns the human Test Specialist after Developer. In the selected project and role workspace, provide the exact NextCode commit, the Developer's build/test evidence, the applicable standards and reviewed acceptance criteria. The human owns the independent finding. Optional Test-AI, authored in NextAI, helps derive test cases, compare expected/actual results and organize evidence; it cannot mark unexecuted tests as passed, approve a release or replace the specialist. See the [independent test plan and result contract](../NextSecurity/ANALYSIS.md#independent-test-plan-and-result-contract).
+
+## Security Specialist handoff
+
+The Security Specialist takes the exact independently tested candidate after Test Specialist. Review identity/authorization, institution isolation, sensitive-data handling, dependencies and release configuration; store authorized evidence in NextSecurity. Optional Security-AI supports the human specialist through NextAI. Return blockers through the Orchestrator, retest the corrected revision, and pass verified evidence to **Auditor (NextAudit)**, not directly to release. See [the Security Specialist workflow](../NextSecurity/ANALYSIS.md#security-specialist-review-the-tested-release-candidate).
