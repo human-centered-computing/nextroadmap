@@ -60,3 +60,23 @@ A shared NextDesign interface keeps the entry and status conventions consistent.
 ## 7. Open decisions before implementation
 
 Name accountable owners and independent reviewers; confirm permitted NextWork/external eligibility sources; define minimum form editor and evidence retention; settle formal attendance and quorum rules, challenge/recount windows and finality; review e-signature and optional NextLedger evidence as separate assurance choices. Agree explicit thresholds and synthetic acceptance data before code or live collection. No code, data, election, publication or authority changed by this analysis.
+
+## 8. Question-type catalog and NextStorage attachments
+
+**Founder direction:** keep NextVote an independent survey product, with an extensible, versioned catalog rather than a permanent four-type limit. Store all uploaded files in NextStorage. Surveys without attachments should remain usable without invoking the storage integration.
+
+| Family | Proposed question types and validation |
+| --- | --- |
+| Choice | Yes/no, single choice, multiple choice, dropdown/searchable choice, “other” with text; stable option IDs, limits and optional nonresponse. |
+| Text | Short and long response; bounded length and explicit optional format checks. Separate display-only text from an answer. |
+| Scale and priority | Numeric/star rating, Likert, sliders, rank order and point allocation; document labeled anchors, direction, ties where permitted and total constraints. |
+| Matrix and repeated structure | Grid with single or multi choice, Likert matrix and bounded repeated groups; validate rows separately and offer accessible non-grid rendering. |
+| Typed data | Number/currency or unit-based values, date/time/range and optional typed fields, using explicit local format, semantics and time zone. Only collect contact or identity fields where justified. |
+| Files and supporting material | Upload a picture, PDF, document or other institution-approved file type as an answer; allow separately scoped organizer reference attachments. Define optional/required, allowed types, count and size per question/version. |
+| Survey composition | Pages, grouping, instructions, accessible validation, conditional visibility and branching using a bounded declarative rule set. Define whether answers hidden by branching are discarded or excluded; no arbitrary scripts. |
+
+The previous four question types are a first delivery slice, not a catalog limit. Extend each type through versioned validation and accessible rendering; distinguish missing, not applicable, intentional blank and invalid. Keep **file uploads outside the secret-ballot payload**. For a secret formal election, no survey-style attachment field; any authorized supporting documents are separate references that cannot identify a ballot or disclose a choice.
+
+**Integration flow:** NextVote creates a scoped upload intent for the exact institution, form revision, question or organizer asset and participant context. NextStorage receives the bytes, validates declared and actual format/size, checks and quarantines as needed, and returns a protected object/version reference when allowed. NextVote stores only the reference and permitted status, rechecks the reference at final submission and never treats a queued, rejected or unbound file as accepted. Define explicit behavior for pending checks and closing windows; do not silently accept late responses. Resolve authorized previews/downloads with fresh access checks and short-lived scoped links, not public bucket links. Response removal/correction and abandoned upload cleanup follow approved retention/hold rules. Store only aggregate attachment status in ordinary reporting unless specific content access is separately approved.
+
+**Acceptance to design:** validate each enabled question type server-side, Turkish and other supported languages, RTL/keyboard and equivalent accessible controls; deny unsupported type, mismatched file type, cross-tenant/reference reuse and unauthorized download; verify quarantine, limits, timeline/close behavior, retries and storage outage. No files or code were uploaded by this analysis.
