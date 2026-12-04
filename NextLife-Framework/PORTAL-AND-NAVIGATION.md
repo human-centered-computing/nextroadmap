@@ -31,3 +31,11 @@
 ## 4. Institution selection and module entry
 
 The user selects their institution in NextID and signs in with that institution's authorized identity context. NextLife opens only the selected institution's portal and its authorized institution-specific modules. Do not route users into an institution-neutral shared business module or combine different institutions' module records. Institutions may use the same product source and approved images; that is reuse of software, not shared module access. This replaces the earlier shared-module wording for the current design.
+
+## 5. Module availability and maintenance
+
+**Founder direction:** model an explicit **Module Operator** role (TR: **Modül Operatörü**) for institution/module-scoped availability changes. Do not assign this ability to every developer or use a universal super-admin as the routine operating path.
+
+A module in preparation or unpublished remains unavailable. An approved release may become active only under the institution's authorized release policy, after deployment readiness and applicable activation checks. The operator may activate, enter maintenance, end maintenance, or deactivate only explicitly assigned modules. Maintenance blocks ordinary use with a safe maintenance notice; reopening requires the intended approved release and readiness. A portal availability change is distinct from stopping containers, deleting data, changing permissions or approving a release. Any such infrastructure or release action requires its own authorized workflow.
+
+NextConfig provides the approved module catalog and intended release/environment, NextRole maps Module Operator privileges, and the owning deployment/runtime records and enforces observed availability. NextLife renders the result for the institution, and protected backend routes enforce the applicable maintenance/deactivation state; hiding a menu alone is insufficient. NextLog records actor, institution, module, previous/new state, reason, release reference and time. No live module changed.
