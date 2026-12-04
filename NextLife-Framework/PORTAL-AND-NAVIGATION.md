@@ -31,3 +31,10 @@
 ## 4. Institutional portal entry
 
 When a user signs in through an institution's authorized NextID, that institution's NextLife portal opens and displays the institution's NextLife modules the user is authorized to access.
+
+### Two supported institutional deployment models
+
+1. **Dedicated installation:** deploy separate NextLife modules and approved identity configuration for an institution that needs independent operation.
+2. **Shared installation:** onboard another institution to existing module deployments, with its own approved module catalog, settings, access and isolated data. Enable only the modules selected for that institution.
+
+Support both with the same product code. In either model, the authorized NextID sign-in opens the relevant institution's portal and authorized modules. Harran University and a potential onboarding of Şanlıurfa Metropolitan Municipality illustrate the two-institution scenario; no onboarding or deployment is implied.
