@@ -28,23 +28,31 @@
     },
     "nextdeveloper": {
       "url": "https://github.com/human-centered-computing/nextdeveloper/pull/16",
-      "commit": "d235b8f41f57c2451afa18f3135f254c73880b64",
+      "commit": "8a51f565e5b7a7476b0a2114e9f459f44bed6aa5",
       "base": "93d2cad8e0ffa29fc66cb0c0459349fe9acd9be9"
     },
     "nextcontribution": {
       "url": "https://github.com/human-centered-computing/nextcontribution/pull/4",
-      "commit": "b8f550df7599528101fd74551f5a77fb4892442c",
+      "commit": "41924a36d2341b68033643b5fe47c82425c05ad4",
       "base": "c442747e9989eff7f865be0c0fca4b2a5c2e61b4"
     },
     "nextlog": {
       "url": "https://github.com/human-centered-computing/nextlog/pull/2",
       "commit": "732c12f0a48ef02bb3a32cdfb61e6784fd099c5b",
       "base": "efc547a0822d7206f1096beb54cc3ac8e50972fc"
+    },
+    "nextid": {
+      "url": "https://github.com/human-centered-computing/nextid/pull/5",
+      "commit": "fe352a18ee1cae27987fc60392be97315eeeecb4",
+      "base": "23f4955abd2c41c11bab84857bbcfaf5940a0838"
     }
   },
   "frontend": {
     "url": "https://github.com/human-centered-computing/nextdesign/pull/7",
     "base": "4631ac3c9e96a936c102e4e419dfcbcef1ef0206",
     "commit": "c497aca8084457188514f2c202cef873d7fea89f"
+  },
+  "roadmap": {
+    "url": "https://github.com/human-centered-computing/nextroadmap/pull/62"
   }
 }

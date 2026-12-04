@@ -23,6 +23,6 @@ Track significant open-source components here using pinned project evidence, off
 
 ## Local migration candidate — 2026-12-04
 
-[Review branch](https://github.com/human-centered-computing/nextcontribution/pull/4), exact candidate `b8f550df7599528101fd74551f5a77fb4892442c` based on `c442747e9989eff7f865be0c0fca4b2a5c2e61b4`. Java 25.0.5.1 LTS / Maven 3.10.2 Docker build and existing tests passed; final image returned health UP. Spring 3.5.16 is the tested bridge, not latest upstream 4.2.0. See the [upgrade roadmap](../NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md) for actual local evidence and remaining exceptions.
+[Review branch](https://github.com/human-centered-computing/nextcontribution/pull/4), exact candidate `41924a36d2341b68033643b5fe47c82425c05ad4` based on `c442747e9989eff7f865be0c0fca4b2a5c2e61b4`. Java 25.0.5.1 LTS / Maven 3.10.2 Docker build and existing tests passed; final image returned health UP. Spring 3.5.16 is the tested bridge, not latest upstream 4.2.0. See the [upgrade roadmap](../NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md) for actual local evidence and remaining exceptions.
 
 The observed table above retains the earlier institutional source selection. This candidate is not merged/deployed provenance. PostgreSQL 18.7 fresh-database startup was checked where applicable; no existing database was migrated. Independent acceptance remains pending.
