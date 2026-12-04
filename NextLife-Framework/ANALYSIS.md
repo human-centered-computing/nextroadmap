@@ -246,3 +246,8 @@ Founder identified transparent reporting as a system-wide human-centered objecti
 **NL-JAVA25-01 is the first NextLife-wide implementation task.** Inventory every NextLife module, not only NextDeveloper. Java 25 LTS is the target for every Java-based NextLife module, including applicable runtime, build, test and Docker pins. Select migration order after dependency and compatibility review; no module is designated as first. Non-Java components stay in their own languages and must pass integration checks with the updated Java modules. Record unsupported upstream combinations as blockers instead of silently upgrading them. Track current and target versions, build/test/Docker evidence and rollback per module. No live migration is performed by this record.
 
 See the dated [Technology Inventory](TECHNOLOGY-INVENTORY.md) for Angular and module-level Java build evidence and the remaining runtime checks.
+
+
+## Per-module technology records
+
+The [Technology Versions index](../TECHNOLOGY-VERSIONS.md) links each module's observed, target and latest verified upstream versions. Apply the [Software Standards](../SOFTWARE-STANDARDS.md) as targets; validate each migration before changing running versions.

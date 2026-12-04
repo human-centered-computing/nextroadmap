@@ -1,0 +1,11 @@
+# Technology Versions — NextDevOps
+
+Assessment: 2026-12-04. Values below are repository evidence unless stated otherwise. Platform defaults: [Software Standards](../SOFTWARE-STANDARDS.md).
+
+| Technology | Observed project version | Selected target | Latest verified upstream | Evidence |
+| --- | --- | --- | --- | --- |
+| Application technology | Not verified | Apply the relevant platform standard once an implementation is confirmed | Not assessed | Inspect the module lockfiles, CI, container sources and deployed provenance |
+
+## Upgrade assessment
+
+This module's technology versions have not yet been independently verified.

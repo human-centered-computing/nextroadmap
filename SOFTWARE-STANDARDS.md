@@ -11,6 +11,12 @@
 
 Baseline references: [NextLife technology inventory](NextLife-Framework/TECHNOLOGY-INVENTORY.md), [NextDeveloper Maven/Docker build](https://github.com/human-centered-computing/nextdeveloper/blob/main/Dockerfile), [NextDeveloper PostgreSQL selection](https://github.com/human-centered-computing/nextdeveloper/blob/main/compose.yaml), [NextDesign lockfile](https://github.com/human-centered-computing/nextdesign/blob/main/package-lock.json).
 
+## Modules below the Java 25 LTS default
+
+Verified Java **21** in the selected Harran source: [NextID](NextID/TECHNOLOGY-VERSIONS.md), [NextVoice](NextVoice/TECHNOLOGY-VERSIONS.md), [NextOrg](NextOrg/TECHNOLOGY-VERSIONS.md), [NextProject](NextProject/TECHNOLOGY-VERSIONS.md), [NextResult](NextResult/TECHNOLOGY-VERSIONS.md), [NextAI](NextAI/TECHNOLOGY-VERSIONS.md), [NextDeveloper](NextDeveloper/TECHNOLOGY-VERSIONS.md), [NextContribution](NextContribution/TECHNOLOGY-VERSIONS.md). [NextHuman](NextHuman/TECHNOLOGY-VERSIONS.md) also targets **21** in its NextCode snapshot; reconcile the standalone source before rollout. [NextLog](NextLog/TECHNOLOGY-VERSIONS.md) already targets **25** in source; the running image still needs verification. Java is not required for non-Java modules.
+
+See the [per-module Technology Versions index](TECHNOLOGY-VERSIONS.md).
+
 ## Applying and maintaining these standards
 
 - Track **used**, **selected target**, and **latest upstream** separately in NextDeveloper. Recheck the upstream source when planning a change. Do not let a new release silently change a default.
