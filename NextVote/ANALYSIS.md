@@ -111,3 +111,17 @@ Proposed event fields: stable event ID, use case and underlying mode, question/o
 **NextVote remains authoritative for ballot processing and result references;** the meeting workspace holds attendance, agenda and minutes; NextApproval holds any separate authorization. Use NextLog for safe action metadata and NextAudit for independent assurance without exposing secret ballot contents. Keep a consultation statement, official election outcome and approved meeting decision distinguishable in the UI and exports.
 
 **Proposed acceptance:** test a synthetic Senate with changing attendance, an ineligible member, insufficient quorum, a secret ballot, an unresolved tie/challenge, a validated result, and a decision requiring separate approval. The exact agenda-item version and permitted outcome remain traceable in the meeting record. Real elections and Senate proceedings require separately verified institutional rules, competent approval and independent security/rights review. No quorum formula, election procedure, real vote or deployment is authorized here.
+
+### Founder decision: three NextVote workflows and a shared approval handoff
+
+NextVote exposes three top-level choices. These are user workflows, not three duplicated engines or a single survey schema with different labels.
+
+| Choice | What people do | Authority and result |
+| --- | --- | --- |
+| **Consultation** | Provide collective feedback through a survey; project-linked or independent as already analyzed. | Advisory aggregate and a reasoned decision response. It cannot become a formal approval merely by relabeling the survey. |
+| **Election** | Choose candidates, representatives or defined alternatives in a standalone voting process. | May have a simple survey-like ballot UI, but a formal election uses predeclared eligible voters, timing, counting, secrecy where required, validation and challenge procedures. No meeting and no duplicate confirmation by default; any authorization required by the governing rules is configured explicitly. |
+| **Meeting decision** | Open a meeting, then vote to approve or reject one or more versioned agenda items. | Link each verified result to the agenda and meeting minutes. Record whether the collective decision is itself effective or whether a separate formal approval is required. |
+
+**NextApproval from NextVote.** Where the governing workflow requires a formal approval (for example approval of the ballot before opening, or confirmation of a meeting decision afterward), show and initiate the scoped NextApproval step directly in the NextVote context. An authorized approver can complete that step without losing the vote/meeting context; NextApproval remains authoritative for the decision, acting identity, scope, conditions and history. NextVote reads the exact effective approval status and advances only where the declared policy permits. No duplicate decision record, second approval by default or UI-only authorization. A decision already authoritative under the approved collective rule needs no invented second gate. A pending, rejected, stale or revoked requirement does not become effective.
+
+**Proposed checks:** a survey cannot trigger a binding decision; a standalone election can run without a meeting using the same accessible interface conventions but separate ballot controls; an agenda vote can request approval and remain pending until the exact required authorization becomes effective; an agenda revision cannot reuse an old approval; no duplicate approvals or secret ballot disclosures. Analysis only.
