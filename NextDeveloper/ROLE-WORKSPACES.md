@@ -54,4 +54,8 @@ At the human-centered stage, carry forward the exact Next Analyst report's [reus
 
 ## Next Council Report handoff
 
-At stage 3, an authorized human submits the **Next Council Report** for the exact analysis revision, including human-centered assessment and the Analyst's open-source direction. The Orchestrator receives the overall Council outcome and separate settled/disputed items. Route requested corrections to the responsible role and open questions to NextAgora when appropriate; link finalized decisions to NextRoadmap. An item-level decision alone does not release the entire work package. See [the Next Council Report](../NextCouncil/ANALYSIS.md#next-council-report-and-item-level-decisions).
+At stage 3, an authorized human submits the **Next Council Report** for the exact analysis revision, including human-centered assessment and the Analyst's open-source direction. The Orchestrator receives the overall Council outcome and separate settled/disputed items. Route requested corrections back to the Analyst and open questions to NextAgora when appropriate; link finalized decisions to NextRoadmap. An item-level decision alone does not release the entire work package. See [the Next Council Report](../NextCouncil/ANALYSIS.md#next-council-report-and-item-level-decisions).
+
+### Route Council corrections back to Analyst
+
+For a Council correction request the Orchestrator explicitly reopens the Analyst stage, attaches itemized Council feedback and the reviewed revision, and blocks the next stage. The Analyst revises the affected analysis, followed by the human-centered checkpoint and a new Council submission. Advance to Open-source Specialist only after explicit Council approval of the revised report; see [the correction loop](../NextCouncil/ANALYSIS.md#correction-loop-and-approval-to-advance).
