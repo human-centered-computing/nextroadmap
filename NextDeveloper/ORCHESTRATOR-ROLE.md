@@ -2,7 +2,9 @@
 
 **Status:** role and handoff analysis for NextProject, NextDeveloper and NextCode. One authoritative project plan in NextProject, one scoped software-delivery instance per approved work package in NextDeveloper. Roles coordinate work; they do not inherit the institutional authority of the person who owns or approves it.
 
-| Responsibility | Project Orchestrator — NextProject | Delivery Orchestrator — NextDeveloper |
+**Naming and separation:** **Project Orchestrator** is the NextProject role across the entire project, within its authorized scope. **Orchestrator** is the NextDeveloper role for the software work package only (previously described here as the delivery orchestrator). They are separate assignments and permission scopes; one assignment never implies the other. Sharing orchestration infrastructure, or assigning the same person to both where policy allows, does not combine authorities or waive separation of duties.
+
+| Responsibility | Project Orchestrator — NextProject | Orchestrator — NextDeveloper |
 | --- | --- | --- |
 | **Understand and scope** | Read the authorized project purpose, project revision, resources and constraints. Classify work as non-software, software or mixed; identify which work package is approved for handoff. | Receive the authoritative versioned software package. Validate scope, dependencies, permitted sources and roles; request clarifications rather than broadening it. |
 | **Plan and assign** | Propose phases, owners, deadlines, dependencies, risk and approval points; keep the approved plan authoritative in NextProject. Use NextTask for authorized human assignments. | Build the ordered software stage plan from approved rules. Open the Analyst first; assign eligible specialists and predeclare inputs, outputs, tests and gates. |
