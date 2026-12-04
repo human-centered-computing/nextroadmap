@@ -38,3 +38,13 @@ The founder confirmed the independent Security Specialist after the test stage. 
 3. **Return or hand off.** Record results in NextSecurity and link them to the work item and NextRoadmap. The Orchestrator returns defects with reproducible steps to the Developer; retest the corrected exact revision and applicable regressions. If the required checks pass, hand the tested revision and limitations to the Security Specialist. A pass does not merge, deploy or grant approval.
 
 An optional Test-AI can propose cases and summarize permitted evidence, but the human Test Specialist decides and records the independent test conclusion. This is a role and process design, not evidence that these tests have run.
+
+## Security Specialist: review the tested release candidate
+
+Start with the exact tested NextCode commit and build artifact, the independent Test Specialist's result, the approved architecture, and the applicable NextRole and Next Ethics policy. Keep this check independent of implementation.
+
+- **Review:** Verify the intended identity and access model, institutional isolation, handling of personal data and secrets, approved dependency versions and provenance, and baseline container/configuration settings. Evaluate code and configuration using authorized defensive checks and synthetic data in an isolated environment; never treat a passing automated scan as sufficient evidence.
+- **Record:** In NextSecurity, record the exact source/artifact, reviewed controls, evidence references, scope and limitations. Classify findings as blocking, nonblocking or unverified according to approved policy. Keep sensitive details accessible only to the authorized remediation and review audiences; link the status to NextRoadmap without exposing those details.
+- **Correct and hand off:** The Orchestrator returns blocking findings to the responsible role; a fix creates a new candidate revision and relevant verification is rerun. Nonblocking residual risk requires an explicit human decision where policy permits. Send the verified evidence and any approved limitations to NextAudit. Passing this review does not merge or authorize deployment.
+
+An optional **Security-AI** agent in NextAI may organize evidence, identify review gaps and draft findings within its access scope. The human Security Specialist validates the findings and owns the assessment. The AI cannot accept risks or approve a release.
