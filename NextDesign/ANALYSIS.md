@@ -79,3 +79,7 @@ The human Designer can design directly in NextDesign, ask Design AI to create a 
 ## NextDesign owns designs; NextCode versions their files
 
 NextDesign and Design AI use the authorized NextDesign repository in NextCode for version-controlled layouts, prototypes and related design files. NextDesign owns the workspace, lifecycle and approvals, and accesses versioned artifacts through scoped NextCode APIs. Design AI accesses files only through authorized tools. NextDesign does not call GitHub directly; NextCode handles the GitHub mirror and pending synchronization. This design applies to versioned artifacts rather than all live NextDesign records.
+
+## Shared footer: Contributions for the current module
+
+Use the same localized **Contributions** link in the shared footer for a module. It opens a NextContribution view already scoped to the current module. The NextProject detail may open the same view with the selected project as an additional filter. The view labels only approved institution and contributor attribution and links to accessible institutional summaries from NextReport. It must never fall back to the historical raw registry on service failure. [NextDesign draft #5](https://github.com/human-centered-computing/nextdesign/pull/5) proposes the UI and contracts, not an implemented disclosure or report service.
