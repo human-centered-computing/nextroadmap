@@ -2,6 +2,8 @@
 
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
+[Consolidated workflows, architecture and acceptance plan](WORKFLOWS-AND-ARCHITECTURE.md) · current design review; prior decisions are preserved below.
+
 - Plan ID: NVT-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P2 (dependency-driven, subject to human review; no deadline)
