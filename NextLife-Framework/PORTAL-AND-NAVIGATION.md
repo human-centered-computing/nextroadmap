@@ -28,10 +28,6 @@
 
 **Acceptance to design:** two users with different roles see different module catalogs; a revoked role or institution switch removes stale menu/card entries and prevents direct access; a user entitled to a module but not an operation cannot perform it; pending summaries do not expose restricted records or link to unavailable unauthorized pages. Analysis only.
 
-## 4. Multi-institution NextLife context
+## 4. Institutional portal entry
 
-**Founder decision:** the product supports more than one institution. NextLife shows the information of the institution used for the current authenticated NextID session. This works with the established shared multi-institution NextID and per-institution NextID options; it does not assume role or organization identifiers are globally unique.
-
-- Use the verified NextID issuer and active institution context for the session, and resolve NextRole's role-to-module/menu mappings and institution scope for that context. NextLife renders the institution's catalog, home, announcements, permitted pending work and approved branding through the applicable NextConfig. Do not infer institution from a URL, user text or an unverified application selector.
-- A person may be authorized in more than one institution. If switching is supported, require a verified context transition, refresh permission-dependent menus and data, and clear or isolate prior context caches and in-flight requests. Do not merge roles or records from two institutions merely because the same person can sign into both. Show the active institution clearly.
-- Each module keeps its own institution checks on API, link, backend query, export and audit paths. Resolve current roles after revocation/context changes; block or show a safe unavailable state when the active institution cannot be verified. Verify that switching from an authorized institution A to B does not show A's home, permissions, data or cached results in B. Authorization applies regardless of whether one installation or several separate institutional installations are used.
+When a user signs in through an institution's authorized NextID, that institution's NextLife portal opens and displays the institution's NextLife modules the user is authorized to access.
