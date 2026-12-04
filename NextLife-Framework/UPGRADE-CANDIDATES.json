@@ -50,7 +50,7 @@
   "frontend": {
     "url": "https://github.com/human-centered-computing/nextdesign/pull/7",
     "base": "4631ac3c9e96a936c102e4e419dfcbcef1ef0206",
-    "commit": "c497aca8084457188514f2c202cef873d7fea89f"
+    "commit": "03e96c2ecb6492a46864d6435544b56b770a71cd"
   },
   "roadmap": {
     "url": "https://github.com/human-centered-computing/nextroadmap/pull/62"
