@@ -46,5 +46,32 @@
     }
   ],
   "blockers": [],
-  "nextStep": "Verify the running local installation and agree the pilot acceptance criteria and weights."
+  "nextStep": "Verify the running local installation and agree the pilot acceptance criteria and weights.",
+  "futureWork": [
+    {
+      "id": "signed-event-trigger",
+      "title": "Evaluate signed GitHub events to accelerate sync after polling pilot",
+      "status": "proposed",
+      "dependsOn": [
+        "continuity"
+      ],
+      "targetMilestone": null
+    },
+    {
+      "id": "additional-repositories",
+      "title": "Extend sync to other repositories after operational approval",
+      "status": "planned",
+      "dependsOn": [
+        "continuity"
+      ],
+      "targetMilestone": null
+    },
+    {
+      "id": "discussion-metadata",
+      "title": "Evaluate separate sync for GitHub-native discussion metadata",
+      "status": "proposed",
+      "dependsOn": [],
+      "targetMilestone": null
+    }
+  ]
 }
