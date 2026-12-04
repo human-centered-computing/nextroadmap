@@ -236,3 +236,7 @@ When parent scope materially changes, pause advancement against stale context an
 ## People by project role and link to contributions
 
 A project role view shows authorized current and former assignees and a “View contributions” link, not contribution records. The link opens NextContribution with the selected person, project and role applied; NextContribution enforces access at the destination. See [the NextDeveloper roster and handoff](../NextDeveloper/ROLE-WORKSPACES.md#role-roster-and-links-to-nextcontribution).
+
+## Project contributions link
+
+On project detail, offer a **Project contributions** link to the matching NextContribution view. That view handles project records, current viewer permissions and authorized contributor/institution labels; NextProject owns the project and does not duplicate contributions. Support software, nonsoftware and mixed projects. Relevant published institutional summaries remain owned by NextReport.
