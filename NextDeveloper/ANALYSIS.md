@@ -147,3 +147,5 @@ Proposed acceptance: a non-software project never invokes the factory; a mixed p
 ### Delivery Orchestrator uses NextCode for local and remote Git
 
 The Delivery Orchestrator coordinates [NextCode](../NextCode/ANALYSIS.md) to save a versioned candidate in local institutional Git, then synchronize that exact authorized commit to the configured GitHub branch. Keep code storage and remote reconciliation in NextCode, not in NextProject. Return local/remote commit and PR references, or an explicit synchronization-pending/conflict status, to the parent software work package. Bind each permitted action to scope and revision; a push does not approve merge or deploy. Continue eligible local work during a GitHub outage without falsely reporting remote publication. Analysis only.
+
+See the [Orchestrator role matrix](ORCHESTRATOR-ROLE.md) for the complete division of responsibilities, allowed actions, and early acceptance cases.
