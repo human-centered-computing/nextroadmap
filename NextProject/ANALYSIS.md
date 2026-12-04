@@ -94,7 +94,12 @@ The founder described the next stage of the feedback-driven workflow: related Ne
 
 **Scope:** Continue the NextLife analysis at the feedback-to-project boundary. The existing NextVoice intake, response and evaluation designs are unchanged. This supplement proposes acceptance criteria for human review; it does not authorize implementation or impose a new threshold.
 
-**Two entry paths, one project authority.** In the *feedback-originated* path, the authorized NextVoice Center assesses the need and recommends no project, a link to an appropriate existing project, or a new draft in NextProject. In the *project-originated* path, feedback about a visible project attaches to that project subject to the [proposed intake and eligibility rules](../NextVoice/INSTITUTIONAL-PARTICIPATION.md); it is not automatically a change request. NextProject owns the candidate/project decision and scope. NextVoice owns the individual feedback, response and closure.
+**Founder clarification: two starting points, one project record.**
+
+1. **Feedback first (NextVoice → NextProject).** Authorized staff can start project creation from NextVoice based on one credible structural issue or several related feedback records. If an appropriate project already exists, attach the original records to it rather than opening a duplicate. Otherwise create a draft project candidate in NextProject and attach the source records; formal approval remains separate.
+2. **Project first (NextProject → NextVoice).** An authorized user can open a project directly in NextProject without any prerequisite feedback. The project can then collect feedback via NextVoice through its project reference, subject to the [proposed intake and eligibility rules](../NextVoice/INSTITUTIONAL-PARTICIPATION.md). Each submission links back to the existing project; it does not create a second project or automatically change the approved scope.
+
+In both paths, **NextProject owns the project record, decision and scope**; **NextVoice owns original feedback, the individual response and closure**. Preserve the origin (feedback-first or project-first) and distinguish feedback that motivated a project from feedback received about a project.
 
 | Decision | Proposed test for eligibility | What the person can be told |
 | --- | --- | --- |
