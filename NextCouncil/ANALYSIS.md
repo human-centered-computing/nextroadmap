@@ -74,8 +74,12 @@ Next Ethics remains the authority for general ethics policy, permitted exception
 
 ### Council joins an ongoing analysis
 
-A Council submission starts collaborative review of the existing analysis, not a separate completed-analysis project. The Analyst stays involved in answering questions and issuing revisions; the Human-Centered Transformation Architect and NextHuman contribute the human-centered assessment and evidence. NextHuman does not approve on behalf of the Council. Record explicit approval against the current revision only after material issues are resolved; that approval completes the review gate and allows the Open-source Specialist handoff.
+A Council submission starts a separate Council review of a versioned report; parallel research continues under the Analyst. The Analyst stays involved in answering questions and issuing revisions; the Human-Centered Transformation Architect and NextHuman contribute the human-centered assessment and evidence. NextHuman does not approve on behalf of the Council. Record explicit approval against the current revision only after material issues are resolved; that approval completes the review gate and allows the Open-source Specialist handoff.
 
 ### Approval is a milestone gate, not permanent closure
 
-Council approval completes the review gate for the current pre-development revision and authorizes the next stage under the existing workflow; it does not close or freeze the living analysis record. Material changes still require renewed review. The Council-approved revision remains traceable while later stages add evidence to the [living analysis record](../NextDeveloper/ANALYST-INTEGRATION.md#living-analysis-and-research-milestones).
+Council approval completes the review gate for the current pre-development revision and authorizes the next stage under the existing workflow; it does not close or freeze the living analysis record. Material changes still require renewed review. The Council-approved revision remains traceable while later stages add evidence to the [living analysis record](../NextDeveloper/ANALYST-INTEGRATION.md#independent-research-and-analysis-workstream).
+
+### Parallel research and delivery boundary
+
+The research and analysis track is an independent, parallel workstream, not a step in the delivery workflow. The Council review remains a separate process; it receives a versioned report and returns feedback and decisions without owning or closing research. Development stages may supply or consume evidence, but do not start, pause, or close research merely by changing stage. The initial research report and later evidence are versions within the same ongoing NextRoadmap record, not delivery substages. The research track continues through post-launch evidence and academic article preparation until the analysis becomes a manuscript; external publication and its approvals are separate. Keep research and delivery status separate.
