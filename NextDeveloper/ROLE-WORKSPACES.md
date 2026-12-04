@@ -131,3 +131,7 @@ See [NextLife ecosystem's first implementation task NL-JAVA25-01](../NextLife-Fr
 ## Shared development standards and Test Specialist handoff
 
 At work start, show the human Developer and Developer AI the same exact revisions of [Software Standards](../SOFTWARE-STANDARDS.md), applicable coding conventions, module technology records and approved exceptions. Both use the same repository checks for formatting, build, tests and supported dependencies; AI is not exempt. Record the versions and exceptions with each delivered change. The next formal role after Developer is **Test Specialist**, who independently checks the exact commit against acceptance criteria and reproduces relevant tests in an isolated environment. Reproducible issues return through the Orchestrator; developer evidence is input, not approval or deployment authorization.
+
+## Test Specialist: independent verification of the delivered revision
+
+The Orchestrator assigns the human Test Specialist after Developer. In the selected project and role workspace, provide the exact NextCode commit, the Developer's build/test evidence, the applicable standards and reviewed acceptance criteria. The human owns the independent finding. Optional Test-AI, authored in NextAI, helps derive test cases, compare expected/actual results and organize evidence; it cannot mark unexecuted tests as passed, approve a release or replace the specialist. See the [independent test plan and result contract](../NextSecurity/ANALYSIS.md#independent-test-plan-and-result-contract).
