@@ -52,6 +52,13 @@
         "overview"
       ],
       "targetMilestone": null
+    },
+    {
+      "id": "technology-standards-adoption",
+      "title": "Complete reviewed technology migration and installed provenance across modules",
+      "status": "planned",
+      "dependsOn": [],
+      "targetMilestone": null
     }
   ]
 }
