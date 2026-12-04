@@ -27,3 +27,29 @@ Cross-tenant access denied and lineage retrievable; track data quality and manua
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-12-04 — shared data foundation for NextLife and authorized external systems
+
+**Founder direction:** NextData is the shared data and analytics access foundation for NextLife and authorized external systems. NextResult uses it to obtain evidence; NextReport can use authorized descriptive data or reviewed findings. This is a logical access and governance boundary, **not** a requirement to copy every raw record to one database or grant every module access to all datasets.
+
+### Ownership and access patterns
+
+| Part | Proposed responsibility |
+| --- | --- |
+| Source modules and external systems | Keep authoritative transactions, raw feedback/answers and correction duties. Publish only approved, versioned data contracts or permitted exports. |
+| NextData catalog and access | Register dataset purpose, source and owner, institution, schema and version, field units and definitions, freshness, coverage, sensitivity, permitted uses, access policy, retention and lineage. Provide a scoped way to discover and obtain only permitted data. |
+| NextData analytics storage, where justified | Start with governed source queries or minimal curated snapshots. Materialize aggregates or bounded records only when repeatability, latency or volume warrants it. Preserve source/revision and correction/withdrawal links. Any warehouse or larger platform follows measured need and separate approval. |
+| NextResult / NextReport | NextResult assesses evidence and human outcome; NextReport composes and delivers reports. Keep report creation distinct from publication. Apps do not bypass source restrictions through a generic API, export, cached snapshot or cross-source join. |
+
+### First analytical use case: human benefit of existing software
+
+| Data product | Source and intended meaning |
+| --- | --- |
+| Software-experience and technical-help feedback | NextSupport; distinguish experience of using software from experience receiving help. |
+| Individual institutional issues and solution feedback | NextVoice; keep substantive experiences and versioned self-reports separate from support satisfaction. |
+| Survey aggregates | NextVote; preserve eligible or invited cohort, response coverage, question revision and opinions as opinions. Do not join person-level answers or secret ballots to identifiable sources. |
+| Delivery and measured use/outcomes | NextProject/NextTask and authorized institutional/system measurements; releases/tasks establish interventions only. Track success rate, task time, errors and accessibility or other relevant measures separately when available. |
+
+**Proposed flow:** Register approved sources → select an explicit evaluation purpose and module/version/period → apply institution and field/row access limits → validate definitions, coverage and freshness → return minimized, versioned data products, provenance, and missing/withheld/stale flags → NextResult evaluates or NextReport creates an authorized descriptive report. Do not infer permissions from the catalog, use broad shared credentials, or silently fill missing values. Make user and service access auditable; propagate source revisions, withdrawals and approved retention/deletion to dependent data products and flag affected report versions for review.
+
+**First-slice acceptance:** with synthetic data from the three feedback/survey modules, prove that metric definitions and sources remain distinct; that a report or assessment can reproduce the approved snapshot; that another tenant and an unauthorized analyst cannot query or infer protected data; that stale, missing and corrected inputs are visible; and that ordinary operational modules remain usable if analytics is unavailable. No external procurement, data transfer, database choice, privileged access or implementation is authorized. The independent NextData repository currently documents a scaffold; no shared data platform has been verified.
