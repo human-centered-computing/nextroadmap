@@ -1,0 +1,69 @@
+{
+  "observedOn": "2026-12-04",
+  "scope": "Running local institutional containers; verified embedded Spring Boot JAR and java -version; no independent acceptance implied",
+  "modules": [
+    {
+      "module": "nextvoice",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:3a9217c4f54018a32dbb7c74e0b6b1532cf80d8cfc3d1ed5621036ec58484e47",
+      "sourceRevision": "001ebe2ae31c638cdde23b736809586f4a6ff010"
+    },
+    {
+      "module": "nextorg",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:24e01588b2e630c1ac023bafca1f6fa83b6b8a7ed67d4d071f444c937c775628",
+      "sourceRevision": "4168a9ca0742932ce5afb960ebd7edc3267b40b7"
+    },
+    {
+      "module": "nextproject",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:015052831c8ffb1a57a3d034e458056888fe1b9a3e65284b92213596405f193f",
+      "sourceRevision": "19b1f2e14abd545113bd0db9e6bfdcd0bee06c54"
+    },
+    {
+      "module": "nextresult",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:44d6cee6506ac2d89b778ac02cb6c7efd0423a5cc2a337112e7aa11dd55226b5",
+      "sourceRevision": "81abef7438941178fab1d1ee35ae64ccadf130de"
+    },
+    {
+      "module": "nextai",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:a5cdd2858b661711859a6823a7198196386cce69d8f6b9371310a98941cdb768",
+      "sourceRevision": "f521fd52a423f582e8fe789c137e81742d380c3c"
+    },
+    {
+      "module": "nextdeveloper",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:7a53a514c5d2c46e751fec1badfd979ede3b3707b1d23e57f76d785a959647de",
+      "sourceRevision": "18dbb67368af21b479e25888664855939af7a1e3"
+    },
+    {
+      "module": "nexthuman",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:2b8b3c1ada1207bf9dd922f85b54d458cef0137dd14011e172fedd17efa87cbf",
+      "sourceRevision": "7e536c56394e7468cb89f68915b7417ccb845b1b"
+    },
+    {
+      "module": "nextcontribution",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:7be885096a96ad4cbcd037b0572f17ac9d70621c32b4468b8e83a62be55d0ecc",
+      "sourceRevision": "36a41a4f316751be7ae45073d16f5117f3c92788"
+    },
+    {
+      "module": "nextlog",
+      "springBoot": "4.2.0",
+      "java": "25.0.5.1",
+      "imageId": "sha256:7e143ed3c50e224e33a0a5290d75b106c5e4062f10ae978bc20fddfbd5f63cd1",
+      "sourceRevision": "65d20d2cf650cf26f98962edb754c4c698a317bb"
+    }
+  ]
+}

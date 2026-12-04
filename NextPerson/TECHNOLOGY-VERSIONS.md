@@ -1,5 +1,13 @@
 # Technology Versions — NextPerson
 
+## Current installed local evidence — 2026-12-04
+
+See the installed manifest for shared components.. See [installed components](../NextLife-Framework/INSTALLED-COMPONENTS.json) and [synchronization evidence](../NextLife-Framework/SYNCHRONIZATION-2026-12-04.md). This module has no separately verified deployed runtime in this record. Shared UI infrastructure does not establish implementation of a planned module.
+
+## Historical baseline and earlier candidate observations
+
+The dated source observations below preserve the pre-upgrade baseline and earlier migration attempts; they do not describe the current deployment.
+
 Assessment: 2026-12-04. Values below are repository evidence unless stated otherwise. Platform defaults: [Software Standards](../SOFTWARE-STANDARDS.md).
 
 | Technology | Observed project version | Selected target | Latest verified upstream | Evidence |

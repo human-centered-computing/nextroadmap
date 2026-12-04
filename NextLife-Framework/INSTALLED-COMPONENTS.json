@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-04T16:28:43.115005+00:00",
+  "components": [
+    {
+      "id": "nextdesign",
+      "name": "NextDesign",
+      "version": "Angular 22.3.2 / Node 26.14.0 build / TypeScript 6.0.3",
+      "target": "Latest Angular-compatible stable combination",
+      "sourceRevision": "fbe9068cb3256344111249ffc170524d6280e487"
+    },
+    {
+      "id": "nextvoice",
+      "name": "NextVoice",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "001ebe2ae31c638cdde23b736809586f4a6ff010"
+    },
+    {
+      "id": "nextorg",
+      "name": "NextOrg",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "4168a9ca0742932ce5afb960ebd7edc3267b40b7"
+    },
+    {
+      "id": "nextproject",
+      "name": "NextProject",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "19b1f2e14abd545113bd0db9e6bfdcd0bee06c54"
+    },
+    {
+      "id": "nextresult",
+      "name": "NextResult",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "81abef7438941178fab1d1ee35ae64ccadf130de"
+    },
+    {
+      "id": "nextai",
+      "name": "NextAI",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "f521fd52a423f582e8fe789c137e81742d380c3c"
+    },
+    {
+      "id": "nextdeveloper",
+      "name": "NextDeveloper",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "18dbb67368af21b479e25888664855939af7a1e3"
+    },
+    {
+      "id": "nexthuman",
+      "name": "NextHuman",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "7e536c56394e7468cb89f68915b7417ccb845b1b"
+    },
+    {
+      "id": "nextcontribution",
+      "name": "NextContribution",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "36a41a4f316751be7ae45073d16f5117f3c92788"
+    },
+    {
+      "id": "nextlog",
+      "name": "NextLog",
+      "version": "Spring Boot 4.2.0 / Java 25.0.5.1",
+      "target": "Spring Boot 4.2 / Java 25 LTS",
+      "sourceRevision": "65d20d2cf650cf26f98962edb754c4c698a317bb"
+    },
+    {
+      "id": "nextsupport",
+      "name": "NextSupport",
+      "version": "Python 3.15.2",
+      "target": "Latest stable Python / Node LTS",
+      "sourceRevision": "733b1660d773fb8a5835ad20004a58245db7433d"
+    },
+    {
+      "id": "nextrole",
+      "name": "NextRole",
+      "version": "Python 3.15.2",
+      "target": "Latest stable Python / Node LTS",
+      "sourceRevision": "10ceb9ff5f96d5ea06516fc8b3018c40eb14613a"
+    },
+    {
+      "id": "nextnotify",
+      "name": "NextNotify",
+      "version": "v26.14.0",
+      "target": "Latest stable Python / Node LTS",
+      "sourceRevision": "bdfc2c495ef11d62a833d79d09013308949bd9bb"
+    },
+    {
+      "id": "nextid",
+      "name": "NextID",
+      "version": "Keycloak 26.8.2 / Java 25.0.5.1",
+      "target": "Latest Keycloak / Java 25 LTS",
+      "sourceRevision": "3df3c268596779df3793a3eb2686609317208210"
+    },
+    {
+      "id": "nextledger",
+      "name": "NextLedger",
+      "version": "Go 1.27 build / CometBFT 0.40.0",
+      "target": "Current Go toolchain; protocol unchanged",
+      "sourceRevision": "c0d1dd5752d1319039acbb9682d9d4ee3f4c9f6a"
+    },
+    {
+      "id": "nextcode",
+      "name": "NextCode",
+      "version": "forgejo version 17.0.2+gitea-1.22.0 (release name 17.0.2) built with GNU Make 4.4.1, go1.26.11 : bindata, timetzdata, sqlite, sqlite_unlock_notify",
+      "target": "Latest stable Forgejo",
+      "sourceRevision": "225a5f4b7d583eed268b1c835321629b33076485"
+    },
+    {
+      "id": "nextid-nextid-db-1",
+      "name": "nextid-nextid-db",
+      "version": "postgres (PostgreSQL) 16.16 (Debian 16.16-1.pgdg13+1)",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:a026aff735540e5492c2ac4a782edd7dffa9b3b816dbda710d63b7a84f2c9b82"
+    },
+    {
+      "id": "hcc-nextsupport-db-1",
+      "name": "nextsupport-db",
+      "version": "postgres (PostgreSQL) 16.16 (Debian 16.16-1.pgdg13+1)",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:a026aff735540e5492c2ac4a782edd7dffa9b3b816dbda710d63b7a84f2c9b82"
+    },
+    {
+      "id": "hcc-nextlog-db-1",
+      "name": "nextlog-db",
+      "version": "postgres (PostgreSQL) 17.12 (Debian 17.12-1.pgdg13+1)",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:27aa017e1766f3ab3af3701c15f045b222603c679d06876caadc9d24f6093ade"
+    },
+    {
+      "id": "hcc-nextvoice-db-1",
+      "name": "nextvoice-db",
+      "version": "postgres (PostgreSQL) 16.16 (Debian 16.16-1.pgdg13+1)",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:a026aff735540e5492c2ac4a782edd7dffa9b3b816dbda710d63b7a84f2c9b82"
+    },
+    {
+      "id": "hcc-nextorg-db-1",
+      "name": "nextorg-db",
+      "version": "postgres (PostgreSQL) 16.16 (Debian 16.16-1.pgdg13+1)",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:a026aff735540e5492c2ac4a782edd7dffa9b3b816dbda710d63b7a84f2c9b82"
+    },
+    {
+      "id": "hcc-nextproject-db-1",
+      "name": "nextproject-db",
+      "version": "postgres (PostgreSQL) 16.16 (Debian 16.16-1.pgdg13+1)",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:a026aff735540e5492c2ac4a782edd7dffa9b3b816dbda710d63b7a84f2c9b82"
+    },
+    {
+      "id": "hcc-nextresult-db-1",
+      "name": "nextresult-db",
+      "version": "postgres (PostgreSQL) 16.16 (Debian 16.16-1.pgdg13+1)",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:a026aff735540e5492c2ac4a782edd7dffa9b3b816dbda710d63b7a84f2c9b82"
+    },
+    {
+      "id": "hcc-nextdeveloper-db-1",
+      "name": "nextdeveloper-db",
+      "version": "postgres (PostgreSQL) 17.12",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:fa7e2700e906190f900a3c9d47e87f9032cfa38b60d9ac25129a357f85c2da8c"
+    },
+    {
+      "id": "hcc-nextcontribution-db-1",
+      "name": "nextcontribution-db",
+      "version": "postgres (PostgreSQL) 17.12",
+      "target": "Latest patch of retained major; upstream 19.0",
+      "sourceRevision": "sha256:fa7e2700e906190f900a3c9d47e87f9032cfa38b60d9ac25129a357f85c2da8c"
+    },
+    {
+      "id": "ollama",
+      "name": "NextAI / Ollama",
+      "version": "ollama version is 0.40.21",
+      "target": "Latest stable 0.40.21",
+      "sourceRevision": "sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd"
+    },
+    {
+      "id": "llama-cpp",
+      "name": "NextHuman / llama.cpp",
+      "version": "v1.1.1 / model health and inference verified",
+      "target": "Pinned stable server image",
+      "sourceRevision": "sha256:274fd90110965ee3c3bf519894745d139eb537c2ea045225c86a9fec8601a21c"
+    },
+    {
+      "id": "gateway",
+      "name": "NextLife gateway",
+      "version": "NGINX 1.30.8 stable",
+      "target": "Latest stable branch",
+      "sourceRevision": "sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3"
+    }
+  ],
+  "notes": [
+    "roadmap.runtime.typescript",
+    "roadmap.runtime.database"
+  ]
+}

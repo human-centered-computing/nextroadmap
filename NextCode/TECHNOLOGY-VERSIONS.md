@@ -1,5 +1,13 @@
 # Technology Versions — NextCode
 
+## Current installed local evidence — 2026-12-04
+
+forgejo version 17.0.2+gitea-1.22.0 (release name 17.0.2) built with GNU Make 4.4.1, go1.26.11 : bindata, timetzdata, sqlite, sqlite_unlock_notify. See [installed components](../NextLife-Framework/INSTALLED-COMPONENTS.json) and [synchronization evidence](../NextLife-Framework/SYNCHRONIZATION-2026-12-04.md). Source migrations are merged and installed on the authorized local computer. Independent acceptance is separate.
+
+## Historical baseline and earlier candidate observations
+
+The dated source observations below preserve the pre-upgrade baseline and earlier migration attempts; they do not describe the current deployment.
+
 Assessment: 2026-12-04. Values below are repository evidence unless stated otherwise. Platform defaults: [Software Standards](../SOFTWARE-STANDARDS.md).
 
 | Technology | Observed project version | Selected target | Latest verified upstream | Evidence |
