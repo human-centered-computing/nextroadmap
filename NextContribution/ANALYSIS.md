@@ -137,3 +137,7 @@ Public opt-out removes the unified profile, its search entry and controlled cach
 ## Reports produced from contribution records
 
 See the [NextContribution report catalog in NextReport](../NextReport/NextContribution/REPORTS.md). Each institution can generate its own contribution summary; individual, project/role and opt-in unified public views have separate visibility rules. NextContribution remains the source of record, and NextReport prepares the approved report without bypassing contributor choice or Next Ethics.
+
+## A common contribution view for modules and projects
+
+NextContribution is the source and detail view for contribution records. The module footer passes the canonical module ID; a project link passes the canonical project ID too. Both are filters, not access. Display software and nonsoftware contributions alike, including field work, analysis, testing and other approved deliverables. Show contributions from the home institution and other participating institutions only when permitted by the source's sharing rules, contributor choices and Next Ethics, with only approved institution and contributor labels. Hide restricted entries and counts. This scoped view does not opt a person into public profile search. Show authorized, published institutional contribution reports from NextReport without storing report content in NextContribution. Treat unavailable services separately from "no visible records."
