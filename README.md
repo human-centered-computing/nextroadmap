@@ -16,6 +16,10 @@ NextProject manages authorized project execution; NextDeveloper coordinates soft
 
 English is the canonical language for all plans, technical requirements, milestones and decisions. The root README and its Turkish, German and Arabic translations follow the [HCC four-language documentation standard](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md#bilingual-repository-documentation).
 
+## Software standards
+
+See [Software Standards](SOFTWARE-STANDARDS.md) for NextLife defaults, observed versions, upstream versions and upgrade rules.
+
 ## Analysis standards and project directories
 
 NextRoadmap is the **single source of truth for project analysis**. Use one stable, canonical project/module directory per project; reuse it for revisions. Create a new top-level directory only when a genuinely new project or independently owned module is identified. Preserve existing names and identifiers, add a navigation link in this README, and use [the analysis template](templates/ANALYSIS.md). Keep implementation in its independently owned repository. Optional topic/evidence/decision files may be added within the same project directory, not as duplicate projects.
