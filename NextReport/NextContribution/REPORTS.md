@@ -8,3 +8,7 @@
 | Project and Role Contribution Summary | What work or deliverables were contributed to this project or role? | On demand for authorized project viewers, with a separately approved aggregate if useful; not a ranking of people. |
 
 NextContribution is authoritative for records and the contributor's current choice; Next Ethics governs display and publishing. NextReport assembles or renders approved data, records source and period, and manages access, publication and report versions. A saved/exported report cannot be used to keep showing material whose display was withdrawn; restrict controlled access and use an approved aggregate for durable public snapshots. Do not equate activity or contribution with measured human benefit.
+
+## Contributions view entry points
+
+The institution's NextContribution view and the NextDesign module footer may link users to eligible institutional summaries, scoped by the current module and optionally by the selected project. If multiple institutions participated, show the eligible summaries with approved source labels; do not aggregate or expose hidden records merely because the user can open a related module. NextReport enforces its own publication status and audience at the report link. An unavailable report service is not a verified empty report list.
