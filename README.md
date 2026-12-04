@@ -37,6 +37,7 @@ The [Analyst role](https://github.com/human-centered-computing/nextdeveloper/blo
 | NextDeveloper | [Software factory implementation and outstanding work](NextDeveloper/README.md) · [role-workspace mapping](NextDeveloper/ROLE-WORKSPACES.md) |
 | NextCode | [Source and revision management](NextCode/README.md) |
 | NextAI | [Provider-independent AI integration](NextAI/README.md) |
+| NextShield | [Local reversible personal-data shielding and NextAI egress](NextShield/ANALYSIS.md) |
 | NextProject | [Project execution and lifecycle](NextProject/README.md) |
 | NextContribution | [Contribution verification and blockchain](NextContribution/README.md) |
 | NextAudit | [Independent verification](NextAudit/README.md) |
