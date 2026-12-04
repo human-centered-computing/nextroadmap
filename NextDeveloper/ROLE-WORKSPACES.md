@@ -147,3 +147,7 @@ After the Security Specialist, the Auditor in NextAudit independently verifies t
 ## DevOps handoff to Human Approver
 
 After a sufficient NextAudit result, DevOps prepares the exact Docker image digest, NextConfig revision, target, independent evidence, and rollback/verification plan. Submit that bundle to the **Human Approver in NextApproval**, the next formal role. The Orchestrator dispatches to NextDevOps only after approval of the exact bundle. See [release preparation versus execution](../NextDevOps/ANALYSIS.md#devops-release-preparation-versus-execution).
+
+## Final role: Human Approver
+
+The [Human Approver in NextApproval](../NextApproval/ANALYSIS.md#human-approver-exact-release-authorization) reviews the exact release bundle from DevOps and records the authorized human decision. A valid approval releases only that scoped action to NextDevOps through the Orchestrator; a return or rejection stops release. This is the final formal role in the delivery sequence. Operational verification, NextResult and the parallel research track continue after release.
