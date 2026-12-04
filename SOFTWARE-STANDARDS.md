@@ -27,3 +27,7 @@ See the [per-module Technology Versions index](TECHNOLOGY-VERSIONS.md).
 ## Open-source component versions
 
 Each module's [Technology Versions file](TECHNOLOGY-VERSIONS.md) also lists significant open-source components: pinned version/revision, latest verified upstream release and source, license, [NextOpenSource Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core) reference where applicable, and upgrade assessment. Do not confuse upstream latest, reviewed Core snapshot and the module's deployed image. For unverified selections, check locks, manifests and runtime provenance instead of guessing. Keep full dependency inventories in the source product's lockfiles/SBOM and record exceptions before switching pins.
+
+## Continuous standards and maintenance
+
+Expose the reviewed coding conventions and selected technology standards to every assigned human Developer and Developer AI. Version the rules and link applicable module-specific exceptions. Compare module pins and observed runtime evidence on a recurring basis against the **approved target** and the vendor's support status; report verified gaps rather than assuming every new upstream release is mandatory. An older or unsupported component creates or updates one scoped maintenance work item for that module/technology/target, with evidence, owner, risks and acceptance criteria. Keep exceptions and review dates visible. Do not trigger unattended dependency upgrades, merges, deployment or duplicate work items. Update the module version record once the change is verified.
