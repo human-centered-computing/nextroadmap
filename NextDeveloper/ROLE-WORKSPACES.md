@@ -41,3 +41,9 @@ NextDeveloper automatically submits a contribution event for an attributable, el
 ## Open the matching process in NextDesign
 
 NextDeveloper keeps project → role navigation. When a design workspace is opened, deep-link to the matching authorized project/process in NextDesign, which owns the project → process interaction design. Status, context and permitted actions are described in [the NextDesign process workspace](../NextDesign/ANALYSIS.md#project--process-workspace-in-nextdesign). Do not duplicate the underlying records or embed contribution details.
+
+## Human-Centered Transformation Architect: stage after Analyst
+
+Keep this as the third formal NextDeveloper stage, after the Orchestrator and Analyst, and before Open-source Specialist, technical Architect and Designer. The Analyst clarifies the need, evidence and scope. The human-centered role uses the exact proposed analysis revision to examine who could benefit or be excluded, expected outcomes and harms, alternatives (including no change), and how improvement would be measured. Gather representative, authorized input where evidence is missing; return material scope or evidence gaps to the Analyst through the Orchestrator. Keep analysis facts and assumptions distinct from anticipated outcomes.
+
+The deliverable is a reviewable human-centered assessment with an outcome baseline or plan to establish it, proposed indicators, evidence gaps and safeguards, linked to the exact source revision. Submit to the independent NextCouncil decision gate inside this stage. Approval advances the eligible package to Open-source Specialist; a correction request returns it to the relevant role, and rejection stops advancement. Early exploratory input from design, architecture or open-source specialists is allowed when it helps resolve an uncertainty, but is not a formal stage advance or authority to implement. Reopen the review if a later change materially affects the intended benefit, scope or risks.
