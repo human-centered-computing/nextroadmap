@@ -28,3 +28,14 @@ Proposed acceptance: a synthetic project linked to multiple feedback items plus 
 ## 2026-12-02 project-ID filename extension
 
 [ND-P02](PROJECT-DRIVEN-FACTORY.md#5-canonical-analysis-filename-and-revision) proposes the requested `<CanonicalModule>/<NextProject UUID>.md` convention within the existing canonical module directory. Preserve the module overview and previous evidence; index a single canonical project analysis. Specialist project-ID directories may remain and link the exact file/commit. Runtime publication is still to be implemented and requires validated IDs, scoped broker access and conflict-safe writes.
+
+## 2026-12-04 — Analyst role: turn an authorized work package into a reviewable analysis
+
+**Entry:** the [Orchestrator](ORCHESTRATOR-ROLE.md) assigns an authorized human, AI-assisted or hybrid Analyst to an exact NextProject software work-package revision. Include purpose, scope/non-goals, accountable owner, required decision gates, authorized source references and classification. Do not give the Analyst unrestricted project or repository access.
+
+1. **Understand and corroborate.** Read existing NextRoadmap decisions and permitted product evidence; synthesize relevant NextVoice feedback, NextSupport software issues or authorized aggregate evidence without conflating them. Separate observed facts, reported experience, assumptions and proposals.
+2. **Clarify before committing scope.** Record missing information, conflicting needs, risks and who can resolve them. Return an out-of-scope or materially changed need to the NextProject owner via the Orchestrator. Refer an unresolved debate to NextAgora, keep the link in NextRoadmap, and never present a debated point as approved.
+3. **Produce analysis.** Record the problem, affected groups, current state and source versions, scope/non-goals, requirements, alternatives including no change, observable acceptance criteria, dependencies, risk/privacy/accessibility, expected human benefit and remaining decisions. Write to the established canonical NextRoadmap module/project location and propose changes through a scoped branch/PR, not directly to product code.
+4. **Hand off for independent review.** Return the exact analysis reference, work-package version, open questions, and status (`needs clarification` or `ready for review`) to the Orchestrator. The designated human decision path, including NextCouncil where required, determines approval. A material revision triggers renewed review. No architecture selection, coding, release, scope expansion or self-approval follows automatically.
+
+**Acceptance:** no evidence or unresolved scope produces a visible clarification request; clear work produces one versioned canonical analysis, not duplicate files; the exact links can be reviewed, rejected or corrected; revoked access and stale scope stop further work. Analysis only.
