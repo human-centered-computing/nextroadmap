@@ -157,7 +157,7 @@ Support a restricted participant-facing record for attendance declarations and p
 
 ## 2026-12-04 — trustworthy individual approvals: e-signature and optional ledger evidence
 
-**Founder request:** compare electronic signatures and blockchain for reliable person-by-person authorization; continue the open [NextAgora debate](https://github.com/human-centered-computing/nextagora/pull/1). Do not conflate **identity**, **expressed intent on an exact version**, **institutional authority**, and **later evidence integrity**.
+**Founder request:** compare electronic signatures and blockchain for reliable person-by-person authorization; continue the open [NextAgora discussion: person-by-person approvals](https://github.com/human-centered-computing/nextagora/blob/main/discussions/next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) ([discussion PR](https://github.com/human-centered-computing/nextagora/pull/1)). Do not conflate **identity**, **expressed intent on an exact version**, **institutional authority**, and **later evidence integrity**.
 
 | Approach | Provides | Does not provide by itself |
 | --- | --- | --- |
