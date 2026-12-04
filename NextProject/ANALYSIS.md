@@ -233,6 +233,6 @@ A vetted software work package may be linked and handed to the **NextDeveloper D
 
 When parent scope materially changes, pause advancement against stale context and refresh the relevant approval; show blocked/awaiting states rather than duplicate tasks or create another project. [NextFlow](../NextFlow/ANALYSIS.md) may coordinate durable inter-module events under approved contracts, but does not own the project or decision. No engine choice, authority grant or implementation is implied.
 
-## People by project role and contribution history
+## People by project role and link to contributions
 
-On a project detail page, selecting a role can show the people assigned to it, grouped as current or former when the viewer is authorized. Link to their scoped tasks, deliverables and NextContribution history for this project and role, without copying records or implying that contribution grants a role. The same authorization and assignment rules govern the NextDeveloper role workspace. See [People and contribution panel](../NextDeveloper/ROLE-WORKSPACES.md#people-and-contribution-panel-for-the-selected-role).
+A project role view shows authorized current and former assignees and a “View contributions” link, not contribution records. The link opens NextContribution with the selected person, project and role applied; NextContribution enforces access at the destination. See [the NextDeveloper roster and handoff](../NextDeveloper/ROLE-WORKSPACES.md#role-roster-and-links-to-nextcontribution).
