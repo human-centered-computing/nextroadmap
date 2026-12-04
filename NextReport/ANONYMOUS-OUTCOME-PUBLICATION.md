@@ -137,3 +137,15 @@ Proposed acceptance: synthetic mixed/negative/insufficient outcomes visible with
 **Şanlıurfa example:** For a project about women's and young people's employment, show which barriers/options respondents prioritized, who the consultation was intended to reach, who may be underrepresented, and whether the project owner changed the project scope. It does not establish province-wide opinion or an increase in employment. A later NextResult report can evaluate outcomes with separate evidence.
 
 **Acceptance to design:** a project-linked survey and a standalone institutional survey both produce correctly referenced internal reports; neither becomes public by default; an authorized public snapshot cannot disclose identities via its UI, download or API; a later correction preserves a version trail; findings and the institutional response remain distinguishable from independently measured outcomes. This is analysis only, not a generated or published report.
+
+### Founder clarification: three audience modes for approved report versions
+
+These modes govern distribution of an approved report snapshot; they are separate from the author/editor/reviewer access needed to prepare an internal draft. Select and approve the audience of each snapshot explicitly.
+
+| Mode | Who can read it | Access test |
+| --- | --- | --- |
+| **Public** | Everyone, without sign-in. | Serve only the separately approved public-safe snapshot. Internal drafts, previous restricted versions and upstream data must remain inaccessible. |
+| **Survey participants** | People who completed the exact linked NextVote survey round. | Check a minimal, authorized completion assertion, not the individual's answers. An invitation, an eligible status, a forwarded link or an unfinished response is not completion. For a truly anonymous survey, use this mode only if the system can prove completion without reidentifying the respondent or linking identity to answers; otherwise choose another approved mode. |
+| **Restricted by condition or grant** | People satisfying an approved condition, or specific authorized NextID individuals or groups. A valid scope may name one person only. | Verify the approved rule, institution, report version and explicit grants at access time. Conditions may reuse the approved NextVote-style rule builder, but survey eligibility does not automatically grant access to its report. If condition-based and explicit grants are combined, clearly record whether either or both are required. |
+
+No distribution is enabled by default. Restrict listing, search, previews, API and downloads using the same audience rule as the report page; a link alone never bypasses it. Reevaluate revocable grants and live group membership according to the published policy, fail closed on missing verification and audit changes without exposing responses. Audience access does not entitle readers to identities or raw source data; retain the existing content minimization, review and publication controls. No access was granted and no report was published by this analysis.
