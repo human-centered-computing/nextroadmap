@@ -177,3 +177,18 @@ The following are **project responsibilities**, not permission codes, global job
 - **Ownership and access:** NextVoice remains authoritative for feedback and its disclosure rules; NextProject owns the project linkage and project view. Separate ordinary project viewing from permission to view identities. Evaluate institution and project scope and source restrictions at read time; audit authorized identity access. Revocation, correction, unlinking or a source outage must not leak stale identities or fabricate a result. Keep the identity list outside general project exports, OpenProject synchronization and factory feeds unless separately authorized and minimized.
 
 **Acceptance to design:** one person with multiple linked entries appears once with each authorized record; two people with the same name stay separate; mixed visible, confidential and anonymous entries do not leak identities; a viewer without the identity permission and a different institution cannot access the list; revocation removes affected access; source links remain usable with separate NextVoice authorization. This is an analysis requirement, not a live list, new permission grant or implementation.
+
+### Feedback participants tab: first proposed slice
+
+Open **NextProject → Project detail → Feedback participants** (TR: **Geri Bildirim Gönderenler**). Scope it to the current project, not an institution-wide people directory or a project-team roster. Populate it automatically from verified project links; do not provide a manual add-person or add-to-team action in this tab.
+
+| Visible column | Meaning |
+| --- | --- |
+| Person | Authorized display name, not an email or telephone number. |
+| Linked submissions | Count of that person's distinct submissions visible to this reader for this project. |
+| Latest submission | Latest date among those visible submissions. |
+| View submissions | Expand the row to see allowed summary, relationship and source link for those submissions. |
+
+Default to newest visible submission first; add search by visible display name and optional filtering by relationship only after the same visibility rules are applied. Enforce project and institution scope on the server, then apply the source's disclosure rules to each submission **before** deduplication, counting, filtering or sorting. Group by an authorized stable person reference, not display name. One person with three visible submissions yields one row with a count of three; another person with the same name remains a separate row. If one of the first person's submissions is hidden, the displayed count is two, not three. Anonymous or identity-restricted submissions can remain visible in the separate feedback view where authorized, but never become named rows or contribute to a named count.
+
+For the first slice, use one explicit project-level participant-identity permission plus source-data authorization; project role names do not by themselves grant it. Show separate empty, access-denied and temporarily unavailable states. Retain links as the source of membership; unlink or source-access revocation removes the affected row or count on next authorized read. No export, bulk messaging, contact list, or membership assignment in the first slice. **Decision still open:** the institution must decide who has a legitimate need for the named list; recommend starting with the authorized project manager and designated feedback coordinator rather than all project members. Analysis only; do not grant access or build the feature from this note.
