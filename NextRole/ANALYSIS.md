@@ -102,3 +102,7 @@ Use two distinct grants, scoped and revocable; neither inherits the other. No au
 ## NextDeveloper Analyst role
 
 Define **Analyst** as a separate role scoped to the institution, approved software work package and allowed source revisions. It can read permitted inputs, request clarification and propose revisions in the matching NextRoadmap analysis. It does not confer broad repository access, authority to change approved scope, merge, develop, release or approve the same analysis. Human and AI/workload identities remain distinguishable; authorize any workload narrowly and retain human-only decision gates. See [Analyst workflow](../NextDeveloper/ANALYST-INTEGRATION.md). No live assignment.
+
+### Hybrid Analyst permissions
+
+The human and AI collaborator are distinct NextID principals. The human Analyst can edit and confirm submission of the scoped draft; the AI workload, when independently authorized, can read only permitted sources and propose edits in that work package through NextDeveloper and the approved NextAI connection. Neither mode changes authorization. The workload does not impersonate the human, submit as them or independently approve the analysis. See [Hybrid Analyst workspace](../NextDeveloper/ANALYST-INTEGRATION.md#hybrid-analyst-workspace-nextid-text-and-voice).
