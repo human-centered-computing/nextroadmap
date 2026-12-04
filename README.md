@@ -165,3 +165,7 @@ The requesting human requires NextRoadmap to be consulted at every delivery stag
 5. Before closing the stage, reconcile analysis, implementation and evidence; retain unresolved discrepancies and the next improvement gate. Later improve both code and analysis from the evidence, with the existing human authority/review boundaries preserved. No new privilege grants, main merges or production rollout follow automatically.
 
 Current worked example: [NextRole analysis](NextRole/ANALYSIS.md) and [requirements-to-code/test evidence](NextRole/DELIVERY-EVIDENCE.md). AI assistance and pending independent review are disclosed in each scoped record.
+
+## NextArticle proposal
+
+[NextArticle](NextArticle/ANALYSIS.md) is the proposed academic manuscript workspace, separate from living analysis and institutional reporting.
