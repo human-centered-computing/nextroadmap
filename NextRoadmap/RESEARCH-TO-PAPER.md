@@ -9,3 +9,7 @@ This is an independent research workstream running in parallel with delivery, no
 5. **Write and review a separate manuscript.** Use the snapshot for problem and novelty, related work, method, results, discussion and limitations, ethics/data availability and conclusions. AI may outline, summarize and help rewrite; researchers verify citations, figures and claims and agree authorship and disclosure. Seek independent methodological and domain review, resolve comments, and obtain the required human approvals before submitting to a chosen venue. Submission is not automatic.
 
 Suggested first case: an authorized pilot that links individual feedback, optional collective consultation, an institutional decision and an observed outcome (for example a suitable NextVoice–NextVote–NextResult workflow). Define one answerable question, a baseline, one outcome measure and a data-access plan first. Use pilot or design-study framing if no reliable impact evidence exists yet.
+
+## Proposed NextArticle workspace
+
+Use [NextArticle](../NextArticle/ANALYSIS.md) for the manuscript and its internal review while keeping the living analysis and research evidence in their source modules.
