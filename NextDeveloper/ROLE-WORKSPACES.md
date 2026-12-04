@@ -23,3 +23,11 @@ The dedicated specialist repositories, including [Next Human-Centered Transforma
 ## Project-driven execution order
 
 The responsibility table above is not an execution order. [ND-P02](PROJECT-DRIVEN-FACTORY.md#4-twelve-role-stages-beginning-with-analysis) proposes the explicit twelve-stage sequence with ORCHESTRATOR first and ANALYST as the first specialist at step 2, aligned with the concurrently merged founder-approved system analysis. The Orchestrator coordinates throughout; NextCouncil remains the gate inside step 3. This order is a design contract, not proof of a live twelve-role pipeline.
+
+## Project-first specialist workspace and Designer view
+
+In NextDeveloper, first select the authorized NextProject project (and relevant work package if more than one applies), then select the specialist role. Load a project-and-role workspace immediately without asking the user to enter the context again. Role selection is navigation, not assignment, an approval, or authorization to start a blocked stage. Apply the same pattern to each role using its own source mapping and access rules.
+
+For **Designer (UX/UI Designer)**, bring together prior design analyses and briefings, mockups/prototypes and design revisions from NextDesign; the relevant requirements and analysis from NextRoadmap; and linked decisions, architecture constraints, open issues, and authorized feedback or evidence where they exist. Show the latest approved design prominently and retain drafts and previous versions with clear labels, dates and source links. Order latest work first, and use the stable institution/project/work-package and role identifiers to avoid pulling records with similar names from other projects. This is a unified view of existing sources, not a second copy; do not pull hidden data, unrelated projects, or mark unavailable sources as having no records. Users without a design-write grant may only see authorized records.
+
+Acceptance: select a project, then Designer; see its prior designs, analysis, linked information and review statuses without extra selection. Switch projects or roles and clear stale results before loading the new context. Verify access denial, no-design-yet and source-unavailable states independently. Choosing the role does not start design work or skip existing gates.
