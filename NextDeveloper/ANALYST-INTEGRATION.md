@@ -65,3 +65,9 @@ Acceptance: the same authorized human can start in text, continue by voice, corr
 - **NextRoadmap (analysis and decisions).** The Analyst reads existing authorized module/project analysis and proposes versioned changes for confirmed requirements, analysis findings or decisions, labeling each with its actual status. Link both ways to the relevant NextAgora thread rather than copying the conversation. A human-confirmed report revision refreshes the portal under existing review rules; an AI summary never converts a proposal into an approved decision.
  
 Acceptance: import an excerpt from an earlier voice session, identify the settled points and open questions with human review, update one existing module analysis without duplicating it, and connect it to one scoped NextAgora discussion draft. Repeat with a provider-independent input; reject cross-institution and unauthorized destination writes.
+
+## GitHub and NextCode continuity for Agora and Roadmap
+
+The Analyst normally uses the authorized NextAgora and NextRoadmap GitHub repositories. NextCode keeps a separate institutional Git mirror for each repository, preserving document paths, stable IDs, version history and review status. Links between discussion and analysis resolve to the equivalent authorized mirror view when GitHub is unreachable; no duplicate logical records. If GitHub is unavailable, the Analyst uses the last synchronized revision and saves proposed changes as local, versioned drafts with a visible “Pending sync” status. Unavailability is not a permission failure: revoked, denied or unverifiable access does not fall back to unauthorized reads or writes.
+
+When access returns, use the [NextCode mirror contract](../NextCode/ANALYSIS.md#nextagora-and-nextroadmap-mirror-continuity) to reconcile pending work. A local draft does not imply GitHub publication, merge or approval.
