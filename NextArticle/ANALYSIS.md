@@ -2,6 +2,10 @@
 
 Status: private [NextArticle repository](https://github.com/human-centered-computing/nextarticle) created; application remains proposed (analysis only). NextArticle helps authorized researchers turn a versioned project analysis and verified observations into a reviewable academic manuscript. It runs alongside, not inside, the twelve-role delivery flow.
 
+## Implementation ownership
+
+**Yasin** will develop the NextArticle application. This records the planned implementation owner only; no pilot or implementation start is recorded here.
+
 ## Responsibilities and boundaries
 
 - **NextRoadmap** owns the living research analysis and prior decisions. **NextArticle** owns the manuscript draft, citations, claim-to-evidence links and manuscript reviews. Pin the analysis revision used for a manuscript without freezing or duplicating the living analysis.
