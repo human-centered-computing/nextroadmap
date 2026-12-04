@@ -132,3 +132,14 @@ The approved development request produced draft code in NextDeveloper #14, NextP
 ## 2026-12-03 — evidence-driven improvement of existing modules
 
 [NSUP-A01](../NextSupport/ANALYSIS.md) records the founder's request to use NextSupport as the intake for current software evaluations across NextLife. Relevant support and voluntary experience evidence becomes an additional authorized Analyst input, distinct from NextVoice's broader institutional needs and the operator report. Group issues with justified provenance, link existing tasks/projects or propose new ones when warranted; no automatic development authority. The Test Specialist uses relevant authorized support evidence to verify the corrected user scenario. Preserve all twelve-role review/release gates. After release, comparable follow-up via NextSupport and independent NextResult outcome assessment close the improvement loop. This is analysis only; no new integration or verified benefit.
+
+## 2026-12-04 — Delivery Orchestrator as the first factory stage
+
+The **Delivery Orchestrator** starts the NextDeveloper software workflow, not the whole institutional project. The [NextProject Project Orchestrator](../NextProject/ANALYSIS.md) owns overall phases, calendar, priorities, accountable people and the authorized delegation of the software work package. Never create a second institutional project record.
+
+1. **Receive and validate:** load an authoritative, versioned work-package context with institution/project ID, need, authorized boundaries, responsible human, references and constraints; reject stale/unverifiable or out-of-scope context. A synthetic or manual path is labeled and must not fabricate a NextProject authorization.
+2. **Plan delivery:** select and sequence the approved specialist stages, dependencies, input/output requirements and gates for this work. Identify what is missing and who must resolve it. The Orchestrator coordinates; it does not perform the Analyst's domain analysis or approve itself.
+3. **Open the Analyst step:** pass permitted context and analysis destination, then await the version-bound human/authority review required by the process before advancing. A stage being technically complete is not evidence that its decision gate was met.
+4. **Return status:** send what is pending, blocked, accepted or delivered with exact references to NextProject; request a project-side decision for material scope, resources or plan changes. On retries use a stable handoff key to prevent duplicate execution and preserve history.
+
+Proposed acceptance: a non-software project never invokes the factory; a mixed project invokes it once for the selected software work package; stale scope prevents advancement; replay creates no duplicate; a specialist cannot bypass authorized review or edit the parent project. NextFlow is optional coordination infrastructure, not a new source of business authority. Analysis only.
