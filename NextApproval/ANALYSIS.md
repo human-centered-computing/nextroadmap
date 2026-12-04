@@ -76,3 +76,15 @@ Request ID, institution, source/subject type and stable ID, immutable requested 
 ## 2026-12-02 — factory release authorization
 
 The founder confirmed the final Human Approver stage after independent audit and NextDevOps release preparation. NextApproval records an authorized human decision on the exact candidate artifact/configuration revision, reviewed reports, risks, scope and conditions. Approve only within the stated deployment scope; then Orchestrator dispatches authorized deployment to NextDevOps. Correctable deficiencies return to the relevant specialist; rejection stops the proposed release. Pending review, changed revision, unfulfilled conditions and revoked approvals cannot activate deployment. The earlier NextCouncil analysis-stage approval is distinct and does not substitute for final release authority. This is a design clarification, not active enforcement or authorization of any particular release.
+
+## 2026-12-04 — ethics decisions, data access and report release
+
+[Next Ethics](../NextEthics/ANALYSIS.md) is the business workspace where designated people review personal-data sharing and other ethics cases. NextApproval supplies the common version-bound decision record where required, without a duplicate review screen or an automatic grant. A scoped NextData grant/export and a [NextReport release](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) are distinct objects: approval for one does not approve the other.
+
+| Object | Bind the approval to | Enforced by |
+| --- | --- | --- |
+| Data access or export | Institution, dataset/source version or applicable policy, requester and recipient, operation, approved purpose, minimum rows/fields, destination where applicable and expiry. Preserve required ethics/privacy review. | NextRole applies the approved grant; NextData checks it and any source restrictions at request and export delivery. |
+| Report publication or distribution | Exact report revision, protection level, audience rule and publication window. Content changes requiring review invalidate the old decision for the new revision. | NextReport enforces approved audience and time across page, download and API. |
+| Project/consultation | A formal decision needs a separately authorized scope. NextVote consultation aggregates inform it but never grant project launch, expenditure or publication. | Authoritative business module, with NextFlow coordinating only authorized steps. |
+
+Proposed tests: deny self-approval where independence is required; hold on expired, revoked or revised decisions and unmet conditions; one protected audit link per decision without raw personal values; a valid report approval cannot open the source dataset. Analysis only; no live decision or permission.
