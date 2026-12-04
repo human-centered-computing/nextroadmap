@@ -77,3 +77,13 @@ Definition ID, approved immutable version and scope, owner, trigger schema, role
 - Compare baseline to pilot on end-to-end time, time spent waiting/manual re-entry, lost or duplicate requests, blocked resolution, incorrect routing, accessibility, errors, staff burden and harm, recovery and cost. Define measurable service-specific thresholds and observation windows before testing; NextResult verifies actual benefit. Automation volume and speed are not proof of benefit.
 
 **Next work:** Define workflow and event schema, role/permission/approval contracts, recovery and version migration policy, engine comparison ADR and synthetic cross-module pilot. No selected technology, real data, runtime or acceptance result. Founder retains final merge decision; independent reviewer and implementation owner remain pending. AI-assisted analysis.
+
+## 2026-12-04 — orchestration of the participation, ethics and reporting handoffs
+
+NextFlow coordinates versioned events and waits; it does not select authority, judge human benefit, decide disclosure, or become the source of truth. The following are proposed reusable patterns from the current design, not active jobs.
+
+- **Consultation:** authorized NextVote round closes → approved aggregate finalized → NextReport drafts the exact round/version → await the required review → release only if the audience and time policy allow. A consultation close alone does not approve a report or revise a project.
+- **Protected data:** NextData receives a scoped use/export request → require Next Ethics review when policy applies → resolve any formal NextApproval gate → return an auditable result to NextData for independent enforcement. Hold on missing approval, source permission, audit durability or applicable recipient scope.
+- **Outcome report:** NextResult makes an authorized assessment version available, or an authorized analyst requests a descriptive report → NextReport validates the exact inputs and prepares a draft. Keep human outcome review and publication separate. A failed or out-of-date data input is not a success or a zero result.
+
+Every event carries institution, source/revision, required decision references, correlation and deduplication keys; no raw responses or report contents in orchestration payloads. Design pause/resume, retries, visible block reasons, independent release-time authorization and rollback/withdrawal handling where applicable. Synthetic acceptance includes duplicate close events, report revision after approval, expired publication window, and data authorization revoked before delivery. Analysis only, no schedules or automation configured.

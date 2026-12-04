@@ -111,3 +111,61 @@ Per founder clarification [NSUP-R06](../NextSupport/ANALYSIS.md), distinguish (A
 ## 2026-12-03 — separate outcome evaluation from anonymous report delivery
 
 Founder clarified that NextResult is the authoritative **actual human-benefit measurement/evaluation** layer; NextReport is the publication/reporting layer for authorized anonymous data, charts and analytical reports used by researchers and the human-centered Council. Preserve protected source assessment and existing safe-publication policy; NextResult produces purpose-limited candidate aggregates/approved safe packages with outcome status, version, method, baseline, uncertainty and harm, not direct raw public access. [NREP-A02](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md) defines release review, audience-specific approved snapshots, access controls, accessible exports and correction. NextReport cannot alter findings or certify benefit, and no public release or direct raw-data access follows from measurement. Protect evidence and distinct constructs; separate human approval. Existing NextVoice usefulness pilot stays self-reported evidence. No new implementation or empirical finding.
+
+## 2026-12-04 — end-to-end NextResult design review (NR-01)
+
+**Purpose and status.** Evaluate what changed for affected people, whether the change is plausibly linked to an intervention, and what should happen next. This review extends NR-01 and the [human–AI evaluation protocol](https://github.com/human-centered-computing/nextresult/blob/main/EVALUATION_ALGORITHM.md). The [merged product baseline](https://github.com/human-centered-computing/nextresult/commit/971ba1ba1393bf434d97e9da9191f6333cd63625) and [recorded NextVoice tests](../NextVoice/COMPLETION.md) establish a local pilot for versioned self-reports, corrections and withdrawals. They do not establish a complete evaluation engine, a current production deployment, or verified human benefit.
+
+### 1. What is evaluated and who owns it
+
+| Evidence | Authoritative source | What the evaluator may infer |
+| --- | --- | --- |
+| Individual response or solution experience, including a voluntary 1–10 declaration | NextVoice | How responding individuals experienced a specific solution; keep ratings, nonresponse and withdrawals separate. |
+| Collective opinion or formal participation result | NextVote | Views or decisions from the defined consultation or electorate; treat as preference, not an outcome or province-wide opinion. |
+| Software usability and technical help | NextSupport | Separate software and assistance experiences; neither is an institutional impact measure by itself. |
+| Intervention timing, reach and delivery; task and project acceptance | NextProject / NextTask or another authorized system | What was delivered, when and to whom where known; delivery is not improvement. |
+| Follow-up indicators, credible comparison and testimony on barriers/harms | Approved institutional source(s), NextVoice or independent evaluators | Observed outcomes, burdens and alternative explanations. They can support a scoped effect conclusion only subject to method, quality and independent review. |
+
+Record the same item once even if linked to several actions or projects. Keep secret ballots, identities and unrelated records outside evaluation joins. NextResult may assess a response, task, project, policy or other explicitly scoped intervention; it does not own the originating record or its operational decision.
+
+### 2. End-to-end assessment
+
+1. **Plan before intervention.** Record affected groups, expected outcomes, risks, indicator definitions, baseline period, comparison method, measurement windows, source owners and planned review. Define targets and meaningful change before seeing post-intervention data. If there is no credible baseline, mark it missing and narrow the claims.
+2. **Collect during and after.** Capture actual delivery and reach, follow-up data and voluntary qualitative experience. Track missing, declined, not applicable and withdrawn evidence separately. Obtain an appropriate denominator for each measure and record who was not reached. Document data restrictions and adverse effects as soon as discovered.
+3. **Assess against the plan.** Compare equivalent periods/populations and report counts, rates or times in their own units with coverage and uncertainty. Report subgroup differences only where appropriate and safe. Separate before/after association from stronger attribution; account for selection, changes in composition, seasonal effects and parallel programs. Provide the strongest supported conclusion, not a universal composite benefit score.
+4. **Review independently and decide.** A qualified reviewer independent of delivery confirms or challenges the finding, including harms and dissent. The authorized decision owner then records continue, correct, redesign, reassess, pause or stop, with a responsible person and follow-up date. Serious unresolved harm goes to competent review; a positive average does not cancel it.
+5. **Follow through and report.** Send a limited outcome reference and decision status back to the source action. Transfer approved report-ready aggregates with methodology/version, uncertainty and limitations to NextReport; never auto-publish. A specifically justified person-level report, if separately approved, must use an authorized source pathway and the [NextReport protection controls](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md), not a general NextResult export.
+
+### 3. Minimum records, states and accountability
+
+- **Assessment:** stable ID, institution and intervention/revision reference; scope, affected-group definition, accountable owner, evidence access policy, assessment state.
+- **Measurement plan and observation:** revision, indicator definition, units, direction/threshold, period, denominator, source and provenance; distinct baseline, target, follow-up, method and data-quality limitations. A missing value is never zero.
+- **Evidence and review:** linked evidence IDs/revisions and authorized access, distinct measured change and attribution judgment, harms, alternative explanations, reviewer, decision, dissent, correction trail, remedial action and reassessment date.
+- **Two separate statuses:** workflow (planned, collecting, under review, reviewed, reassessment due) and finding (improvement supported, no meaningful change supported, mixed, harm supported, insufficient evidence). Record whether the finding reflects self-report, observed change or independently reviewed outcome evidence, and the strength of any contribution/causal claim separately. A superseded finding remains traceable; current reports must reference the current approved version or show their historical status.
+- **Roles:** project/service owner defines purpose and responds to findings; analyst builds the evidence package; data steward controls source access/quality; independent outcome reviewer assesses validity; NextAudit may corroborate provenance; the competent authority decides on actions; NextReport reviewers decide publication separately. NextHuman/NextAI may assist with evidence grouping, interpretation and rights checks but cannot invent missing values, verify themselves, grant access or approve findings. Maintain a human-only path.
+
+### 4. Worked analysis: women's and youth employment in Şanlıurfa
+
+Example only; no observed data, stated thresholds, legal access or actual project impact is implied. Separate women and youth as overlapping groups where appropriate; define the program's youth age band and reference date explicitly, and use safe aggregations rather than expose small intersections. First identify the intervention being evaluated (e.g., a package of childcare/transport support or job-placement assistance) and freeze its intended outcome and reach definition.
+
+| Proposed measure | Baseline and follow-up | Interpretation guardrail |
+| --- | --- | --- |
+| Entry to employment | Baseline employment status for the defined cohort; follow up at a proposed 3 months for verified or separately labeled self-reported starts. Report starts and denominator, and disclose follow-up losses. | Enrollment, training attendance and satisfaction do not count as job starts. If using the baseline non-employed cohort, do not quietly switch the denominator to respondents. |
+| Retention and job quality | Proposed 6-month check of retention among observed starters, with missing status shown; add job quality/durability indicators where measurable and authorized. | Obtaining a job and staying in satisfactory work are different outcomes. A follow-up window is a proposal, not an approved commitment. |
+| Access and burden | Compare childcare/transport barriers, time and cost, application completion and accessibility across appropriate groups. | Report who remains underserved and any increase in burden or safety risk. Preserve minority experience and disagreement. |
+| Attribution and coverage | If feasible and authorized, compare with a suitable non-participant or phased-rollout cohort on equivalent definitions/periods; otherwise report observed change and plausible alternative explanations. | Do not claim province-wide effects, causation, or representativeness from NextVote opinions, selected participants or a simple before/after difference. |
+
+### 5. Acceptance gates and proposed sequence
+
+1. **Lock domain definitions** with affected people and qualified reviewers; agree measurement feasibility, indicators and privacy responsibilities. Preserve the working versioned NextVoice ingestion path rather than replacing it.
+2. **Evaluate one non-software synthetic case end to end**, including a missing baseline, mixed and negative outcomes, a subgroup harm, insufficient evidence, and an authorized decision with a follow-up date. A project marked delivered alone cannot yield verified benefit.
+3. **Check integrity and access:** replay and out-of-order messages do not duplicate or reverse evidence; correction/withdrawal changes eligible aggregates; rejected cross-institution/unauthorized access reveals nothing; reviewer conflicts require reassignment; report copies do not leak suppressed cells or identities through chart, download or API.
+4. **Review utility:** an authorized reader can explain which outcome changed, who was not reached, why the causal conclusion is limited, and what action was assigned. Only after independent review and separate authorization consider real inputs, new integrations or expanded use.
+
+This completes the current design review, not implementation or acceptance. Pilot dates, thresholds, lawful source access, named owners and review authority remain separate decisions. No real data was collected and no outcome was published.
+
+### Founder clarification: NextData evidence and automatic or analyst-selected evaluation
+
+Use [NextData](../NextData/ANALYSIS.md) as the governed evidence access layer for NextLife and approved external datasets. An analyst may select relevant sources manually, or an approved assessment profile may run repeatable calculations automatically. For software, separately consider NextSupport software experience and technical help, NextVoice individual issues and solution experience, NextVote survey opinions, and available authorized operational/outcome evidence (e.g. success rate, task time, error and accessibility barriers). Use common, explicitly defined cohorts and periods where comparable, without joining identities across sources by default. Review coverage and data freshness; a source being cataloged does not make it suitable or accessible.
+
+Deterministic summaries may run automatically on approved, versioned inputs; consequential conclusions and verified-benefit claims remain subject to evidence quality and independent human review. Preserve the current NextVoice pilot and its correction/withdrawal behavior. Label a manually selected evidence set and an automated run with the same method, versions, restrictions and missingness. Send findings and safe evidence references to [NextReport](../NextReport/ANONYMOUS-OUTCOME-PUBLICATION.md), which owns automatic and on-demand report generation and release. NextResult does not publish reports. No source access, automation or implementation is authorized by this note.

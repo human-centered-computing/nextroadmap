@@ -42,3 +42,7 @@ NextRole/NextLog/NextSupport old browser roots redirect with HTTP 308 to the cor
 ## Later 2026-12-01 catalog expansion
 
 The all-module NextRole request expands the institution catalog from the earlier 32 prepared module entries to 44 module entries plus the portal home, covering the 36 Framework products and nine related workspaces already identified in NLF-A02. Their canonical paths follow the same policy; activation/health checks remain separate. [NROLE-A02](../NextRole/ANALYSIS.md) and [source/test evidence](../NextRole/DELIVERY-EVIDENCE.md) record the 45-module / 229-permission catalog, implementation boundaries and local verification. Preserve the earlier snapshot as dated evidence, not a conflicting current count.
+
+## Portal follow-up analysis
+
+See [NextLife portal ownership and cross-module navigation](PORTAL-AND-NAVIGATION.md). This follow-up does not change the earlier routing decision or mark any new route active.

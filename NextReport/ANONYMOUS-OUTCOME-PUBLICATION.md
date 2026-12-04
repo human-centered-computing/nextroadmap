@@ -119,3 +119,68 @@ The founder explicitly identified transparency as a core purpose of NextReport. 
 - Apply the existing privacy-preserving publication policy, audience-specific approval and re-identification review to all releases. If safe publication is not possible, suppress/generalize or withhold rather than compromise human rights. Do not use transparency as a reason to expose identifiable people.
 
 Proposed acceptance: synthetic mixed/negative/insufficient outcomes visible with appropriate interpretation; withheld data clearly distinguished from zero/no problem; publication version and safe correction history traceable; unauthorized audience and re-identification probes fail closed; independent reader can identify what changed, what is uncertain and which corrective actions remain. Measure accessible comprehension and accountability/follow-up, not number of published reports. No actual release, disclosure authorization or empirical outcome claimed.
+
+## 2026-12-04 — NextReport / Vote: consultation results and public reporting
+
+**Scope:** Apply the existing NextReport review and disclosure model to both project-linked and independent institutional [NextVote consultations](../NextVote/ANALYSIS.md). A Vote report records what respondents said and how the decision owner responded. It is not a binding result, an official decision created by NextReport, or proof of actual human benefit. Independently evaluated outcome evidence remains a distinct NextResult report type, even when both reports concern the same project.
+
+| Record | Owner and minimum content |
+| --- | --- |
+| Source consultation result | NextVote: exact round and question version, approved audience definition and rule version, collection dates, permitted aggregate counts, denominator provenance, nonresponse and source revision. NextVote owns individual answers; NextReport does not import them by default. |
+| Internal Vote report | NextReport: context (project and scope revision, or institutional decision and responsible unit), question-level distributions and limitations, minority views where safely summarized, and a link to the responsible person's documented response (proceed, revise, consult again, or no change, with reasons). Restrict the internal report to authorized audiences. |
+| Public Vote report, if required and approved | NextReport → Vote: publish a separately generated, versioned snapshot containing only approved safe aggregates and understandable decision follow-up. No names, raw answer text, hidden internal references, individual ballot data, or identifying subgroup combinations. Public export must use the same protected snapshot as the public page. |
+
+**Proposed workflow:** closed NextVote round → validated aggregate and source/version reference → internal report draft → methodological and privacy review → publish a safe snapshot only if required and approved, otherwise retain internally → correct or withdraw with a traceable reviewed version. Keep public search, download and API confined to the approved snapshot. A published report cannot change the original survey, project or institutional decision.
+
+**Calculation safeguards:** Show participation rate only when the denominator is known and meaningful (e.g. a fixed invited cohort); a criteria-based open link may have only a response count, not a defensible participation rate. Show each question's actual denominator and explain multi-select percentages and missing answers. Suppress or combine small groups and check cross-round inference before public release; mark suppressed/unknown rather than displaying zero. Preserve material dissent without copying identifiable free text. Human review records why a result was published, generalized, withheld or corrected.
+
+**Şanlıurfa example:** For a project about women's and young people's employment, show which barriers/options respondents prioritized, who the consultation was intended to reach, who may be underrepresented, and whether the project owner changed the project scope. It does not establish province-wide opinion or an increase in employment. A later NextResult report can evaluate outcomes with separate evidence.
+
+**Acceptance to design:** a project-linked survey and a standalone institutional survey both produce correctly referenced internal reports; neither becomes public by default; an authorized public snapshot cannot disclose identities via its UI, download or API; a later correction preserves a version trail; findings and the institutional response remain distinguishable from independently measured outcomes. This is analysis only, not a generated or published report.
+
+### Founder clarification: three audience modes for approved report versions
+
+These modes govern distribution of an approved report snapshot; they are separate from the author/editor/reviewer access needed to prepare an internal draft. Select and approve the audience of each snapshot explicitly.
+
+| Mode | Who can read it | Access test |
+| --- | --- | --- |
+| **Public** | Everyone, without sign-in. | Serve only the separately approved public-safe snapshot. Internal drafts, previous restricted versions and upstream data must remain inaccessible. |
+| **Survey participants** | People who completed the exact linked NextVote survey round. | Check a minimal, authorized completion assertion, not the individual's answers. An invitation, an eligible status, a forwarded link or an unfinished response is not completion. For a truly anonymous survey, use this mode only if the system can prove completion without reidentifying the respondent or linking identity to answers; otherwise choose another approved mode. |
+| **Restricted by condition or grant** | People satisfying an approved condition, or specific authorized NextID individuals or groups. A valid scope may name one person only. | Verify the approved rule, institution, report version and explicit grants at access time. Conditions may reuse the approved NextVote-style rule builder, but survey eligibility does not automatically grant access to its report. If condition-based and explicit grants are combined, clearly record whether either or both are required. |
+
+No distribution is enabled by default. Restrict listing, search, previews, API and downloads using the same audience rule as the report page; a link alone never bypasses it. Reevaluate revocable grants and live group membership according to the published policy, fail closed on missing verification and audit changes without exposing responses. Audience access does not entitle readers to identities or raw source data; retain the existing content minimization, review and publication controls. No access was granted and no report was published by this analysis.
+
+### Founder clarification: publication timing and visibility window
+
+Publication timing is independent of the three audience modes. A person must satisfy the approved audience rule **and** the report version must be published and within its visibility window.
+
+| Timing option | Proposed behavior |
+| --- | --- |
+| **After the linked survey closes** | Wait for actual NextVote closure and finalized aggregates for the exact round. Publish the approved snapshot once ready; if approval is still pending, do not make it visible at closure. |
+| **At a chosen date and time** | Use the chosen timestamp as the earliest publication point, subject to approval and data readiness. A final survey report cannot publish before its underlying round is closed. |
+| **For a chosen date range** | Set an inclusive start and exclusive end in the institution's named time zone. The approved version can be seen only inside the window; remove reader-facing page, search and download access at the end while retaining protected history. An already-downloaded copy cannot be recalled. |
+
+The scheduler should record intended and actual timestamps, approved audience and exact snapshot version. If approval or source readiness misses a start, show the delay; if the window ends first, do not publish automatically outside it. Withdrawal overrides any schedule. Check authorization and timing on every protected serving path, including cached snapshots and downloads; prevent duplicate releases from repeated close events. These rules are analysis only; no schedule or report was created.
+
+### Founder revision: configurable personal-data protection per report version
+
+This revision replaces the earlier blanket anonymization rule. **Audience, publication timing and data protection are separate controls.** Select and approve the protection level for each report version according to its purpose, audience and source restrictions; the strictest applicable rule wins. Start with anonymized content by default.
+
+| Protection level | Proposed handling |
+| --- | --- |
+| **Anonymized** | Remove or generalize direct and indirect identifiers; aggregate or suppress risky small groups, rare combinations and identifying free text. Review re-identification risk. This is the only level permitted for public reports. Participant-only access uses it by default and does not authorize disclosure of other participants. |
+| **Masked / limited detail** | Hide or replace selected fields (for example names replaced by report-local labels); retain only justified details. If people can still be recognized or linked, treat it as personal data, not anonymous. Limit to specifically authorized recipients and approved purposes. |
+| **Identifiable restricted internal report** | For a justified case requiring person-level reporting, the specifically authorized person or group may see the approved fields without additional masking. This is not unrestricted access to the source record. An internal designation, group membership or survey completion alone is insufficient; require explicit authorization and approval of the purpose, necessary fields, audience and retention. Never use this level for public distribution. |
+
+Keep identifiers in the originating system where practical; request only the fields permitted for the selected report. Do not reveal hidden fields through exports, API, previews, charts, search cards, attachments, cached responses or earlier versions. Keep the more detailed version separate from a version prepared for broader distribution. Record the approving role, purpose, source, fields, recipients, retention and access audit in the restricted administrative record. Recheck permissions at read time; revoke, correct or withdraw when needed. NextID identity and NextVote completion checks do not automatically authorize access to report subjects' data. Review applicable institutional privacy requirements before any real identifiable release. This change is analysis only, not legal advice, a permission grant, data access or publication.
+
+### Founder clarification: automatic and on-demand generation in one report center
+
+**NextReport is the common report center.** It owns request intake, templates, generation orchestration, saved report versions, review and delivery. NextResult owns assessment, indicators and conclusions; NextData is the governed way to find and access authorized source datasets. Moving a report request to NextReport does not move source ownership or independent outcome validation there.
+
+| Generation mode | Operation |
+| --- | --- |
+| **Automatic** | An authorized owner configures a versioned template and approved source, purpose, scope and trigger (scheduled or supported event). Generate or refresh a draft when the trigger and input-quality conditions are met; retries must not create duplicates. Log the run and data revisions. Missing or stale input produces a visible warning or blocks the report, not artificial zeros or false verification. |
+| **On demand** | An authorized analyst selects a project or other subject, data sources, period, indicators and allowed filters, then requests a report or an evaluation-backed report. Validate permissions and definitions before running. Store reproducible choices and source versions and keep clearly labeled drafts or reviewed conclusions separate. |
+
+Both modes apply the same audience, timing, privacy and approval rules. **Generation is not publication.** NextReport may describe software feedback, support experience, survey opinion or reviewed outcome findings in distinct sections. It must not turn NextSupport satisfaction, NextVoice feedback, or NextVote opinions into verified impact simply because they were combined into a report. For a human-benefit report use a reviewed NextResult finding (or label it as unverified/planned); for a descriptive report use authorized, minimized data via NextData. Test that automatic and on-demand generation using the same inputs produces equivalent measure definitions, hides unauthorized fields, records lineage and creates no public release without approved publication policy. Analysis only; no job, data access or report was created.
