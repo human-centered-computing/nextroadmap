@@ -126,4 +126,4 @@ Add a Technology / Versions view per module: declared version from pinned source
 
 ## Java 25 LTS is the selected target
 
-See [first implementation task ND-JAVA25-01](ANALYSIS.md#phase-1-implementation-priority-java-25-lts-migration). Keep current and target versions separate in the workspace; do not mark migration complete before runtime verification.
+See [NextLife ecosystem's first implementation task NL-JAVA25-01](../NextLife-Framework/ANALYSIS.md#phase-1-ecosystem-priority-java-25-lts). Keep current and target versions separate in the workspace; do not mark migration complete before runtime verification.
