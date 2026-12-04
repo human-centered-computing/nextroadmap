@@ -4,7 +4,7 @@
   "scope": "NextLife module progress summary and detail pages",
   "assessmentStatus": "not_assessed",
   "assessedOn": null,
-  "stage": "analysis",
+  "stage": "local_pilot",
   "ownerRole": "NextRoadmap maintainer",
   "items": [
     {
@@ -26,13 +26,26 @@
     {
       "id": "overview",
       "title": "Render overall module list and per-module status details",
-      "status": "not_started",
+      "status": "implemented_local_pilot",
       "weight": null,
-      "evidence": []
+      "evidence": [
+        "https://github.com/human-centered-computing/nextdesign/pull/9",
+        "../NextLife-Framework/INSTALLED-COMPONENTS.json"
+      ]
+    },
+    {
+      "id": "installed-runtime-provenance",
+      "title": "Display verified local component versions and source identities",
+      "status": "implemented_local_pilot",
+      "weight": null,
+      "evidence": [
+        "../NextLife-Framework/SYNCHRONIZATION-2026-12-04.md",
+        "../NextLife-Framework/INSTALLED-COMPONENTS.json"
+      ]
     }
   ],
   "blockers": [],
-  "nextStep": "Review this format, then verify a collector against the existing catalog using fixture files.",
+  "nextStep": "Independently review the deployed shared UI and runtime manifest; implement the module STATUS-file collector with fixtures.",
   "futureWork": [
     {
       "id": "catalog-wide-status",
@@ -56,9 +69,12 @@
     {
       "id": "technology-standards-adoption",
       "title": "Complete reviewed technology migration and installed provenance across modules",
-      "status": "planned",
+      "status": "in_progress",
       "dependsOn": [],
-      "targetMilestone": null
+      "targetMilestone": null,
+      "evidence": [
+        "../NextLife-Framework/SYNCHRONIZATION-2026-12-04.md"
+      ]
     }
   ]
 }

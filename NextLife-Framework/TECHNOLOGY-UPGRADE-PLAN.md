@@ -1,7 +1,11 @@
 # Technology upgrade roadmap — 2026-12-04
 
-Status: local implementation candidates; independent acceptance, merges and release pending.
+Status: local source migrations merged and deployed on the authorized computer; independent acceptance remains separate. See [installed evidence and synchronization](./SYNCHRONIZATION-2026-12-04.md).
 Canonical language: English. Maintainer roles below do not imply assigned reviewers.
+
+## Current local result
+
+The authoritative installed record is [INSTALLED-COMPONENTS.json](./INSTALLED-COMPONENTS.json). The nine Spring applications now use Boot 4.2.0; the shared UI is deployed from merged NextDesign PRs #8 and #9. Earlier candidate hashes, startup results and provisional limitations below remain dated history and are superseded for installed-version claims by [the final synchronization record](./SYNCHRONIZATION-2026-12-04.md).
 
 ## Authorized scope and purpose
 
@@ -20,10 +24,10 @@ Newest upstream and newest tested compatible selection may differ. Every gap nee
 | Phase | Work | Current state | Acceptance / accountable role |
 | --- | --- | --- | --- |
 | P0 | Exact source inventory and applicable standards | Inspected selected Java products, central frontend, NextRoadmap and existing institutional inventory | Preserve exact refs and identify uninspected services; NextArchitecture / module maintainers |
-| P1 | Java 25 LTS, Maven 3.10.2, compatible Spring; align POM/Docker/CI | Nine local image builds and startup checks passed (NextID vendor tests excluded); review branches linked below | Existing tests pass, same toolchain in CI, no authorization regression; module maintainers + independent reviewer |
-| P2 | Shared Angular 22 migration with Material/CDK, TypeScript 6, Node 26 LTS, stable Nginx | Official migrations applied; 102 frontend tests, native tests and production bundle passed in Linux Docker; final image smoke recorded separately | Shared route/auth/localization/RTL acceptance and exact image evidence; NextDesign maintainer |
-| P3 | Complete remaining framework/Core migration decisions | Open, not silently waived | Spring 4.2/Jackson 3 migration; independent Keycloak/Core acceptance; reconcile NextHuman canonical source; module maintainers + NextOpenSource |
-| P4 | Database upgrade and recovery | Fresh PostgreSQL 18.7 startup passed for seven images; existing Compose/data unchanged | Extension support, representative synthetic dataset, 17→18 dump/restore or pg_upgrade rehearsal, integrity comparison, rollback/recovery; NextDevOps + database maintainer |
+| P1 | Java 25 LTS, Maven 3.10.2, compatible Spring; align POM/Docker/CI | Nine applications deployed on Java 25 / Spring 4.2 after 181 tests; NextID seven synthetic checks passed (full vendor suite excluded) | Existing tests pass, same toolchain in CI, no authorization regression; module maintainers + independent reviewer |
+| P2 | Shared Angular 22 migration with Material/CDK, TypeScript 6, Node 26 LTS, stable Nginx | Official migrations applied; 112 frontend tests, native tests and production bundle passed in Linux Docker; final image smoke recorded separately | Shared route/auth/localization/RTL acceptance and exact image evidence; NextDesign maintainer |
+| P3 | Framework/Core migration | Spring 4.2/Jackson 3 deployed; NextHuman canonical source merged; NextID Java 25 smoke passed | Independent acceptance / full vendor suite remain; module maintainers + NextOpenSource |
+| P4 | Database upgrade and recovery | Active existing majors retained and patched to 16.16 / 17.12; same data volumes, backups restored in isolation | Extension support, representative synthetic dataset, 17→18 dump/restore or pg_upgrade rehearsal, integrity comparison, rollback/recovery; NextDevOps + database maintainer |
 | P5 | Full component security/support inventory and release | Open | Resolved lock/BOM/SBOM, current advisories, supported selections, authorized browser flows, independent acceptance, reviewed institutional source locks; NextSecurity + maintainers |
 
 ## Selected local combination and remaining differences
@@ -32,7 +36,7 @@ Newest upstream and newest tested compatible selection may differ. Every gap nee
 | --- | --- | --- | --- |
 | JDK/JRE | Temurin 25.0.5.1 LTS, runtime build +2 | [Temurin support](https://adoptium.net/support/) | Java 27 is non-LTS; preserve Java 25 platform target |
 | Maven | 3.10.2 in immutable Docker build | [Official downloads](https://maven.apache.org/download.cgi) | CI must execute the pinned Docker stage, not an unspecified hosted Maven |
-| Spring Boot | 3.5.16 as temporary Java-25-compatible bridge | [Java support](https://docs.spring.io/spring-boot/3.5/system-requirements.html); latest upstream 4.2.0 | Not final latest-major adoption. Migrate Spring 7/Jackson 3/security/test APIs together; recheck support before release |
+| Spring Boot | 4.2.0 installed across nine applications | Spring 7 / Jackson 3 migration and 181 existing tests passed | Independent acceptance remains; earlier 3.5 bridge records are historical |
 | Angular core / compiler | 22.3.2 | [Release](https://github.com/angular/angular/releases/tag/v22.3.2) | Shared UI and routes must be reviewed together |
 | Angular CLI / build | 22.3.0 | npm published metadata at check date | CLI and core patch versions need not have identical numbers |
 | Material / CDK | 22.3.2 | Official ng update migrations | Keep component packages together |
@@ -42,7 +46,7 @@ Newest upstream and newest tested compatible selection may differ. Every gap nee
 | keycloak-js | 26.2.5 | npm registry / exact lock | Distinct from Keycloak server version |
 | tslib / Sass | 2.9.1 / 1.108.2 | npm registry / exact lock | Native macOS Sass embedded runtime crashed; authoritative tests ran in Linux Docker |
 | jsdom / Vitest | 31.0.1 / 5.1.2 | npm registry / Angular build peer compatibility | Both verified with Node 26 |
-| PostgreSQL | 18.7 for fresh synthetic smoke only | [Supported versions](https://www.postgresql.org/support/versioning/); 19.0 is newer | This does not migrate an existing database or select 19 automatically |
+| PostgreSQL | 16.16 / 17.12 installed on retained existing majors | [Supported versions](https://www.postgresql.org/support/versioning/); 19.0 is newer | Future major migration requires a separate recovery/extension rehearsal |
 
 Frontend direct dependencies are exact and its lockfile records all resolved npm packages. Compatible npm audit fixes removed three detected dependency findings; subsequent audit returned zero known findings. That is a dated npm database result, not a guarantee of absence of vulnerabilities. Maven dependencies still follow the selected tested Spring BOM; a complete Java/container vulnerability audit is pending.
 
