@@ -28,13 +28,6 @@
 
 **Acceptance to design:** two users with different roles see different module catalogs; a revoked role or institution switch removes stale menu/card entries and prevents direct access; a user entitled to a module but not an operation cannot perform it; pending summaries do not expose restricted records or link to unavailable unauthorized pages. Analysis only.
 
-## 4. Institutional portal entry
+## 4. Institution selection and module entry
 
-When a user signs in through an institution's authorized NextID, that institution's NextLife portal opens and displays the institution's NextLife modules the user is authorized to access.
-
-### Two supported institutional deployment models
-
-1. **Dedicated installation:** deploy separate NextLife modules and approved identity configuration for an institution that needs independent operation.
-2. **Shared installation:** onboard another institution to existing module deployments, with its own approved module catalog, settings, access and isolated data. Enable only the modules selected for that institution.
-
-Support both with the same product code. In either model, the authorized NextID sign-in opens the relevant institution's portal and authorized modules. Harran University and a potential onboarding of Şanlıurfa Metropolitan Municipality illustrate the two-institution scenario; no onboarding or deployment is implied.
+The user selects their institution in NextID and signs in with that institution's authorized identity context. NextLife opens only the selected institution's portal and its authorized institution-specific modules. Do not route users into an institution-neutral shared business module or combine different institutions' module records. Institutions may use the same product source and approved images; that is reuse of software, not shared module access. This replaces the earlier shared-module wording for the current design.
