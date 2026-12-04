@@ -12,3 +12,7 @@ Status: planned in NextRoadmap; no application or production change is implied. 
 | Open-source Core and dependencies | Compare the exact pinned release, latest verified upstream release and compatible upgrade target for each used component. Start with verified Keycloak, Forgejo, CometBFT, Spring Boot and Angular UI components; expand to verified module dependencies. | Record provenance, license and compatibility; retain current pins where evidence is missing or the latest release is not the right target. Review required Core or product changes before rollout. |
 
 For all tracks: test in an isolated local or CI environment first, record the exact commit and image, retain a rollback path, and require normal review and authorized deployment. Technologies not written in Java stay in their own languages and undergo integration validation. An upstream version appearing in the inventory does not authorize deployment.
+
+## Ongoing upgrade intake after the initial rollout
+
+Use the technology records to identify modules behind an approved baseline or support window. Create or update a prioritized maintenance work item rather than silently changing pins. Record the current exact revision, proposed target and justification, compatibility and rollback, and hand the reviewed change to the independent Test Specialist. Repeat this as regular maintenance; close each work item only after test evidence and the actual applied version are recorded.
