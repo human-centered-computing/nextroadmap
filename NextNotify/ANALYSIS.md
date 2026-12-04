@@ -165,3 +165,7 @@ Expected benefit: one familiar feedback channel for existing software, less repo
 ## 2026-12-03 — development roadmap
 
 [NNOT-P01](IMPLEMENTATION-ROADMAP.md) defines the proposed sequence from inventory and reviewed architecture through persistent in-app notifications, shared drawer/center, preferences, one source integration, optional external channels and NextSupport/NextResult outcome evaluation. No implementation authorization or verified benefit.
+
+## 2026-12-04 — Operational notifications from NextMonitor
+
+See the [design decision and proposed acceptance checks](../NextLife-Framework/ANALYSIS-GAPS.md#1-nextmonitor--nextnotify). This update does not authorize implementation or deployment.

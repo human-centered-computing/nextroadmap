@@ -89,3 +89,11 @@ Measure a basic health/readiness check and, where justified, a synthetic user jo
 ## Preliminary analysis report
 
 See the [NextMonitor preliminary analysis report](PRELIMINARY-ANALYSIS.md) for initial scope, role separation and validation priorities.
+
+## 2026-12-04 — Configurable critical alert routing and delivery evidence
+
+See the [design decision and proposed acceptance checks](../NextLife-Framework/ANALYSIS-GAPS.md#1-nextmonitor--nextnotify). This update does not authorize implementation or deployment.
+
+## 2026-12-04 — NextStorage health and aggregate operation visibility
+
+Add a storage view showing institution-scoped service health, capacity, upload/download success and latency, pending/failed operation counts, last verified backup and last restore test. Use safe correlated operational events and mark stale data unknown. Do not expose files, filenames, download links, raw object IDs or S3 credentials. NextStorage retains exact per-file status and file access. Critical systemic incidents use NextNotify immediately under the approved duty route. See the [NextStorage design](../NextStorage/ANALYSIS.md). No telemetry or integration was activated.
