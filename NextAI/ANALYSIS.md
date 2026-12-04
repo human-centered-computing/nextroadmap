@@ -111,3 +111,7 @@ NextDeveloper and NextCouncil own the microphone controls, chat interface and us
 ## First domain agent: NextHuman for Council review
 
 Use NextHuman as a reference implementation of the agent development platform: define its human-centered evaluation behavior and permitted sources in NextAI, test against representative synthetic cases, version it and explicitly enable it for the NextCouncil client. The same approved agent supports text or voice when configured. NextCouncil supplies scoped review context through the API; NextAI runs the agent and returns a concise, source-linked result with gaps and uncertainty. NextAI does not own or issue Council decisions. See [NextHuman's operating purpose](../NextHuman/ANALYSIS.md#human-centered-ai-for-nextcouncil).
+
+## NextAI runs without NextCouncil
+
+NextCouncil is an optional API client, not an installation, startup, authentication or runtime dependency of NextAI. An institution without NextCouncil can still develop, test and activate agents in the NextAI workspace and let authorized clients such as NextDeveloper invoke them. NextHuman may support other explicitly authorized human-centered review workflows without NextCouncil, but its output never substitutes for a Council decision where one is required. Keep client data and permissions scoped independently. Acceptance: with NextCouncil absent or disabled, an authorized user can configure an agent and an authorized non-Council client can call it, while Council-only actions remain unavailable.
