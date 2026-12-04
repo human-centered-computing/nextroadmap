@@ -78,3 +78,5 @@ Use one canonical analysis per project/module scope and preserve distinct revisi
 ### Parallel research and delivery boundary
 
 The research and analysis track is an independent, parallel workstream, not a step in the delivery workflow. The Council review remains a separate process; it receives a versioned report and returns feedback and decisions without owning or closing research. Development stages may supply or consume evidence, but do not start, pause, or close research merely by changing stage. The initial research report and later evidence are versions within the same ongoing NextRoadmap record, not delivery substages. The research track continues through post-launch evidence and academic article preparation until the analysis becomes a manuscript; external publication and its approvals are separate. Keep research and delivery status separate.
+
+See [From Living Analysis to an Academic Manuscript](RESEARCH-TO-PAPER.md) for the parallel research workstream, evidence snapshot, manuscript review and human submission decision.
