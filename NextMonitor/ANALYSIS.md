@@ -72,3 +72,16 @@ Monitor all authorized NextLife services, APIs, databases, queues, containers, s
 4. Pilot approved service/user journeys with transparent notices and accessibility review. Establish baseline and compare detection/acknowledgment/recovery time, actual user downtime, latency and failed user journeys, recurrence, support workload, false-positive/negative and missed alerts, alert fatigue, collector overhead/cost and availability of monitoring itself. NextResult verifies observed human benefit separately from technical uptime; record harms, uncertainty, resource cost and limitations. No claim of service restoration from alert closure alone. Unresolved security/privacy and evidence integrity failures fail acceptance.
 
 No build, production configuration, provider selection, access change, deployment, actual tests or service-benefit measurements performed; prior decisions and inspected source records preserved. Accountable owner, independent reviewer and exact thresholds are pending.
+
+## 2026-12-04 — monitored health versus authorized module availability
+
+[NextLife](../NextLife-Framework/PORTAL-AND-NAVIGATION.md) now distinguishes explicitly authorized module availability from technical observations. Keep the dimensions separate: the scoped **Module Operator** changes operational availability under approved policy; **NextMonitor** observes health and dependency signals and may raise an alert. It does not publish, re-enable, stop or upgrade a module by itself.
+
+| Operational state | Technical observation | Proposed handling |
+| --- | --- | --- |
+| Unpublished or disabled | Any | Not available for ordinary use; a responding service is not authorization to promote it. |
+| Active by approved policy | Healthy, degraded, unavailable or unknown | Show a safe status to entitled users and notify the responsible team on actionable failures. Record stale/no data as unknown, not healthy or an automatic operator decision. |
+| Planned maintenance | Any, including healthy | Keep ordinary use blocked according to policy. Show approved notice/time; monitor dependencies and essential security signals. Silence only specifically approved alert classes during the declared window. |
+| Ready to reopen | Intended approved version, required dependencies and readiness checks verified | Notify the scoped operator and record evidence; authorized action ends maintenance. A returning health check or elapsed estimate alone never performs the reopening. |
+
+Measure a basic health/readiness check and, where justified, a synthetic user journey without real personal data. For high-impact modules identify dependencies (e.g. NextVote's storage path only when uploads are enabled) so a downstream outage is not reported as healthy service. NextNotify delivers alerts, NextLog records correlated observations and operator changes, and NextTask tracks authorized remediation. Before rollout, test planned maintenance, failed dependency, stale monitoring, restoration without reopening, and scope across institutions. No monitoring/alert rule was enabled through this analysis.
