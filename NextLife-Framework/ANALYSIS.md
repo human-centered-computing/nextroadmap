@@ -251,3 +251,5 @@ See the dated [Technology Inventory](TECHNOLOGY-INVENTORY.md) for Angular and mo
 ## Per-module technology records
 
 The [Technology Versions index](../TECHNOLOGY-VERSIONS.md) links each module's observed, target and latest verified upstream versions. Apply the [Software Standards](../SOFTWARE-STANDARDS.md) as targets; validate each migration before changing running versions.
+
+See the [NextLife Upgrade Roadmap](UPGRADE-ROADMAP.md) for Java 25 Phase 1, workflow ordering, compatibility checks and rollback criteria.
