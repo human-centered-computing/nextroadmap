@@ -10,3 +10,11 @@ Assessment: 2026-12-04. Values below are repository evidence unless stated other
 ## Upgrade assessment
 
 Below the Java 25 LTS standard. Review compatibility and verify build, tests, Docker and rollback before changing the approved pin.
+
+## Open-source components
+
+Track significant open-source components here using pinned project evidence, official upstream releases, applicable license and a Core link when registered. This table does not replace a dependency lockfile or SBOM.
+
+| Component | Pinned or observed version | Latest verified upstream | License | Source or Core registration | Upgrade assessment |
+| --- | --- | --- | --- | --- | --- |
+| Keycloak | 26.8.2 | [26.8.2](https://www.keycloak.org/downloads) | Apache-2.0 | [NextID-Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextID-Core) | Verify the pinned Core and listener on Java 25; do not update blindly |

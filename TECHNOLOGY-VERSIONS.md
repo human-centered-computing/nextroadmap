@@ -49,3 +49,7 @@ Modules use a common `<Module>/TECHNOLOGY-VERSIONS.md` file for observed version
 - [NextView](NextView/TECHNOLOGY-VERSIONS.md)
 - [NextVoice](NextVoice/TECHNOLOGY-VERSIONS.md)
 - [NextVote](NextVote/TECHNOLOGY-VERSIONS.md)
+
+## Open-source coverage
+
+Every module record also has an **Open-source components** table. Catalogued pins include Keycloak in NextID, Forgejo in NextCode, CometBFT in NextLedger, shared UI components in NextDesign, and verified Spring Boot versions where applicable. Other entries remain unverified until checked; no report implies a complete SBOM.

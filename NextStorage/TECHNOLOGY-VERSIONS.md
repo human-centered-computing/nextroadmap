@@ -9,3 +9,11 @@ Assessment: 2026-12-04. Values below are repository evidence unless stated other
 ## Upgrade assessment
 
 No independently verified application technology version was established for this module in the sampled source. This does not rule out inherited or unpublished runtime dependencies.
+
+## Open-source components
+
+Track significant open-source components here using pinned project evidence, official upstream releases, applicable license and a Core link when registered. This table does not replace a dependency lockfile or SBOM.
+
+| Component | Pinned or observed version | Latest verified upstream | License | Source or Core registration | Upgrade assessment |
+| --- | --- | --- | --- | --- | --- |
+| Storage engine | Not verified in the sampled repository; a candidate or integration description is not a deployed pin | Not assessed | Verify against the selected artifact | [NextStorage baseline](https://github.com/human-centered-computing/nextstorage) | Check authorized deployment manifests and NextConfig image provenance |

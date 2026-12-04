@@ -9,3 +9,11 @@ Assessment: 2026-12-04. Values below are repository evidence unless stated other
 ## Upgrade assessment
 
 No Java build found at the sampled pin. Verify integration with the upgraded Java modules; do not rewrite this service for the Java migration.
+
+## Open-source components
+
+Track significant open-source components here using pinned project evidence, official upstream releases, applicable license and a Core link when registered. This table does not replace a dependency lockfile or SBOM.
+
+| Component | Pinned or observed version | Latest verified upstream | License | Source or Core registration | Upgrade assessment |
+| --- | --- | --- | --- | --- | --- |
+| Not independently inventoried | Not verified | Not assessed | Not assessed | Check source manifests, dependency locks and approved Core records | Do not infer there are no open-source dependencies |

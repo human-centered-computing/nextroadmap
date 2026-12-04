@@ -53,3 +53,7 @@ When a component is selected and the applicable authorization is in place, the s
 ## Reference pattern: NextCode
 
 Use the founder's NextCode example as the reuse pattern: register and verify the upstream reusable component in NextOpenSource Core; keep the NextLife interface and integration adaptations in the independent NextCode product repository. The Open-source Specialist documents the intended adaptations and may validate authorized Core setup or an isolated integration proof. The Technical Architect defines the boundary, Designer handles the user experience, and authorized product development delivers the adaptations. Retain the upstream version and traceability so the product can upgrade without losing its local changes.
+
+## Map Core selections back to module technology records
+
+NextOpenSource is authoritative for upstream provenance and reviewed Core snapshots. The [NextRoadmap module technology index](../TECHNOLOGY-VERSIONS.md) records what each product actually consumes, along with its observed version, latest verified upstream release, license, Core link and proposed next action. A newer upstream release does not authorize swapping a product's pinned source or publishing a Core update.

@@ -9,3 +9,13 @@ Assessment: 2026-12-04. Values below are repository evidence unless stated other
 ## Upgrade assessment
 
 This module's technology versions have not yet been independently verified.
+
+## Open-source components
+
+Track significant open-source components here using pinned project evidence, official upstream releases, applicable license and a Core link when registered. This table does not replace a dependency lockfile or SBOM.
+
+| Component | Pinned or observed version | Latest verified upstream | License | Source or Core registration | Upgrade assessment |
+| --- | --- | --- | --- | --- | --- |
+| Not independently inventoried | Not verified | Not assessed | Not assessed | Check source manifests, dependency locks and approved Core records | Do not infer there are no open-source dependencies |
+
+The authoritative shared source catalog is [NextOpenSource Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core). Module pages reference artifacts they actually consume; they do not copy upstream records.
