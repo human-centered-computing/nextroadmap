@@ -93,7 +93,7 @@ Build the Next Life Files view in Next Design over the NextStorage API. MVP: per
 
 **Source reviewed:** live https://nextlife.harran.edu.tr/ browser content and `nextdesign/platform/src/features/landing/*` at main revision `67965e95`.  
 **Implementation PR:** [NextDesign #18](https://github.com/human-centered-computing/nextdesign/pull/18).  
-**Status:** UI implementation submitted for CI and human design review; live deployment must be verified separately. This is not evidence of improved real-world outcomes.
+**Status:** Implementation merged to NextDesign `main` in commit `ceeea7856e37834f826d9928fc2df8d31b77a492` (PR #18). PR tests, production build and Docker smoke checks passed; production rollout and live behavior remain unverified. This is not evidence of improved real-world outcomes.
 
 ### User problem and evidence
 
