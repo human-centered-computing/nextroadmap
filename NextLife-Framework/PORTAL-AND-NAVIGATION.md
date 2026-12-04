@@ -19,3 +19,11 @@
 3. **Release and acceptance:** verify the same intended shell and version across representative routes, accessible contrast and language/logout controls, and limited users versus administrators. Check that a not-yet-active module is labeled accurately; do not infer a live rollout from a GitHub merge or release record.
 
 **Open for discussion:** which information and actions belong on Home, catalog grouping and personalization, and which module links should be shown when unavailable. Work through one topic at a time without revisiting the settled module ownership. Do not deploy, change routes or grant access from this note.
+
+## 3. Personal home and authorization-filtered navigation
+
+**Founder decision:** the personalized home presents the user's own authorized pending work ahead of a separate institutional announcements area. Portal summaries link back to the owning application and do not duplicate source queues. If no authorized work is pending, present an understandable empty state. Show only announcements meant for that audience.
+
+**Navigation invariant:** show a menu entry or visible module card only when the current user is authorized to enter that module in the selected institution/context and the institution's enabled/discovery policy permits it. Apply this consistently to menus, home cards, shortcuts, and module search/suggestions. Remove entries when access ends or context changes; avoid a flash of another context's cached entries while permissions are unresolved. A module's entry permission does not imply rights for every operation, and hidden navigation is not an access control substitute: backend endpoints and direct links independently check current scope. Preserve existing routing/health behavior and show a safe authorized unavailable state only where policy allows.
+
+**Acceptance to design:** two users with different roles see different module catalogs; a revoked role or institution switch removes stale menu/card entries and prevents direct access; a user entitled to a module but not an operation cannot perform it; pending summaries do not expose restricted records or link to unavailable unauthorized pages. Analysis only.
