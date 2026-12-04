@@ -151,7 +151,7 @@ Proposed tests: outside-window submission denied, acknowledgment-only state not 
 
 ## 2026-12-04 — build versus reuse: proposed NextVote implementation approach
 
-**Recommendation: hybrid and phased.** Keep the NextVote domain/backend and NextDesign experience native; reuse a narrow open-source form renderer for advisory surveys after a version-pinned trial. Do not run formal secret elections on the survey backend or build custom ballot cryptography. This is a recommendation for review, not dependency selection or authorization to code.
+**Earlier option considered: hybrid and phased (superseded for surveys by the founder decision below).** Keep the NextVote domain/backend and NextDesign experience native; reuse a narrow open-source form renderer for advisory surveys after a version-pinned trial. Do not run formal secret elections on the survey backend or build custom ballot cryptography. This is a recommendation for review, not dependency selection or authorization to code.
 
 | Option | Fit and trade-off |
 | --- | --- |
@@ -163,3 +163,14 @@ Proposed tests: outside-window submission denied, acknowledgment-only state not 
 **Advisory MVP design:** (1) organizer chooses project-linked or independent institutional context; (2) native editor creates a versioned form with single choice, multiple choice, rating and optional free text, plus approved audience/window and optional NextApproval step; (3) publish/freeze a revision; (4) NextVote server verifies scope, timing, eligibility, version and answers independently of the Angular renderer, applies the declared duplicate-response policy and accepts only authorized requests; (5) retain responses in NextVote and generate safe question-level aggregates for NextReport and governed NextData use. Do not send responses to the renderer vendor; distinguish named, confidential and anonymous modes and never promise anonymity where metadata links the person to responses. Use existing NextForm semantics where suitable without creating two authoritative survey records.
 
 **Order of work:** one synthetic consultation (e.g. Şanlıurfa employment priorities) in the common NextDesign shell; test Turkish/English/German/Arabic and RTL, keyboard use, mobile, rejected forwarded links, closing boundaries, duplicate submission, server validation and privacy-reviewed output. Then validate meeting agenda/NextApproval handoffs with synthetic data. Formal secret elections remain a separate gated evaluation with institutional rules, independent security/rights review, and no real elections before authorization. No build, deployment, license purchase or survey was started.
+
+### Founder decision: native Java survey implementation
+
+The founder chose to build the **advisory survey capability in-house with Java**, drawing on prior survey-system experience. This supersedes the earlier SurveyJS-first recommendation for surveys. SurveyJS and LimeSurvey remain evaluated alternatives, not initial dependencies. The initial question editor and respondent interface should use native NextDesign/NextLife components; no external form renderer is required. Align with the existing Java service conventions after checking the product baseline; no runtime version or dependency is selected here.
+
+**Proposed initial implementation shape for later authorization:**
+1. A Java service owns survey definitions, versioned questions/options, approved audience rule, date window, response policy, optional NextApproval reference, statuses and aggregation. Freeze the published revision; do not silently edit questions already answered.
+2. A native editor and respondent UI start with single choice, multiple choice, rating and open text. Java validates eligibility, time window, response schema and duplicate policy independently of browser validation. Keep response records and any permitted identity/participation records separated by purpose; return only scoped aggregates to NextReport or NextData.
+3. Use a synthetic project-linked consultation and one standalone institutional consultation for acceptance. Test both context types, forwarded links, authorization and closing boundaries, correction policy, result privacy and the four supported languages. Keep the form schema bounded; defer complex branching, visual form building and optional integrations until justified.
+
+**Boundary retained:** the decision to build a Java survey service does not authorize inventing secret-ballot cryptography or using the survey store for binding elections. Formal elections retain their separate reviewed design. Analysis only; no code, installation or publication.
