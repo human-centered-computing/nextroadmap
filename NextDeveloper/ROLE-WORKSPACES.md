@@ -97,3 +97,11 @@ When a component is selected and the applicable authorization is in place, the s
 ## Technical Architect handoff to Designer
 
 After Open-source Specialist verification, the Technical Architect turns the exact reviewed input revisions into a versioned technical design and records it in NextArchitecture. Set module, data, access, deployment and integration boundaries and hand Designer the user flows, constraints and unresolved questions. Do not implement or self-approve. See [Technical Architect workflow](../NextArchitecture/ANALYSIS.md#technical-architect-from-verified-reuse-to-a-design-brief).
+
+## Developer AI: role-specific human and AI pairs
+
+Inside NextDeveloper, add a **Developer AI** area with one purpose-built AI profile/workspace per role, paired with a separately authorized human role in the same project/work-package view. Use English display names `<Role>-Human` and `<Role>-AI`: Orchestrator-Human / Orchestrator-AI, Analyst-Human / Analyst-AI, Architect-Human / Architect-AI, and likewise across the role catalog. Keep Project Orchestrator in NextProject distinct from the software Orchestrator. A pairing separates responsibilities and identity without adding stages or requiring a separate model, microservice or installation for every role. Reuse NextAI's provider/model/connection registry underneath; each profile has its own permitted inputs, operations, output contract and action limits.
+
+Both sides share the scoped work-package context and evidence. The human can review and edit proposed changes, give directions in the workspace, and decide or submit for independent review as authorized. The AI prepares drafts, compares evidence, and flags gaps or blockers; it has a distinct identity and its output is attributed separately. Human-only gates stay human-only, including formal Council votes, Next Ethics approvals and the final Human Approver's decision. An AI counterpart for a human-only gate can only summarize authorized evidence, never exercise the approval authority. Do not grant the AI the human role's permissions, and keep work usable without an AI connection.
+
+Start with Orchestrator and Analyst pairs to verify scope separation, context handoff, evidence attribution and review before adding more profiles. Treat this as the interaction and authorization design, not additional live roles or model connections.
