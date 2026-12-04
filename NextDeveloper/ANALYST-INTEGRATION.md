@@ -68,7 +68,7 @@ Acceptance: import an excerpt from an earlier voice session, identify the settle
 
 ## GitHub and NextCode continuity for Agora and Roadmap
 
-The Analyst normally uses the authorized NextAgora and NextRoadmap GitHub repositories. NextCode keeps a separate institutional Git mirror for each repository, preserving document paths, stable IDs, version history and review status. Links between discussion and analysis resolve to the equivalent authorized mirror view when GitHub is unreachable; no duplicate logical records. If GitHub is unavailable, the Analyst uses the last synchronized revision and saves proposed changes as local, versioned drafts with a visible “Pending sync” status. Unavailability is not a permission failure: revoked, denied or unverifiable access does not fall back to unauthorized reads or writes.
+The Analyst normally uses the authorized NextAgora and NextRoadmap repositories through NextCode, regardless of GitHub availability. NextCode keeps a separate institutional Git mirror for each repository, preserving document paths, stable IDs, version history and review status. Links between discussion and analysis resolve to the equivalent authorized mirror view when GitHub is unreachable; no duplicate logical records. If GitHub is unavailable, the Analyst uses the last synchronized revision and saves proposed changes as local, versioned drafts with a visible “Pending sync” status. Unavailability is not a permission failure: revoked, denied or unverifiable access does not fall back to unauthorized reads or writes.
 
 When access returns, use the [NextCode mirror contract](../NextCode/ANALYSIS.md#nextagora-and-nextroadmap-mirror-continuity) to reconcile pending work. A local draft does not imply GitHub publication, merge or approval.
 
@@ -95,3 +95,7 @@ Maintain one canonical NextRoadmap analysis with milestone-tagged revisions, dat
 ### Parallel research and delivery boundary
 
 The research and analysis track is an independent, parallel workstream, not a step in the delivery workflow. The Council review remains a separate process; it receives a versioned report and returns feedback and decisions without owning or closing research. Development stages may supply or consume evidence, but do not start, pause, or close research merely by changing stage. The initial research report and later evidence are versions within the same ongoing NextRoadmap record, not delivery substages. The research track continues through post-launch evidence and academic article preparation until the analysis becomes a manuscript; external publication and its approvals are separate. Keep research and delivery status separate.
+
+## NextCode is the primary repository gateway
+
+The Analyst uses NextCode for normal reads and draft updates to the authorized NextAgora and NextRoadmap repositories, online or offline. Only NextCode talks to GitHub for synchronization. Supersede the earlier GitHub-first runtime route; maintain the same canonical document IDs, access controls, revision links and review gates. See [local-first NextLife repository access](../NextCode/ANALYSIS.md#local-first-nextlife-repository-access).
