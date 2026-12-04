@@ -37,3 +37,11 @@ Initial source/document review and candidate assessment only; no source checkout
 3. Verify the remote branch commit, then return references to NextDeveloper and permitted status to NextProject. If GitHub is unavailable, approved local work continues and synchronization is explicitly pending; retry idempotently under valid authority. Divergent histories, a changed destination or unavailable authorization block the sync for review; no blind overwrite or force-push.
 
 Acceptance: one synthetic candidate is committed locally, tested, synchronized with matching revision after authorization, and traced to its project. Offline retry does not duplicate or overwrite history; scope change invalidates stale publication authorization. A successful Git synchronization does not imply a merged PR or deployment. Analysis only.
+
+## NextAgora and NextRoadmap mirror continuity
+
+Maintain separate, access-controlled mirrors of the NextAgora and NextRoadmap GitHub repositories in institutional NextCode. Match the tracked repository content and ref revisions after successful synchronization; do not claim that pending work during an outage is already identical. Show the last synchronized revision and any pending drafts. Preserve the canonical paths and stable cross-references so both views represent the same records.
+
+On reconnection, compare the last common revision, upstream changes and local drafts. Deliver authorized, compatible updates using the repository's normal review path; do not convert syncing into an approval or merge. If both sides edited the same content, preserve both versions and require reconciliation before updating the affected shared revision. Verify tracked revision equality for the agreed refs after synchronization and keep private content scoped to the institution. If a record resides only in GitHub's native discussions or PR comments, a Git mirror alone does not copy it; store the continuity-critical discussion and analysis records in versioned repository files or explicitly include that metadata in a separately governed sync.
+
+Acceptance: simulate a GitHub outage, read both mirrors, save a local analysis and discussion draft, reconcile after reconnection without duplicate records, and verify that conflicting edits and access revocation fail safely.
