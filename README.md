@@ -42,6 +42,10 @@ The [Analyst role](https://github.com/human-centered-computing/nextdeveloper/blo
 | NextCouncil | [Digital review and decision workflow (proposed)](NextCouncil/README.md) |
 | NextEthics | [Ethics case and review analysis (proposed)](NextEthics/ANALYSIS.md) |
 
+## Link analyzed decisions to ongoing discussion
+
+Record the scoped conclusion, rationale, authority/status and what remains open in the relevant NextRoadmap analysis. Link back to the specific NextAgora discussion; that topic links forward to the canonical analysis or decision record. Discussion continues independently and may raise new evidence or objections. Revise the analysis through a reviewed, versioned update when a conclusion changes; do not overwrite history, duplicate the full debate, or publish protected discussion across audiences. An open question does not become a decision merely because it is linked.
+
 ## Planning workflow
 
 1. Record the problem, intended benefit, responsible project, dependencies, scope and non-goals in its own directory using the [plan template](templates/PLAN.md).
