@@ -1,6 +1,6 @@
 # NextArticle — academic manuscript workspace
 
-Status: proposed module, analysis only. NextArticle helps authorized researchers turn a versioned project analysis and verified observations into a reviewable academic manuscript. It runs alongside, not inside, the twelve-role delivery flow.
+Status: private [NextArticle repository](https://github.com/human-centered-computing/nextarticle) created; application remains proposed (analysis only). NextArticle helps authorized researchers turn a versioned project analysis and verified observations into a reviewable academic manuscript. It runs alongside, not inside, the twelve-role delivery flow.
 
 ## Responsibilities and boundaries
 
