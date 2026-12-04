@@ -1,0 +1,19 @@
+# Technology Versions — NextSupport
+
+Assessment: 2026-12-04. Values below are repository evidence unless stated otherwise. Platform defaults: [Software Standards](../SOFTWARE-STANDARDS.md).
+
+| Technology | Observed project version | Selected target | Latest verified upstream | Evidence |
+| --- | --- | --- | --- | --- |
+| Python build/runtime image | 3.13-alpine | Keep current pin pending compatibility review | Not independently assessed | [Pinned Dockerfile](https://github.com/human-centered-computing/nextsupport/blob/fcae48ad27a57e9da013bec40dfd1de91eaf182d/service/Dockerfile) |
+
+## Upgrade assessment
+
+No Java build found at the sampled pin. Verify integration with the upgraded Java modules; do not rewrite this service for the Java migration.
+
+## Open-source components
+
+Track significant open-source components here using pinned project evidence, official upstream releases, applicable license and a Core link when registered. This table does not replace a dependency lockfile or SBOM.
+
+| Component | Pinned or observed version | Latest verified upstream | License | Source or Core registration | Upgrade assessment |
+| --- | --- | --- | --- | --- | --- |
+| Not independently inventoried | Not verified | Not assessed | Not assessed | Check source manifests, dependency locks and approved Core records | Do not infer there are no open-source dependencies |

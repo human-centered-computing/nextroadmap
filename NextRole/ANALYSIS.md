@@ -89,3 +89,20 @@ Define **Monitoring Viewer**, **Monitoring Responder** and **Monitoring Policy A
 Record the [NextVote role matrix](../NextVote/WORKFLOWS-AND-ARCHITECTURE.md#10-business-roles-and-separation-of-responsibilities) as proposed bundles: **Event Organizer**, **Questionnaire Editor**, **Survey Participant**, **Eligible Voter**, **Meeting Chair**, **Meeting Secretary**, **Election/Tally Officer**, **Result Authority**, **Objection Reviewer**, and **Report Analyst**. Reuse **Independent Auditor** under NextAudit's authority. Keep actions distinct: draft editing, event opening, submitting a response/ballot, attendance/minutes, tally operations, independent result confirmation, objection review and aggregate reporting. Limit by institution, workflow, exact event, effective dates and declared confidentiality.
 
 NextID identifies people and group membership; NextRole defines permissions; NextVote validates the event's eligibility, timing and policy. A title, organizer assignment or report role does not automatically confer voting eligibility, access to raw responses, the ability to publish or permission to approve a formal decision. Preserve Next Ethics, NextApproval and NextReport ownership of their decisions. Deny conflicts where mandatory, delegated Next Ethics decisions, revoked and cross-event rights; no role reveals identity-to-secret-ballot mappings. No live role or grant was assigned.
+
+## Project Orchestrator and Orchestrator role definitions
+
+| NextRole role | Scope | Allowed responsibilities when assigned |
+| --- | --- | --- |
+| **Project Orchestrator** (Project Orkestratör) | NextProject, authorized institution and project | Coordinate the overall project plan, phases, owners and handoffs; send an authorized software work package to NextDeveloper and track status. |
+| **Orchestrator** (Orkestratör) | NextDeveloper, authorized institution, project/work package and workflow instance | Coordinate the software stages beginning with Analyst; apply the approved input/version/gate checks, pause and resume within policy, and request authorized local/GitHub Git actions through NextCode. Return status and evidence. |
+
+Use two distinct grants, scoped and revocable; neither inherits the other. No authority to approve one's own work, change approved scope/budget, provision permissions, bypass quality gates, merge or deploy by default. A person may receive both only if independently assigned and policy permits; separate actual human decisions from workload actions. Check separation of duties against the same work item even if a person holds multiple roles. See the [Orchestrator role matrix](../NextDeveloper/ORCHESTRATOR-ROLE.md). Analysis only; no live role created or assigned.
+
+## NextDeveloper Analyst role
+
+Define **Analyst** as a separate role scoped to the institution, approved software work package and allowed source revisions. It can read permitted inputs, request clarification and propose revisions in the matching NextRoadmap analysis. It does not confer broad repository access, authority to change approved scope, merge, develop, release or approve the same analysis. Human and AI/workload identities remain distinguishable; authorize any workload narrowly and retain human-only decision gates. See [Analyst workflow](../NextDeveloper/ANALYST-INTEGRATION.md). No live assignment.
+
+### Hybrid Analyst permissions
+
+The human and AI collaborator are distinct NextID principals. The human Analyst can edit and confirm submission of the scoped draft; the AI workload, when independently authorized, can read only permitted sources and propose edits in that work package through NextDeveloper and the approved NextAI connection. Neither mode changes authorization. The workload does not impersonate the human, submit as them or independently approve the analysis. See [Hybrid Analyst workspace](../NextDeveloper/ANALYST-INTEGRATION.md#hybrid-analyst-workspace-nextid-text-and-voice).

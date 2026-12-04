@@ -1,0 +1,19 @@
+# Technology Versions — NextView
+
+Assessment: 2026-12-04. Values below are repository evidence unless stated otherwise. Platform defaults: [Software Standards](../SOFTWARE-STANDARDS.md).
+
+| Technology | Observed project version | Selected target | Latest verified upstream | Evidence |
+| --- | --- | --- | --- | --- |
+| Application technology | Not verified | Apply the relevant platform standard once an implementation is confirmed | Not assessed | Inspect the module lockfiles, CI, container sources and deployed provenance |
+
+## Upgrade assessment
+
+This module's technology versions have not yet been independently verified.
+
+## Open-source components
+
+Track significant open-source components here using pinned project evidence, official upstream releases, applicable license and a Core link when registered. This table does not replace a dependency lockfile or SBOM.
+
+| Component | Pinned or observed version | Latest verified upstream | License | Source or Core registration | Upgrade assessment |
+| --- | --- | --- | --- | --- | --- |
+| Not independently inventoried | Not verified | Not assessed | Not assessed | Check source manifests, dependency locks and approved Core records | Do not infer there are no open-source dependencies |

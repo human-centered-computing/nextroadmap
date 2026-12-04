@@ -1,0 +1,15 @@
+# From Living Analysis to an Academic Manuscript
+
+This is an independent research workstream running in parallel with delivery, not a new delivery stage or a release gate. Keep one living project analysis in NextRoadmap; create a manuscript workspace only when a project is an article candidate and link both by stable project ID and exact revision.
+
+1. **Research and preliminary analysis.** Record the question, contribution or hypothesis, related literature with verifiable references, affected groups, and what we already know. Draft the method, baseline, comparison, outcome measures, limitations and data/ethics permissions before observation where feasible. If prior work has already begun, do not present a retrospective question as pre-registered.
+2. **Maintain the evidence trail alongside implementation.** Record design and technology decisions, changes to the protocol, exact implementations and versions, and implementation/test evidence. Link scoped NextProject, NextCode, NextVoice/NextSupport and NextResult records rather than copying identifiable records into the analysis. Separate design intent, usability, system operation and observed outcomes.
+3. **Evaluate after use.** NextResult records the agreed outcomes and who benefited, who did not, risks and limitations. Use a reference baseline or comparison where appropriate; disclose evidence gaps, conflicting evidence and changes to the plan. Do not convert activity, satisfaction or a before/after observation alone into a causal impact claim. NextHuman can help review evidence and surface human-centered limitations; the human research team interprets it.
+4. **Freeze a reviewable research snapshot, not the living analysis.** Pin the analysis revision, permitted sources, reproducible tables or scripts, evaluation window and draft claims. Use de-identified/approved aggregate material. Keep a claim-to-evidence matrix and only share artifacts cleared under the applicable ethics and publication rules. If evidence is insufficient, report the narrower result honestly or extend the evaluation.
+5. **Write and review a separate manuscript.** Use the snapshot for problem and novelty, related work, method, results, discussion and limitations, ethics/data availability and conclusions. AI may outline, summarize and help rewrite; researchers verify citations, figures and claims and agree authorship and disclosure. Seek independent methodological and domain review, resolve comments, and obtain the required human approvals before submitting to a chosen venue. Submission is not automatic.
+
+Suggested first case: an authorized pilot that links individual feedback, optional collective consultation, an institutional decision and an observed outcome (for example a suitable NextVoice–NextVote–NextResult workflow). Define one answerable question, a baseline, one outcome measure and a data-access plan first. Use pilot or design-study framing if no reliable impact evidence exists yet.
+
+## Proposed NextArticle workspace
+
+Use [NextArticle](../NextArticle/ANALYSIS.md) for the manuscript and its internal review while keeping the living analysis and research evidence in their source modules.

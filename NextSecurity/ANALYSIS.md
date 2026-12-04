@@ -30,3 +30,21 @@ Store repeatable test methods, results, source/evidence references and exact tes
 ## 2026-12-02 — Security Specialist stage
 
 The founder confirmed the independent Security Specialist after the test stage. Evaluate the exact proposed release revision and relevant authorized test/operational evidence for vulnerabilities, authentication/authorization, data protection, threat model, dependencies and supply-chain risks. Record findings, severity, evidence, remediation/referral and exact-revision retest in the existing application folder in NextSecurity; code fixes stay in the product repository. Orchestrator returns failures to the responsible specialist. Unresolved blocking risks prevent progression; never equate a passing automated scan with full security. Nonblocking residual risks require explicit human review and recorded rationale. No unauthorized tests, live sensitive-data access, automatic release or implemented integration is implied.
+
+## Independent test plan and result contract
+
+1. **Plan from the reviewed scope.** Tie each acceptance check to the exact NextCode revision, analysis and design version. Prioritize changed user flows, expected failures, regression and role/institution boundaries. Where relevant use authorized NextSupport feedback and redacted NextLog evidence to select regressions; reproduce with synthetic data in isolated Docker or CI, not on live systems.
+2. **Run and record.** Exercise the agreed functional, integration and representative end-to-end paths. Check relevant accessibility, localization/RTL or compatibility behavior, not just a successful build. Capture environment, image/revision, tested criteria, expected and observed results, and concise evidence. Distinguish `passed`, `failed`, `blocked` and `not run`; a missing check is not evidence of success.
+3. **Return or hand off.** Record results in NextSecurity and link them to the work item and NextRoadmap. The Orchestrator returns defects with reproducible steps to the Developer; retest the corrected exact revision and applicable regressions. If the required checks pass, hand the tested revision and limitations to the Security Specialist. A pass does not merge, deploy or grant approval.
+
+An optional Test-AI can propose cases and summarize permitted evidence, but the human Test Specialist decides and records the independent test conclusion. This is a role and process design, not evidence that these tests have run.
+
+## Security Specialist: review the tested release candidate
+
+Start with the exact tested NextCode commit and build artifact, the independent Test Specialist's result, the approved architecture, and the applicable NextRole and Next Ethics policy. Keep this check independent of implementation.
+
+- **Review:** Verify the intended identity and access model, institutional isolation, handling of personal data and secrets, approved dependency versions and provenance, and baseline container/configuration settings. Evaluate code and configuration using authorized defensive checks and synthetic data in an isolated environment; never treat a passing automated scan as sufficient evidence.
+- **Record:** In NextSecurity, record the exact source/artifact, reviewed controls, evidence references, scope and limitations. Classify findings as blocking, nonblocking or unverified according to approved policy. Keep sensitive details accessible only to the authorized remediation and review audiences; link the status to NextRoadmap without exposing those details.
+- **Correct and hand off:** The Orchestrator returns blocking findings to the responsible role; a fix creates a new candidate revision and relevant verification is rerun. Nonblocking residual risk requires an explicit human decision where policy permits. Send the verified evidence and any approved limitations to NextAudit. Passing this review does not merge or authorize deployment.
+
+An optional **Security-AI** agent in NextAI may organize evidence, identify review gaps and draft findings within its access scope. The human Security Specialist validates the findings and owns the assessment. The AI cannot accept risks or approve a release.

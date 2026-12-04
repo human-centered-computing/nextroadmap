@@ -57,3 +57,29 @@ Browser audit of 18 portal/module pages found the new Angular shell active, with
 The follow-up introduces a shared application surface layer, readable neutral page headers, consistent cards/inputs/tabs/tables and responsive layouts. The three standalone applications adopt the common shell through a DOM adapter preserving all existing form/element IDs and application handlers; shared theme preferences use validated values. A Forgejo adapter changes presentation through its custom header without replacing repository views. The generic prototype banner is off by default; application-specific pilot and governance notices remain.
 
 The local update command now builds once and updates all active frontend consumers, including the independently deployed ledger UI, followed by a NextCode theme-only update. Runtime deployment and live post-deployment checks remain pending while the editing session cannot access Docker.
+
+## Project → Process workspace in NextDesign
+
+Open the authorized NextDesign workspace by choosing **Project** first and then a **Process** already associated with that project. Only in-scope processes appear; use durable institution/project/process IDs, not labels. A NextDeveloper role workspace may open this view with the corresponding process selected; role selection there is distinct from process selection here and neither implies starting a stage.
+
+The selected process opens one workspace with (1) current stage/status, owner, blockers and next actionable step, (2) authorized analyses, designs, prototypes, decisions, feedback and previous versions with source links and clear approval labels, and (3) available actions. The user can add a comment, submit a draft design revision or request review without reselecting the project, subject to the existing action-specific permission and workflow gates. Use authoritative sources: NextProject for project/process records, NextDeveloper for development-stage state when applicable, NextRoadmap for analysis and NextDesign for design outputs. Source-owned changes use the appropriate scoped operation or a direct link when inline editing is not permitted; do not create a second competing record. A saved revision retains history; neither editing nor selecting moves the process forward or approves a draft. Contribution details remain a link to NextContribution, not an embedded panel.
+
+Acceptance: select a project, see only its permitted processes, choose one, and see its actual status and linked work. Save an authorized draft and preserve the approved revision. Switching projects resets the process selection and old content; view-only users cannot update, a stale revision cannot overwrite, and unavailable or empty sources are shown distinctly.
+
+## Designer handoff: from architecture to an implementable experience
+
+After the Technical Architect handoff, the Designer opens the matching project and process. Start from the exact reviewed architecture and analysis revisions, user needs, existing design history, and technical and accessibility constraints. Define key user flows and screen states, including loading, empty, permission denied, errors and recovery. Reuse NextDesign components where appropriate and show alternatives or changes for review. Designer owns the UX/UI work; optional Design AI in NextAI may produce editable designs, draft alternatives or flag gaps but cannot approve.
+
+Deliver a versioned design package: selected flows, mockups or prototype, interaction and accessibility requirements, and observable acceptance checks, with unresolved questions and source links. Route material changes to the responsible architect or analyst and preserve oversight. Hand the reviewed design revision and constraints to the Developer; incomplete decisions remain visible and selecting a process or saving a draft is not authorization to code.
+
+## Design AI produces editable work in NextDesign
+
+The human Designer can design directly in NextDesign, ask Design AI to create a new design draft there, or iterate together on the same scoped workspace. **Design AI** is authored and run in NextAI; it uses the approved NextDesign interface to read the selected project/process and component library and write editable drafts (screen layouts, user flows and interactive prototypes where supported). NextDesign is the system of record for design artifacts, not NextAI. Keep drafts as new attributable revisions and use existing design components, localization and accessibility rules. Do not overwrite approved work or publish; the human decides what to edit and submit for review. The role and workspace remain usable without AI.
+
+## NextDesign owns designs; NextCode versions their files
+
+NextDesign and Design AI use the authorized NextDesign repository in NextCode for version-controlled layouts, prototypes and related design files. NextDesign owns the workspace, lifecycle and approvals, and accesses versioned artifacts through scoped NextCode APIs. Design AI accesses files only through authorized tools. NextDesign does not call GitHub directly; NextCode handles the GitHub mirror and pending synchronization. This design applies to versioned artifacts rather than all live NextDesign records.
+
+## Shared footer: Contributions for the current module
+
+Use the same localized **Contributions** link in the shared footer for a module. It opens a NextContribution view already scoped to the current module. The NextProject detail may open the same view with the selected project as an additional filter. The view labels only approved institution and contributor attribution and links to accessible institutional summaries from NextReport. It must never fall back to the historical raw registry on service failure. [NextDesign draft #5](https://github.com/human-centered-computing/nextdesign/pull/5) proposes the UI and contracts, not an implemented disclosure or report service.

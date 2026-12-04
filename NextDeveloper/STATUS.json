@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "NextDeveloper",
+  "scope": "NextDeveloper delivery and Java migration planning",
+  "assessmentStatus": "not_assessed",
+  "assessedOn": null,
+  "stage": "analysis",
+  "ownerRole": "NextDeveloper maintainer",
+  "items": [],
+  "blockers": [],
+  "nextStep": "Record NextDeveloper's baseline as part of the all-module Java 25 LTS migration.",
+  "futureWork": [
+    {
+      "id": "ND-JAVA25-01",
+      "title": "Verify and migrate NextDeveloper under NextLife-wide Java 25 LTS task NL-JAVA25-01",
+      "status": "planned",
+      "dependsOn": [],
+      "targetMilestone": "Phase 1",
+      "priority": 1
+    }
+  ]
+}
