@@ -2,7 +2,7 @@
 
 ## Current installed local evidence — 2026-12-04
 
-See the installed manifest for shared components.. See [installed components](../NextLife-Framework/INSTALLED-COMPONENTS.json) and [synchronization evidence](../NextLife-Framework/SYNCHRONIZATION-2026-12-04.md). Source migrations are merged and installed on the authorized local computer. Independent acceptance is separate.
+See the installed manifest for shared components.. See [installed components](../NextLife-Framework/INSTALLED-COMPONENTS.json) and [synchronization evidence](../NextLife-Framework/SYNCHRONIZATION-2026-12-04.md). This module has no separately verified deployed runtime in this record. Shared UI infrastructure does not establish implementation of a planned module.
 
 ## Historical baseline and earlier candidate observations
 

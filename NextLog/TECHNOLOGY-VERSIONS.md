@@ -1,5 +1,13 @@
 # Technology Versions — NextLog
 
+## Current installed local evidence — 2026-12-04
+
+Spring Boot 4.2.0 / Java 25.0.5.1. See [installed components](../NextLife-Framework/INSTALLED-COMPONENTS.json) and [synchronization evidence](../NextLife-Framework/SYNCHRONIZATION-2026-12-04.md). Source migrations are merged and installed on the authorized local computer. Independent acceptance is separate.
+
+## Historical baseline and earlier candidate observations
+
+The dated source observations below preserve the pre-upgrade baseline and earlier migration attempts; they do not describe the current deployment.
+
 Assessment: 2026-12-04. Values below are repository evidence unless stated otherwise. Platform defaults: [Software Standards](../SOFTWARE-STANDARDS.md).
 
 | Technology | Observed project version | Selected target | Latest verified upstream | Evidence |
