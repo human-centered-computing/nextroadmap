@@ -39,3 +39,11 @@ Proposed acceptance: a synthetic project linked to multiple feedback items plus 
 4. **Hand off for independent review.** Return the exact analysis reference, work-package version, open questions, and status (`needs clarification` or `ready for review`) to the Orchestrator. The designated human decision path, including NextCouncil where required, determines approval. A material revision triggers renewed review. No architecture selection, coding, release, scope expansion or self-approval follows automatically.
 
 **Acceptance:** no evidence or unresolved scope produces a visible clarification request; clear work produces one versioned canonical analysis, not duplicate files; the exact links can be reviewed, rejected or corrected; revoked access and stale scope stop further work. Analysis only.
+
+## Automatic refresh in the NextLife NextRoadmap portal
+
+When the Analyst completes a scoped analysis and its exact revision is successfully saved in the canonical NextRoadmap record, automatically notify the NextRoadmap portal integration with the stable module ID, project ID, revision, classification and review status. Refresh the analysis section/link of the corresponding module page in NextLife without a separate manual entry. Preserve the module's purpose and prior analyses; if the scope also contains a proposed change to the module overview, present it as proposed until approved. Updates are versioned and traceable to their source.
+
+Authorized reviewers can see a completed but unapproved revision clearly marked “Ready for review”; the approved view continues to show the last approved revision until the independent decision is recorded. Do not embed raw private evidence or expose a private document via portal caching/search. A refresh does not merge, approve, start development or release anything.
+
+Acceptance: completing an authorized synthetic analysis updates the correct module once; a repeated or older event does not duplicate or roll back the approved view. A failed refresh preserves the last available view, retries, and shows the sync failure to a responsible operator without leaking content.
