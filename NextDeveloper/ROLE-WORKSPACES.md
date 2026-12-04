@@ -127,3 +127,7 @@ Add a Technology / Versions view per module: declared version from pinned source
 ## Java 25 LTS is the selected target
 
 See [NextLife ecosystem's first implementation task NL-JAVA25-01](../NextLife-Framework/ANALYSIS.md#phase-1-ecosystem-priority-java-25-lts). Keep current and target versions separate in the workspace; do not mark migration complete before runtime verification.
+
+## Shared development standards and Test Specialist handoff
+
+At work start, show the human Developer and Developer AI the same exact revisions of [Software Standards](../SOFTWARE-STANDARDS.md), applicable coding conventions, module technology records and approved exceptions. Both use the same repository checks for formatting, build, tests and supported dependencies; AI is not exempt. Record the versions and exceptions with each delivered change. The next formal role after Developer is **Test Specialist**, who independently checks the exact commit against acceptance criteria and reproduces relevant tests in an isolated environment. Reproducible issues return through the Orchestrator; developer evidence is input, not approval or deployment authorization.
