@@ -109,3 +109,11 @@ Start with Orchestrator-AI and Analyst-AI as assistants to the existing roles. V
 ## Developer AI uses NextAI agents through an API
 
 Developer AI is the role-assistance experience in NextDeveloper. The actual Orchestrator-AI, Analyst-AI and later assistants are authored, tested, versioned, configured and activated in NextAI. NextDeveloper calls their authorized API, displays attributable results in the role workspace, and manages the work-package workflow and human decisions. Do not implement another agent builder, prompts runtime, provider configuration or credential store in NextDeveloper. See [the NextAI agent platform](../NextAI/ANALYSIS.md#nextai-as-the-agent-development-and-execution-platform).
+
+## Developer: implement and hand off a testable change
+
+The human Developer owns implementation and receives the approved work-package revision, reviewed architecture and NextDesign artifacts, accepted Core versions, and measurable acceptance criteria. **Java is the default for original application development** under the existing NextLife Java standard; reuse existing project build and coding conventions. Selected upstream open-source components may use other languages and are not rewritten merely to match this standard. Existing established frontend conventions and reviewed integration boundaries remain in place.
+
+Work in the correct product repository via NextCode on a scoped branch. Translate the design into working code, preserve module/data boundaries, add or update developer tests and documentation, and record any assumptions or implementation limits. If an unresolved change affects scope, design, architecture or a required approval, raise it through the Orchestrator before proceeding and feed findings into the living NextRoadmap analysis. Developer AI is optional, runs via NextAI, and can suggest or prepare reviewable code/tests within that scope; the human remains accountable.
+
+Hand off the exact commit and review link, tested acceptance criteria, reproducible local build/test results, known gaps and relevant configuration or migration notes to independent verification. NextCode manages permitted GitHub synchronization; GitHub unavailability does not stop authorized local development. Developer tests are not independent acceptance. Do not self-approve, bypass reviews, merge or deploy solely by virtue of this role.
