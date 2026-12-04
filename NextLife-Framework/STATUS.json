@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "NextLife-Framework",
+  "scope": "NextLife cross-module modernization",
+  "assessmentStatus": "not_assessed",
+  "assessedOn": null,
+  "stage": "analysis",
+  "ownerRole": "NextLife maintainers",
+  "items": [],
+  "blockers": [],
+  "nextStep": "Inventory Java and non-Java components across the entire ecosystem.",
+  "futureWork": [
+    {
+      "id": "NL-JAVA25-01",
+      "title": "Inventory all NextLife modules and migrate every Java-based module to Java 25 LTS",
+      "status": "planned",
+      "dependsOn": [],
+      "targetMilestone": "Phase 1",
+      "priority": 1
+    }
+  ]
+}
