@@ -91,3 +91,7 @@ When a formal Council decision is required by an existing gate or applicable rul
 ## NextHuman as an agent developed in NextAI
 
 NextHuman's executable instructions, tools, models, tests, runtime behavior and activation are developed and managed in NextAI. The NextHuman domain design provides the human-centered purpose, review criteria and expected outputs; NextCouncil accesses the enabled capability as an authorized API client and retains decision authority. There is no second agent configuration or execution infrastructure in the consumer. See [the NextAI agent platform](../NextAI/ANALYSIS.md#nextai-as-the-agent-development-and-execution-platform).
+
+## Human-centered AI for NextCouncil
+
+Build NextHuman as a purpose-specific agent on NextAI, not as a separate model provider or agent platform. Its purpose is to make Council review faster and easier: distill the submitted report, flag who benefits or might be excluded or harmed, point to evidence behind each finding and suggest questions for missing evidence. Members may ask follow-ups by text or voice using the same approved context. Findings distinguish evidence, inference and uncertainty; the agent cannot vote or sign. Pilot with authorized synthetic reports and compare reviewer time to locate evidence and material omissions with and without assistance. A faster review is not a success if it overlooks material concerns.
