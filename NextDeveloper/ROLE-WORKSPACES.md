@@ -87,3 +87,9 @@ Each stage exposes its current evidence, changes and open findings to authorized
 ## Open-source specialist handoff
 
 After Council review, Open-source Specialist verifies the Analyst's reuse recommendation: look first in registered NextOpenSource Core, check official upstream evidence and applicable obligations, and record exact versions, limitations and decision boundaries. Hand the reviewed evidence and constraints to the Technical Architect. Material departures return for analysis and appropriate review. See [the NextOpenSource verification workflow](../NextOpenSource/ANALYSIS.md#open-source-specialist-verify-the-approved-direction).
+
+## Default review, conditional research and Next Core setup
+
+For every project, the Open-source Specialist records two independent findings by default: (1) whether the product or specific outputs are appropriate for open-source release, including what must remain private; and (2) whether a suitable open-source component should be reused. Neither finding automatically authorizes public release. If none is selected, record the rationale and hand off without component setup.
+
+When a component is selected and the applicable authorization is in place, the specialist produces a research and development report: sources and alternatives, exact upstream version/provenance, reuse versus adaptation, license obligations, configuration and tests, known limits, and reproducible setup/upgrade/rollback steps. Register or reuse the pinned component in **Next Core** (the reusable Core in NextOpenSource), set it up in an isolated Core environment and verify that it builds or runs as applicable. Record exact artifacts and test evidence, and link the report and Core revision from NextRoadmap. Reuse the existing Core entry where suitable; keep product-specific changes in the product repository. Core setup does not by itself publish a product or deploy changes to a live institution.
