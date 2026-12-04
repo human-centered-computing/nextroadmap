@@ -31,3 +31,16 @@ Initial source/document review and candidate assessment only; no source checkout
 ## 2026-12-02 — independent Auditor stage in the factory
 
 The founder confirmed the Auditor stage after the Test and Security specialists. NextAudit independently reviews the traceable analysis, human-centered Council decision, reuse, architecture, design, implementation, tests and security evidence for the exact proposed revision. Check conformance to approved requirements, policy, attribution, reviewer independence and evidence integrity; distinguish verified facts, untested claims and unresolved findings. Record the independent conclusion and correction requests in the existing application's audit workspace. The Orchestrator returns deficiencies to the responsible stage; material revision changes invalidate affected checks and require re-review. Audit does not replace specialist tests, the Council's human-centered oversight or human release authorization; no self-approval, deployment or verified runtime integration is implied.
+
+## 2026-12-04 — independent assurance of data, ethics, participation and publication
+
+NextLog records activity; NextAudit independently checks whether the authorized process and evidence support the action. Use scoped references to exact policy/record versions, documented decisions and bounded event metadata; do not copy raw datasets, named respondents or secret ballots into audit records. NextAudit does not replace Next Ethics judgment, NextApproval decisions or NextResult outcome evaluation.
+
+| Review target | Proposed evidence |
+| --- | --- |
+| NextData protected read or export | Approved purpose, grantee, versioned policy, enforced scope, matching allowed/denied NextLog event; separate review if needed. |
+| Next Ethics decision | Qualified reviewer, conflict/recusal handling, approved fields/recipients/window, follow-up and whether source modules enforced conditions. |
+| NextVote and NextReport | Correct round and eligibility/coverage rules, report version, approved audience/time/protection level, and equivalent rules across pages, downloads and APIs. No audit access reveals individual secret answers. |
+| NextResult | Provenance and correction/withdrawal handling; confirm evidence exists without claiming that assurance alone proves human benefit. |
+
+Classify missing evidence, exception, unresolved harm and confirmed control failure separately. Refer findings to authorized owners, link remediation and verify it independently; do not silently change source records or approve your own work. Proposed synthetic tests include expired access, missing event, report-version drift and incomplete outcome evidence. Analysis only.
