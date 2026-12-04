@@ -37,3 +37,9 @@ Founder clarified that NextResult measures actual human benefit and NextReport p
 ## 2026-12-03 — transparency objective
 
 Founder confirmed transparency as a primary purpose of NextReport. [NREP-R06](ANONYMOUS-OUTCOME-PUBLICATION.md) requires balanced reporting of positive, mixed, negative and insufficient evidence, safe publication/withholding reasons, correction history and follow-up, subject to independent review and purpose/audience-specific anonymity safeguards. No unrestricted raw-data access or automatic public release.
+
+## Report catalog by source module
+
+Keep one `NextReport/<CanonicalModule>/REPORTS.md` per report-producing module. Each report entry describes its purpose, authoritative source, audience, automatic or on-demand generation, output/evidence and publication rules. Catalogs document report types, not live report data. Source modules own their records; NextReport is the common presentation and publishing hub. Existing NextReport access, privacy, anonymization and scheduling rules still apply. Modules without agreed reports do not get invented catalog entries.
+
+Initial catalogs: [NextContribution](NextContribution/REPORTS.md), [NextVote](NextVote/REPORTS.md), [NextResult](NextResult/REPORTS.md), and [NextCouncil](NextCouncil/REPORTS.md).
