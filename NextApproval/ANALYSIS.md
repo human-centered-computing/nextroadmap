@@ -88,3 +88,19 @@ The founder confirmed the final Human Approver stage after independent audit and
 | Project/consultation | A formal decision needs a separately authorized scope. NextVote consultation aggregates inform it but never grant project launch, expenditure or publication. | Authoritative business module, with NextFlow coordinating only authorized steps. |
 
 Proposed tests: deny self-approval where independence is required; hold on expired, revoked or revised decisions and unmet conditions; one protected audit link per decision without raw personal values; a valid report approval cannot open the source dataset. Analysis only; no live decision or permission.
+
+## 2026-12-04 — approval inbox and NextNotify handoff
+
+**Founder direction:** When a valid request is submitted for someone's approval, it appears immediately in that authorized approver's NextApproval inbox. NextNotify also sends a notification. The inbox is the authoritative work list; notification delivery or reading is not required to see or decide the request and never counts as a decision.
+
+| View | Proposed behavior |
+| --- | --- |
+| **Pending my approval** | Show only actionable requests for the current authenticated person or their legitimately assigned role/group; apply institution and scope. In a sequential workflow show it as actionable only when the person's step opens; in a parallel step expose it to the authorized assigned reviewers simultaneously. Separate pending and overdue; never auto-approve on a deadline. |
+| **Requests I submitted** | Show permitted status, due date if defined, pending step, decision reason or requested correction and permitted source link. Do not disclose confidential review notes or a secret vote. |
+| **Decision history** | Show authorized past decisions, conditions, timestamps, affected version and reasons. Read, dismissed or delivered notification states are not approval states. |
+
+The canonical request stores a stable ID, exact object/revision, purpose, requester, authorized approver/step, relevant evidence, status and decision history. Starting a step persists the actionable request and a reliable event together; [NextNotify](../NextNotify/ANALYSIS.md) consumes the event idempotently and sends a minimal notice with a secure deep link to that request. On opening, NextApproval rechecks current assignment and access. Retrying or missing a notice cannot duplicate the request or leave an unauthorized person able to decide. Reassignment, revocation and completion invalidate stale actions and update the inbox; retain history and notify only still-authorized recipients. Explicitly authorized reviews may approve, return for correction or reject, always against the exact scope and version.
+
+**Example:** A data-sharing request initiated in Next Ethics appears in the assigned reviewer's NextApproval list and opens the matching review context. A notice must not include identities, protected evidence or raw data. NextApproval records the binding decision when the policy requires it; NextData acts only on an effective approval. NextFlow may coordinate ordered steps but does not create authority.
+
+**Proposed acceptance:** after a successful request creation an authorized reviewer can see it without receiving a notice; a NextNotify outage queues a retry without losing the request; duplicate events generate one notice per recipient and event; a notice copied to an unauthorized person cannot open or approve the request; stale/expired/reassigned links cannot authorize a decision. Analysis only: no active approval, notification or permission change.
