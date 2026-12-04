@@ -22,3 +22,8 @@ Scope: [Harran's committed source selections](https://github.com/human-centered-
 | NextHuman | 21 in NextCode copy | [NextCode snapshot POM](https://github.com/human-centered-computing/nextcode/blob/225a5f4b7d583eed268b1c835321629b33076485/NextHuman/pom.xml) | Reconcile source ownership and isolated runtime evidence before upgrading; selected standalone GitHub ref did not resolve in this check |
 
 NextRole, NextSupport and NextLife's own source at the sampled Harran pins had no separate Java source/build manifest. NextDesign is Angular; NextCode's Forgejo service is distinct from Java product snapshots it hosts; NextLedger's sampled source did not expose a Java build. No Java build was identified on the inspected default branches of the other sampled documentation/planning modules; this is not evidence about unpublished work, additional branches or external service runtimes. Confirm outstanding modules, installed Docker image provenance and local-only changes before declaring the inventory complete.
+
+
+## Local implementation candidates — 2026-12-04
+
+The source inventory above is historical institutional evidence. Later user authorization produced the [local upgrade candidates and tests](TECHNOLOGY-UPGRADE-PLAN.md), including Java 25 runtime smoke for eight products and Angular 22 frontend checks. The current institutional locks were not repointed. Do not replace historical Java 21 observations with candidate versions or infer installed provenance. See [machine-readable candidate references](UPGRADE-CANDIDATES.json).

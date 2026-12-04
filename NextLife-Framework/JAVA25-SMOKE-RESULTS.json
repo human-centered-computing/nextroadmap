@@ -1,0 +1,50 @@
+[
+  {
+    "module": "nextvoice",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": "18.7"
+  },
+  {
+    "module": "nextorg",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": "18.7"
+  },
+  {
+    "module": "nextproject",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": "18.7"
+  },
+  {
+    "module": "nextresult",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": "18.7"
+  },
+  {
+    "module": "nextai",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": null
+  },
+  {
+    "module": "nextdeveloper",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": "18.7"
+  },
+  {
+    "module": "nextcontribution",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": "18.7"
+  },
+  {
+    "module": "nextlog",
+    "health": "UP",
+    "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "database": "18.7"
+  }
+]

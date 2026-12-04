@@ -151,3 +151,8 @@ AI-assisted translation; human language review pending.
 Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap analizini oku; karar, kapsam, varsayım veya analiz değiştiğinde aynı modül kaydını güncelle. Kararın nedenini ve yetki kaynağını, sabit kod/yapılandırma sürümlerini, ilgili testleri, gerçek sonucu ve kalan işleri ilişkilendir. Koddan öğrenilenlerle analiz ve sonraki kod iyileştirmelerini geliştir; geriye dönük kaydı önceden verilmiş onay gibi gösterme. Planlanan, uygulanmış, yerelde test edilmiş, bağımsız kabul edilmiş, birleştirilmiş ve yayımlanmış durumları ayır. Parola, belirteç, gerçek kullanıcı ataması ve özel çalışma raporu bu depoya girmez. Bu süreç otomatik yetki, main birleştirmesi ya da üretim yayını anlamına gelmez.
 
 [NextRole analiz/geliştirme kanıtı örneği](NextRole/DELIVERY-EVIDENCE.md) · [Kanonik çalışma kuralı](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01).
+
+
+## Teknoloji güncelleme yol haritası ve yerel doğrulama adayları
+
+[2026-12-04 — Java 25 LTS, Angular 22 and remaining migration work](NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md) · [Exact candidate revisions](NextLife-Framework/UPGRADE-CANDIDATES.json). Local author-run checks are separated from independent acceptance, merged source and deployed versions.

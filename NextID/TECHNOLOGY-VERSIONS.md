@@ -18,3 +18,8 @@ Track significant open-source components here using pinned project evidence, off
 | Component | Pinned or observed version | Latest verified upstream | License | Source or Core registration | Upgrade assessment |
 | --- | --- | --- | --- | --- | --- |
 | Keycloak | 26.8.2 | [26.8.2](https://www.keycloak.org/downloads) | Apache-2.0 | [NextID-Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextID-Core) | Verify the pinned Core and listener on Java 25; do not update blindly |
+
+
+## Outstanding migration boundary — 2026-12-04
+
+See the [explicit exception and exit criteria](../NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md#explicit-outstanding-exceptions). No source upgrade or runtime verification is claimed for this module in the local Java 25 batch.
