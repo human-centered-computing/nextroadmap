@@ -143,3 +143,7 @@ The **Delivery Orchestrator** starts the NextDeveloper software workflow, not th
 4. **Return status:** send what is pending, blocked, accepted or delivered with exact references to NextProject; request a project-side decision for material scope, resources or plan changes. On retries use a stable handoff key to prevent duplicate execution and preserve history.
 
 Proposed acceptance: a non-software project never invokes the factory; a mixed project invokes it once for the selected software work package; stale scope prevents advancement; replay creates no duplicate; a specialist cannot bypass authorized review or edit the parent project. NextFlow is optional coordination infrastructure, not a new source of business authority. Analysis only.
+
+### Delivery Orchestrator uses NextCode for local and remote Git
+
+The Delivery Orchestrator coordinates [NextCode](../NextCode/ANALYSIS.md) to save a versioned candidate in local institutional Git, then synchronize that exact authorized commit to the configured GitHub branch. Keep code storage and remote reconciliation in NextCode, not in NextProject. Return local/remote commit and PR references, or an explicit synchronization-pending/conflict status, to the parent software work package. Bind each permitted action to scope and revision; a push does not approve merge or deploy. Continue eligible local work during a GitHub outage without falsely reporting remote publication. Analysis only.
