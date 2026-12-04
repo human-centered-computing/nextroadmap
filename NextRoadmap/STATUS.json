@@ -32,5 +32,26 @@
     }
   ],
   "blockers": [],
-  "nextStep": "Review this format, then verify a collector against the existing catalog using fixture files."
+  "nextStep": "Review this format, then verify a collector against the existing catalog using fixture files.",
+  "futureWork": [
+    {
+      "id": "catalog-wide-status",
+      "title": "Expand reviewed status records to the whole module catalog",
+      "status": "planned",
+      "dependsOn": [
+        "collector",
+        "overview"
+      ],
+      "targetMilestone": null
+    },
+    {
+      "id": "progress-history",
+      "title": "Add progress history across assessed baseline revisions",
+      "status": "proposed",
+      "dependsOn": [
+        "overview"
+      ],
+      "targetMilestone": null
+    }
+  ]
 }
