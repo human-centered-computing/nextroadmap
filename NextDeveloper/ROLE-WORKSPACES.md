@@ -143,3 +143,7 @@ The Security Specialist takes the exact independently tested candidate after Tes
 ## Auditor handoff to DevOps
 
 After the Security Specialist, the Auditor in NextAudit independently verifies the evidence, approvals and policy conformance for the exact tested candidate. Combine automated consistency checks with human judgment; do not confuse logs with an audit result. The Orchestrator routes deficiencies to the responsible role. A sufficient result hands off to **DevOps (NextDevOps)** for release preparation, not automatic deployment. See [the release evidence audit](../NextAudit/ANALYSIS.md#release-workflow-auditor-verify-the-evidence-and-decisions).
+
+## DevOps handoff to Human Approver
+
+After a sufficient NextAudit result, DevOps prepares the exact Docker image digest, NextConfig revision, target, independent evidence, and rollback/verification plan. Submit that bundle to the **Human Approver in NextApproval**, the next formal role. The Orchestrator dispatches to NextDevOps only after approval of the exact bundle. See [release preparation versus execution](../NextDevOps/ANALYSIS.md#devops-release-preparation-versus-execution).
