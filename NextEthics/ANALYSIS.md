@@ -48,3 +48,9 @@ The **Next Ethics** menu is where designated people review and act on personal-d
 ### Founder decision: approvals cannot be delegated
 
 Every Next Ethics approval must be performed by the directly authorized, assigned human acting in their own capacity. The [NextApproval delegation workspace](../NextApproval/ANALYSIS.md) must exclude this application from approval delegation, regardless of case type or whether personal data is involved. If the assignee is unavailable, hold for them or use only an independently authorized direct reassignment if the institution's policy permits it. Record the actual decision-maker and never disclose protected evidence to a delegate. Analysis only.
+
+### Default rule profiles for NextVote
+
+Next Ethics is the controlled source from which NextVote loads the approved default rule set for each institution and event type. Define the profile's policy owner and authority, version, effective date, default values, mandatory fields, allowed override ranges, reasons, and any separately required review or approval. Include the applicable objection period/routing, response/privacy, eligibility, attachment and publication settings. Reference authoritative institutional requirements (for example formally adopted election or meeting rules); the workspace does not independently legislate or override them.
+
+Organizers may adjust policy-declared editable fields in NextVote; mandatory protections stay locked. NextVote validates and freezes the resolved profile when opening the event. Preserve approval/change history and do not apply later defaults retroactively. Exceptions or profile amendments require the designated review; all Next Ethics approvals remain non-delegable. Before real use, test two different eligible rule profiles, a permitted change, a rejected override, a missing profile, and an already-open event unaffected by a new profile version. Analysis only; no rule profile or real policy was activated.
