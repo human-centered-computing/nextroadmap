@@ -40,6 +40,7 @@ The [Analyst role](https://github.com/human-centered-computing/nextdeveloper/blo
 | NextSupport | [common evaluation of existing software; see NSUP-A01](NextSupport/ANALYSIS.md) |
 | Human-Centered Review Council | [Independent governance and human-benefit oversight (planned)](Human-Centered-Review-Council/README.md) |
 | NextCouncil | [Digital review and decision workflow (proposed)](NextCouncil/README.md) |
+| NextEthics | [Ethics case and review analysis (proposed)](NextEthics/ANALYSIS.md) |
 
 ## Planning workflow
 
