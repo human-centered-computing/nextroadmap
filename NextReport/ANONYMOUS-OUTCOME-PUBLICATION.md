@@ -149,3 +149,15 @@ These modes govern distribution of an approved report snapshot; they are separat
 | **Restricted by condition or grant** | People satisfying an approved condition, or specific authorized NextID individuals or groups. A valid scope may name one person only. | Verify the approved rule, institution, report version and explicit grants at access time. Conditions may reuse the approved NextVote-style rule builder, but survey eligibility does not automatically grant access to its report. If condition-based and explicit grants are combined, clearly record whether either or both are required. |
 
 No distribution is enabled by default. Restrict listing, search, previews, API and downloads using the same audience rule as the report page; a link alone never bypasses it. Reevaluate revocable grants and live group membership according to the published policy, fail closed on missing verification and audit changes without exposing responses. Audience access does not entitle readers to identities or raw source data; retain the existing content minimization, review and publication controls. No access was granted and no report was published by this analysis.
+
+### Founder clarification: publication timing and visibility window
+
+Publication timing is independent of the three audience modes. A person must satisfy the approved audience rule **and** the report version must be published and within its visibility window.
+
+| Timing option | Proposed behavior |
+| --- | --- |
+| **After the linked survey closes** | Wait for actual NextVote closure and finalized aggregates for the exact round. Publish the approved snapshot once ready; if approval is still pending, do not make it visible at closure. |
+| **At a chosen date and time** | Use the chosen timestamp as the earliest publication point, subject to approval and data readiness. A final survey report cannot publish before its underlying round is closed. |
+| **For a chosen date range** | Set an inclusive start and exclusive end in the institution's named time zone. The approved version can be seen only inside the window; remove reader-facing page, search and download access at the end while retaining protected history. An already-downloaded copy cannot be recalled. |
+
+The scheduler should record intended and actual timestamps, approved audience and exact snapshot version. If approval or source readiness misses a start, show the delay; if the window ends first, do not publish automatically outside it. Withdrawal overrides any schedule. Check authorization and timing on every protected serving path, including cached snapshots and downloads; prevent duplicate releases from repeated close events. These rules are analysis only; no schedule or report was created.
