@@ -17,3 +17,5 @@ Status: private [NextArticle repository](https://github.com/human-centered-compu
 4. Export a reviewable manuscript for the authors; do not submit or publish automatically. Do not imply causality if the evidence is design, feasibility or observation only.
 
 Pilot one proposed NextVoice → NextVote → NextResult institutional case, or use a synthetic example until an actual study is authorized. Acceptance: a second reviewer can trace material claims to exact approved evidence, spot unresolved issues, and inspect/export only permitted material while the original analysis remains editable. See [research-to-paper workflow](../NextRoadmap/RESEARCH-TO-PAPER.md).
+
+See the [product and pilot analysis](PRODUCT-ANALYSIS.md) for MVP scope, responsibility, permissions, evidence model and acceptance criteria.
