@@ -99,3 +99,7 @@ Build NextHuman as a purpose-specific agent on NextAI, not as a separate model p
 ## Council first, reusable across NextLife
 
 NextHuman's first use case is to make NextCouncil review faster and easier while preserving oversight quality. Council is the first client, not a deployment or runtime dependency of NextHuman. Other authorized NextLife workflows can use the same NextAI-managed agent for human-centered assessment: for example, NextDeveloper can examine a design for accessibility and potential exclusion; NextProject can examine a proposed intervention for intended benefit and foreseeable harm. Each consumer provides its own scoped context, receives attributable findings, and retains its human decision authority. Do not carry Council-only data, prompts containing private cases, or decision permissions across clients. Assess success by reduced review effort and evidence-finding time without increasing missed material issues.
+
+## Institutional human benefit reporting
+
+See the [NextHuman report catalog](../NextReport/NextHuman/REPORTS.md). NextHuman prepares a human-reviewed narrative about measured outcomes for people, using verified NextResult evidence; approved reports appear in the institution's NextHuman section through NextReport. Distinguish a contribution count from actual impact.
