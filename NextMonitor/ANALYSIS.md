@@ -89,3 +89,7 @@ Measure a basic health/readiness check and, where justified, a synthetic user jo
 ## Preliminary analysis report
 
 See the [NextMonitor preliminary analysis report](PRELIMINARY-ANALYSIS.md) for initial scope, role separation and validation priorities.
+
+## 2026-12-04 — Configurable critical alert routing and delivery evidence
+
+See the [design decision and proposed acceptance checks](../NextLife-Framework/ANALYSIS-GAPS.md#1-nextmonitor--nextnotify). This update does not authorize implementation or deployment.

@@ -27,3 +27,7 @@ Synthetic hold prevents deletion; authorized retention and restoration tested; m
 
 ## Result and next step
 Initial source/document review and candidate assessment only; no source checkout/build/runtime/license opinion, migration, procurement or deployment is claimed. Maintain this file alongside the project roadmap and record later decisions, evidence and authorization separately.
+
+## 2026-12-04 — First proposed records-archive scenario
+
+See the [design decision and proposed acceptance checks](../NextLife-Framework/ANALYSIS-GAPS.md#3-first-useful-slice-for-the-preliminary-modules). This update does not authorize implementation or deployment.

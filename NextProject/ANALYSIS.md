@@ -240,3 +240,7 @@ A project role view shows authorized current and former assignees and a “View 
 ## Project contributions link
 
 On project detail, offer a **Project contributions** link to the matching NextContribution view. That view handles project records, current viewer permissions and authorized contributor/institution labels; NextProject owns the project and does not duplicate contributions. Support software, nonsoftware and mixed projects. Relevant published institutional summaries remain owned by NextReport.
+
+## 2026-12-04 — Candidate ownership and budget amendments
+
+See the [design decision and proposed acceptance checks](../NextLife-Framework/ANALYSIS-GAPS.md#2-nextproject--candidate-decision-and-budget-changes). This update does not authorize implementation or deployment.
