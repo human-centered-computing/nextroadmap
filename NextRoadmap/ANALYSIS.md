@@ -70,3 +70,7 @@ The Analyst may propose a scoped status update in the same review path as an ana
 ### Future work on module detail pages
 
 Each `STATUS.json` also has a `futureWork` list for work beyond the currently assessed scope. Record a stable ID, title, status (`proposed`, `planned` or `deferred`), dependencies and an optional target milestone; do not invent dates or present proposals as committed work. The module detail page displays “Future work” separately from incomplete current-scope items and the next immediate action. The same authorized file drives both views. Future work is excluded from the current percentage. When an item is accepted into a new or revised baseline, retain its ID and revision history, move it into the scored items exactly once, and review the baseline before showing the new score. Older status files without this list display no future work without changing their score.
+
+## Living module analysis revisions
+
+Use one canonical analysis per project/module scope and preserve distinct revisions for Research and Preliminary Analysis, human-centered and ethics review, development, go-live and post-launch evaluation. Show the current stage and separate approved checkpoint from later draft evidence. An approved milestone does not close the record. A mature, reviewed synthesis may support an academic article, subject to separate review and appropriate evidence and privacy safeguards. See [the Analyst milestone contract](../NextDeveloper/ANALYST-INTEGRATION.md#living-analysis-and-research-milestones).
