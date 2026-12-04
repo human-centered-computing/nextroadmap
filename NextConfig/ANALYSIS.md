@@ -74,3 +74,16 @@ The requesting human explicitly authorized all agreed module/permission definiti
 ## 2026-12-02 — portable environment overlays
 
 [NLF-A04](../NextLife-Framework/DOCKER-FIRST-INFRASTRUCTURE.md) requires shared product images with private institution/environment overlays for module/profile selection, pinned image/model references, resource caps, provider endpoint, authorized GPU/CPU modes, network/secret references and approved version. Preserve current desired-state and tenant isolation rules, canonical URLs and existing credentials/volumes. No live configuration changed.
+
+## 2026-12-04 — onboarding a new institution in either deployment model
+
+Apply the [NextLife portal decision](../NextLife-Framework/PORTAL-AND-NAVIGATION.md) with one versioned institution profile, not a new product fork. **NextConfig** records the institution and verified portal domain, its authorized NextID issuer/realm, enabled modules, per-module deployment references and fixed versions, institution-specific settings and approval status. Keep runtime secrets and personal data outside the configuration repository. Shared and dedicated refer to placement; institution-level authorization continues to apply in both.
+
+| Path | What NextConfig records before onboarding |
+| --- | --- |
+| **Dedicated installation** | The selected modules, institution-specific environments/endpoints, approved identity and secure runtime secret references, persistent-state boundaries and operational owner. Use the same approved product versions rather than copying a running instance or its records. |
+| **Shared installation** | The chosen existing module instances, each module's verified tenant-support status, the incoming institution's distinct data/identity scope, catalog and settings. Do not onboard a second institution into a shared instance of a module until that module's isolation and lifecycle are actually verified. |
+
+**Onboarding review:** institution and responsible owner → choose placement and enabled modules → check dependencies, pinned releases and identity/configuration scope → validate with synthetic identities and review credentials-free diffs → obtain separate rollout approval → run a scoped access and rollback check. Configuration approval is not a user-role grant. Keep observed runtime version separate from desired config, and do not treat a domain folder as a repository access boundary.
+
+Acceptance: an authorized institution A uses the relevant NextID and opens only A's portal and modules; institution B can use the same product code in either a dedicated or a verified shared deployment without accessing A's data or settings. An unsupported shared module must stay disabled or use a dedicated instance. No new institution was added by this note.
