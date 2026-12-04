@@ -43,3 +43,7 @@ Founder confirmed transparency as a primary purpose of NextReport. [NREP-R06](AN
 Keep one `NextReport/<CanonicalModule>/REPORTS.md` per report-producing module. Each report entry describes its purpose, authoritative source, audience, automatic or on-demand generation, output/evidence and publication rules. Catalogs document report types, not live report data. Source modules own their records; NextReport is the common presentation and publishing hub. Existing NextReport access, privacy, anonymization and scheduling rules still apply. Modules without agreed reports do not get invented catalog entries.
 
 Initial catalogs: [NextContribution](NextContribution/REPORTS.md), [NextVote](NextVote/REPORTS.md), [NextResult](NextResult/REPORTS.md), and [NextCouncil](NextCouncil/REPORTS.md).
+
+## NextHuman reports
+
+See [NextHuman report types](NextHuman/REPORTS.md), including the institutional human benefit report. NextReport manages approved publication; the institution's NextHuman area presents that report.
