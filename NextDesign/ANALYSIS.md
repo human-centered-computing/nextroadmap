@@ -87,3 +87,36 @@ Use the same localized **Contributions** link in the shared footer for a module.
 ## 2026-12-04 — NextStorage file workspace
 
 Build the Next Life Files view in Next Design over the NextStorage API. MVP: permitted file list, upload, preview and download, with per-file status such as uploading, quarantined, ready or failed. Validate access on the server for each action. Do not embed the SeaweedFS administrator console or disclose storage credentials. Keep aggregate capacity, backup/restore and service health in NextMonitor. This is design only.
+
+
+## 2026-12-04 — Public NextLife landing UX review
+
+**Source reviewed:** live https://nextlife.harran.edu.tr/ browser content and `nextdesign/platform/src/features/landing/*` at main revision `67965e95`.  
+**Implementation PR:** [NextDesign #18](https://github.com/human-centered-computing/nextdesign/pull/18).  
+**Status:** UI implementation submitted for CI and human design review; live deployment must be verified separately. This is not evidence of improved real-world outcomes.
+
+### User problem and evidence
+
+- The public home page combines vision, workspace narrative, impact process, a 28-module documentary catalog, detailed platform/service features, developer guidance and security policy on one long scrolling surface.
+- First-time visitors lack a concise choose-your-path entry point, and the documentary catalog cannot be searched or grouped.
+- The login CTA appears secondary to exploration even though authenticated applications are the common destination for returning users.
+- Module documentation links point to a private framework repo; the existing access notice and design-stage disclaimers are essential, not optional.
+- The source has Turkish, English and Arabic landing copy and a German-to-English fallback; Arabic must retain RTL support.
+
+### Selected design and traceability
+
+1. Prioritize NextID sign-in in the first-fold actions while preserving the discoverable, public explanatory path.
+2. Insert three task-oriented entry cards linking to existing sections: feedback/participation, platform services and developer workspace. Do not invent public services or imply that a proposed module is deployed.
+3. Keep all 28 canonical framework module links intact; add text search, five category filters, a result count and an explicit empty state. Filtering only affects presentation, not access permissions or module configuration.
+4. Improve visual hierarchy, responsive cards, hover/focus states and reduced-motion behavior without changing backend APIs or authentication.
+5. Localize new interface copy in TR/EN/AR. The pre-existing German fallback is a known future translation task, not completion of full German localization.
+
+### Acceptance and risks
+
+- Landing remains public; login continues to NextID /home, and authenticated users go directly to their application.
+- Existing framework disclaimer, access note, human-approval caveat, contributor attribution and all 28 documentation URLs remain visible and functionally unchanged.
+- Search for NextID returns one match; identity filter returns four; restoring all filters shows 28. The input is keyboard accessible; buttons expose pressed state.
+- Test responsive widths (375, 768, 1280 px), EN/TR/AR including Arabic RTL, keyboard navigation and contrast; check no horizontal overflow.
+- Run NextDesign CI: `npm test`, native tests, production Angular build, Docker image and smoke test. Perform live deployment check before claiming production completion.
+- Remaining questions: whether module categories should be driven from authoritative NextRoadmap metadata instead of the temporary frontend grouping; whether the complete German landing page should be translated; user-research evidence for task-entry wording and conversion.
+- Maintain human review and independently measure task completion, clarity and accessibility before claiming actual human benefit.
