@@ -75,3 +75,7 @@ Deliver a versioned design package: selected flows, mockups or prototype, intera
 ## Design AI produces editable work in NextDesign
 
 The human Designer can design directly in NextDesign, ask Design AI to create a new design draft there, or iterate together on the same scoped workspace. **Design AI** is authored and run in NextAI; it uses the approved NextDesign interface to read the selected project/process and component library and write editable drafts (screen layouts, user flows and interactive prototypes where supported). NextDesign is the system of record for design artifacts, not NextAI. Keep drafts as new attributable revisions and use existing design components, localization and accessibility rules. Do not overwrite approved work or publish; the human decides what to edit and submit for review. The role and workspace remain usable without AI.
+
+## NextDesign owns designs; NextCode versions their files
+
+NextDesign and Design AI use the authorized NextDesign repository in NextCode for version-controlled layouts, prototypes and related design files. NextDesign owns the workspace, lifecycle and approvals, and accesses versioned artifacts through scoped NextCode APIs. Design AI accesses files only through authorized tools. NextDesign does not call GitHub directly; NextCode handles the GitHub mirror and pending synchronization. This design applies to versioned artifacts rather than all live NextDesign records.
