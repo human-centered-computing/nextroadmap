@@ -8,11 +8,11 @@
   "ownerRole": "NextDeveloper maintainer",
   "items": [],
   "blockers": [],
-  "nextStep": "Inventory Java targets and prepare the NextDeveloper Java 25 LTS pilot.",
+  "nextStep": "Record NextDeveloper's baseline as part of the all-module Java 25 LTS migration.",
   "futureWork": [
     {
       "id": "ND-JAVA25-01",
-      "title": "Migrate NextDeveloper first, then existing Java applications, to Java 25 LTS",
+      "title": "Verify and migrate NextDeveloper under NextLife-wide Java 25 LTS task NL-JAVA25-01",
       "status": "planned",
       "dependsOn": [],
       "targetMilestone": "Phase 1",
