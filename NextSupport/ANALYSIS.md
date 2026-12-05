@@ -132,17 +132,16 @@ The replacement decision below supersedes this proposal; its preservation checks
 
 ## NextSupport replacement and live AI support — 2026-12-05
 
-### Decision: replace, do not port
-Build a new NextSupport in Java 25 LTS / Spring Boot and Angular 22 via NextDesign. The existing Python implementation is a behavior/data reference, not the new application's base. Retire it only after human-approved acceptance and continuity checks; retain verified backups and read-only historical access or an approved import. Do not delete data, stop the old service, or deploy as part of this task record.
+### Decision: replace the old support workflow
+Build a new NextSupport in Java 25 LTS / Spring Boot and Angular 22 via NextDesign. The primary interactive experience is online AI live support, not a staffed human chat, separate feedback form or legacy ticket queue. Retire the Python service and queue only after approved acceptance; preserve verified backups and authorized historical access. This issue does not authorize deleting data, stopping the old service now or deploying.
 
-### User experience and architecture
-- Each enabled module has a documentation entry. Opening a module's documentation offers “Yapay zekâ canlı destek” in the same context. Keep direct “Sorun bildir / Öneri gönder” and clearly label the conversation as AI. No staffed human chat is required in v1.
-- Use a dedicated NextSupport assistant in central NextAI, initially the validated local Qwen route. Reuse open-source llama.cpp tooling and Qwen3 8B open weights ([official model card](https://huggingface.co/Qwen/Qwen3-8B), Apache-2.0) rather than buying or building a separate chat engine. Keep the Angular chat interface and Java product workflow native to NextLife.
-- Start with retrieval from authorized, approved, versioned module documentation, not model retraining. Scope retrieval to the selected module and user/institution access before context reaches the model. Include document/section sources; admit missing evidence and offer a draft support ticket. Never send raw tickets or files to an external model by default.
-- Offer useful/not useful, optional correction, problem or suggestion; store scoped, minimized feedback. Never train automatically on conversations. Authorized maintainers review and redact feedback, improve documents or prompts, and run a regression evaluation before changes. Fine-tuning is a later decision with curated authorized data and a demonstrated gap.
-- Pilot with NextNotify, then expand the same pattern to other modules. Keep historical case continuity, NextID/NextRole and notification contracts in acceptance. No automatic case creation or closure.
+### User experience
+- Open “Yapay zekâya sor” from the current module’s documentation or from the NextSupport homepage. Both entry points use one centrally managed NextSupport service. Start on the NextNotify help page; keep “Kılavuzlara göz at” visible as a secondary path. Documents remain directly readable if AI is unavailable.
+- “Online” means the user needs to reach the institution’s NextSupport/NextAI service for interactive chat. It does not require a public internet connection to the model: use the approved local NextAI Qwen route for the pilot. No external provider traffic by default.
+- Search only approved, versioned documentation available to the user for the selected module; cite the document section, and explicitly admit when the evidence is insufficient. No automatic issue or ticket creation from a conversation.
+- Derive privacy-preserving summaries for authorized maintainers: recurring questions, unanswered themes, documentation gaps and possible product issues. Do not distribute raw transcripts; remove identifying details, apply institution access/retention rules and review summaries before using them. Maintainers decide whether a finding warrants a development task. Do not automatically train on conversations.
 
-### Acceptance
-An authorized user opens NextNotify documentation and receives a cited answer in AI chat; an unsupported question is identified as such; a wrong-tenant document stays unavailable; the user can submit feedback and open a case only after confirmation. Verify the new support path against synthetic cases and rehearse historical data access and rollback before considering retirement.
+### Pilot acceptance
+Test a cited NextNotify answer, a missing answer, a denied cross-institution document, and model unavailability with docs still available. Verify the same module context from both entry points, sanitized aggregate reporting, and preservation of historical support records. Use synthetic conversations for the first test and rehearse rollback before recommending retirement.
 
 [Implementation issue #4](https://github.com/human-centered-computing/nextsupport/issues/4).
