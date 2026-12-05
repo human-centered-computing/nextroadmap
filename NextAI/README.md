@@ -24,3 +24,7 @@ See [2026-12-01 architecture supplement](ANALYSIS.md) and [ND-P01](../NextDevelo
 ## 2026-12-01 — authorized local implementation
 
 [Delivered pilot, source revisions and executed evidence](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Draft-project linkage, owner closure/usefulness and NextResult transfer are active locally. NextAI remains assistance/human review with model connection explicitly deferred by the user. Earlier analysis remains historical planning; the execution record identifies remaining stages.
+
+## Institution-local privacy update — 2026-12-05
+
+[NextShield / NextAI / NextEthics](../NextShield/INSTITUTION-PRIVACY.md) · [Analysis](ANALYSIS.md)

@@ -117,3 +117,21 @@ The contributor may narrow or withdraw visibility at any time without new approv
 ### Cross-institution view and personal choice
 
 A central person view does not broaden visibility. Enforce each contributor's current Public/Internal/Hidden choice together with the source institution's policy and explicit allowance for federation, especially identified or combined histories. Public selection is a voluntary instruction to share eligible contribution information publicly; silence or institution linkage does not imply public consent. Unlinking or narrowing a preference must stop future display in the controlled central view. No public identity matching by name, inferred memberships or leakage through counts.
+
+## 2026-12-05 — NextShield institutional privacy integration
+
+NextEthics owns the proposed versioned decision on whether a purpose, recipient, data class and residual identification risk permit any external processing. It does not perform masking and its runtime is not claimed to be deployed. NextAI must enforce the decision before egress; NextShield performs institution-local masking and restoration. See the [privacy contract and evidence gates](../NextShield/INSTITUTION-PRIVACY.md).
+
+Record the purpose, affected people, data categories, minimized fields, approved recipient/model, retention/training evidence, residual contextual identification risk, exact policy revision, accountable owner, independent human reviewer and reassessment date. A successful detector, checkbox, provider subscription or technical round trip cannot substitute for an ethics decision. Raw narrative, dictionary and restoration keys do not belong in review metadata or external logs; protected evidence stays institution-local.
+
+Required policy outcomes are ALLOW_MASKED, LOCAL_ONLY, DENY or HOLD_FOR_REVIEW (proposed typed contract, not a deployed endpoint). Missing/unresolved evidence holds the action; the stricter applicable rule prevails. Masking never downgrades CONFIDENTIAL/local-only or RESTRICTED/deny. Recheck changed payload, recipient, purpose, rule or user scope. Do not call reversible pseudonymization anonymous or claim that the institution no longer processes personal data after restoration.
+
+Acceptance: an authorized synthetic masked request succeeds; an unauthorized destination, wrong institution, expired decision/session, altered reviewed payload, unavailable shield, unknown output token and forbidden cloud fallback are blocked. Independently inspect actual sent payloads for all API/CLI/Hybrid/tool paths and measure multilingual false negatives. Report the deployed pilot separately from unimplemented document/NER, dynamic-policy and production-review gates.
+
+## Recommended default — NextAI-only AI access
+
+All AI execution uses the NextAI provider/model/agent catalog and authorization service. NextShield does not introduce a separate provider registry, vendor-key input or direct browser-to-vendor call. The current copy/paste round trip is a manual inspection/test workflow; a future in-screen model picker must invoke the governed NextAI contract.
+
+For every institution-external destination, masking is automatic and mandatory at the NextAI gateway, with no per-user disable switch. API, subscription CLI, agent/tool, retry and Hybrid routes use the same boundary. The operator may disable external routing entirely; they cannot treat an unavailable filter as permission to send raw content. Internal models may use policy-selected masking, with a safe default and explicit data-classification rules; no caller can relabel protected data to bypass a boundary. Human review is risk-based and additional to automatic masking, not a replacement. High-risk or unresolved content remains LOCAL_ONLY or HOLD_FOR_REVIEW. This is the recommended default requested for design discussion; sensitive production egress and the dynamic policy engine are not newly enabled by this note.
+
+Local implementation evidence: [NextConfig integration record](https://github.com/human-centered-computing/nextconfig/blob/main/docs/NEXTSHIELD-INTEGRATION.md).

@@ -16,3 +16,7 @@ Lokal/hybrid zurückgestellt: geeignete lokale Modelle und menschliche Offline-A
 
 ## Gemeinsame Infrastruktur und Analystendialog
 Siehe [Architekturergänzung vom 01.12.2026 (Englisch)](ANALYSIS.md): NextAI stellt wiederverwendbare Text-, Sprach- und lokale Inferenzdienste für unabhängige Docker-Module bereit. Der Analyst in NextDeveloper führt schriftliche und gesprochene Anforderungsgespräche mit versionierter Analyse.
+
+## Institutionsinterner Datenschutz — 2026-12-05
+
+[NextShield / NextAI / NextEthics](../NextShield/INSTITUTION-PRIVACY.de.md) · [Analysis](ANALYSIS.md)

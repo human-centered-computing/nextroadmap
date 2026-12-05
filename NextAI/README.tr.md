@@ -23,3 +23,7 @@ Bkz. [01.12.2026 mimari eki](ANALYSIS.tr.md) ve [ND-P01](../NextDeveloper/FACTOR
 ## 01.12.2026 — yetkilendirilmiş yerel uygulama
 
 [Uygulanan alt kapsam, kaynaklar ve gerçek testler](../NextVoice/LIFECYCLE-IMPLEMENTATION.md). Proje adayı bağlantısı, kullanıcı kapatma/fayda beyanı ve NextResult aktarımı yerel pilot olarak çalışıyor. NextAI yalnız öneri/insan onayı modunda; model bağlantısı kullanıcının kararıyla sonra yapılacak. Önceki analiz kayıtları tarihsel planları korur; ileri aşamalar uygulama kanıtında açıkça ayrılmıştır.
+
+## Kurum içi gizlilik güncellemesi — 2026-12-05
+
+[NextShield / NextAI / NextEthics](../NextShield/INSTITUTION-PRIVACY.tr.md) · [Analysis](ANALYSIS.md)
