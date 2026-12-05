@@ -17,6 +17,20 @@ Verified Java **21** in the selected Harran source: [NextID](NextID/TECHNOLOGY-V
 
 See the [per-module Technology Versions index](TECHNOLOGY-VERSIONS.md).
 
+## First-party backend convergence — 2026-12-05
+
+**Default:** Use Java 25 LTS for new general-purpose first-party backend services. Standardize existing backends incrementally where the maintenance benefit justifies the migration. This is not a mandate to rewrite working services. Angular, shell and Python build/test/CLI tools, and upstream components retain their appropriate runtimes. Existing first-party Node.js services such as NextNotify, NextStorage and NextVote are separate review cases, not part of this Python migration proposal.
+
+| Service | Evidence and status | Decision / exit criteria |
+| --- | --- | --- |
+| NextSupport | The existing Python API was moved into its own repository; the local installed record reports Python 3.15.2. The original language rationale was not found. [Pinned code](https://github.com/human-centered-computing/nextsupport/blob/733b1660d773fb8a5835ad20004a58245db7433d/service/server.py) | **First Java migration candidate, not an implementation approval.** Demonstrate matching ticket creation, access and list behavior, NextID authorization, and notification handoff without duplicates. Verify compatibility against a restored copy of PostgreSQL, and rehearse rollback. |
+| NextRole | The existing Python service was carried over from NextLife; the local installed record reports Python 3.15.2. The original language rationale was not found. [Pinned code](https://github.com/human-centered-computing/nextrole/blob/10ceb9ff5f96d5ea06516fc8b3018c40eb14613a/service/server.py) | Retain the current service until both versions give identical decisions for permissions, denial, scope, role removal and cross-institution access. Rehearse cutover and rollback without altering existing users or grants. |
+| NextShield | FastAPI/Uvicorn text privacy pilot, based on the Python 3.12 image line; exact running patch was not rechecked. [Pinned Dockerfile](https://github.com/human-centered-computing/nextshield/blob/00ba86a7336750f0c09ce98d7a97177dc43e042b/Dockerfile) | Keep as a documented pilot exception. Prioritize detection accuracy, owner isolation and outbound human-review controls. Reconsider Java only after behavior is measurable and a migration demonstrably preserves it. Changing language does not improve detection on its own. |
+
+The [official Python release list](https://www.python.org/downloads/source/) reported 3.15.2 on the review date; that observation does not change a supported or tested image pin. [Local installation evidence](NextLife-Framework/SYNCHRONIZATION-2026-12-04.md) and [NextShield pilot evidence](https://github.com/human-centered-computing/nextconfig/blob/main/docs/NEXTSHIELD-INTEGRATION.md) are separate from the selected targets.
+
+Start any approved migration with Orchestrator → Analyst. The designated module owner records cost, benefit, supported versions and scope before code changes. Verify equivalent behavior through the same NextLife entry point on isolated Docker, preserve and verify backups, and require independent human approval before rollout. No runtime change is recorded here.
+
 ## Applying and maintaining these standards
 
 - Track **used**, **selected target**, and **latest upstream** separately in NextDeveloper. Recheck the upstream source when planning a change. Do not let a new release silently change a default.
