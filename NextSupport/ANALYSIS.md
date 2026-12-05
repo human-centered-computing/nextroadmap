@@ -1,5 +1,7 @@
 # NextSupport — human-centered software evaluation and continuous improvement
 
+> **Current direction (2026-12-05):** See the [online AI support replacement analysis](ONLINE-AI-SUPPORT-ANALYSIS.md). The earlier ticket and evaluation sections below describe the predecessor and must not be read as new-product scope.
+
 - Analysis ID: NSUP-A01, revision 2026-12-03; Proposed — analysis only.
 - Product and route: [NextSupport](https://github.com/human-centered-computing/nextsupport), [Harran module](https://nextlife.harran.edu.tr/nextsupport).
 - Decision source: founder requested a system-wide analysis and NextRoadmap update after clarifying NextNotify evaluations belong in NextSupport. AI-assisted analyst proposal; accountable product owner and independent reviewer to be assigned. No development, release, real-person data collection or publication authorized by this record.
