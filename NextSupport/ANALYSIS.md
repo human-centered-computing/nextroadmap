@@ -1,5 +1,7 @@
 # NextSupport — human-centered software evaluation and continuous improvement
 
+> **Güncel yön / Current direction (2026-12-05):** Update the existing NextSupport module with Java 25 LTS and Angular. Online AI chat is the primary interactive support channel; approved documentation remains readable. See the [current implementation checkpoint](#2026-12-05--java-online-support-implementation-checkpoint). Earlier ticket and evaluation sections below describe the predecessor or superseded proposals, not the new UI scope.
+
 - Analysis ID: NSUP-A01, revision 2026-12-03; Proposed — analysis only.
 - Product and route: [NextSupport](https://github.com/human-centered-computing/nextsupport), [Harran module](https://nextlife.harran.edu.tr/nextsupport).
 - Decision source: founder requested a system-wide analysis and NextRoadmap update after clarifying NextNotify evaluations belong in NextSupport. AI-assisted analyst proposal; accountable product owner and independent reviewer to be assigned. No development, release, real-person data collection or publication authorized by this record.
@@ -111,3 +113,11 @@ Acceptance (proposed, not executed): classify the above examples correctly; inde
 ## 2026-12-03 — institutional process help is distinct from software support
 
 [NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md) clarifies that helping a person navigate an institutional service, explain a required procedure, or route an actual institutional action is NextVoice's substantive response context; help operating NextLife software and technical assistance remains NextSupport. A digital service may raise both, e.g. inaccessible login versus delayed institutional decision; handle via distinct authorized linked records without duplicating content. Existing NextSupport and NextVoice separate evaluation objects remain unchanged.
+
+## 2026-12-05 — Java online support implementation checkpoint
+
+**Scope.** Keep the existing NextSupport product and repository. The online entry is `/nextsupport?help=new`; NextNotify passes `module=nextnotify`. The pilot uses authorized, pinned NextNotify documents; a guide remains available when chat is down. NextAI owns inference and the pilot adapter uses its local consumer route with CONFIDENTIAL classification. The linked named Next Support AI profile, broader module coverage, contextual conversation and privacy-reviewed improvement summaries remain follow-up work. Do not create tickets automatically or retain raw chats for analytics. [Implementation task #4](https://github.com/human-centered-computing/nextsupport/issues/4) · [Detailed proposal](https://github.com/human-centered-computing/nextroadmap/pull/66).
+
+**Local evidence, not deployed.** NextSupport branch `feat/nextsupport-java-ai` commit `7e2f6f7`: Java release-25 compilation and four service-level tests passed, covering authorized guide/answer, denial before inference, unsupported module, and guides surviving AI unavailability. NextDesign branch `feat/nextsupport-ai-entry` commit `156c2b6`: Angular 22 template/type compilation passed. These are local commits, not claims of GitHub publication or live verification.
+
+**Release blockers.** The full Maven package requires dependencies unavailable on the iMac. The production Angular asset build did not finish on its current Node/Sass setup. Docker socket access was denied. NextID audience/role configuration, routing only the new API prefix, actual local Qwen answers and the browser journey need an isolated integration run. The current Python service, ticket data, and live routes remain unchanged. Retire the old flow only after continuity and recovery checks and separately authorized rollout.
