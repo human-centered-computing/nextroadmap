@@ -112,7 +112,11 @@ Acceptance (proposed, not executed): classify the above examples correctly; inde
 
 [NV-A03](../NextVoice/INSTITUTIONAL-PARTICIPATION.md) clarifies that helping a person navigate an institutional service, explain a required procedure, or route an actual institutional action is NextVoice's substantive response context; help operating NextLife software and technical assistance remains NextSupport. A digital service may raise both, e.g. inaccessible login versus delayed institutional decision; handle via distinct authorized linked records without duplicating content. Existing NextSupport and NextVoice separate evaluation objects remain unchanged.
 
-## Java 25 LTS migration plan — 2026-12-05
+## Superseded parity-only proposal — retained for traceability
+
+The replacement decision below supersedes this proposal; its preservation checks remain useful.
+
+### Java 25 LTS migration plan — 2026-12-05
 
 **Status:** Planning only. No code, traffic, data, permissions, or deployment changed. [Software Standards](../SOFTWARE-STANDARDS.md) selects NextSupport as the first migration candidate, not an approved cutover. Initial parity baseline: pinned Python [API](https://github.com/human-centered-computing/nextsupport/blob/733b1660d773fb8a5835ad20004a58245db7433d/service/server.py) and [NextNotify bridge](https://github.com/human-centered-computing/nextsupport/blob/733b1660d773fb8a5835ad20004a58245db7433d/service/notify_bridge.py). Reconcile those pins against the actual active image, schema, and authorized configuration before implementation.
 
@@ -125,3 +129,20 @@ Acceptance (proposed, not executed): classify the above examples correctly; inde
 | 5. Release only after approval | Independent reviewers accept version, data and access parity, notification behavior, and restore/rollback evidence. Require an authorized maintenance window and human release approval. Monitor errors, missing records and delayed/duplicate notifications. On a gate failure, stop the candidate and switch back to the pinned Python image; retain backups and evidence. Never overwrite live post-cutover data with an older snapshot without an approved reconciliation plan. |
 
 **Outside this plan:** NextRole and NextShield migrations, new survey functionality, database-major upgrades, and live deployment. The next deliverable is a baseline and parity test matrix, not a rewrite or release.
+
+## NextSupport replacement and live AI support — 2026-12-05
+
+### Decision: replace, do not port
+Build a new NextSupport in Java 25 LTS / Spring Boot and Angular 22 via NextDesign. The existing Python implementation is a behavior/data reference, not the new application's base. Retire it only after human-approved acceptance and continuity checks; retain verified backups and read-only historical access or an approved import. Do not delete data, stop the old service, or deploy as part of this task record.
+
+### User experience and architecture
+- Each enabled module has a documentation entry. Opening a module's documentation offers “Yapay zekâ canlı destek” in the same context. Keep direct “Sorun bildir / Öneri gönder” and clearly label the conversation as AI. No staffed human chat is required in v1.
+- Use a dedicated NextSupport assistant in central NextAI, initially the validated local Qwen route. Reuse open-source llama.cpp tooling and Qwen3 8B open weights ([official model card](https://huggingface.co/Qwen/Qwen3-8B), Apache-2.0) rather than buying or building a separate chat engine. Keep the Angular chat interface and Java product workflow native to NextLife.
+- Start with retrieval from authorized, approved, versioned module documentation, not model retraining. Scope retrieval to the selected module and user/institution access before context reaches the model. Include document/section sources; admit missing evidence and offer a draft support ticket. Never send raw tickets or files to an external model by default.
+- Offer useful/not useful, optional correction, problem or suggestion; store scoped, minimized feedback. Never train automatically on conversations. Authorized maintainers review and redact feedback, improve documents or prompts, and run a regression evaluation before changes. Fine-tuning is a later decision with curated authorized data and a demonstrated gap.
+- Pilot with NextNotify, then expand the same pattern to other modules. Keep historical case continuity, NextID/NextRole and notification contracts in acceptance. No automatic case creation or closure.
+
+### Acceptance
+An authorized user opens NextNotify documentation and receives a cited answer in AI chat; an unsupported question is identified as such; a wrong-tenant document stays unavailable; the user can submit feedback and open a case only after confirmation. Verify the new support path against synthetic cases and rehearse historical data access and rollback before considering retirement.
+
+[Implementation issue #4](https://github.com/human-centered-computing/nextsupport/issues/4).
