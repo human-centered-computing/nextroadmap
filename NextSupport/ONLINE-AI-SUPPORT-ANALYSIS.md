@@ -4,7 +4,7 @@
 
 ## Decision and scope
 
-Replace the ticket-first Python product with a new Java 25 LTS/Spring Boot service and an Angular/NextDesign interface. Online AI chat is the only new interactive support channel: no staffed chat, new ticket queue, standalone feedback form, or automatic issue creation in the first version. Approved documentation remains both directly readable and the assistant's evidence. This is software help; institutional or social feedback still belongs to NextVoice. Preserve authorized access to historical support records and verified backups. Retire the predecessor only following separate operational acceptance and approval, not as part of this analysis.
+Update the existing NextSupport module in its current repository and product identity; do not create a parallel module or a separate product. Implement the updated backend in Java 25 LTS/Spring Boot and use the existing Angular/NextDesign interface stack. Expose the same centrally configured Next Support AI profile (`next-support-ai`) from each module's authorized documentation. Online AI chat is the only new interactive support channel: no staffed chat, new ticket queue, standalone feedback form, or automatic issue creation in the first version. Approved documentation remains both directly readable and the assistant's evidence. This is software help; institutional or social feedback still belongs to NextVoice. Preserve authorized access to historical support records and verified backups. Retire the predecessor only following separate operational acceptance and approval, not as part of this analysis.
 
 ## What the code does today
 
