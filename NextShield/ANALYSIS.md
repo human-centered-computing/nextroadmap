@@ -1,9 +1,9 @@
 # NextShield — architecture and security analysis
 - Decision date: 2026-12-05
-- Status: accepted module concept; standalone repository creation pending because connected GitHub interface does not expose repository-creation operation.
+- Status: standalone repository created; text MVP implemented and locally tested (8 tests); production rollout pending.
 - Upstream reference: https://github.com/human-centered-computing/pii-shield
 - Upstream live demo: https://human-centered-computing.github.io/pii-shield/
-- Source implementation staging location: NextLife Framework / NextShield and downloadable standalone source archive; do not mistake staging for an independent repo.
+- Canonical source: https://github.com/human-centered-computing/nextshield (private, AGPL-3.0). Earlier framework staging is superseded.
 
 ## Purpose
 NextShield provides human-accessible reversible PII masking and a local API boundary for NextAI. Personal identifiers are replaced by opaque per-session tokens before third-party model traffic. The original-token mapping never enters model prompts. On return, only the same authorized local session can restore original data.
@@ -33,10 +33,12 @@ API: NextAI authorizes classification and provider → NextShield mask whole out
 4. Measured validation: synthetic multilingual benchmark, missed-identifier metrics, manual correction time, leak tests and human-centred outcome reporting to NextResult/NextAudit.
 
 ## API v1 outline
-POST /api/v1/mask {text,manual_terms,session_id?,restore_key?} → {masked_text,session_id,restore_key,counts,review_required}.
-POST /api/v1/restore {text,session_id,restore_key} → {text,restored_count,unresolved_tokens}.
+POST /api/v1/encode {text,manual_terms,session_id?,restore_key?} → {masked_text,session_id,restore_key,counts,review_required}.
+POST /api/v1/decode {text,session_id,restore_key} → {text,restored_count,unresolved_tokens}.
 DELETE /api/v1/sessions/{session_id}, header X-NextShield-Session-Key.
 Bearer service authentication for trusted internal calls; NOT a finished NextID multiuser interface.
 
 ## Risks and unresolved tasks
-Standalone `nextshield` repository needs organization creation permission/tool. Frontend integration under the common NextLife shell and translations EN (default)/TR/DE/AR remain to be completed. Local-NER and document parity with pii-shield are not yet implemented. Production rollout is not approved.
+Frontend integration under the common NextLife shell and translations EN (default)/TR/DE/AR remain to be completed. Local-NER and document parity with pii-shield are not yet implemented. Production rollout is not approved.
+
+Legacy mask/restore routes remain aliases; use encode/decode in new clients. The UI calls these same endpoints and requires review acknowledgement before its copy action.
