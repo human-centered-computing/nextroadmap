@@ -140,3 +140,16 @@ AI-assisted translation; human language review pending.
 ## 2026-12-01 — analysis and code evidence
 
 [Stage-by-stage canonical working rule](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01): consult the existing analysis at each stage, record changed decisions and exact source/test evidence, distinguish implementation from independent acceptance/release, and improve analysis/code from the results. [NextRole evidence](NextRole/DELIVERY-EVIDENCE.md). No credentials or identifiable user-role records are included.
+
+## 2026-12-06 — الحرم الذكي والزراعة: ست وحدات مقترحة
+
+الحالة: التخطيط وهيكل المستودع فقط، دون ادعاء تنفيذ أو نشر أو نتائج بحث أو شراء. جامعة حران هي الطيار الأول المقترح بعد الموافقة المؤسسية والأخلاقية؛ البدء ببيانات محاكاة ثم مشاركة المزارعين طوعاً.
+
+- [NextIoT](NextIoT/README.ar.md) · [NIOT-A01](NextIoT/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-iot) · [مستودع المنتج المستقل](https://github.com/human-centered-computing/nextiot) — بنية قابلة لإعادة الاستخدام للأجهزة والبوابات والمستشعرات في الجامعة والمزرعة والبيئات الذكية.
+- [NextEnergy](NextEnergy/README.ar.md) · [NENERGY-A01](NextEnergy/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-energy) · [مستودع المنتج المستقل](https://github.com/human-centered-computing/nextenergy) — وحدة مشتركة لإدارة الطاقة والبحث في مباني الجامعة والمزارع تبدأ بمراقبة الطاقة الشمسية.
+- [NextVision](NextVision/README.ar.md) · [NVISION-A01](NextVision/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-vision) · [مستودع المنتج المستقل](https://github.com/human-centered-computing/nextvision) — بنية مستقلة وقابلة لإعادة الاستخدام لمعالجة الصور والفيديو وليست جزءاً زراعياً فقط أو نسخة من NextView.
+- [NextGeo](NextGeo/README.ar.md) · [NGEO-A01](NextGeo/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-geo) · [مستودع المنتج المستقل](https://github.com/human-centered-computing/nextgeo) — نظام معلومات جغرافي وتحليل مكاني مشترك للحرم والمزارع والمدن لاحقاً.
+- [NextWater](NextWater/README.ar.md) · [NWATER-A01](NextWater/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-water) · [مستودع المنتج المستقل](https://github.com/human-centered-computing/nextwater) — إدارة مشتركة للمياه في الجامعة والمزرعة تشمل الآبار والخزانات والري والترشيد.
+- [NextAgro](NextAgro/README.ar.md) · [NAGRO-A01](NextAgro/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-agro) · [مستودع المنتج المستقل](https://github.com/human-centered-computing/nextagro) — منصة محورها الإنسان تربط الجامعة بالمزارع بالمعرفة العلمية والأدلة المصرح بها وتحسن الإنتاج وتقيس الفائدة. جامعة حران هي الطيار الأول المقترح بعد الموافقة المؤسسية، ثم المزارعون الخارجيون.
+
+يجب تحديد المسؤول البشري والمراجع المستقل قبل التنفيذ. أعد بمساعدة الذكاء الاصطناعي؛ الأسئلة والأهداف مقترحات وليست نتائج.

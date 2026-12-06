@@ -156,3 +156,16 @@ Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap anal
 ## Teknoloji güncelleme yol haritası ve yerel doğrulama adayları
 
 [2026-12-04 — Java 25 LTS, Angular 22 and remaining migration work](NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md) · [Exact candidate revisions](NextLife-Framework/UPGRADE-CANDIDATES.json). Local author-run checks are separated from independent acceptance, merged source and deployed versions.
+
+## 06.12.2026 — Akıllı kampüs ve tarım: önerilen altı modül
+
+Durum: planlama ve depo iskeleti. Uygulama, dağıtım, araştırma sonucu veya satın alma iddia edilmez. İlk pilot Harran Üniversitesi (kurumsal ve etik izinlere bağlı); sentetik veriyle başlanacak, çiftçiler daha sonra gönüllü katılacaktır.
+
+- [NextIoT](NextIoT/README.tr.md) · [NIOT-A01](NextIoT/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-iot) · [Bağımsız ürün deposu](https://github.com/human-centered-computing/nextiot) — Üniversite, çiftlik ve gelecekteki akıllı ortamlar için yeniden kullanılabilir cihaz, ağ geçidi ve sensör altyapısı.
+- [NextEnergy](NextEnergy/README.tr.md) · [NENERGY-A01](NextEnergy/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-energy) · [Bağımsız ürün deposu](https://github.com/human-centered-computing/nextenergy) — İlk olarak fotovoltaik izlemeye başlayan, kampüs binaları ve çiftlikler için ortak enerji yönetimi ve araştırma hizmeti.
+- [NextVision](NextVision/README.tr.md) · [NVISION-A01](NextVision/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-vision) · [Bağımsız ürün deposu](https://github.com/human-centered-computing/nextvision) — Tarım alt sistemi veya NextView kopyası değil; bağımsız, yeniden kullanılabilir görüntü/video işleme altyapısı.
+- [NextGeo](NextGeo/README.tr.md) · [NGEO-A01](NextGeo/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-geo) · [Bağımsız ürün deposu](https://github.com/human-centered-computing/nextgeo) — Kampüs, çiftlik ve ileride şehir uygulamaları için ortak coğrafi bilgi ve mekânsal analiz altyapısı.
+- [NextWater](NextWater/README.tr.md) · [NWATER-A01](NextWater/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-water) · [Bağımsız ürün deposu](https://github.com/human-centered-computing/nextwater) — Üniversite ve çiftlik için kuyu, depo, sulama ve su tasarrufunu kapsayan ortak su yönetim altyapısı.
+- [NextAgro](NextAgro/README.tr.md) · [NAGRO-A01](NextAgro/ANALYSIS.md) · [NextAgora](https://github.com/human-centered-computing/nextagora/tree/main/discussions/next-agro) · [Bağımsız ürün deposu](https://github.com/human-centered-computing/nextagro) — Üniversite–çiftçi arasında bilimsel bilgi ve izinli saha kanıtıyla pratik üretim ve ölçülebilir insan faydası sağlayan platform. İlk pilot Harran Üniversitesi (kurumsal izin koşuluyla); sonra dış çiftçi kullanıcıları.
+
+Uygulama öncesi sorumlu kişi ve bağımsız inceleyici kaydedilecektir. Yapay zekâ desteğiyle hazırlandı; araştırma soruları ve kabul hedefleri öneridir, sonuç değildir.
