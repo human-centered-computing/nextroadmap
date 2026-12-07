@@ -160,3 +160,7 @@ Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap anal
 ## Yapılacak işler
 
 [Merkezi iş listesi — öncelikler, kabul kriterleri ve modül bağlantıları](NextRoadmap/WORK-LIST.md).
+
+## NextLawyer — yeni analiz önerisi (07.12.2026)
+
+[NextLawyer / İnsan Merkezli Avukatlık](NextLawyer/README.tr.md) · [İngilizce ana analiz](NextLawyer/ANALYSIS.md) · [Türkçe özet](NextLawyer/ANALYSIS.tr.md) · [NextAgora tartışma PR #26](https://github.com/human-centered-computing/nextagora/pull/26). Yeni modül önerisi yalnızca dokümantasyondur; çalışan uygulama değildir.

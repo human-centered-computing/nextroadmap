@@ -145,3 +145,7 @@ AI-assisted translation; human language review pending.
 ## Zentrale Aufgabenliste
 
 [Geplante und offene Aufgaben – Prioritäten, Abnahmekriterien und Modulverweise](NextRoadmap/WORK-LIST.md).
+
+## NextLawyer — neue Modulanalyse (07.12.2026)
+
+[NextLawyer / Menschenzentrierte Anwaltsarbeit](NextLawyer/README.de.md) · [Analyse (Englisch)](NextLawyer/ANALYSIS.md) · [Agora-PR #26](https://github.com/human-centered-computing/nextagora/pull/26). Nur Dokumentation, keine genehmigte oder implementierte Anwendung.
