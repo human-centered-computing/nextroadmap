@@ -156,3 +156,7 @@ Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap anal
 ## Teknoloji güncelleme yol haritası ve yerel doğrulama adayları
 
 [2026-12-04 — Java 25 LTS, Angular 22 and remaining migration work](NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md) · [Exact candidate revisions](NextLife-Framework/UPGRADE-CANDIDATES.json). Local author-run checks are separated from independent acceptance, merged source and deployed versions.
+
+## Yapılacak işler
+
+[Merkezi iş listesi — öncelikler, kabul kriterleri ve modül bağlantıları](NextRoadmap/WORK-LIST.md).
