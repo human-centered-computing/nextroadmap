@@ -144,3 +144,7 @@ AI-assisted translation; human language review pending.
 ## قائمة الأعمال المركزية
 
 [الأعمال المخططة والمتبقية – الأولويات ومعايير القبول وروابط الوحدات](NextRoadmap/WORK-LIST.md).
+
+## NextLawyer — تحليل وحدة مقترحة (2026-12-07)
+
+[NextLawyer / المحاماة المتمحورة حول الإنسان](NextLawyer/README.ar.md) · [التحليل بالإنجليزية](NextLawyer/ANALYSIS.md) · [مناقشة Agora رقم 26](https://github.com/human-centered-computing/nextagora/pull/26). هذا توثيق مقترح فقط، وليس تطبيقاً منفذاً أو معتمداً.

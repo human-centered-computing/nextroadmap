@@ -25,6 +25,7 @@ Priorities P0 (critical / kritik), P1 (high / yüksek), P2 (normal). The priorit
 | WL-011 | P1 | All modules | Reconcile CI, release and local/production evidence / CI, sürüm ve yerel/üretim kanıtlarını eşleştir | Evidence links and explicit gaps; no unverified release claim / Kanıt bağlantıları, açık eksikler | [Technology plan](../NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md) |
 | WL-012 | P2 | NextAgro / NextIoT / NextEnergy / NextWater / NextGeo / NextVision | Review agricultural pilot module scope and common contracts / Tarım pilotu modül kapsamı ve ortak sözleşmeleri incele | Verified project analyses, pilot scope, API/data boundaries / Doğrulanmış analizler, pilot kapsamı ve API/veri sınırları | [NextAgora research PR #15](https://github.com/human-centered-computing/nextagora/pull/15) |
 | WL-013 | P2 | NextAgora | Review remaining research PRs / Açık araştırma PR'larını değerlendir | Check current state and record decision / Güncel durumu kontrol et, kararı kaydet | [#24](https://github.com/human-centered-computing/nextagora/pull/24), [#25](https://github.com/human-centered-computing/nextagora/pull/25) |
+| WL-014 | P2 | NextLawyer | Validate human-centered legal-workflow requirements and synthetic-only pilot / İnsan merkezli avukatlık analizini ve yalnızca sentetik pilotu doğrula | Lawyer-led review, privacy/ethics threat model, source verification, acceptance criteria / Avukat incelemesi, veri koruma, kaynak doğrulama, kabul ölçütleri | [NLAW-01](../NextLawyer/ANALYSIS.md) |
 
 ## Workflow / İş süreci
 
