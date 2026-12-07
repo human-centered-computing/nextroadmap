@@ -148,3 +148,7 @@ AI-assisted translation; human language review pending.
 ## NextLawyer — تحليل وحدة مقترحة (2026-12-07)
 
 [NextLawyer / المحاماة المتمحورة حول الإنسان](NextLawyer/README.ar.md) · [التحليل بالإنجليزية](NextLawyer/ANALYSIS.md) · [مناقشة Agora رقم 26](https://github.com/human-centered-computing/nextagora/pull/26). هذا توثيق مقترح فقط، وليس تطبيقاً منفذاً أو معتمداً.
+
+## NextCity / NextHome
+
+- [NextCity — المدينة المتمحورة حول الإنسان](NextCity/README.ar.md) — [NextHome — المنزل المستدام](NextCity/NextHome/README.ar.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). تحليل خفض الطلب والإنتاج المحلي والتخزين وإعادة الاستخدام والإمداد المجتمعي للكهرباء والمياه والغذاء والاحتياجات الأساسية. تخطيط فقط، دون تفويض للتنفيذ.

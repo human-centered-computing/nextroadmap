@@ -164,3 +164,7 @@ Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap anal
 ## NextLawyer — yeni analiz önerisi (07.12.2026)
 
 [NextLawyer / İnsan Merkezli Avukatlık](NextLawyer/README.tr.md) · [İngilizce ana analiz](NextLawyer/ANALYSIS.md) · [Türkçe özet](NextLawyer/ANALYSIS.tr.md) · [NextAgora tartışma PR #26](https://github.com/human-centered-computing/nextagora/pull/26). Yeni modül önerisi yalnızca dokümantasyondur; çalışan uygulama değildir.
+
+## NextCity / NextHome
+
+- [NextCity — İnsan merkezli şehir](NextCity/README.tr.md) — [NextHome — Sürdürülebilir ev](NextCity/NextHome/README.tr.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). Elektrik, su, gıda ve diğer temel ihtiyaçlarda talep azaltma, yerel üretim, depolama, yeniden kullanım ve mahalle tedariki analizi. Yalnız planlama; uygulama yetkisi değildir.
