@@ -179,3 +179,7 @@ Current worked example: [NextRole analysis](NextRole/ANALYSIS.md) and [requireme
 ## Technology upgrade roadmap and local verification candidates
 
 [2026-12-04 — Java 25 LTS, Angular 22 and remaining migration work](NextLife-Framework/TECHNOLOGY-UPGRADE-PLAN.md) · [Exact candidate revisions](NextLife-Framework/UPGRADE-CANDIDATES.json). Local author-run checks are separated from independent acceptance, merged source and deployed versions.
+
+## Central work list
+
+[Planned and outstanding work — priorities, acceptance criteria and module links](NextRoadmap/WORK-LIST.md).
