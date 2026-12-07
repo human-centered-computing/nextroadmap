@@ -184,6 +184,10 @@ Current worked example: [NextRole analysis](NextRole/ANALYSIS.md) and [requireme
 
 [Planned and outstanding work — priorities, acceptance criteria and module links](NextRoadmap/WORK-LIST.md).
 
+## NextLawyer — newly proposed analysis (2026-12-07)
+
+[NextLawyer / Human-Centered Lawyering](NextLawyer/README.md) · [Canonical analysis](NextLawyer/ANALYSIS.md) · [Requirements](NextLawyer/REQUIREMENTS.md) · [NextAgora discussion PR #26](https://github.com/human-centered-computing/nextagora/pull/26). This is a new **documentation-only** module candidate; it was not part of the dated 2026-11-27 register and is not an authorized or running application.
+
 ## NextCity / NextHome
 
 - [NextCity — Human-centered city](NextCity/README.md) — [NextHome — Sustainable household](NextCity/NextHome/README.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). Analyze demand reduction, local generation, storage, reuse and neighborhood supply for electricity, water, food and essentials. Planning only; no implementation authorization.

@@ -146,6 +146,10 @@ AI-assisted translation; human language review pending.
 
 [Geplante und offene Aufgaben – Prioritäten, Abnahmekriterien und Modulverweise](NextRoadmap/WORK-LIST.md).
 
+## NextLawyer — neue Modulanalyse (07.12.2026)
+
+[NextLawyer / Menschenzentrierte Anwaltsarbeit](NextLawyer/README.de.md) · [Analyse (Englisch)](NextLawyer/ANALYSIS.md) · [Agora-PR #26](https://github.com/human-centered-computing/nextagora/pull/26). Nur Dokumentation, keine genehmigte oder implementierte Anwendung.
+
 ## NextCity / NextHome
 
 - [NextCity — Menschenzentrierte Stadt](NextCity/README.de.md) — [NextHome — Nachhaltiger Haushalt](NextCity/NextHome/README.de.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). Analyse zu Bedarfssenkung, lokaler Erzeugung, Speicherung, Wiederverwendung und Nachbarschaftsversorgung für Strom, Wasser, Lebensmittel und Grundbedarf. Nur Planung, keine Umsetzungsfreigabe.
