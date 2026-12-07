@@ -140,3 +140,7 @@ AI-assisted translation; human language review pending.
 ## 2026-12-01 — analysis and code evidence
 
 [Stage-by-stage canonical working rule](README.md#stage-by-stage-analysis-and-implementation-evidence-rule-2026-12-01): consult the existing analysis at each stage, record changed decisions and exact source/test evidence, distinguish implementation from independent acceptance/release, and improve analysis/code from the results. [NextRole evidence](NextRole/DELIVERY-EVIDENCE.md). No credentials or identifiable user-role records are included.
+
+## قائمة الأعمال المركزية
+
+[الأعمال المخططة والمتبقية – الأولويات ومعايير القبول وروابط الوحدات](NextRoadmap/WORK-LIST.md).
