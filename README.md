@@ -183,3 +183,7 @@ Current worked example: [NextRole analysis](NextRole/ANALYSIS.md) and [requireme
 ## Central work list
 
 [Planned and outstanding work — priorities, acceptance criteria and module links](NextRoadmap/WORK-LIST.md).
+
+## NextCity / NextHome
+
+- [NextCity — Human-centered city](NextCity/README.md) — [NextHome — Sustainable household](NextCity/NextHome/README.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). Analyze demand reduction, local generation, storage, reuse and neighborhood supply for electricity, water, food and essentials. Planning only; no implementation authorization.

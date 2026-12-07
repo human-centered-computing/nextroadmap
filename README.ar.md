@@ -144,3 +144,7 @@ AI-assisted translation; human language review pending.
 ## قائمة الأعمال المركزية
 
 [الأعمال المخططة والمتبقية – الأولويات ومعايير القبول وروابط الوحدات](NextRoadmap/WORK-LIST.md).
+
+## NextCity / NextHome
+
+- [NextCity — المدينة المتمحورة حول الإنسان](NextCity/README.ar.md) — [NextHome — المنزل المستدام](NextCity/NextHome/README.ar.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). تحليل خفض الطلب والإنتاج المحلي والتخزين وإعادة الاستخدام والإمداد المجتمعي للكهرباء والمياه والغذاء والاحتياجات الأساسية. تخطيط فقط، دون تفويض للتنفيذ.

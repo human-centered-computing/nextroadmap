@@ -145,3 +145,7 @@ AI-assisted translation; human language review pending.
 ## Zentrale Aufgabenliste
 
 [Geplante und offene Aufgaben – Prioritäten, Abnahmekriterien und Modulverweise](NextRoadmap/WORK-LIST.md).
+
+## NextCity / NextHome
+
+- [NextCity — Menschenzentrierte Stadt](NextCity/README.de.md) — [NextHome — Nachhaltiger Haushalt](NextCity/NextHome/README.de.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). Analyse zu Bedarfssenkung, lokaler Erzeugung, Speicherung, Wiederverwendung und Nachbarschaftsversorgung für Strom, Wasser, Lebensmittel und Grundbedarf. Nur Planung, keine Umsetzungsfreigabe.

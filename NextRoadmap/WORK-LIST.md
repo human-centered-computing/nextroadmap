@@ -26,6 +26,8 @@ Priorities P0 (critical / kritik), P1 (high / yüksek), P2 (normal). The priorit
 | WL-012 | P2 | NextAgro / NextIoT / NextEnergy / NextWater / NextGeo / NextVision | Review agricultural pilot module scope and common contracts / Tarım pilotu modül kapsamı ve ortak sözleşmeleri incele | Verified project analyses, pilot scope, API/data boundaries / Doğrulanmış analizler, pilot kapsamı ve API/veri sınırları | [NextAgora research PR #15](https://github.com/human-centered-computing/nextagora/pull/15) |
 | WL-013 | P2 | NextAgora | Review remaining research PRs / Açık araştırma PR'larını değerlendir | Check current state and record decision / Güncel durumu kontrol et, kararı kaydet | [#24](https://github.com/human-centered-computing/nextagora/pull/24), [#25](https://github.com/human-centered-computing/nextagora/pull/25) |
 
+| WL-015 | P2 | NextCity / NextHome | Review sustainable household and neighborhood resource balance / Sürdürülebilir ev ve mahalle kaynak dengesini incele | P0 safety/privacy gate; verified baseline, synthetic resource balances and resident-approved criteria / P0 güvenlik ve gizlilik kapısı, doğrulanmış temel ölçümler, sentetik kaynak dengeleri ve sakinlerin kabul ölçütleri | [NCITY-HOME-01](../NextCity/NextHome/ANALYSIS.md) |
+
 ## Workflow / İş süreci
 
 - Proposed / Öneri → Planned / Planlandı → Authorized / Yetkilendirildi → In progress / Devam ediyor → Verified / Doğrulandı. Blocked / Engelli and Deferred / Ertelendi are explicit alternatives.

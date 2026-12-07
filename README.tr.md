@@ -160,3 +160,7 @@ Kullanıcının sürekli çalışma talebi: Her aşamada mevcut NextRoadmap anal
 ## Yapılacak işler
 
 [Merkezi iş listesi — öncelikler, kabul kriterleri ve modül bağlantıları](NextRoadmap/WORK-LIST.md).
+
+## NextCity / NextHome
+
+- [NextCity — İnsan merkezli şehir](NextCity/README.tr.md) — [NextHome — Sürdürülebilir ev](NextCity/NextHome/README.tr.md) · [NCITY-HOME-01](NextCity/NextHome/ANALYSIS.md). Elektrik, su, gıda ve diğer temel ihtiyaçlarda talep azaltma, yerel üretim, depolama, yeniden kullanım ve mahalle tedariki analizi. Yalnız planlama; uygulama yetkisi değildir.
