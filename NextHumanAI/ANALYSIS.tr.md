@@ -67,3 +67,21 @@ Uzmanlık araştırması korunarak [NextHuman NH-P01](../NextHuman/LOCAL-AI-PILO
 ## 2026-12-01 — NC-NH-01: Kurul raporlarının hedefi
 
 Uzman değerlendirme yöntemi, NextCouncil’ı destekleyen yapay zekâ sistemi NextHuman tarafından kullanılır. Üretilen her denetim raporu ve uzman bulgusu ilgili NextCouncil vakasında tutulur ve yetkili insan kurul üyelerine sunulan tek, sürümlenmiş, kanıt bağlantılı rapora katkı sağlar. Kaynak bulgular, belirsizlik, karşı kanıtlar ve aşama geçmişi korunur; insan kurulunun kendi raporu ve kararı yapay zekâ önerilerinden ayrıdır. Yapay zekânın tek başına onayı veya uygulama yetkisi yoktur. Bkz. [NC-NH-01](../NextCouncil/ANALYSIS.md).
+
+## 09.12.2026 — Açıklanabilir Human AI yapım yol haritası
+
+Öneridir; geliştirme onayı değildir. [Next Agora tartışması](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.tr.md). NextHuman üst yapı, NextAI sağlayıcı bağlantısı, NHAI-A01 ise uzman denetim ve insan faydası yöntemi olarak kalır.
+
+1. **Amacı ve sınırları belirle.** Belge inceleme gibi düşük riskli bir akış seç. Kim etkileniyor, başlangıç durumu ne, hangi faydayı bekliyoruz, hangi zarar ve veri paylaşımı kabul edilemez? Sorumlu insanı belirle.
+2. **Dil modeline ihtiyaç duymayan açıklanabilir çekirdeği kur.** Sürümlü kurallar ve işlem durumları kullan: öneri → kanıt kontrolü → gerekiyorsa onay → uygulama → bağımsız doğrulama → etki ölçümü. Hangi kuralın ve kanıtın kararı değiştirdiğini kayda geçir. Durdurma, düzeltme ve geri alma yolları olsun.
+3. **Yetkiyi uygula, bilinçli onayı mümkün kıl.** İşlem araçlarına yalnız yürütücü erişsin. Onay, belirli işleme, hedefe, sürüme ve süreye bağlı olsun. Önemli değişiklikte yeni onay al. İnsan kısa bir gerekçe, etki, belirsizlik ve seçenekler görsün; onaylayabilsin, reddedebilsin veya erteleyebilsin. NextCouncil ve NextAudit ile bağlantılar tasarım önerisidir.
+4. **Yardımcı modelleri sonradan bağla.** NextAI üzerinden önce bir sağlayıcı ekle. Yardımcı, yetki veya onay değil, yapılandırılmış öneri üretsin. Kaynakları ve işlem sonucunu bağımsız kontrol et. Kanıt eksikse dur ya da insana ilet. Sağlayıcı kapandığında çekirdek çalışmaya devam etsin.
+5. **İnsan faydasını NextResult ile ölç.** Önce başlangıç durumunu kaydet, sonra insanların deneyimiyle birlikte neyin değiştiğini ölç. Kimin yükü arttı, kim fayda gördü, etkiyi ne kadar bu işe bağlayabiliyoruz? Bulgulara göre iyileştir, durdur veya ayrı onayla yaygınlaştır.
+
+### Açık kaynak: neyi alır, neyi kendimiz yaparız?
+
+- [Open Policy Agent](https://github.com/open-policy-agent/opa): sürümlü yetki kuralları ve karar kayıtları için ilk aday. Yetkiyi fiilen uygulama ve doğru onayı arama sorumluluğu yürütücüde kalır.
+- [OpenTelemetry](https://opentelemetry.io/docs/): olayları birbirine bağlamak için aday. İz kaydı, iddianın doğruluğunu veya insana faydayı kanıtlamaz. Hassas telemetriyi toplamamayı veya maskelemeyi planla.
+- [InterpretML EBM](https://interpret.ml/docs/ebm.html): öğrenme gereken dar ve yapılandırılmış bir görev için açıklanabilir model adayı. Kendi özellik katkılarını gösterir; başka bir dil modelini açıklamaz ve nedensellik kanıtı değildir.
+
+**Bizim geliştireceğimiz:** İnsan faydası ölçütleri, kanıt ve işlem kaydı şeması, erişilebilir onay ekranı ve itiraz/düzeltme akışı. Adayların lisansı, sürümü ve maliyeti seçilmeden önce incelenir. Sınama, geliştirme adımlarının yerine geçmez; her adımın bir sonraki aşamaya geçiş koşuludur.
