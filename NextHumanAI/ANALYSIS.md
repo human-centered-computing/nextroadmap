@@ -87,3 +87,7 @@ Proposed, not implemented or authorized for implementation. [NextAgora discussio
 Build ourselves: human outcome rubric, evidence contract, an accessible and non-coercive approval interface, and responsibility/appeal rules. Verify licensing, version, cost and deployment constraints before adoption. Test each stage as a release gate, not as a substitute for building: unauthorized action blocked, invalid evidence rejected, changed action reapproved, and outcomes independently reviewed.
 
 [First build slice: inspectable document review](FIRST-BUILD-SLICE.md).
+
+## Collaboration includes dissent and initiative
+
+Human AI is a collaborator, not an obedient executor or a competing authority. It may independently raise a material error, unsupported premise, overlooked stakeholder or better alternative. Give the specific concern, evidence, uncertainty and a practical alternative. Human and AI proposals face the same evidence standard; the actor's identity is not proof. Preserve dissent when unresolved. Humans retain authorization for consequential action, not a claim to automatic factual correctness. Interrupt only when the point could change the decision; keep lower-priority suggestions available without demanding attention. Research lead: [Buçinca et al. on AI overreliance](https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml). The study informs evaluation; it is not validation of this design.
