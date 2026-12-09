@@ -67,3 +67,21 @@ Preserve this specialist research method and apply it to the proposed independen
 ## 2026-12-01 — NC-NH-01: Council reporting destination
 
 The specialist methodology is used by NextHuman as the AI system supporting NextCouncil. Every generated review report or specialist finding is kept in the appropriate NextCouncil case and contributes to a single consolidated, revision-linked report presented to the authorized human Council. Preserve source findings, uncertainty, counterevidence and checkpoint history; the human Council's own report and decision are distinct from AI recommendations. No AI-only approval or implementation authorization. See [NC-NH-01](../NextCouncil/ANALYSIS.md).
+
+## 2026-12-09 — Build roadmap for an explainable Human AI
+
+Proposed, not implemented or authorized for implementation. [NextAgora discussion](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.tr.md). Preserve NextHuman as umbrella, NextAI as provider adapter, and NHAI-A01 as the specialist oversight and outcomes method.
+
+1. **Define purpose and boundaries.** Choose one low-risk service, such as evidence-linked document review. Identify affected people, baseline, expected benefit, prohibited harms, data boundaries and an accountable human owner. Deliver a charter and shared case schema.
+2. **Build the inspectable core without an LLM dependency.** Use a versioned policy and state machine: proposal → evidence check → approval if required → execution → independent verification → outcomes. Capture rule IDs, evidence references, uncertainties and who may act. Make decisions reproducible and provide defer, deny, correct and rollback paths. This is not a claim to expose latent model reasoning.
+3. **Add enforced authority and concise approval.** Give only the executor tool access; bind approvals to the exact action, scope, target, version and expiry. A material change requires renewed approval. Let authorized humans approve, reject, amend or defer. Record decisions via proposed NextCouncil/NextAudit boundaries, separate from model recommendations.
+4. **Connect helpers through NextAI.** Start with one provider and typed proposals; add hosted or local providers only within approved data boundaries. Helpers cannot expand permissions or verify themselves. Check sources and receipts independently; unresolved or missing evidence triggers abstention or escalation. The core remains operational when a provider is switched off.
+5. **Close the loop through NextResult.** Establish a baseline before use, review benefits and harms with affected people, distinguish observation from causal attribution, and use verified findings to improve, stop or scale the workflow.
+
+### Open-source reuse analysis
+
+- [Open Policy Agent](https://github.com/open-policy-agent/opa) is the first candidate for versioned authorization rules and decision logs. It does not enforce access by itself: the executor must enforce the decision, protect logs, and verify approval binding.
+- [OpenTelemetry](https://opentelemetry.io/docs/) is a candidate for event correlation; trace records do not certify truth, consent or benefit. Minimize and redact sensitive telemetry; use existing NextAudit contracts instead of creating a parallel audit system.
+- [InterpretML EBM](https://interpret.ml/docs/ebm.html) is a candidate when a narrowly scoped prediction actually needs learning. It can explain its own feature contributions; it cannot explain an external LLM, prove causality, or replace approval. Compare against simple rules first.
+
+Build ourselves: human outcome rubric, evidence contract, an accessible and non-coercive approval interface, and responsibility/appeal rules. Verify licensing, version, cost and deployment constraints before adoption. Test each stage as a release gate, not as a substitute for building: unauthorized action blocked, invalid evidence rejected, changed action reapproved, and outcomes independently reviewed.
