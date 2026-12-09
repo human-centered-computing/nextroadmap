@@ -85,3 +85,5 @@ Proposed, not implemented or authorized for implementation. [NextAgora discussio
 - [InterpretML EBM](https://interpret.ml/docs/ebm.html) is a candidate when a narrowly scoped prediction actually needs learning. It can explain its own feature contributions; it cannot explain an external LLM, prove causality, or replace approval. Compare against simple rules first.
 
 Build ourselves: human outcome rubric, evidence contract, an accessible and non-coercive approval interface, and responsibility/appeal rules. Verify licensing, version, cost and deployment constraints before adoption. Test each stage as a release gate, not as a substitute for building: unauthorized action blocked, invalid evidence rejected, changed action reapproved, and outcomes independently reviewed.
+
+[First build slice: inspectable document review](FIRST-BUILD-SLICE.md).
