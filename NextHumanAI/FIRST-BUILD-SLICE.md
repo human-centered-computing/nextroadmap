@@ -1,0 +1,12 @@
+# First build slice: inspectable document review
+
+**Proposed, not implemented.** Companion to [NHAI-A01](ANALYSIS.md); preserves [NextHuman’s local pilot](../NextHuman/LOCAL-AI-PILOT.md). Do not build a separate authority or infer live module integration from these plans.
+
+**First usable release:** an authorized reviewer opens a non-sensitive document case, sees a claim and its underlying source, can accept, reject or return it for correction, and can later inspect why the case reached that state. No external action, unrestricted search, private text, or autonomous publication in this slice.
+
+1. **Case and evidence record:** NextHuman owns the workflow contract and Human AI supplies the review rubric. Define a versioned record containing case ID, claimant, claim, source excerpt/locator, revision, applicable rule, uncertainty, decision, decision actor, and later outcome. Start with manual evidence and a human-editable rule table. Every state change is attributable.
+2. **Separate enforcement and accountability:** a small executor checks rule, role, scope and case revision. Start with explicit application rules; compare an OPA adapter when policy sharing actually requires it. Reuse NextApproval for explicit decisions and link the evidence record to NextAudit when these interfaces are independently verified. NextCouncil is an escalation destination, not a requirement for every review.
+3. **Attach the first helper through NextAI:** the existing pilot proposes llama.cpp as replaceable local inference; it supplies suggestions, not rules. Start with no model and then add one read-only adapter. Give it synthetic or otherwise authorized source excerpts only. Cloud providers are later candidates, not prerequisites. A provider outage must leave manual review usable.
+4. **Connect observed outcomes:** assess review time, missed document errors and interruption burden against the manual workflow; break results out by reviewer and accessibility needs where appropriate and lawful. Link observed results through NextResult. Keep completion, accuracy and benefit separate.
+
+**Defer until the first slice demonstrates a need:** independent model training, distributed orchestration, open-ended agent tooling, full telemetry deployment, and a new UI platform. OpenTelemetry is optional for cross-service correlation; it is not the primary evidence record. Consider InterpretML only for a demonstrated, bounded structured-prediction problem. Assign owners and record interface versions, adoption costs and data rules before implementation authorization.
