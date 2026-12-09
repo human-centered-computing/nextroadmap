@@ -10,3 +10,7 @@
 4. **Connect observed outcomes:** assess review time, missed document errors and interruption burden against the manual workflow; break results out by reviewer and accessibility needs where appropriate and lawful. Link observed results through NextResult. Keep completion, accuracy and benefit separate.
 
 **Defer until the first slice demonstrates a need:** independent model training, distributed orchestration, open-ended agent tooling, full telemetry deployment, and a new UI platform. OpenTelemetry is optional for cross-service correlation; it is not the primary evidence record. Consider InterpretML only for a demonstrated, bounded structured-prediction problem. Assign owners and record interface versions, adoption costs and data rules before implementation authorization.
+
+## Add a collaboration lane
+
+Add three distinct record types: **proposal**, **objection**, and **human decision**. A proposal or objection can come from either actor. Capture the claim, evidence, confidence or uncertainty, severity and alternative; allow accept, rebut, defer and unresolved dissent. A suggestion does not grant execution rights. Start with a shared versioned discussion panel alongside the evidence record. Later compare passive execution against proactive dissent: measure material errors caught, harmful recommendations not adopted, unnecessary interruptions, decision comprehension and review effort. Turn the comparison into a preregistered research question, not a claim of impact.
