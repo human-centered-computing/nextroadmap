@@ -95,3 +95,9 @@ Human AI yalnızca emirleri yerine getirmez. Önemli bir hata, kanıtsız varsay
 ## 10.12.2026 — İnsan gelişimi ölçütü
 
 İlk sürüm önerisine isteğe bağlı öğrenme akışı ekle: kişi önce dener, yapay zekâ ipucu, farklı açıklama veya görsel sunar, kişi sonra öğrendiğini kendi cümlesiyle anlatır ya da yeni bir örneğe uygular. Doğrudan görev desteğiyle öğrenme modu arasında seçim olsun. Birlikte bitirilen işi, bağımsız beceri gelişiminden ayrı ölç. Başlangıç düzeyi, aynı yeterliğe ulaşma süresi, gecikmeli hatırlama ve desteksiz yeni görev karşılaştırılsın. Hız artışını hipotez, erişilebilirlik ile bağımlılığı ayrıca izlenecek sonuçlar olarak ele al. [Next Education](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/human-centered-education/README.tr.md). Bu öneri uygulama onayı değildir.
+
+### Murat’ın ifadesi
+
+> “İnsan yapay zeka birlikte çalışıp insan da insan öğrenimi de gerçekleşiyorsa, bu bir insan merkezli yapay zeka olarak değerlendirilebilir, değerlendirilebilir. Çünkü diğer ölçütler de var. Ama sadece yapay zeka kullanılıyor ve insan gelişimi yoksa burada yapay zeka sadece bir araçtır. İnsan merkezli bir yapay zeka değildir.”
+
+Bu görüş, öğrenme hedeflenen ortak çalışma için bir sınama önerisidir; insan gelişimi diğer ölçütlerin yerine geçmez.
