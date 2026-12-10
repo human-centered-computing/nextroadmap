@@ -1,6 +1,6 @@
 # NextHuman — insan merkezli yapay zekâ mimarisi analizi
 
-[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md) · [Deutsch](ANALYSIS.de.md) · [العربية](ANALYSIS.ar.md) · [Kurmancî](ANALYSIS.ku.md) · [Español](ANALYSIS.es.md) · [简体中文](ANALYSIS.zh-CN.md) · [日本語](ANALYSIS.ja.md)
 
 - Analiz ID: NH-A01, revizyon 1 — 29.11.2026.
 - Durum: Önerilen — yalnızca analiz; kurucu bağımsız yapı istedi, ayrıntılı sınırlar incelemeye tabidir.
@@ -76,3 +76,4 @@ NextHuman, iMac ve sunucu için aynı sürümlenmiş Docker Compose sözleşmesi
 
 Kurucu, NextHuman’ın NextCouncil çalışmalarında kullanılan insan merkezli yapay zekâ sistemi olduğunu belirledi. Bağımsız mimarisi ve uzman NextHumanAI yöntemi, ortak NextAI altyapısından ayrıdır. Üretilen tüm denetim raporları NextCouncil vakalarında tutulur; analiz, geliştirme ve dağıtım sonrası bulgular yetkili insan kurul üyelerine sunulan tek bir sürümlenmiş, kanıt bağlantılı raporda toplanır. Kurulun kendi nihai raporu ve kararı, aynı çalışma alanında yapay zekâ bulgularından ayrı kaydedilir. Yapay zekâ onay yetkisine sahip değildir; ilk aşamadaki yalnız raporlama kapsamı, bağımsız doğrulama ve ayrı uygulama yetkisi korunur. Bkz. [NC-NH-01](../NextCouncil/ANALYSIS.md).
 
+[İlgili çalışmalar](README.tr.md)

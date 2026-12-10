@@ -1,6 +1,6 @@
 # NextHumanAI
 
-[English](README.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 Designs specialized assistance with evidence, uncertainty and reasoned dissent without taking over human decisions.
 
@@ -9,3 +9,9 @@ Designs specialized assistance with evidence, uncertainty and reasoned dissent w
 [Analysis](ANALYSIS.md) · [NextHuman](../NextHuman/README.md) · [NextAI](../NextAI/README.md) · [Next Agora: Collaboration criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md)
 
 [Shared boundaries and collaboration flow](../NextHuman/COLLABORATION-INTERFACES.md)
+
+## Related work · NextHuman / NextHumanAI / NextAI
+
+NextHumanAI offers specialized support with evidence, uncertainty and reasoned dissent. It does not make human decisions.
+
+[Analysis](ANALYSIS.md) · [NextHuman](../NextHuman/README.md) · [NextAI](../NextAI/README.md) · [Next Agora: Collaboration criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [Shared workflow](../NextHuman/COLLABORATION-INTERFACES.md)

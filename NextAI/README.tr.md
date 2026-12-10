@@ -2,19 +2,13 @@
 
 > Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ## İlgili çalışmalar · NextHuman / NextHumanAI / NextAI
 
-NextLife’ın ortak model ve araç altyapısıdır; yetki ve onay sınırlarını modelden bağımsız uygular.
+NextAI ortak model ve araç erişimini sağlar; yetkiyi ve onayı modelden bağımsız denetler.
 
-[NextHuman](../NextHuman/README.tr.md) · [NextHumanAI](../NextHumanAI/README.tr.md) · [Analiz](ANALYSIS.tr.md) · [Next Agora: İş birliği ölçütleri](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md)
-
-
-
-**Durum: Planlandı. Uygulama iddiası yok.**
-
-[NextAI](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextAI)
+[Analiz](ANALYSIS.tr.md) · [NextHuman](../NextHuman/README.tr.md) · [NextHumanAI](../NextHumanAI/README.tr.md) · [Next Agora: İş birliği ölçütleri](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md) · [Ortak çalışma akışı](../NextHuman/COLLABORATION-INTERFACES.tr.md)
 
 ## NA-01 / NA-02
 

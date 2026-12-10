@@ -1,18 +1,12 @@
 # NextAI
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ## Related work · NextHuman / NextHumanAI / NextAI
 
-Provides shared model and tool infrastructure and enforces authority and approval outside the model.
+NextAI provides shared access to models and tools and checks permissions and approval outside the model.
 
-[NextHuman](../NextHuman/README.md) · [NextHumanAI](../NextHumanAI/README.md) · [Analysis](ANALYSIS.md) · [Next Agora: Collaboration criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md)
-
-
-
-**Status:** Planned.
-
-- [Existing NextAI design](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextAI).
+[Analysis](ANALYSIS.md) · [NextHuman](../NextHuman/README.md) · [NextHumanAI](../NextHumanAI/README.md) · [Next Agora: Collaboration criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [Shared workflow](../NextHuman/COLLABORATION-INTERFACES.md)
 
 ## NA-01 — Provider contract and registry
 **What / why:** Normalize task and result, capabilities, provider-specific configuration, approved data policies and costs; support Codex, other commercial providers and local models without vendor lock-in.

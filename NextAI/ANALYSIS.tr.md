@@ -1,6 +1,6 @@
 # NextAI — mevcut durum ve gelecek analizi
 
-[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md) · [Deutsch](ANALYSIS.de.md) · [العربية](ANALYSIS.ar.md) · [Kurmancî](ANALYSIS.ku.md) · [Español](ANALYSIS.es.md) · [简体中文](ANALYSIS.zh-CN.md) · [日本語](ANALYSIS.ja.md)
 
 - NAI-A01 ve NA-01/NA-02 korunur; 27 Kasım ilk analiz, 29 Kasım 2026 ek analiz.
 - Murat Delen'in 29 Kasım kararı: **NextAI bütün NextLife sisteminin ortak yapay zekâ katmanıdır.** Yalnız sohbet ekranı veya tek sağlayıcı değildir.
@@ -84,3 +84,5 @@ Kabul testleri; yetkili sentetik işlem, yanlış kurum/alıcı, süresi dolmuş
 Tüm model ve ajan işlemleri NextAI kataloğu/yetki hizmetini kullanır. NextShield ayrı sağlayıcı kaydı, dış API anahtarı alanı veya tarayıcıdan doğrudan sağlayıcı çağrısı açmaz. Mevcut kopyala/yapıştır geri dönüşü elle inceleme/test akışıdır; ekran içi model seçimi geliştirildiğinde de yönetilen NextAI sözleşmesini çağırmalıdır.
 
 Kurum dışına giden her istekte maskeleme NextAI kapısında otomatik ve zorunlu olmalıdır; kullanıcıya kapatma seçeneği sunulmaz. API, abonelik CLI, ajan/araç, tekrar ve Hybrid aynı denetimden geçer. Kurum dışı yönlendirme tümden kapatılabilir; filtre hatası ham veri gönderme izni değildir. Kurum içi modellerde maskeleme, güvenli varsayılan ve veri sınıfları korunarak kurum politikasına göre seçilebilir. Kullanıcı korunan veriyi yeniden etiketleyerek sınırı aşamaz. Riskli içerikte insan incelemesi otomatik maskelemeye eklenir; onun yerine geçmez. Yüksek risk veya belirsizlikte LOCAL_ONLY ya da HOLD_FOR_REVIEW uygulanır. Bu, tasarım tartışması için önerilen varsayılandır; hassas üretim çıkışı veya dinamik kural motoru bu notla açılmış değildir.
+
+[İlgili çalışmalar](README.tr.md)

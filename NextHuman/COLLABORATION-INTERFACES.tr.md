@@ -1,6 +1,6 @@
 # NextHuman, NextHumanAI ve NextAI: Görev sınırları ve çalışma akışı
 
-[English](COLLABORATION-INTERFACES.md) · [Türkçe](COLLABORATION-INTERFACES.tr.md)
+[English](COLLABORATION-INTERFACES.md) · [Türkçe](COLLABORATION-INTERFACES.tr.md) · [Deutsch](COLLABORATION-INTERFACES.de.md) · [العربية](COLLABORATION-INTERFACES.ar.md) · [Kurmancî](COLLABORATION-INTERFACES.ku.md) · [Español](COLLABORATION-INTERFACES.es.md) · [简体中文](COLLABORATION-INTERFACES.zh-CN.md) · [日本語](COLLABORATION-INTERFACES.ja.md)
 
 **Ana soru:** İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı? [Next Agora’daki 13 ölçüt](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md).
 
@@ -26,3 +26,5 @@
 - İyileşme iddiası gerçek kullanıcı sonuçlarıyla ölçülebiliyor mu; olumsuz etkiler de görülebiliyor mu?
 
 Bu belge **tasarım ve analizdir**. Çalışan entegrasyon, uygulama yetkisi, otomatik yayımlama veya canlıya alma onayı değildir.
+
+[İlgili çalışmalar](README.tr.md)

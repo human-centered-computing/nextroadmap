@@ -2,7 +2,7 @@
 
 > حالة الترجمة: مسودة بمساعدة الذكاء الاصطناعي، بانتظار مراجعة لغوية بشرية.
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **الحالة: مخطط. لا ادعاء تنفيذ.**
 
@@ -20,3 +20,9 @@
 ## خصوصية داخل المؤسسة — 2026-12-05
 
 [NextShield / NextAI / NextEthics](../NextShield/INSTITUTION-PRIVACY.ar.md) · [Analysis](ANALYSIS.md)
+
+## أعمال ذات صلة · NextHuman / NextHumanAI / NextAI
+
+يوفر NextAI وصولًا مشتركًا إلى النماذج والأدوات، ويتحقق من الصلاحيات والموافقات خارج النموذج.
+
+[التحليل](ANALYSIS.ar.md) · [NextHuman](../NextHuman/README.ar.md) · [NextHumanAI](../NextHumanAI/README.ar.md) · [Next Agora: معايير التعاون](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ar.md) · [سير العمل المشترك](../NextHuman/COLLABORATION-INTERFACES.ar.md)

@@ -1,6 +1,6 @@
 # NextAI — current state and future analysis
 
-[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md) · [Deutsch](ANALYSIS.de.md) · [العربية](ANALYSIS.ar.md) · [Kurmancî](ANALYSIS.ku.md) · [Español](ANALYSIS.es.md) · [简体中文](ANALYSIS.zh-CN.md) · [日本語](ANALYSIS.ja.md)
 
 - Plan ID: NAI-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
@@ -139,3 +139,5 @@ All AI execution uses the NextAI provider/model/agent catalog and authorization 
 For every institution-external destination, masking is automatic and mandatory at the NextAI gateway, with no per-user disable switch. API, subscription CLI, agent/tool, retry and Hybrid routes use the same boundary. The operator may disable external routing entirely; they cannot treat an unavailable filter as permission to send raw content. Internal models may use policy-selected masking, with a safe default and explicit data-classification rules; no caller can relabel protected data to bypass a boundary. Human review is risk-based and additional to automatic masking, not a replacement. High-risk or unresolved content remains LOCAL_ONLY or HOLD_FOR_REVIEW. This is the recommended default requested for design discussion; sensitive production egress and the dynamic policy engine are not newly enabled by this note.
 
 Local implementation evidence: [NextConfig integration record](https://github.com/human-centered-computing/nextconfig/blob/main/docs/NEXTSHIELD-INTEGRATION.md).
+
+[Related work](README.md)

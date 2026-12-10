@@ -1,6 +1,6 @@
 # NextHuman, NextHumanAI and NextAI: Boundaries and collaboration flow
 
-[English](COLLABORATION-INTERFACES.md) · [Türkçe](COLLABORATION-INTERFACES.tr.md)
+[English](COLLABORATION-INTERFACES.md) · [Türkçe](COLLABORATION-INTERFACES.tr.md) · [Deutsch](COLLABORATION-INTERFACES.de.md) · [العربية](COLLABORATION-INTERFACES.ar.md) · [Kurmancî](COLLABORATION-INTERFACES.ku.md) · [Español](COLLABORATION-INTERFACES.es.md) · [简体中文](COLLABORATION-INTERFACES.zh-CN.md) · [日本語](COLLABORATION-INTERFACES.ja.md)
 
 **Main question:** How should people and AI work together while keeping people at the center? [Thirteen criteria in Next Agora](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md).
 
@@ -26,3 +26,5 @@
 - Can the benefit be measured in real user outcomes, including unwanted effects?
 
 This is a **design and analysis**, not proof of live integration or permission to implement, publish automatically or deploy.
+
+[Related work](README.md)

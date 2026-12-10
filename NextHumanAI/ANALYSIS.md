@@ -1,6 +1,6 @@
 # Next Human AI — human-benefit oversight analysis
 
-[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md) · [Deutsch](ANALYSIS.de.md) · [العربية](ANALYSIS.ar.md) · [Kurmancî](ANALYSIS.ku.md) · [Español](ANALYSIS.es.md) · [简体中文](ANALYSIS.zh-CN.md) · [日本語](ANALYSIS.ja.md)
 
 - Analysis ID: NHAI-A01, revision 1 — 2026-11-29.
 - Status: analysis concept accepted for documentation by the user; proposed architecture and research, not implementation authorization.
@@ -92,3 +92,4 @@ Proposed, not implemented or authorized for implementation. [NextAgora discussio
 
 Build ourselves: human outcome rubric, evidence contract, an accessible and non-coercive approval interface, and responsibility/appeal rules. Verify licensing, version, cost and deployment constraints before adoption. Test each stage as a release gate, not as a substitute for building: unauthorized action blocked, invalid evidence rejected, changed action reapproved, and outcomes independently reviewed.
 
+[Related work](README.md)

@@ -1,6 +1,6 @@
 # Next Human AI — insan faydası denetim analizi
 
-[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md) · [Deutsch](ANALYSIS.de.md) · [العربية](ANALYSIS.ar.md) · [Kurmancî](ANALYSIS.ku.md) · [Español](ANALYSIS.es.md) · [简体中文](ANALYSIS.zh-CN.md) · [日本語](ANALYSIS.ja.md)
 
 - Analiz ID: NHAI-A01, revizyon 1 — 29.11.2026.
 - Durum: analiz fikri kullanıcı tarafından dokümantasyon için kabul edildi; mimari ve araştırma öneridir, uygulama yetkisi değildir.
@@ -92,3 +92,4 @@ Uzman değerlendirme yöntemi, NextCouncil’ı destekleyen yapay zekâ sistemi 
 
 **Bizim geliştireceğimiz:** İnsan faydası ölçütleri, kanıt ve işlem kaydı şeması, erişilebilir onay ekranı ve itiraz/düzeltme akışı. Adayların lisansı, sürümü ve maliyeti seçilmeden önce incelenir. Sınama, geliştirme adımlarının yerine geçmez; her adımın bir sonraki aşamaya geçiş koşuludur.
 
+[İlgili çalışmalar](README.tr.md)

@@ -1,6 +1,6 @@
 # NextHuman — human-centered AI architecture analysis
 
-[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
+[English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md) · [Deutsch](ANALYSIS.de.md) · [العربية](ANALYSIS.ar.md) · [Kurmancî](ANALYSIS.ku.md) · [Español](ANALYSIS.es.md) · [简体中文](ANALYSIS.zh-CN.md) · [日本語](ANALYSIS.ja.md)
 
 - Analysis ID: NH-A01, revision 1 — 2026-11-29.
 - Status: Proposed — analysis only; independent structure requested by the founder, detailed boundaries pending review.
@@ -110,3 +110,4 @@ NextHuman's first use case is to make NextCouncil review faster and easier while
 
 See the [NextHuman report catalog](../NextReport/NextHuman/REPORTS.md). NextHuman prepares a human-reviewed narrative about measured outcomes for people, using verified NextResult evidence; approved reports appear in the institution's NextHuman section through NextReport. Distinguish a contribution count from actual impact.
 
+[Related work](README.md)

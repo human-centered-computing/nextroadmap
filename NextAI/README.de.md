@@ -2,7 +2,7 @@
 
 > Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **Status: Geplant. Keine Implementierung behauptet.**
 
@@ -20,3 +20,9 @@ Siehe [Architekturergänzung vom 01.12.2026 (Englisch)](ANALYSIS.md): NextAI ste
 ## Institutionsinterner Datenschutz — 2026-12-05
 
 [NextShield / NextAI / NextEthics](../NextShield/INSTITUTION-PRIVACY.de.md) · [Analysis](ANALYSIS.md)
+
+## Verwandte Arbeiten · NextHuman / NextHumanAI / NextAI
+
+NextAI stellt den gemeinsamen Zugang zu Modellen und Werkzeugen bereit und prüft Berechtigungen und Freigaben außerhalb des Modells.
+
+[Analyse](ANALYSIS.de.md) · [NextHuman](../NextHuman/README.de.md) · [NextHumanAI](../NextHumanAI/README.de.md) · [Next Agora: Kriterien für die Zusammenarbeit](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.de.md) · [Gemeinsamer Arbeitsablauf](../NextHuman/COLLABORATION-INTERFACES.de.md)
