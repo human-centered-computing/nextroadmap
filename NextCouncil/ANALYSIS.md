@@ -111,3 +111,17 @@ Offer NextHuman in the Council's report view as optional text/voice assistance v
 The founder confirmed that the human committee is the authorized human Council in NextCouncil. NextCouncil owns adopted decisions and their reasoned revisions; NextEthics displays those decisions, maps them to scoped rules and checks application compliance, evidence, violations and remediation. It cannot invent, automatically approve or independently amend Council decisions. Technical baseline observations are not Council decisions. Source authenticity, institution/audience, human authority, effective dates and revocation must be verified before activation. Missing source/evidence means NOT_CONNECTED or UNKNOWN/HOLD.
 
 [Detailed decision/control contract](https://github.com/human-centered-computing/nextethics/blob/main/docs/COUNCIL-DECISIONS.md). The current workspace is read-only and the authoritative Council decision connector is not yet implemented; no real decision or approval is fabricated. This clarification supersedes wording that could imply a separate autonomous NextEthics decision authority.
+
+## NextLife Human Council
+The NextLife Human Council is an independent human body that brings together diverse expertise and the experience of affected people. **NextCouncil** is the module that documents its reviews and decisions; it is not the Council itself.
+- **Equal voice:** There is no chair, fixed set of seats or hierarchy of members. Software, design, legal, domain and lived expertise receive equal consideration. Members take responsibility within their competence and documented remit; equal voice is not universal approval authority.
+- **Review and approval:** When needed, the Council considers human needs, ethical rules, rights and evidence of benefit at any stage. An authorized, independent and non-conflicted member may decide an ordinary case. Serious risk, an appeal, a conflict or insufficient expertise requires additional independent review. A human decides; NextApproval records the decision against the reviewed revision.
+- **Working groups:** The Council may convene topic-specific groups to review issues and record findings and recommendations. A group has no approval authority without explicit, documented delegation and creates no membership hierarchy.
+- **AI and evidence:** NextHuman defines the collaboration and evaluation criteria. NextHumanAI organizes evidence and flags gaps. NextAudit independently checks evidence. AI neither serves as a member nor makes decisions.
+
+This is a design update. It does not activate membership, delegated authority or binding approval processes.
+
+### Working-group and approval controls
+Record each group's topic, scope, skills, participants, conflicts of interest and sunset or review date. Keep advisory findings separate from binding decisions. Validate the decision-maker, mandate, independence and exact revision before recording approval. If a qualified independent reviewer is unavailable, defer rather than let the author, a conflicted member or AI approve. Group findings and approvals remain separate audit records.
+
+[NextCouncil module README](https://github.com/human-centered-computing/nextcouncil/blob/main/README.md)

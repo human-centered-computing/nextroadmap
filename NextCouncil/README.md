@@ -41,3 +41,14 @@ The private implementation repository and this plan are founding documentation. 
 ## NC-01E — Council AI and unified reporting (2026-12-01)
 
 [NextHuman](../NextHuman/ANALYSIS.md) is the Council's human-centered AI system, used in Council work. All of its review reports are maintained in NextCouncil and consolidated per case into one versioned evidence-linked report for authorized human reviewers, preserving findings from analysis, development and post-deployment checkpoints. The Council records its own report and reasoned human decision separately from AI findings. Approved and appropriately anonymized outcomes may be published via NextResult only when authorized. AI assistance confers no decision authority. See [NC-NH-01](ANALYSIS.md) for the authoritative report ownership and acceptance requirements.
+
+## NextLife Human Council
+The NextLife Human Council is an independent human body that brings together diverse expertise and the experience of affected people. **NextCouncil** is the module that documents its reviews and decisions; it is not the Council itself.
+- **Equal voice:** There is no chair, fixed set of seats or hierarchy of members. Software, design, legal, domain and lived expertise receive equal consideration. Members take responsibility within their competence and documented remit; equal voice is not universal approval authority.
+- **Review and approval:** When needed, the Council considers human needs, ethical rules, rights and evidence of benefit at any stage. An authorized, independent and non-conflicted member may decide an ordinary case. Serious risk, an appeal, a conflict or insufficient expertise requires additional independent review. A human decides; NextApproval records the decision against the reviewed revision.
+- **Working groups:** The Council may convene topic-specific groups to review issues and record findings and recommendations. A group has no approval authority without explicit, documented delegation and creates no membership hierarchy.
+- **AI and evidence:** NextHuman defines the collaboration and evaluation criteria. NextHumanAI organizes evidence and flags gaps. NextAudit independently checks evidence. AI neither serves as a member nor makes decisions.
+
+This is a design update. It does not activate membership, delegated authority or binding approval processes.
+
+[NextCouncil module README](https://github.com/human-centered-computing/nextcouncil/blob/main/README.md)
