@@ -8,6 +8,12 @@
 - Accountable human: HCC decision owner; implementation owner, affected-person representatives and independent reviewer to be designated.
 - Attribution: founder-originated direction; AI-assisted architecture proposal. Previous research remains authoritative for its own scope.
 
+## How NextHuman, NextHumanAI and NextAI fit together
+
+NextHuman is the **working and evaluation framework for human–AI collaboration**. It sets the human need and evidence criteria up front and assesses ethics, informed approval, auditability, responsibilities and actual human effects. It does not run models, issue operational permissions or decide for a council. NextHumanAI assistance and NextAI infrastructure are evaluated against these criteria.
+
+[NextHumanAI](../NextHumanAI/ANALYSIS.md) · [NextAI](../NextAI/ANALYSIS.md) · [Shared boundaries and collaboration flow](../NextHuman/COLLABORATION-INTERFACES.md)
+
 ## 1. Human need and goal
 
 Build an independent human-centered AI structure for the whole HCC ecosystem: put genuine human needs, dignity, agency, rights, accessibility and demonstrated benefit ahead of automation or model performance. Support people in defining problems, comparing alternatives, understanding recommendations and checking effects before and after decisions. Apply the same principles to work by people, AI, automated systems and hybrid teams. Do not create a person-scoring service, duplicate the identity directory, infer sensitive personal traits, or replace human decision authority.
@@ -104,6 +110,3 @@ NextHuman's first use case is to make NextCouncil review faster and easier while
 
 See the [NextHuman report catalog](../NextReport/NextHuman/REPORTS.md). NextHuman prepares a human-reviewed narrative about measured outcomes for people, using verified NextResult evidence; approved reports appear in the institution's NextHuman section through NextReport. Distinguish a contribution count from actual impact.
 
-## NextHuman collaboration criteria
-
-**How should people and AI work together while keeping people at the center?** NextHuman evaluates the partnership, including human roles, decisions and actual human outcomes. NextHumanAI is the specialized AI design that supports the partnership. [Working and evaluation criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md).

@@ -6,6 +6,12 @@
 - Murat Delen'in 29 Kasım kararı: **NextAI bütün NextLife sisteminin ortak yapay zekâ katmanıdır.** Yalnız sohbet ekranı veya tek sağlayıcı değildir.
 - Durum: Öneri/analiz, P0. İnsan sorumlusu, bağımsız inceleme ve ayrı uygulama onayı gereklidir.
 
+## NextHuman, NextHumanAI ve NextAI arasındaki ayrım
+
+NextAI, NextLife’ın **ortak yapay zekâ altyapısıdır**: model ve sağlayıcı erişimi, araç çağrıları ve işlem öncesi sınırların uygulanması burada ele alınır. NextRole yetkisini, NextApproval kaydını ve geçerli NextEthics kurallarını modelden bağımsız kontrol eder; gerekli koşul sağlanmazsa işlem yapılmaz. İşlem sonucunu ve varsa engellemeyi kayda bağlar. NextHuman’ın insan yararı ölçütlerini belirlemez, NextHumanAI’ın uzman değerlendirmesini veya bağımsız insan kararını üstlenmez.
+
+[NextHuman](../NextHuman/ANALYSIS.tr.md) · [NextHumanAI](../NextHumanAI/ANALYSIS.tr.md) · [Ortak görev sınırları ve çalışma akışı](../NextHuman/COLLABORATION-INTERFACES.tr.md)
+
 ## Geçmiş kararlar ve mevcut durum
 
 8–12 Haziran 2026 önceki çalışmalar: veri, log, belge ve süreçleri analiz eden ortak AI. V1 belge/log özeti, tablo analizi, dashboard açıklaması ve doğal dilde rapor; V2 anomali, tahmin, uyarı, görev önerisi ve kurumsal asistan. Ollama yerel çalışma, Open WebUI, RAG, GHCR imajı ve kalıcı veri konuşuldu. 11 Eylül kurumsal ekosistem kararı: tüm uygulamalara arama, soru-cevap, özet, içerik üretimi, analiz, süreç önerisi; NextRole yetki sınırı, insanın son kararı; NextAI oy kullanamaz, sonucu değiştiremez, yetki üretemez. NextVoice insanın geri bildirimini alır, NextAI analiz eder; NextVote ve NextApproval insan kararını yürütür.

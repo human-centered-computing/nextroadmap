@@ -8,6 +8,12 @@
 - Sorumlu insan: HCC karar sahibi; uygulama sahibi, etkilenen insan temsilcileri ve bağımsız inceleyici belirlenecek.
 - Atıf: yön kurucuya aittir; mimari öneri yapay zekâ desteklidir. Önceki araştırma kendi kapsamında esas olmaya devam eder.
 
+## NextHuman, NextHumanAI ve NextAI arasındaki ayrım
+
+NextHuman, **insan ve yapay zekâ ortaklığının** çalışma ve değerlendirme çerçevesidir. İnsan ihtiyacını ve kabul ölçütünü baştan belirler; etik, insan onayı, denetlenebilirlik, görev dağılımı ve gerçek insan etkisini bir arada değerlendirir. Model çalıştırmaz, işlem yetkisi dağıtmaz, kurul adına karar vermez. NextHumanAI desteği ve NextAI altyapısı, bu ölçütlerle değerlendirilen bileşenlerdir.
+
+[NextHumanAI](../NextHumanAI/ANALYSIS.tr.md) · [NextAI](../NextAI/ANALYSIS.tr.md) · [Ortak görev sınırları ve çalışma akışı](../NextHuman/COLLABORATION-INTERFACES.tr.md)
+
 ## 1. İnsan ihtiyacı ve amaç
 
 Tüm HCC ekosistemi için bağımsız bir insan merkezli yapay zekâ yapısı oluşturmak: otomasyon ve model performansından önce gerçek insan ihtiyacını, onuru, iradeyi, hakları, erişilebilirliği ve kanıtlanmış faydayı gözetmek. İnsanlara sorun tanımlama, alternatifleri karşılaştırma, önerileri anlama ve kararların öncesinde/sonrasında etkilerini değerlendirme konusunda destek olmak. Aynı ilkeleri insan, yapay zekâ, otomatik sistem ve hibrit ekiplerin çalışmalarına uygulamak. İnsanları puanlayan bir sistem, ikinci kimlik dizini veya hassas kişisel özellik çıkarımı oluşturmak; insanın karar yetkisini üstlenmek kapsam dışıdır.
@@ -70,6 +76,3 @@ NextHuman, iMac ve sunucu için aynı sürümlenmiş Docker Compose sözleşmesi
 
 Kurucu, NextHuman’ın NextCouncil çalışmalarında kullanılan insan merkezli yapay zekâ sistemi olduğunu belirledi. Bağımsız mimarisi ve uzman NextHumanAI yöntemi, ortak NextAI altyapısından ayrıdır. Üretilen tüm denetim raporları NextCouncil vakalarında tutulur; analiz, geliştirme ve dağıtım sonrası bulgular yetkili insan kurul üyelerine sunulan tek bir sürümlenmiş, kanıt bağlantılı raporda toplanır. Kurulun kendi nihai raporu ve kararı, aynı çalışma alanında yapay zekâ bulgularından ayrı kaydedilir. Yapay zekâ onay yetkisine sahip değildir; ilk aşamadaki yalnız raporlama kapsamı, bağımsız doğrulama ve ayrı uygulama yetkisi korunur. Bkz. [NC-NH-01](../NextCouncil/ANALYSIS.md).
 
-## NextHuman ortaklık ölçütleri
-
-**İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?** Ölçütler NextHuman’a aittir; modelin yanı sıra insan rollerini, kararları ve insana etkisini de değerlendirir. NextHumanAI bu ortaklığa destek veren tasarımdır. [Çalışma ve değerlendirme tablosu](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md).

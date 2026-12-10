@@ -8,6 +8,12 @@
 - Related: [HCC-R01](../Human-Centered-Computing/HUMAN-CENTERED-AI-OVERSIGHT-RESEARCH.md), [NextRoadmap governance](../NextRoadmap/ANALYSIS.md), [analysis template](../templates/ANALYSIS.md).
 - Attribution: user-originated name, purpose and analysis decision; AI-assisted documentation and candidate evaluation design.
 
+## How NextHuman, NextHumanAI and NextAI fit together
+
+NextHumanAI is the **specialized assistance design** working under NextHuman’s criteria. It makes sources and uncertainty visible, offers reasoned dissent and alternatives, and may prepare an evidence brief for NextCouncil. NextAudit independently verifies evidence; authorized humans make review decisions. It uses NextAI for shared model or agent access and cannot grant itself permission or make production decisions.
+
+[NextHuman](../NextHuman/ANALYSIS.md) · [NextAI](../NextAI/ANALYSIS.md) · [Shared boundaries and collaboration flow](../NextHuman/COLLABORATION-INTERFACES.md)
+
 ## 1. Human need and goal
 
 Next Human AI is the proposed specialist AI for evaluating whether work is genuinely human-centered, regardless of whether its producer is a person, an AI, an automated system, or a hybrid team. Its primary research objective is **human benefit**, not AI productivity, conformity alone, or technical correctness. It must identify who benefits, how much, under what conditions, who may be harmed, and what supports each claim. Compare expected benefit at design time with observed and independently verified benefit after use. Unknown benefit is not proven benefit.
@@ -86,6 +92,3 @@ Proposed, not implemented or authorized for implementation. [NextAgora discussio
 
 Build ourselves: human outcome rubric, evidence contract, an accessible and non-coercive approval interface, and responsibility/appeal rules. Verify licensing, version, cost and deployment constraints before adoption. Test each stage as a release gate, not as a substitute for building: unauthorized action blocked, invalid evidence rejected, changed action reapproved, and outcomes independently reviewed.
 
-## NextHuman collaboration criteria
-
-**How should people and AI work together while keeping people at the center?** This document covers NextHumanAI’s supporting role. NextHuman owns the wider criteria for people, roles, decisions and outcomes. [Working and evaluation criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md).

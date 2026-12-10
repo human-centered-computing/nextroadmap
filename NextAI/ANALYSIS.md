@@ -8,6 +8,12 @@
 - Decision owner: HCC human maintainer; accountable owner and independent reviewer to be recorded before implementation.
 - Evidence: [Framework specification](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextAI) · [Personal Core](https://github.com/muratdelen/NextAI-Core) · [Personal app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextAI) · [Existing roadmap](README.md) · [open-webui/open-webui](https://github.com/open-webui/open-webui) · [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) · [ollama/ollama](https://github.com/ollama/ollama)
 
+## How NextHuman, NextHumanAI and NextAI fit together
+
+NextAI is **NextLife’s shared AI infrastructure**: model and provider access, tool calls and pre-action checks belong here. It checks NextRole permissions, required NextApproval records and applicable NextEthics rules independently of the model. If required conditions are not met, the action does not proceed. It links outcomes or blocks to records. NextAI does not define NextHuman’s outcome criteria or replace specialized assessment or independent human decisions.
+
+[NextHuman](../NextHuman/ANALYSIS.md) · [NextHumanAI](../NextHumanAI/ANALYSIS.md) · [Shared boundaries and collaboration flow](../NextHuman/COLLABORATION-INTERFACES.md)
+
 ## What and why
 Provider-neutral AI services, human oversight and local inference. Human benefit must be defined before implementation and independently checked afterward.
 

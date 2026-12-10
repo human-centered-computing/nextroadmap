@@ -8,6 +8,12 @@
 - İlgili: [HCC-R01](../Human-Centered-Computing/HUMAN-CENTERED-AI-OVERSIGHT-RESEARCH.tr.md), [NextRoadmap yönetişimi](../NextRoadmap/ANALYSIS.md), [analiz şablonu](../templates/ANALYSIS.md).
 - Atıf: isim, amaç ve analiz kararı kullanıcıya aittir; dokümantasyon ve aday değerlendirme tasarımı yapay zekâ desteklidir.
 
+## NextHuman, NextHumanAI ve NextAI arasındaki ayrım
+
+NextHumanAI, NextHuman ölçütleri altında çalışan **uzmanlaşmış destek tasarımıdır**. Kaynakları ve belirsizlikleri görünür kılar, gerekçeli itiraz ve alternatif sunar, gerektiğinde NextCouncil için kanıt paketi hazırlar. Kanıtın bağımsız doğrulaması NextAudit’e, gerekçeli inceleme kararı yetkili insana aittir. Ortak model/ajan erişimini NextAI üzerinden kullanır; kendi kendine yetki vermez veya üretim kararı almaz.
+
+[NextHuman](../NextHuman/ANALYSIS.tr.md) · [NextAI](../NextAI/ANALYSIS.tr.md) · [Ortak görev sınırları ve çalışma akışı](../NextHuman/COLLABORATION-INTERFACES.tr.md)
+
 ## 1. İnsan ihtiyacı ve amaç
 
 Next Human AI; insan, yapay zekâ, otomatik sistem veya hibrit ekip tarafından yapılan herhangi bir işin gerçekten insan merkezli olup olmadığını değerlendirecek uzmanlaşmış yapay zekâ önerisidir. Birincil araştırma amacı **insan faydasıdır**; yapay zekâ verimliliği, tek başına uygunluk veya teknik doğruluk değildir. Kim faydalanıyor, ne kadar, hangi koşullarda, kim zarar görebilir ve iddia hangi kanıtla destekleniyor? Tasarımda beklenen fayda ile kullanım sonrasında gözlemlenen ve bağımsız doğrulanan fayda karşılaştırılır. Bilinmeyen fayda, kanıtlanmış fayda değildir.
@@ -86,6 +92,3 @@ Uzman değerlendirme yöntemi, NextCouncil’ı destekleyen yapay zekâ sistemi 
 
 **Bizim geliştireceğimiz:** İnsan faydası ölçütleri, kanıt ve işlem kaydı şeması, erişilebilir onay ekranı ve itiraz/düzeltme akışı. Adayların lisansı, sürümü ve maliyeti seçilmeden önce incelenir. Sınama, geliştirme adımlarının yerine geçmez; her adımın bir sonraki aşamaya geçiş koşuludur.
 
-## NextHuman ortaklık ölçütleri
-
-**İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?** Bu belge, NextHumanAI’ın ortaklık içindeki destek rolünü ele alır. İnsan ve yapay zekânın görevlerini, onayı ve insan etkisini birlikte değerlendiren çerçeve NextHuman’a aittir. [Çalışma ve değerlendirme tablosu](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md).
