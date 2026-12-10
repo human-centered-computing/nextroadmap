@@ -2,9 +2,22 @@
 
 **NextLife-Modul.**
 
+**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![Ein türkisfarbener Human-AI-Faden läuft vom NextAI-Sockel zu zwei Stoffproben und markiert eine fehlende Masche, die ein Mensch prüft.](assets/module-cover.webp)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+## Rolle in NextLife
+
+Spezialisierte Unterstützung auf Basis von NextAI. Sie ordnet Nachweise, weist auf Lücken oder Widersprüche hin und trifft keine Entscheidungen.
+
+## Zugehörige Module
+
+- [NextAI](https://github.com/human-centered-computing/nextai/blob/main/README.de.md) · Gemeinsame Infrastruktur für Modelle und Werkzeuge. Sie prüft vor einer Handlung die Berechtigung und die erforderliche Freigabe.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.de.md) · Befugte Menschen legen ethische Regeln fest und entscheiden im Rahmen ihres Mandats über Projektfreigaben. NextApproval dokumentiert die Entscheidungen.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.de.md) · Prüft Nachweise und die jeweils konkrete Fassung unabhängig. Es trifft keine Freigabeentscheidungen.
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.de.md) · Legt die Kriterien für die Zusammenarbeit zwischen Mensch und KI und für deren Bewertung fest.
+
+## Vorhandene Dokumentation
 
 ## Rolle in NextLife
 
