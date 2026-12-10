@@ -2,7 +2,7 @@
 
 **NextLife module.**
 
-![A teal thread spelling Human AI leads from a NextAI feeder and flags a missing stitch as a person reviews two fabric samples.](assets/module-cover.webp)
+![A teal thread spelling NextHumanAI leads from a NextAI feeder and flags a missing stitch as a person reviews two fabric samples.](assets/module-cover.webp)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
