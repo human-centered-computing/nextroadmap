@@ -4,6 +4,14 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
+## İlgili çalışmalar · NextHuman / NextHumanAI / NextAI
+
+NextLife’ın ortak model ve araç altyapısıdır; yetki ve onay sınırlarını modelden bağımsız uygular.
+
+[NextHuman](../NextHuman/README.tr.md) · [NextHumanAI](../NextHumanAI/README.tr.md) · [Analiz](ANALYSIS.tr.md) · [Next Agora: İş birliği ölçütleri](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md)
+
+
+
 **Durum: Planlandı. Uygulama iddiası yok.**
 
 [NextAI](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextAI)
