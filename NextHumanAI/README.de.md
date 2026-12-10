@@ -1,12 +1,12 @@
 # NextHumanAI
 
-![NextHumanAI: Spezialisierte KI-Unterstützung](assets/module-cover.webp)
+![Ein türkisfarbener Human-AI-Faden läuft vom NextAI-Sockel zu zwei Stoffproben und markiert eine fehlende Masche, die ein Mensch prüft.](assets/module-cover.webp)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ## Rolle in NextLife
 
-![Spezialisierte KI-Unterstützung. Ordnet Nachweise; entscheidet nicht.](assets/module-relationships.de.svg)
+![NextAI stellt die Infrastruktur bereit; Human AI bereitet Nachweise für NextCouncil auf; eine befugte Person entscheidet.](assets/module-relationships.de.svg)
 
 *Vorgesehene Beziehungen · Kein Nachweis einer laufenden Integration.*
 

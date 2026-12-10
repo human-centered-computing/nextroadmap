@@ -1,6 +1,6 @@
 # NextHumanAI
 
-![NextHumanAI: Uzman yapay zekâ desteği](assets/module-cover.webp)
+![NextAI kaidesinden çıkan Human AI yazılı mavi iplik, insan iki kumaşı incelerken eksik ilmeği işaretliyor.](assets/module-cover.webp)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
@@ -8,7 +8,7 @@ Bu ortaklık için kanıt, belirsizlik ve gerekçeli itiraz desteği veren uzman
 
 ## NextLife içindeki konumu
 
-![Uzman yapay zekâ desteği. Kanıtı düzenler; karar vermez.](assets/module-relationships.tr.svg)
+![NextAI altyapıyı sağlar, Human AI NextCouncil için kanıtları düzenler; kararı yetkili insan verir.](assets/module-relationships.tr.svg)
 
 *Tasarım ilişkileri · Çalışan entegrasyon iddiası değildir.*
 
