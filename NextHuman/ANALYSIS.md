@@ -103,3 +103,7 @@ NextHuman's first use case is to make NextCouncil review faster and easier while
 ## Institutional human benefit reporting
 
 See the [NextHuman report catalog](../NextReport/NextHuman/REPORTS.md). NextHuman prepares a human-reviewed narrative about measured outcomes for people, using verified NextResult evidence; approved reports appear in the institution's NextHuman section through NextReport. Distinguish a contribution count from actual impact.
+
+## NextHuman collaboration criteria
+
+**How should people and AI work together while keeping people at the center?** NextHuman evaluates the partnership, including human roles, decisions and actual human outcomes. NextHumanAI is the specialized AI design that supports the partnership. [Working and evaluation criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md).

@@ -69,3 +69,7 @@ NextHuman, iMac ve sunucu için aynı sürümlenmiş Docker Compose sözleşmesi
 ## 2026-12-01 — NC-NH-01: NextCouncil’ın yapay zekâ sistemi
 
 Kurucu, NextHuman’ın NextCouncil çalışmalarında kullanılan insan merkezli yapay zekâ sistemi olduğunu belirledi. Bağımsız mimarisi ve uzman NextHumanAI yöntemi, ortak NextAI altyapısından ayrıdır. Üretilen tüm denetim raporları NextCouncil vakalarında tutulur; analiz, geliştirme ve dağıtım sonrası bulgular yetkili insan kurul üyelerine sunulan tek bir sürümlenmiş, kanıt bağlantılı raporda toplanır. Kurulun kendi nihai raporu ve kararı, aynı çalışma alanında yapay zekâ bulgularından ayrı kaydedilir. Yapay zekâ onay yetkisine sahip değildir; ilk aşamadaki yalnız raporlama kapsamı, bağımsız doğrulama ve ayrı uygulama yetkisi korunur. Bkz. [NC-NH-01](../NextCouncil/ANALYSIS.md).
+
+## NextHuman ortaklık ölçütleri
+
+**İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?** Ölçütler NextHuman’a aittir; modelin yanı sıra insan rollerini, kararları ve insana etkisini de değerlendirir. NextHumanAI bu ortaklığa destek veren tasarımdır. [Çalışma ve değerlendirme tablosu](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md).

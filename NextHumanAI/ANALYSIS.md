@@ -85,3 +85,7 @@ Proposed, not implemented or authorized for implementation. [NextAgora discussio
 - [InterpretML EBM](https://interpret.ml/docs/ebm.html) is a candidate when a narrowly scoped prediction actually needs learning. It can explain its own feature contributions; it cannot explain an external LLM, prove causality, or replace approval. Compare against simple rules first.
 
 Build ourselves: human outcome rubric, evidence contract, an accessible and non-coercive approval interface, and responsibility/appeal rules. Verify licensing, version, cost and deployment constraints before adoption. Test each stage as a release gate, not as a substitute for building: unauthorized action blocked, invalid evidence rejected, changed action reapproved, and outcomes independently reviewed.
+
+## NextHuman collaboration criteria
+
+**How should people and AI work together while keeping people at the center?** This document covers NextHumanAI’s supporting role. NextHuman owns the wider criteria for people, roles, decisions and outcomes. [Working and evaluation criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md).

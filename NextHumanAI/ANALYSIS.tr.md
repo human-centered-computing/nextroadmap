@@ -85,3 +85,7 @@ Uzman değerlendirme yöntemi, NextCouncil’ı destekleyen yapay zekâ sistemi 
 - [InterpretML EBM](https://interpret.ml/docs/ebm.html): öğrenme gereken dar ve yapılandırılmış bir görev için açıklanabilir model adayı. Kendi özellik katkılarını gösterir; başka bir dil modelini açıklamaz ve nedensellik kanıtı değildir.
 
 **Bizim geliştireceğimiz:** İnsan faydası ölçütleri, kanıt ve işlem kaydı şeması, erişilebilir onay ekranı ve itiraz/düzeltme akışı. Adayların lisansı, sürümü ve maliyeti seçilmeden önce incelenir. Sınama, geliştirme adımlarının yerine geçmez; her adımın bir sonraki aşamaya geçiş koşuludur.
+
+## NextHuman ortaklık ölçütleri
+
+**İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?** Bu belge, NextHumanAI’ın ortaklık içindeki destek rolünü ele alır. İnsan ve yapay zekânın görevlerini, onayı ve insan etkisini birlikte değerlendiren çerçeve NextHuman’a aittir. [Çalışma ve değerlendirme tablosu](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md).
