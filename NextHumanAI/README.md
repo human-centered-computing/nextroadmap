@@ -1,8 +1,16 @@
 # NextHumanAI
 
+![NextHumanAI: Specialized AI assistance](assets/module-cover.webp)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 Designs specialized assistance with evidence, uncertainty and reasoned dissent without taking over human decisions.
+
+## Place in NextLife
+
+![Specialized AI assistance. Organizes evidence; does not decide.](assets/module-relationships.en.svg)
+
+*Design relationships · Not evidence of live integration.*
 
 ## Related work
 

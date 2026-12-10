@@ -1,8 +1,16 @@
 # NextHumanAI
 
+![NextHumanAI: Uzman yapay zekâ desteği](assets/module-cover.webp)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 Bu ortaklık için kanıt, belirsizlik ve gerekçeli itiraz desteği veren uzmanlaşmış yapay zekâ tasarımıdır; insanın karar yetkisini devralmaz.
+
+## NextLife içindeki konumu
+
+![Uzman yapay zekâ desteği. Kanıtı düzenler; karar vermez.](assets/module-relationships.tr.svg)
+
+*Tasarım ilişkileri · Çalışan entegrasyon iddiası değildir.*
 
 ## İlgili çalışmalar
 
