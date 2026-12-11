@@ -1,5 +1,7 @@
 # NextLife · Kurumsal kurulum ve NextMonitor yol haritası
 
+[Bağımsız modüllerin ortak menüye entegrasyon standardı](MODULE-INTEGRATION.tr.md)
+
 Durum: **Tasarım / birinci öncelik (NL-00)**. [Açık görevlere dön](../OPEN-TASKS.md). Akış: **Sunucuyu hazırla → Sistemi kur → Kurum bilgilerini gir → Modülleri seç ve kur → Sürümleri yönet.** Bu belge kurulumun yapıldığını veya üretim yetkisi verildiğini göstermez.
 
 ## 1. Tek komutla NextLife çekirdeği
