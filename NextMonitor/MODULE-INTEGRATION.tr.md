@@ -29,3 +29,5 @@ Durum: **uygulama ve kabul standardı taslağı**. Menü kaydı, kurulumun veya 
 ## Yetki kataloğu ve yönetici sınırı
 
 Her modül tesliminde kararlı yetki adları ve kapsamları tanımlanıp NextRole kataloğuna eklenir. Görüntüleme, işlem yapma ve rol atama ayrı izinlerdir. İzin tanımının eklenmesi hiç kimseye otomatik atama yapmaz. Yönetici yetkileri hesap ve ortam bazında doğrulanır; üretim, yayın ve yıkıcı işlemler varsa kendi onay koşullarını korur. NextMonitor ilk yerel testinde `nextmonitor.view` açma-kapama yetkisi değildir; işlem ayrı ve yalnızca onaylı sentetik hedefle sınırlıdır.
+
+**Geliştirme ortamı yönetici grubu:** `/system/superadmins`, yerel NextLife geliştirme ortamındaki modüllerin tanımlı yönetim izinlerini alabilen gruptur. Modül, izin anahtarlarını ve kapsamlarını kataloğa ekler; NextRole ortam, kurum ve hedef kısıtlarını uygular. Gelecekteki tüm yetkileri sessizce veren joker izin yoktur. Yayın, yıkıcı işlemler ve başka ortamlara erişim kendi güvenlik ve onay koşullarını korur. İlk NextMonitor açma-kapama denemesi yalnız sentetik hedefe bağlı özel izinle yapılır.
