@@ -23,3 +23,7 @@ Status: private [NextArticle repository](https://github.com/human-centered-compu
 Pilot one proposed NextVoice → NextVote → NextResult institutional case, or use a synthetic example until an actual study is authorized. Acceptance: a second reviewer can trace material claims to exact approved evidence, spot unresolved issues, and inspect/export only permitted material while the original analysis remains editable. See [research-to-paper workflow](../NextRoadmap/RESEARCH-TO-PAPER.md).
 
 See the [product and pilot analysis](PRODUCT-ANALYSIS.md) for MVP scope, responsibility, permissions, evidence model and acceptance criteria.
+
+## NH-001 versioned LaTeX and PDF build
+
+The canonical editable draft is [Research/NH-001/Article.tex](https://github.com/human-centered-computing/nextarticle/blob/main/Research/NH-001/Article.tex). The repository workflow [Build NH-001 PDF](https://github.com/human-centered-computing/nextarticle/blob/main/.github/workflows/build-nh001-pdf.yml) is restricted to relevant changes on main or manual dispatch and stores an expiring private artifact. Hosted jobs default to disabled: enable only after the private repository's included allowance and stop-spending protection have been verified. Local `latexmk -pdf Article.tex` remains the fallback. See [build instructions](https://github.com/human-centered-computing/nextarticle/blob/main/Research/NH-001/PDF-BUILD.md) and [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions). Compilation does not review or approve manuscript content.
