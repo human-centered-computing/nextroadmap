@@ -2,6 +2,8 @@
 
 # NextRoadmap
 
+[Açık görevler ve insan onayı sırası](OPEN-TASKS.md)
+
 **Human-Centered Computing (HCC) ekosisteminin tamamına hizmet veren NextLife analiz ve yol haritası planlama modülü.**
 
 ## NextRoadmap nedir?

@@ -2,6 +2,17 @@
 
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
+## 11 Aralık 2026 — Geliştirme durumu ve geçiş kapıları
+
+Bu, Mac’teki **yerel geliştirme ortamıdır**, kurum üretimi değildir. Menü kaydı ve salt okunur panel yerel geçitte doğrulandı. NextMonitor, NextStorage’ın sağlığına bağlı olmadan görünür. NextID ile giriş ve NextRole görüntüleme yetkisi korunur. GitHub’daki [menü sağlık düzeltmesi](https://github.com/human-centered-computing/nextconfig/pull/22) ve [iş akışı](https://github.com/human-centered-computing/nextmonitor/pull/3) ana daldadır. Bunlar gerçek panelde açma-kapamanın etkin olduğu anlamına gelmez.
+
+**İlk dilim:** Yalnızca yalıtılmış sentetik test modülünde başlat/durdur. NextID kimliği ve tek hedefe sınırlı NextRole işlem izni gerekir; `nextmonitor.view` yazma yetkisi değildir. Uygulama Docker soketini veya serbest komut çalıştırmayı tarayıcıya açmaz. İzin, hedef veya durum doğrulanamazsa durur.
+
+**Her modülün teslim sırası:** (1) NextRoadmap analizini ve önceki kodu karşılaştır, gerekiyorsa analizi güncelle; (2) ayrı modül olarak geliştir ve yalıtılmış ortamda bağımsızlığını, izin reddini ve arıza davranışını test et; (3) NextLife menüsüne gerçek modülü bağla; (4) normal giriş adresi, oturum, menü tıklaması, bağımlılık kesintisi ve diğer modüllerin kesintiye uğramadığını test et; (5) yalnız doğrulanan değişiklikleri PR ile ana dala birleştir. GitHub birleşmesi ayrıca bir dağıtım veya kurum kullanım kanıtı değildir.
+
+Açık kabul noktası: gerçek NextLife ekranından yetkili test hesabıyla bir aç/kapa döngüsü, gözlenen durumun doğrulanması ve ikinci modülün sağlıklı kalması. Eski analiz aşağıda tarihsel kayıt olarak korunur.
+
+
 - NMON-A01 ve NMON-01 korunur. 27 Kasım ilk analiz, 29 Kasım 2026 ek analiz.
 - Durum: Öneri, yalnız belge. P1 önceliği korunur; güvenlik önkoşulu P0. Sorumlu insan, bağımsız inceleyen ve eşikler belirlenecek.
 - Murat Delen için yapay zekâ destekli önceki karar ve kaynak incelemesi; belge onayı uygulama yetkisi değildir.
