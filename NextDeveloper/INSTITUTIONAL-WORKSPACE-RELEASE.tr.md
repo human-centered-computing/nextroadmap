@@ -1,5 +1,7 @@
 # NextDeveloper → NextCode → GitHub: kurum çalışma alanı ve yayın sınırı
 
+[English](INSTITUTIONAL-WORKSPACE-RELEASE.md) · [Türkçe](INSTITUTIONAL-WORKSPACE-RELEASE.tr.md)
+
 Durum: **pilot uygulama sözleşmesi / öneri**. Bu belge bir dağıtım, PR birleştirmesi veya yayımlanmış katkı kanıtı değildir.
 
 Esas akış: [ND-P02](PROJECT-DRIVEN-FACTORY.tr.md), [NextCode analizi](../NextCode/ANALYSIS.md), [NextContribution analizi](../NextContribution/ANALYSIS.md).
