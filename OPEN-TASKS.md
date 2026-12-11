@@ -2,6 +2,14 @@
 
 Bu liste, mevcut modül analizlerinin yerine geçmez; işleri ve insan onay sırasını gösterir. Her işte kapsamı, sonucu, test kanıtlarını ve incelenen sürümü Murat Delen'e sun. Murat o sürümü açıkça onaylamadan sonraki aşamaya geçme. Maddi değişiklikte yeniden onay al. Taslak, test başarısı, PR veya birleştirme tek başına aşama onayı değildir.
 
+## NL-00 · NextMonitor · Birinci öncelik
+
+Durum: **Açık — öncelik 1; yerel pilot.**
+
+- Her modül bağımsız servis ve veri sahibi olarak kalsın. NextMonitor modül ve ortam bazında açık/kapalı isteğini, gerçek sağlık ve kullanılabilirlik durumunu, zorunlu bağımlılıkları ve son işlemi göstersin.
+- Yetkili operatör modülü başlatıp durdurabilsin. İşlem veriyi veya Docker hacimlerini silmesin, diğer modülleri otomatik kapatmasın. Durdurmanın bağımlılara etkisini önceden göster; kritik ortak servislerde güvenli duruş ve ayrı onay olmadan ilerleme. İzleme arayüzüne sınırsız Docker yetkisi verme.
+- Kabul: Yerelde seçilen bir modülü durdur, ilgili olmayan ikinci modülün çalışmaya devam ettiğini kanıtla, sonra ilk modülü yeniden aç ve sağlık durumunu doğrula. Yetkisiz işlemi reddet ve sonucu denetim kaydına bağla. Murat'ın sürüme bağlı onayı olmadan kapsamı genişletme.
+
 ## NL-01 · NextAI + NextShield · Kurum dışı veri sınırı
 
 Durum: **Açık — ilk yerel doğrulama.** [NextAI](NextAI/ANALYSIS.md) · [NextShield](NextShield/ANALYSIS.md).
@@ -10,6 +18,13 @@ Durum: **Açık — ilk yerel doğrulama.** [NextAI](NextAI/ANALYSIS.md) · [Nex
 - Harici çıkıştan önce birleştirilmiş istemi, sohbet geçmişini, eklerden çıkarılan metni, getirilen bağlamı, araç çıktılarını ve gerekli üstveriyi denetle. Ham kişisel veri, eşleştirme sözlüğü, anahtar, tanımlayıcı dosya adı ve ham günlükler dışarı çıkmaz. Maskeleme anonimleştirme değildir; bağlamdan kimlik çıkarılabiliyorsa, sınıflandırma belirsizse veya filtre erişilemiyorsa harici istek gönderilmez. Aynı kural tekrar denemeye, geri dönüş sağlayıcısına ve CLI yoluna da uygulanır.
 - Harici yanıtı denetle; geçerli yer tutucuları yalnızca aynı işlem bağlamında, yetkili kullanıcı için kurum içinde geri yükle. Bilinmeyen belirteç veya yanlış bağlamda geri yükleme yapılmaz.
 - Kabul: Önce sentetik girdiler ve sahte sağlayıcı ile gerçek dışarı giden gövdeyi doğrula; geçerli geri yüklemeyi, yanlış oturumu, dolaylı tanımlanabilirliği, filtre kesintisini, ek/araç içeriğini ve alternatif sağlayıcı yolunu test et. Yetkili insan onayı olmadan harici sağlayıcıyı gerçek kurum trafiğine açma.
+
+### Yerel pilot kanıtı · 2026-12-11
+
+- NextAI: 39/39 Java testi geçti. Sahte harici sağlayıcıya maskeli gövde, yerel geri yükleme ve filtre yokken çağrının bloke edilmesi doğrulandı.
+- NextShield: 11/11 ağsız sentetik test geçti. Başka oturumda geri yükleme reddi ve oturum silme doğrulandı.
+- NextRole: Katalogdaki `UI_ONLY` durumu eski ayrıştırıcıda yerel servisi durduruyordu. Meta veri uyumluluğu Mac'te düzeltildi; 12/12 test, mevcut 47 modül/239 izin kataloğu ve hizmet sağlığı doğrulandı. Kullanıcı rolleri değiştirilmedi.
+- NextAI ekranında Gemini CLI bağlantısı, yalnızca model çağrılarına açık yerel köprüyle yeniden yanıt verdi. Canlı denemede tamamen kurgusal veriler kullanıldı; model maskeli adres belirtecini yansıtmayı reddetti. Bu canlı deneme geri yüklemeyi göstermedi; geri yükleme sahte sağlayıcı testinde doğrulandı. Gerçek kurum verisiyle harici kullanım veya üretim onayı yok.
 
 ## NL-02 · NextHuman + NextHumanAI · Gemini pilotu
 
