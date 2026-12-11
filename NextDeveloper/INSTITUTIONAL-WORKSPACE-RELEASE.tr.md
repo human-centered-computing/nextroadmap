@@ -26,6 +26,16 @@ Esas akış: [ND-P02](PROJECT-DRIVEN-FACTORY.tr.md), [NextCode analizi](../NextC
 5. Birleştirme doğrulandıktan sonra PR bağlantısı ve birleştirme commit’iyle kurum katkısını kaydet. Aynı kanıt tekrar işlendiğinde yeni katkı oluşturma. Bu kayıt dağıtım ve insan faydası kanıtı değildir.
 6. Kararlı sürümü yayımlama kararı ayrıca verilir. Docker imajı varsa kurum kurulumları yalnızca açıkça seçilmiş, değişmez imaj özetini çeker.
 
+## NextDeveloper yayın ekranı: mevcut modül veya yeni modül
+
+NextCode, kurum içi dal ve commit'lerin kaynak noktasıdır; kamuya yayın düğmesi NextDeveloper'dadır. Son aşamadaki **GitHub'da yayınla** işlemi önce ön izleme açar: hedef, aday commit, test kanıtları, lisans, görünürlük ve kamuya açık katkı adı. Yetkili kişi onaylamadan hiçbir GitHub yazma işlemi yapılmaz.
+
+- **Mevcut modül:** Hedef depo ve esas dal önceden tanımlı olmalı. Onaylanan commit'i yayın dalına gönder, GitHub PR'ı aç ve bağlantısını göster. Düğme doğrudan `main`'e yazmaz veya PR'ı kendiliğinden birleştirmez. Sürüm etiketi, doğrulanmış birleştirme ve ayrı yayın kararı sonrasındadır.
+- **Yeni modül:** Önce **Yeni modül öner**. Modül adı, sahibi, lisansı, katalog uyumu ve paylaşılabilir içerik gözden geçirilir. Kurum kendi GitHub alanında kod yayımlayıp bağlantısını önerebilir; bu, NextLife kataloğuna otomatik kabul değildir. HCC altında yayımlanacaksa yetkili insan depo adı/organizasyon/görünürlüğü ayrıca onaylar. Yetkili hesap depoyu açar, ana dal korumasını kurar; aday içerik ayrı PR'la gelir. Aynı adlı depo varsa izin yeniden değerlendirilmeden mevcut depoya yönlendirme yapılmaz.
+- **Yetki eksikse:** Aday NextCode'da kalır ve hangi yetkili adımın eksik olduğu görünür. Kişisel hesaba, ikinci bir depoya veya başka görünürlüğe otomatik geçilmez.
+
+**11 Aralık 2026 yetki gözlemi:** HCC üyelerinin herkese açık depo oluşturmasına izin veriliyor; özel depo oluşturma üye yetkisinde kapalı. Kuruluş sahibi ayrı yetkiye sahip. Bağlı Antigravity GitHub uygulamasının depo `administration:write` izni var; ChatGPT/Codex bağlayıcısında yok. GitHub politikası ve kullanılan kimlik ayrıca denetlenir; burada depo oluşturma testi yapılmadı. Otomatik oluşturma yetkisi bu taslakla verilmez. [GitHub depo oluşturma politikası](https://docs.github.com/en/organizations/managing-organization-settings/restricting-repository-creation-in-your-organization)
+
 ## İlk kabul sınaması
 
 - Kurgusal iki kurum ve iki proje ile yetkili yerel çalışma açılır; kurumlar birbirinin depolarını veya çalışma durumunu göremez.
