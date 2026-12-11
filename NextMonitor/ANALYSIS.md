@@ -2,6 +2,17 @@
 
 [English](ANALYSIS.md) · [Türkçe](ANALYSIS.tr.md)
 
+## 11 December 2026 — development status and promotion gates
+
+This is the **local Mac development environment**, not institutional production. The read-only NextMonitor panel and menu entry were verified at the local gateway. NextMonitor visibility no longer depends on NextStorage health. NextID sign-in and NextRole view permission remain intact. The [menu health fix](https://github.com/human-centered-computing/nextconfig/pull/22) and [module workflow](https://github.com/human-centered-computing/nextmonitor/pull/3) are on main. This is not evidence of active start/stop in the actual panel.
+
+**First slice:** Start/stop only one isolated synthetic test module. Require a NextID identity and a NextRole decision limited to that target and operation; `nextmonitor.view` is not a write grant. Do not expose a Docker socket or arbitrary commands to the browser. Fail closed when identity, permission, target or observed status cannot be verified.
+
+**Promotion order for every module:** (1) Review the NextRoadmap analysis and existing code and update analysis if needed; (2) implement as an independent module and test isolation, permission denial and failure behavior; (3) connect the real module to the NextLife menu; (4) verify normal entry, authentication, actual click navigation, dependency failure and uninterrupted unrelated modules; (5) only then merge the verified change to main through a PR. A merge does not itself prove deployment or institutional use.
+
+Open acceptance checkpoint: use an authorized test account to complete one start/stop cycle through the real NextLife screen, confirm observed state and verify that a second module stays healthy. Earlier analysis below is retained as history.
+
+
 - Plan ID: NMON-A01 (analysis supplement; does not supersede existing implementation milestones)
 - Status: Proposed — analysis only, 2026-11-27
 - Proposed priority: P1 (dependency-driven, subject to human review; no deadline)
