@@ -24,6 +24,6 @@ Pilot one proposed NextVoice → NextVote → NextResult institutional case, or 
 
 See the [product and pilot analysis](PRODUCT-ANALYSIS.md) for MVP scope, responsibility, permissions, evidence model and acceptance criteria.
 
-## NH-001 versioned LaTeX and PDF build
+## NH-001 LaTeX source and PDF scope
 
-The canonical editable draft is [Research/NH-001/Article.tex](https://github.com/human-centered-computing/nextarticle/blob/main/Research/NH-001/Article.tex). The repository workflow [Build NH-001 PDF](https://github.com/human-centered-computing/nextarticle/blob/main/.github/workflows/build-nh001-pdf.yml) is restricted to relevant changes on main or manual dispatch and stores an expiring private artifact. Hosted jobs default to disabled: enable only after the private repository's included allowance and stop-spending protection have been verified. Local `latexmk -pdf Article.tex` remains the fallback. See [build instructions](https://github.com/human-centered-computing/nextarticle/blob/main/Research/NH-001/PDF-BUILD.md) and [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions). Compilation does not review or approve manuscript content.
+The canonical editable draft remains [Research/NH-001/Article.tex](https://github.com/human-centered-computing/nextarticle/blob/main/Research/NH-001/Article.tex). NextArticle is source-only: the hosted PDF workflow has been removed. A public copy or PDF on NextAgora would be a separate publication choice; no public mirror or build is authorized by this record.
