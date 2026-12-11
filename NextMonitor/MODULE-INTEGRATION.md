@@ -15,3 +15,7 @@ Status: **draft implementation and acceptance standard**. A navigation entry is 
 After sign-in and authorization, a running module opens from the standard NextLife URL. A stopped or missing module opens its truthful state in NextMonitor. A click does not silently perform an infrastructure mutation; starting or installing is explicit. An optional dependency outage disables only the affected feature, not the portal or monitoring view.
 
 Validate real authenticated menu navigation, independent operation during an optional dependency outage, denied unauthorized API/actions, and image-digest/health verification on a clean install. Distinguish checked infrastructure from verified business functionality.
+
+## Permission catalog and administrator boundary
+
+Every module documents stable permission names and scopes and registers them in the NextRole catalog. Viewing, operating, and assigning roles are separate permissions. Registering a permission does not grant it to anyone. Administrator authority is verified per account and environment; any release, destructive action, or production approval remains explicit. In the first local NextMonitor test, `nextmonitor.view` does not grant start/stop; the operation is separate and confined to the approved synthetic target.
