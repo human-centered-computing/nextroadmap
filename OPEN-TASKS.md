@@ -1,0 +1,36 @@
+# Açık görevler · NextLife
+
+Bu liste, mevcut modül analizlerinin yerine geçmez; işleri ve insan onay sırasını gösterir. Her işte kapsamı, sonucu, test kanıtlarını ve incelenen sürümü Murat Delen'e sun. Murat o sürümü açıkça onaylamadan sonraki aşamaya geçme. Maddi değişiklikte yeniden onay al. Taslak, test başarısı, PR veya birleştirme tek başına aşama onayı değildir.
+
+## NL-01 · NextAI + NextShield · Kurum dışı veri sınırı
+
+Durum: **Açık — ilk yerel doğrulama.** [NextAI](NextAI/ANALYSIS.md) · [NextShield](NextShield/ANALYSIS.md).
+
+- NextEthics kuralı belirler; NextShield kurum sınırında maskeleme ve kontrollü geri yüklemeyi uygular; NextAI izinli modeli seçen tek kapıdır. Yerel modeller kurum içinde çalışır; Gemini, Anthropic ve OpenAI harici sağlayıcı olarak ayrı ayrı doğrulanır ve yetkilendirilir.
+- Harici çıkıştan önce birleştirilmiş istemi, sohbet geçmişini, eklerden çıkarılan metni, getirilen bağlamı, araç çıktılarını ve gerekli üstveriyi denetle. Ham kişisel veri, eşleştirme sözlüğü, anahtar, tanımlayıcı dosya adı ve ham günlükler dışarı çıkmaz. Maskeleme anonimleştirme değildir; bağlamdan kimlik çıkarılabiliyorsa, sınıflandırma belirsizse veya filtre erişilemiyorsa harici istek gönderilmez. Aynı kural tekrar denemeye, geri dönüş sağlayıcısına ve CLI yoluna da uygulanır.
+- Harici yanıtı denetle; geçerli yer tutucuları yalnızca aynı işlem bağlamında, yetkili kullanıcı için kurum içinde geri yükle. Bilinmeyen belirteç veya yanlış bağlamda geri yükleme yapılmaz.
+- Kabul: Önce sentetik girdiler ve sahte sağlayıcı ile gerçek dışarı giden gövdeyi doğrula; geçerli geri yüklemeyi, yanlış oturumu, dolaylı tanımlanabilirliği, filtre kesintisini, ek/araç içeriğini ve alternatif sağlayıcı yolunu test et. Yetkili insan onayı olmadan harici sağlayıcıyı gerçek kurum trafiğine açma.
+
+## NL-02 · NextHuman + NextHumanAI · Gemini pilotu
+
+Durum: **Sırada — NL-01 onayı gerekli.** [NextHuman](NextHuman/README.md) · [NextHumanAI](NextHumanAI/README.md).
+
+- NextHuman insan faydası ve hak ölçütlerini tutar. NextHumanAI yetkili görevi yürütür ve tüm model çağrılarını NextAI üzerinden yapar; pilot model Gemini. Gemini altyapı kurallarını değiştirmez, onay vermez ve NextShield'ı atlamaz.
+- Kabul: Sentetik bir NextAgora görevinde kanıt, itiraz, belirsizlik ve insan onayı durumlarını ayrı göster. Maskeleme yolunu ve salt okunur modda yazma olmadığını doğrula. Sonucu Murat'a sun.
+
+## NL-03 · NextDeveloper · Basit proje odaklı analiz akışı
+
+Durum: **Sırada — NL-02 onayı gerekli.** [NextDeveloper](NextDeveloper/ANALYSIS.md) · [Analist sözleşmesi](NextDeveloper/ANALYST-INTEGRATION.md) · [NextProject](NextProject/ANALYSIS.md).
+
+- Tek giriş bir NextProject projesidir: doğrudan açılmış olabilir veya NextVoice'tan doğabilir. Projeyi seç; yetkili ve sürümü belli NextAgora, NextVoice, NextSupport bilgilerini gerektiğinde birleştir. AI sorun, seçenekler, riskler, insan faydası ve kabul ölçütlerini içeren taslak analizi üretir.
+- İnsan raporu değerlendirir, düzeltir ve belirli sürümü onaylar. Son analiz NextRoadmap'te mevcut kanonik konumda, proje adı ve sabit proje kimliğiyle görünür; aynı iş için ikinci kayıt açılmaz. Yazılım işi NextDeveloper teslim akışına; yazılım dışı iş NextProject yürütüm akışına yönlenir.
+- Kabul: Yerel NextLife ekranında bir kurmaca proje ile taslak → insan düzeltmesi/onayı → NextRoadmap → türüne göre yönlendirme sınanır. Onaysız, eski sürümlü veya erişimi kaldırılmış çıktı ilerlemez.
+
+## NL-04 · NextProject · Tüm proje türlerinin yürütümü
+
+Durum: **Açık — seçenek analizi.** [NextProject analizi](NextProject/ANALYSIS.md).
+
+- Yazılım, sosyal dönüşüm ve saha/doğa projeleri için ortak yaşam döngüsü: amaç, sorumlular, aşamalar, görevler, riskler, onaylar ve NextResult ile gerçek insan etkisi. Yazılım ayrıntılarını NextDeveloper'a bırak.
+- Mevcut ürün, açık kaynak uyarlaması (ör. mevcut analizdeki OpenProject adayı) ve özgün geliştirmeyi; lisans, işlev, veri sahipliği, bakım, erişilebilirlik, yerel kurulum ve maliyet yönünden karşılaştır. Seçim yapılmış değildir; insan kararıyla seçilen çözümü en az bir yazılım ve bir yazılım dışı senaryoda dene.
+
+Bu kayıt yerel veya canlı dağıtım, kişisel veri paylaşımı ya da üretim yetkisi vermez. GitHub ve Mac eşitliği incelenen commit ile doğrulanır; yerel değişiklikler korunur, zorla üzerine yazılmaz.
