@@ -25,3 +25,7 @@ Durum: **uygulama ve kabul standardı taslağı**. Menü kaydı, kurulumun veya 
 - Zorunlu olmayan bir bağımlılık kapatıldığında ana menü ve diğer modüller çalışır. Hiçbir veri silinmez.
 - Yetkisiz hesabın API ve kurulum çağrıları reddedilir.
 - Alternatif modül kurulumunda onaylı imaj özeti ve sağlık kaydı doğrulanır; canlı sistemdeki diğer modüller yeniden başlatılmaz.
+
+## Yetki kataloğu ve yönetici sınırı
+
+Her modül tesliminde kararlı yetki adları ve kapsamları tanımlanıp NextRole kataloğuna eklenir. Görüntüleme, işlem yapma ve rol atama ayrı izinlerdir. İzin tanımının eklenmesi hiç kimseye otomatik atama yapmaz. Yönetici yetkileri hesap ve ortam bazında doğrulanır; üretim, yayın ve yıkıcı işlemler varsa kendi onay koşullarını korur. NextMonitor ilk yerel testinde `nextmonitor.view` açma-kapama yetkisi değildir; işlem ayrı ve yalnızca onaylı sentetik hedefle sınırlıdır.
