@@ -30,3 +30,5 @@ Spezialisierte Unterstützung auf Basis von NextAI. Sie ordnet Nachweise, weist 
 NextHumanAI unterstützt bei Nachweisen, Unsicherheiten und begründetem Widerspruch. Es trifft keine menschlichen Entscheidungen.
 
 [Analyse](ANALYSIS.de.md) · [NextHuman](../NextHuman/README.de.md) · [NextAI](../NextAI/README.de.md) · [NextAgora: Kriterien für die Zusammenarbeit](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.de.md) · [Gemeinsamer Arbeitsablauf](../NextHuman/COLLABORATION-INTERFACES.de.md)
+
+- [NextAgora role](NextAgora/README.de.md)

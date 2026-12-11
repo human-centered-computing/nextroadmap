@@ -38,3 +38,5 @@ Bu ortaklık için kanıt, belirsizlik ve gerekçeli itiraz desteği veren uzman
 NextHumanAI kanıt, belirsizlik ve gerekçeli itiraz için uzmanlaşmış yapay zekâ desteği verir. İnsan adına karar vermez.
 
 [Analiz](ANALYSIS.tr.md) · [NextHuman](../NextHuman/README.tr.md) · [NextAI](../NextAI/README.tr.md) · [NextAgora: İş birliği ölçütleri](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.tr.md) · [Ortak çalışma akışı](../NextHuman/COLLABORATION-INTERFACES.tr.md)
+
+- [NextAgora görevi](NextAgora/README.tr.md)
