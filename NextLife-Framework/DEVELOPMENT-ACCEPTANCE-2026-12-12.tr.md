@@ -34,3 +34,10 @@ Her değişiklik için sıralama: **NextRoadmap'i ve yerel/GitHub kaynaklarını
 **Menü dışında ayrı gözlem:** NextSupport uygulaması ve servisinin yerel sağlık çağrısı geçiyor; çalışan registry eski port kaydı nedeniyle menüde görünmüyor. Güncel katalog kaynakta doğru. Registry düzeltmesi yalnız onaylı kapsamda ve NextMonitor değişikliğiyle çakışmadan doğrulanmalıdır.
 
 **NextMonitor açılış kapısı:** Önceki adayda yalnız HTML 200 idi, halka açık olması gereken runtime JSON dosyasını web sunucusu okuyamadığı için 403 oluştu. Sağlıklı sürüm geri alındı. Yeni aday için doğru JSON ve JS içerik türü, Chrome açılışı, gerçek ve dar yetkili tıklama, başka modülü etkilememe ve geri alma ayrı kabul adımlarıdır.
+
+## Yerel entegre teslim kanıtları
+
+- **NextVoice → NextProject:** Mac’te GitHub ana dalından derlenmiş iki gerçek Java servisi ve geçici PostgreSQL ile iki sentetik geri bildirim aynı taslak projeye bağlandı. Tekrar istek mükerrer üretmedi; yanlış kurum/eksik rol reddedildi; fabrika aktarımı ham metni içermedi.
+- **NextProject → NextDeveloper → NextCode:** Ayrı sentetik imzalı kimliklerle gerçek uygulama, runner ve Git kullanıldı; onaylı 11 aşama, işlev testi, bağımsız tam revizyon onayı ve yerel dal commit’i doğrulandı. Anonim/izleyici/erken kayıt reddedildi; ana dal ve GitHub değişmedi. İki sınama tek kesintisiz uçtan uca çalışma değildir.
+- **NextMonitor:** İşletme iznine sahip sentetik kullanıcı ayrı gerçek Keycloak PKCE oturumu ile Angular panelinden A’yı durdurup yeniden başlattı; B etkilenmedi. Yalnız görüntüleyen kullanıcıda düğmeler pasif ve doğrudan istek 403. Geçici test ağları ve kimlikler temizlendi. Bu sonuç ayrı aday ortamına aittir, Mac’in ortak geliştirme geçidinde son kabul henüz bekliyor.
+- **Tek menü:** Native NextDesign kabuğunda canlı liste yalnız NextLife kayıt servisi, görünürlük yalnız doğrulanmış NextRole izinlerinden üretilecek. İstemci adayında 15 test, NextRole adayında 18 test geçti. NextID audience, imzalı kurum kapsamı, uygulanmış ve atanmış izin kataloğu ile Forgejo oturum köprüsü doğrulanmadan bu değişiklik çalışan menünün yerine alınmaz. Mevcut NextLife rol filtresi korunur.
