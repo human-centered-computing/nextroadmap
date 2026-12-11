@@ -10,6 +10,12 @@ Durum: **Açık — öncelik 1; yerel pilot.**
 - Yetkili operatör modülü başlatıp durdurabilsin. İşlem veriyi veya Docker hacimlerini silmesin, diğer modülleri otomatik kapatmasın. Durdurmanın bağımlılara etkisini önceden göster; kritik ortak servislerde güvenli duruş ve ayrı onay olmadan ilerleme. İzleme arayüzüne sınırsız Docker yetkisi verme.
 - Kabul: Yerelde seçilen bir modülü durdur, ilgili olmayan ikinci modülün çalışmaya devam ettiğini kanıtla, sonra ilk modülü yeniden aç ve sağlık durumunu doğrula. Yetkisiz işlemi reddet ve sonucu denetim kaydına bağla. Murat'ın sürüme bağlı onayı olmadan kapsamı genişletme.
 
+### NextMonitor: modül ayrıntıları ve eksik kurulum
+
+- Kart tıklaması ayrıntıyı açar/kapatır; servis işlemi ayrı düğmededir. NextAI kartında yetkili sağlayıcı/model durumu, son çağrılar ve hata kodları var; Mac'te Chrome üzerinden doğrulandı. Ayrıntılı verisi olmayan modül bunu açıkça söyler. Canlı başlatma/durdurma henüz bağlı değil.
+- Hedefte mevcut ve onaylı kurulum varsa **Başlat** yalnızca o modülü çalıştırır. Eksikse **Kur ve başlat**, izinli NextConfig envanterindeki GitHub deposunun onaylı commit'ini ve sabitlenmiş Docker tarifini kullanır. Rastgele URL, keyfî komut veya otomatik `main` çalıştırma yok; depo görünürlüğü değiştirilmez. Kullanıcı tarafından yetki verilen kapsam ve ortam önceden belirlenir; gizli değişkenler GitHub'a gitmez.
+- Önkoşul/bağımlılık ve kaynak kontrolünden sonra yalnızca hedefi kur, sağlık kontrolü geçmeden **Açık** gösterme. Arıza nedenini ve son kontrolü kaydet; önceki sürümü ve veri hacimlerini koru. Durdurma veriyi silmez. İlk kabul: veri içermeyen iki yerel test modülüyle eksik kurulum → başlatma → durdurma → yeniden başlatma; ikinci modülün etkilenmediğini ve yetkisiz komutun reddedildiğini doğrula.
+
 ## NL-01 · NextAI + NextShield · Kurum dışı veri sınırı
 
 Durum: **Açık — ilk yerel doğrulama.** [NextAI](NextAI/ANALYSIS.md) · [NextShield](NextShield/ANALYSIS.md).
