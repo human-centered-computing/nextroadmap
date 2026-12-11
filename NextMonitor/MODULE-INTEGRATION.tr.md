@@ -1,0 +1,27 @@
+# NextLife: bağımsız modül, ortak portal
+
+[English](MODULE-INTEGRATION.md) · [Türkçe](MODULE-INTEGRATION.tr.md)
+
+Durum: **uygulama ve kabul standardı taslağı**. Menü kaydı, kurulumun veya bütün ürün işlevlerinin doğrulandığı anlamına gelmez.
+
+| Katman | Kural |
+| --- | --- |
+| Modül | Kendi deposunda geliştirilir, sürümlenir, test edilir ve ayrı servis olarak çalıştırılır. Modülün kendi veri sahipliği vardır. Başka modülün iç kodu ve veritabanı doğrudan kullanılmaz. |
+| Portal | NextLife tek menü ve giriş noktasıdır. NextDesign ortak görünüm ve erişilebilirliği sağlar. Menü tıklaması modülün gerçek ekranını açar; demo, sahte başarı veya kurulum yapıyormuş gibi göstermez. |
+| Kimlik ve API | NextID kimliği, NextRole yetkiyi belirler. Her modül kendi API uçlarında rol ve kurum kapsamını denetler. İletişim sürümlü web servisleriyle yapılır. |
+| Durum | Modül varsa çalışır/kapalı/sağlıksız olarak kendi sağlık sinyaline göre görünür. Eksik kurulum ile geçici doğrulama hatası aynı şey değildir. Bir modülün sağlık kontrolü, ilgisiz başka modülü kapatmaz. |
+| Kurulum | NextMonitor yetkili kullanıcıdan ayrı bir **Kur ve başlat** işlemi alır. Yalnızca onaylı kayıt ve sabit GHCR imaj özeti kullanılır. Sağlık testinden önce “çalışıyor” gösterilmez. Kapatma diğer modülleri ve veri hacimlerini değiştirmez. |
+
+## Menüde tıklama
+
+1. Kullanıcının geçerli oturumunu ve görüntüleme yetkisini doğrula.
+2. Modül çalışıyorsa kendi giriş yolunu aç; geçici hata varsa nedenini ve yeniden denemeyi göster.
+3. Modül kapalı veya kurulu değilse NextMonitor’daki durumuna yönlendir. Menü tıklaması tek başına kurumda Docker işlemi başlatmaz; gerçek değişiklik açık ve yetkili işlem gerektirir.
+4. Yardımcı servis (örneğin depolama) kullanılamıyorsa yalnızca onu kullanan işlev sınırlanır. NextMonitor’un ana ekranı ve diğer bağımsız modüller çalışmaya devam eder.
+
+## Kabul ölçütü
+
+- Normal NextLife adresinde oturum açılmışken menüden modül seçilir; gerçek ekran veya açıklamalı hata görünür.
+- Zorunlu olmayan bir bağımlılık kapatıldığında ana menü ve diğer modüller çalışır. Hiçbir veri silinmez.
+- Yetkisiz hesabın API ve kurulum çağrıları reddedilir.
+- Alternatif modül kurulumunda onaylı imaj özeti ve sağlık kaydı doğrulanır; canlı sistemdeki diğer modüller yeniden başlatılmaz.
