@@ -22,6 +22,16 @@ Status: **proposed pilot contract**, not evidence of deployment, a merged PR, or
 5. After verification of the merge, record institutional attribution with the PR and merged commit. Reprocessing the same evidence is idempotent. Attribution does not prove deployment or human benefit.
 6. A stable release is a separate decision. Installers use the selected immutable image digest when a container is provided.
 
+## NextDeveloper publication screen: existing or new module
+
+NextCode is the institutional source of branches and commits. The **Publish on GitHub** control belongs in NextDeveloper and first shows a preview: destination, candidate commit, test evidence, license, visibility and public attribution. It performs no GitHub write without authorized approval.
+
+- **Existing module:** Use the configured repository and base branch. Push the approved candidate to a publication branch, open a pull request and present its URL. This control does not directly write to `main` or merge the PR automatically. A release tag requires a verified merge and a separate release decision.
+- **New module:** First use **Propose new module**. Review its name, owner, license, catalog fit and shareable content. An institution may publish under its own GitHub namespace and submit a link; that does not automatically add the module to the NextLife catalog. For an HCC-owned repository, an authorized human separately approves the repository name, organization and visibility. An authorized identity creates the repository and protects its default branch before the candidate arrives in a separate PR. If the name is already taken, revalidate before targeting any existing repository.
+- **Missing permission:** Keep the candidate in NextCode and show which authorized step is missing, without falling back to a personal account, alternate repository, or different visibility.
+
+**Permission observation, 11 December 2026:** HCC members may create public repositories; private repository creation is disabled for members. Owners have separate authority. The connected Antigravity GitHub app has repository `administration:write`; the ChatGPT/Codex connector does not. The calling identity and current GitHub policy must still be checked; no repository creation was tested. This draft grants no automatic creation authority. [GitHub repository-creation policy](https://docs.github.com/en/organizations/managing-organization-settings/restricting-repository-creation-in-your-organization)
+
 ## First acceptance checks
 
 - Two synthetic institutions use two projects; neither can see the other institution's Git workspace.
