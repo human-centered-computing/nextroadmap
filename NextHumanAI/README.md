@@ -38,3 +38,5 @@ Designs specialized assistance with evidence, uncertainty and reasoned dissent w
 NextHumanAI offers specialized support with evidence, uncertainty and reasoned dissent. It does not make human decisions.
 
 [Analysis](ANALYSIS.md) · [NextHuman](../NextHuman/README.md) · [NextAI](../NextAI/README.md) · [NextAgora: Collaboration criteria](https://github.com/human-centered-computing/nextagora/blob/main/NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [Shared workflow](../NextHuman/COLLABORATION-INTERFACES.md)
+
+- [NextAgora role](NextAgora/README.md)
