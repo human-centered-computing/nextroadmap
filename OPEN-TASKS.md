@@ -6,6 +6,8 @@ Bu liste, mevcut modül analizlerinin yerine geçmez; işleri ve insan onay sır
 
 Durum: **Açık — öncelik 1; yerel pilot.**
 
+[Yol haritası: kurumsal kurulum, modül yönetimi ve otomatik güncelleme](NextMonitor/INSTITUTIONAL-DEPLOYMENT-ROADMAP.tr.md).
+
 - Her modül bağımsız servis ve veri sahibi olarak kalsın. NextMonitor modül ve ortam bazında açık/kapalı isteğini, gerçek sağlık ve kullanılabilirlik durumunu, zorunlu bağımlılıkları ve son işlemi göstersin.
 - Yetkili operatör modülü başlatıp durdurabilsin. İşlem veriyi veya Docker hacimlerini silmesin, diğer modülleri otomatik kapatmasın. Durdurmanın bağımlılara etkisini önceden göster; kritik ortak servislerde güvenli duruş ve ayrı onay olmadan ilerleme. İzleme arayüzüne sınırsız Docker yetkisi verme.
 - Kabul: Yerelde seçilen bir modülü durdur, ilgili olmayan ikinci modülün çalışmaya devam ettiğini kanıtla, sonra ilk modülü yeniden aç ve sağlık durumunu doğrula. Yetkisiz işlemi reddet ve sonucu denetim kaydına bağla. Murat'ın sürüme bağlı onayı olmadan kapsamı genişletme.
