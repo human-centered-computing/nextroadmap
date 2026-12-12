@@ -1,0 +1,22 @@
+# NextLife: ilk kurulum ve topluluk modülleri
+
+[Türkçe](DEPLOYMENT-AND-EXTENSIONS.tr.md) · [English](DEPLOYMENT-AND-EXTENSIONS.md)
+
+## 1. Öncelik: 16 modülü çalışır ve dağıtılabilir hâle getirmek
+
+Kullanıcı GitHub'daki [Setup](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/SETUP.md) komutunu kendi bilgisayarında veya sunucusunda çalıştırır. Docker ve Compose hazırsa her modülün sabitlenmiş, yayımlanmış Docker imajı GHCR'den indirilir; kaynak kod yerelde derlenmez. Özel imajlar için yetkili erişim gerekir.
+
+- **Hazır kurum profili seçilirse:** İlk kurulum, o profilin alan adı ve yapılandırmasıyla otomatik hazırlanır. Kurum ayarları ve verileri genel paketle paylaşılmaz. Eksik veya yetkisiz profilden habersizce Default'a geçilmez.
+- **Kurum profili seçilmezse:** Kurumdan bağımsız Default kullanılır. Alan adı boş bırakılırsa `muratdelen.com` kullanılır. Başka bir alan adı girilirse NextLife ve NextID adresleri ile kimlik doğrulama dönüş adresleri birlikte ayarlanır. Bu işlem DNS kaydı veya sertifika oluşturulduğu anlamına gelmez; alan adı, DNS ve TLS ön koşulları ayrıca doğrulanır.
+
+Default ve Harran aynı [16 temel modülü](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/examples/default/modules.target.json) hedefler; kurum ayarları ve verileri ayrıdır. Gateway ve PostgreSQL altyapıdır, modül sayısına dahil değildir.
+
+**Kabul ölçütü:** Her modül tek başına çalışmalı ve yayımlanmış imajından yeniden kurulabilmeli. Ardından temiz bir ortamda Setup komutuyla profil seçimi, giriş ve yetkili menü erişimi ile 16 modülün birlikte çalışması doğrulanmalı. Yalnızca giriş ekranının açılması tam kurulum sayılmaz.
+
+## 2. Sonraki aşama: NextMonitor'dan tek adımla ek modül
+
+Ekipler kendi modüllerini geliştirip kaynak kodu, lisansı, kurulum bildirimi ve test edilmiş imajıyla GitHub'da paylaşabilir. Kataloğa kabul edilen uyumlu sürüm [NextMonitor](../NextMonitor/README.tr.md) ekranında **Pasif** görünür. Pasif görünmek indirme veya kurulum başlatmaz ve modülü varsayılan 16'ya eklemez.
+
+Yetkili kullanıcı **Etkinleştir** dediğinde NextMonitor seçilen sabit sürümün imajını doğrular, indirir, kurar, başlatır ve çalışmasını kontrol eder. Kontroller geçerse **Aktif** görünür; kurulamazsa **Pasif** kalır ve nedenini gösterir. Diğer çalışan modüller ve verileri değişmez. Devre dışı bırakmak diğer modülleri kapatmaz; yalnızca bu modüle bağlı işlevler kontrollü biçimde kısıtlanabilir.
+
+**Durum:** Bu bir yol haritası ve kabul ölçütüdür. Tam 16 modüllü kurulum ve topluluk modüllerini etkinleştirme henüz tamamlanmış değildir.

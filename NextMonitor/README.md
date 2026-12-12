@@ -34,3 +34,7 @@ Decision approved in discussion: every module must be independently deployable, 
 Acceptance: independently start/test each module and API contracts; stop a peer and verify controlled degradation; stop NextMonitor and verify modules/API calls continue; restart and reconcile stale/missing telemetry; test authorized lifecycle actions, unauthorized rejection, timeouts, adapter failure, recovery, privacy and audit in synthetic environments. Record test evidence.
 
 Sequence: manifest/API standard, standalone and contract tests, read-only monitoring, secured lifecycle operations. Planning only; existing NMON-01 safeguards remain. No implementation or production authorization.
+
+## NMON-03 — One-click community module activation
+
+An admitted catalog module is listed as inactive. Download and installation begin only on an authorized **Activate** action. See [NextLife initial installation and community modules](../NextLife-Framework/DEPLOYMENT-AND-EXTENSIONS.md) for the baseline installation and activation acceptance criteria.
