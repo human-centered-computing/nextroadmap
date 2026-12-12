@@ -97,3 +97,9 @@ See the [design decision and proposed acceptance checks](../NextLife-Framework/A
 ## 2026-12-04 — NextStorage health and aggregate operation visibility
 
 Add a storage view showing institution-scoped service health, capacity, upload/download success and latency, pending/failed operation counts, last verified backup and last restore test. Use safe correlated operational events and mark stale data unknown. Do not expose files, filenames, download links, raw object IDs or S3 credentials. NextStorage retains exact per-file status and file access. Critical systemic incidents use NextNotify immediately under the approved duty route. See the [NextStorage design](../NextStorage/ANALYSIS.md). No telemetry or integration was activated.
+
+## Installation handoff from NextSetup
+
+[NextSetup](../NextSetup/README.md) installs the working core, NextDesign frontend and NextMonitor. After acceptance, the temporary installer records the selected profile, installation ID, approved immutable release references and verified stages in authorized local installation state, then exits. No tokens or secrets are included. A handoff record is progress evidence, not installation authority.
+
+NextMonitor checks current NextID/NextRole permissions and is the sole interface for selecting the remaining 12 defaults and later optional modules. Optional catalog releases remain inactive until selected and approved. Reuse the installation ID and do not reinstall or stop the healthy core. Record success, failure and retry evidence through NextLog. Acceptance includes resuming after stopping NextSetup, rejecting unauthorized actions, and enforcing an explicit choice without altering unrelated services or data. Design only; no runtime authority is implied.
