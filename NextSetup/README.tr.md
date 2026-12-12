@@ -36,6 +36,6 @@
 
 ## NextLife ana sayfası: kurulumdan bağımsız ortak yüz
 
-NextLife ana sayfası, NextHome’dan ayrı olan ortak ürün sayfasıdır. Default, Harran ve diğer kurum profilleri seçilen alan adında aynı NextLife ana sayfa şablonunu, ürün anlatımını ve giriş yolunu sunar. Sayfa, NextLife’ın amacını, modüllerin bağımsız çalışıp birlikte nasıl işlediğini, kimlik ve yetki modelini ve kurulumdan sonra nasıl başlanacağını açıklar. Profil alan adını ve ayarları belirler; kurum içeriği ortak ürün anlatımının yerine geçmez. Kurum ve kullanıcıya özel bilgiler, yetkili girişten sonraki çalışma alanında kalır.
+[Harran kurulumunun kök adresi](https://nextlife.harran.edu.tr/) rota referansıdır: her kurulumun `/` adresi, giriş gerektirmeden NextLife’ı anlatan ortak ürün sayfasını açar. Bu sayfa NextHome veya `/home` çalışma alanı değildir. Default, Harran ve diğer kurum profilleri seçilen alan adında aynı NextLife ana sayfa şablonunu, ürün anlatımını ve giriş yolunu sunar. Sayfa, NextLife’ın amacını, modüllerin bağımsız çalışıp birlikte nasıl işlediğini, kimlik ve yetki modelini ve kurulumdan sonra nasıl başlanacağını açıklar. Profil alan adını ve ayarları belirler; kurum içeriği ortak ürün anlatımının yerine geçmez. Kurum ve kullanıcıya özel bilgiler, yetkili girişten sonraki çalışma alanında kalır.
 
 Kabul: Default ve bir kurum profiliyle iki ayrı test adresi açılır; aynı dilde ürün başlığı, ana anlatım ve giriş yolu aynıdır. Girişten sonra yalnız kurulu ve oturumun yetkili olduğu modüller gösterilir.
