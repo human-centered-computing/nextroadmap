@@ -39,3 +39,11 @@ Bunlar gözlenen sürüm etiketleridir, güncel/onaylı imaj özeti değildir. P
 4. Sentetik doğrulama ardından ayrı izinle gerçek hizmet pilotu. İnsan faydası: kesinti süresi, başarısız kullanıcı işlemleri, gecikme, algılama/okunma/geri kazanım süresi, tekrar eden sorun ve destek yükü; yanlış/kaçan alarm, nöbet yükü, kaynak maliyeti ve izleme sisteminin kendi sağlığı. Başlangıç değeriyle karşılaştırılır; NextResult kullanıcıya gerçekleşen faydayı bağımsız ölçer. Uptime veya kapanan alarm tek başına fayda değildir. Güvenlik ve hak ihlali kabul edilmez; belirsizlik ve zarar kayda geçirilir.
 
 **Sonuç:** Önceki çalışmalar ve mevcut depo kanıtları korunmuştur. Yalnız analiz; kod, yayın, kurulum, erişim değişikliği, teknoloji seçimi, üretim testi veya gerçekleşen insan faydası iddiası yoktur.
+
+## NextSetup’tan kurulum devri
+
+[NextSetup](../NextSetup/README.tr.md) yalnız çalışan çekirdeği, NextDesign arayüzünü ve NextMonitor’u kurar. Çekirdek doğrulandığında, geçici kurucu kapanmadan önce seçili profil, kurulum kimliği, onaylı sabit sürüm listesi ve doğrulanmış adımlar yetkili yerel kurulum durumuna yazılır. Gizli bilgiler ve kimlik belirteçleri bu kayda konmaz. Bu kayıt işin nerede kaldığını gösterir; kurulum yetkisi vermez.
+
+Yetkili kullanıcı NextMonitor’da kalan 12 varsayılan modülü birlikte kurmayı seçebilir veya atlayabilir. Ek modüller ayrı katalogda pasif görünür; yalnız seçilen uyumlu sürüm etkinleştirilir. Yetki NextID/NextRole üzerinden yeniden denetlenir. Yönlendirme yalnız çekirdeğin ve NextMonitor’un gerçek çalışma kontrolleri geçince verilir. NextSetup tekrar çalıştırılmaz; aynı kurulum kimliğiyle devam edilir, çalışır çekirdek yeniden kurulmaz. Hata, yeniden deneme ve denetim sonucu NextLog’a kaydedilir. Bu, tasarım ve kabul koşuludur; uygulanmış bir dağıtım yetkisi değildir.
+
+**Kabul:** Kurucuyu kapat; NextMonitor’da doğru profil ve kalan işleri gör. Yetkisiz kullanıcı yalnızca izinli okuma yapabilsin. Ayrı onay olmadan imaj çekilmesin. Aynı işlemi iki kez dene ve mevcut verinin, çalışan modüllerin ve önceki kurulum kaydının korunduğunu doğrula.
