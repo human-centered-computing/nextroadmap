@@ -34,3 +34,7 @@ Acceptance: open separate Default and institutional test domains. In the same lo
 On the first install, serve both public NextDesign pages first: the root explains the ecosystem, how it works, participation, and verified GitHub/social links; `/home` explains each module. Both support the platform language selector. NextID and the other mandatory services then start. Catalog visibility is not authorization; private deployment state, workspace and module actions remain protected by NextID/NextRole.
 
 Source: [NextDesign routes](https://github.com/human-centered-computing/nextdesign/blob/771e130e5dd21a5d233887c111fcb0019af35a7a/src/app/app.routes.ts#L28-L36) and [module home component](https://github.com/human-centered-computing/nextdesign/blob/771e130e5dd21a5d233887c111fcb0019af35a7a/src/app/pages/home/home.page.ts). In the inspected revision, `/home` sits behind authentication; separating its public catalog is implementation work.
+
+## Release-bundled NextConfig catalog
+
+NextSetup does not fetch the institution catalog from GitHub at runtime. When a NextConfig institution or approved catalog entry changes, refresh and validate the catalog bundled with the NextSetup release. Only approved domain names are listed; private institutional configuration is excluded. The Default domain is editable and falls back to `muratdelen.com` when blank. Synthetic catalog rows belong only in isolated test bundles.

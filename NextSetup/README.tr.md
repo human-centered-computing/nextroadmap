@@ -6,7 +6,7 @@
 
 ## Kurulum akışı
 
-1. **Profil ve alan adı seç.** Kurumsuz Default profili `muratdelen.com` önerir; kullanıcı yetkili olduğu başka bir alan adı yazabilir. Yetkili NextConfig profilleri, kurumun alan adını ve ilk ayarlarını yetkili kaynaktan getirir; yeniden yazdırılmaz. Kullanılabilir profil listesi yetkili kaynağa dayanır; erişilemeyen veya pasif profil kurulum başlatmaz ve sessizce Default’a düşmez.
+1. **Profil ve alan adı seç.** Kurumsuz Default profili `muratdelen.com` önerir; kullanıcı yetkili olduğu başka bir alan adı yazabilir. Yetkili NextConfig profilleri, kurumun alan adını ve ilk ayarlarını yetkili kaynaktan getirir; yeniden yazdırılmaz. Kullanılabilir profil listesi yayımla birlikte paketlenen NextConfig kataloğuna dayanır; erişilemeyen veya pasif profil kurulum başlatmaz ve sessizce Default’a düşmez.
 2. **Kurulum üç aşamalıdır.**
    - **Aşama 1 — En küçük çalışan sistem:** NextDesign’ın sağladığı hazır NextLife arayüzü ile NextID, NextRole, NextLog ve NextMonitor; ağ yönlendirmesi için Gateway, veri için PostgreSQL. NextDesign zorunlu arayüz bileşenidir. NextMonitor zorunlu işletim ve kurulum yönetim bileşenidir. İkisi de 16 varsayılan kullanıcı modülünün sayısını değiştirmez. Önce bu paket kurulur, NextSetup’ın seçilen alan adından ürettiği NextLife adresinde sayfa, NextID girişi ve yalnızca kurulu ve yetkili modüllerin menüsü doğrulanır. İkinci veya üçüncü aşamanın imajları önceden indirilmez.
    - **Aşama 2 — Varsayılan modüller:** Çekirdek hazır olduğunda NextSetup yetkili kullanıcıyı NextMonitor’a yönlendirir. NextMonitor kullanıcıya “Kalan varsayılan modülleri kurmak ister misiniz?” sorulur. Bu seçim [ortak 16 modüllük paketin](https://github.com/human-centered-computing/nextlife/blob/docs/setup-entrypoint/examples/default/modules.target.json) çekirdek dışındaki 12 modülüne uygulanır; atlanabilir.
@@ -43,3 +43,7 @@ Kabul: Default ve bir kurum profiliyle iki ayrı test adresi açılır; aynı di
 İlk kurulum, önce NextDesign’dan iki herkese açık sayfayı ayağa kaldırır: kök adres NextLife ekosistemini, işleyişi, katılımı ve doğrulanmış GitHub/sosyal medya bağlantılarını anlatır; `/home` modüllerin ne işe yaradığını gösterir. Her iki sayfa da platformun dil seçimini destekler. Ardından NextID ve diğer zorunlu servisler başlar. Katalog görünürlüğü modül erişimi vermez; özel kurulum durumu, çalışma alanı ve modül işlemleri NextID/NextRole ile korunur.
 
 Kaynak: [NextDesign rotaları](https://github.com/human-centered-computing/nextdesign/blob/771e130e5dd21a5d233887c111fcb0019af35a7a/src/app/app.routes.ts#L28-L36), [modül ana sayfa bileşeni](https://github.com/human-centered-computing/nextdesign/blob/771e130e5dd21a5d233887c111fcb0019af35a7a/src/app/pages/home/home.page.ts). İncelenen sürümde `/home` oturum korumasının altında; herkese açık katalog ayrımı bu kararın uygulama işidir.
+
+## NextConfig kataloğunun sürümle güncellenmesi
+
+NextSetup çalışma sırasında GitHub’dan kurum listesi çekmez. NextConfig’e bir kurum eklendiğinde veya onaylı katalog bilgisi değiştiğinde NextSetup’ın birlikte dağıtılan katalog dosyası aynı yayın işinde güncellenip doğrulanır. Yalnız yayımlanması onaylanmış alan adları listelenir; özel profil ayarları bu pakete girmez. Default’ta alan adı düzenlenebilir, boş bırakılırsa `muratdelen.com` kullanılır. Sentetik katalog girdileri yalnız test paketinde kalır.
