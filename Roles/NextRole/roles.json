@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "module": "nextrole",
+  "roles": [
+    {
+      "id": "nextrole.view",
+      "description": {
+        "en": "Read authorized role information; does not allow granting roles.",
+        "tr": "Yetkili rol bilgilerini okur; rol atama yetkisi vermez."
+      }
+    }
+  ]
+}

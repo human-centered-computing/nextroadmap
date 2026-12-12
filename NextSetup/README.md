@@ -10,7 +10,7 @@
 - **Stage 3: optional modules.** From NextMonitor install only compatible, authorized catalog modules explicitly selected by the user. No selection is the default. The user can skip and add them later in NextMonitor. Later stages do not stop the working core if skipped or unsuccessful. Use the selected profile's settings across all three stages.
 - NextSetup owns first-run configuration: Docker, architecture and conflict checks; pinned published image access; endpoint, TLS and identity callbacks; operator-chosen initial superadmin username and permanent password entered in the local installer; role registration in NextID and NextRole without granting user permissions automatically. DNS automation requires verified authority. Do not share private configuration or secrets, duplicate definitions, or delete existing data on retries.
 - Only after explicit approval, an authorized deployment runner starts the validated profile in dependency order. Do not expose the unrestricted Docker socket to the installer UI. Failed preflight must leave existing services untouched.
-- Show where to open NextLife as soon as core health, sign-in and authorization pass. Exit the temporary installer when the operator completes or skips the remaining stages, leaving modules running. Later versions can expand first-run module settings through NextSetup.
+- Show where to open NextLife as soon as core health, sign-in and authorization pass. Exit the temporary installer after verified handoff to NextMonitor, leaving modules running. Later versions can expand first-run module settings through NextSetup.
 
 **Acceptance:** Verify bootstrap-only startup, blank/custom domain and authorized/inactive profile behavior, that the core is usable before fetching later images, each optional stage waits for user choice, and installed services remain available when Setup ends. Verify resume via authorized NextMonitor without reinstalling the core. Report core, baseline and optional-module acceptance separately.
 
@@ -18,7 +18,9 @@
 
 ## First superadmin and local text backup
 
-- In the authorized local NextSetup session, collect and confirm the operator-chosen username and permanent password before installation. Enforce NextID password policy and do not start installation or download on validation failure. No fixed username, temporary password, automatic sign-in, or forced first-login reset.
+- In the authorized local NextSetup session, collect and confirm the operator-chosen username and permanent password before installation. Enforce NextID password policy and do not start installation or download on validation failure. No fixed username, temporary password, unsigned administrator session, or forced first-login reset.
 - Confirm that the text file is unencrypted and that others with access to Downloads or its synced copies can read it. On installation approval, initiate one automatic browser download of `nextlife-yonetici.txt` containing the chosen username and password. Do not download on cancellation or validation failure. Produce the file in browser memory only; do not put the password in GitHub Pages, URLs, logs, install state, handoff receipts, or browser storage.
-- After a successful installation, open the NextLife sign-in page and use the chosen credentials in the regular login flow. Retrying does not change an existing administrator's password.
+- After a successful installation, establish a verified NextID browser session via the standard identity flow, then hand off through NextLife to NextMonitor. If the session cannot be verified, show the NextID sign-in page; never let Setup mint an administrator session. Retrying does not change an existing administrator's password.
 - Acceptance: use synthetic credentials to verify validation, a single download, no downloads on invalid input or cancellation, first login, and preservation of an existing account on retry. This behavior is not shipped yet.
+
+[Module role format / Modül rol standardı](../Roles/README.md).

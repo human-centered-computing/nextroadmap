@@ -1,0 +1,76 @@
+[
+  {
+    "module": "NextLife",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextID",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextRole",
+    "status": "partial-example",
+    "example": "NextRole/roles.json"
+  },
+  {
+    "module": "NextLog",
+    "status": "partial-example",
+    "example": "NextLog/roles.json"
+  },
+  {
+    "module": "NextSupport",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextOrg",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextVoice",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextProject",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextResult",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextDeveloper",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextAI",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextShield",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextHuman",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextNotify",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextContribution",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextLedger",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextMonitor",
+    "status": "awaiting-source-verification"
+  },
+  {
+    "module": "NextDesign",
+    "status": "awaiting-source-verification"
+  }
+]

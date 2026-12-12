@@ -27,7 +27,9 @@
 
 ## İlk süper admin ve yerel metin yedeği
 
-- Yerel, yetkili NextSetup oturumunda kullanıcı adı, parola ve parola teyidi alınır. NextID parola politikasını doğrula; geçersiz girişte kurulumu veya indirmeyi başlatma. Sabit kullanıcı adı, geçici parola, otomatik giriş ve zorunlu ilk parola değişikliği yoktur.
+- Yerel, yetkili NextSetup oturumunda kullanıcı adı, parola ve parola teyidi alınır. NextID parola politikasını doğrula; geçersiz girişte kurulumu veya indirmeyi başlatma. Sabit kullanıcı adı, geçici parola, doğrulanmamış yönetici oturumu ve zorunlu ilk parola değişikliği yoktur.
 - Onay ekranı indirilecek dosyanın şifrelenmediğini, İndirilenler klasörüne erişen ya da bu klasörü eşitleyen kişilerin parolayı okuyabileceğini belirtir. Kullanıcı kurulumu onayladığında tarayıcı kullanıcı adı ve parolayı içeren `nextlife-yonetici.txt` dosyasını otomatik olarak bir kez indirir. Onay iptalinde veya doğrulama hatasında indirme yoktur. Dosya tarayıcı belleğinde üretilir; GitHub Pages, URL, log, kurulum kaydı, devir kaydı ve tarayıcı depolarına parola yazılmaz.
-- Başarılı kurulum NextLife giriş ekranını açar. Kullanıcı aynı bilgilerle normal giriş yapar. Tekrar çalıştırmak mevcut hesabın parolasını değiştirmez.
+- Başarılı kurulumdan sonra NextID standart, doğrulanmış giriş akışıyla tarayıcıda oturum oluşturur ve NextLife üzerinden NextMonitor’a yönlendirir. Oturum doğrulanamazsa NextID giriş ekranı gösterilir; kurucu kendi başına yönetici oturumu üretmez. Tekrar çalıştırmak mevcut hesabın parolasını değiştirmez.
 - Kabul testi: örnek kimlik bilgileriyle doğrulama ve tek indirme, iptal ve geçersiz girişte sıfır indirme, başarılı ilk giriş, tekrar denemede mevcut hesabın korunması. Henüz yayımlanmış işlev değildir.
+
+[Module role format / Modül rol standardı](../Roles/README.md).

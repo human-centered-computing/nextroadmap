@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "module": "nextlog",
+  "roles": [
+    {
+      "id": "nextlog.audit.view",
+      "description": {
+        "en": "Read authorized audit records; does not allow changing them.",
+        "tr": "Yetkili denetim kayıtlarını okur; kayıtları değiştirme yetkisi vermez."
+      }
+    }
+  ]
+}
