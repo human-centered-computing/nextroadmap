@@ -25,6 +25,8 @@ Yalnızca yalıtılmış test kurulumunda her modül için bir hesap oluştur: g
 
 İlk kurulumda tek bir platform süper yöneticisi (`admin`) tanımlanır. Bu hesap tüm modülleri yönetebilir, ancak test hesaplarından ayrıdır. Hazır veya ortak parola kullanılmaz: yönetici ilk kurulumda benzersiz parola belirler ya da tek kullanımlık kurulum bilgisi alır. Normal rol kayıtları ve test hesapları mevcut yönetici parolalarını değiştirmez.
 
+[Güncel modül test ve dağıtım listesi](MODULE-TEST-STATUS.tr.md).
+
 ## 2. Sonraki aşama: NextMonitor'dan tek adımla ek modül
 
 Ekipler kendi modüllerini geliştirip kaynak kodu, lisansı, kurulum bildirimi ve test edilmiş imajıyla GitHub'da paylaşabilir. Kataloğa kabul edilen uyumlu sürüm [NextMonitor](../NextMonitor/README.tr.md) ekranında **Pasif** görünür. Pasif görünmek indirme veya kurulum başlatmaz ve modülü varsayılan 16'ya eklemez.
