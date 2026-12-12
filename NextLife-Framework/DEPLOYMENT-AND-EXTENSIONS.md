@@ -19,6 +19,12 @@ Each module declares its roles in its versioned installation manifest. Setup or 
 
 Test each application module with NextID and NextRole but without other application modules: verify automatic registration in both systems, authorized access and unauthorized denial. The Phase 1 exit gate is a fresh Setup installation, sign-in in Chrome with an authorized account, and successful access and basic functional checks for all 16 modules.
 
+### Module-scoped test accounts
+
+Create one account per module only in isolated test installations: display name `Test User <Module>`, username `test-user-<module-id>`. For example, `Test User Rıza` can sign in to NextLife but can use only the Rıza application module, with its assigned test roles. Other modules are hidden in the menu and deny access through direct links and API requests. Test accounts have no admin privileges and are not created in production or real institution profiles.
+
+Create one initial platform superadmin (`admin`) during bootstrap. The account can manage all modules and is separate from test accounts. Do not use a shared or preset password: the admin chooses a unique password at setup or receives a one-time bootstrap credential. Routine role registration and test-account provisioning do not change existing admin passwords.
+
 ## 2. Later stage: one-click module installation in NextMonitor
 
 Teams can develop and share their own modules on GitHub with source, license, an installation manifest and a tested image. A compatible release admitted to the catalog appears as **Inactive** in [NextMonitor](../NextMonitor/README.md). Listing the module neither downloads nor installs it and does not add it to the baseline 16.
