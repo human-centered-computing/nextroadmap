@@ -24,3 +24,9 @@
 - Acceptance: use synthetic credentials to verify validation, a single download, no downloads on invalid input or cancellation, first login, and preservation of an existing account on retry. This behavior is not shipped yet.
 
 [Module role format / Modül rol standardı](../Roles/README.md).
+
+## NextLife landing page: one product face across installations
+
+The NextLife landing page is the shared product page, not NextHome. Default, Harran, and other institutional profiles serve the same NextLife landing template, product explanation, and sign-in path at their configured domain. The page explains what NextLife does, how independent modules work together, how identity and authorization work, and how to get started. The profile sets the domain and deployment settings; institution-specific content does not replace the product explanation. Institution and user data remain in the authenticated workspace.
+
+Acceptance: open separate Default and institutional test domains. In the same locale, verify identical product titles and core explanatory content, equivalent sign-in entry points, and a post-login menu restricted to installed, authorized modules.
