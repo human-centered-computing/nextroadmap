@@ -42,3 +42,7 @@ Record practical owners, reviewer availability, licenses, non-goals, measurable 
 ## 2026-12-01 routing and local pilot update
 
 See [NLF-A03 — canonical module routing and local delivery status](MODULE-ROUTING.md). It records later explicit authorization and tested local behavior, preserving this historical planning baseline. NextOrg institution management and initial NextVoice submission/own tracking are locally implemented; the feedback extensions and wider module/factory scope remain distinct. Development PRs and self-run tests are not independent acceptance or production release.
+
+## Installation and community modules
+
+[Initial setup, profile selection and extra module activation through NextMonitor](DEPLOYMENT-AND-EXTENSIONS.md).

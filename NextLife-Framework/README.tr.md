@@ -33,3 +33,7 @@ NLF-01, 26 Kasım 2026 tarihli temel analiz; öneri/ertelendi. O tarihte NextDev
 Sonraki açık yetki kapsamında yerelde test edilen NextOrg yönetimi, NextVoice ilk pilotu ve ortak modül adresleri kaydedildi. Takdir/teşekkür, birim seçimi ve yanıt/görev/proje aşamalarının durumu ayrıca ayrıldı. Eski kararlar korunur; bağımsız kabul ve üretim yayını bekliyor.
 
 [NLF-A03](MODULE-ROUTING.md).
+
+## Kurulum ve topluluk modülleri
+
+[İlk kurulum, profil seçimi ve NextMonitor ile ek modül etkinleştirme](DEPLOYMENT-AND-EXTENSIONS.tr.md).

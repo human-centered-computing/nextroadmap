@@ -38,3 +38,7 @@ Görüşmede onaylanan mimari karar: Her modül bağımsız dağıtılabilmeli, 
 Kabul: Her modülü tek başına ve API sözleşmelerini ayrı test et; bir modülü durdur ve kontrollü kısıtlanmayı doğrula; NextMonitor'u kapat ve modüllerin/API çağrılarının sürdüğünü doğrula; yeniden açınca eksik/eski telemetriyi eşitle; sentetik ortamda yetkili işlemleri, yetkisiz işlem reddini, zaman aşımını, adaptör arızasını, kurtarmayı, gizliliği ve denetimi test et. Kanıtları kaydet.
 
 Sıra: manifest/API standardı, bağımsız çalışma ve sözleşme testleri, salt okunur izleme, güvenli operasyon yönetimi. Yalnız analiz; NMON-01 güvenlik koşulları geçerli. Uygulama veya üretim yetkisi verilmemiştir.
+
+## NMON-03 — Topluluk modülünü tek adımda etkinleştirme
+
+Kataloğa kabul edilen modül önce pasif listelenir; indirme ve kurulum ancak yetkili **Etkinleştir** işlemiyle başlar. İlk 16 modülün kurulumu ve etkinleştirme kabul ölçütleri: [NextLife ilk kurulum ve topluluk modülleri](../NextLife-Framework/DEPLOYMENT-AND-EXTENSIONS.tr.md).
