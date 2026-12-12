@@ -13,6 +13,12 @@ Default ve Harran aynı [16 temel modülü](https://github.com/human-centered-co
 
 **Kabul ölçütü:** Her modül tek başına çalışmalı ve yayımlanmış imajından yeniden kurulabilmeli. Ardından temiz bir ortamda Setup komutuyla profil seçimi, giriş ve yetkili menü erişimi ile 16 modülün birlikte çalışması doğrulanmalı. Yalnızca giriş ekranının açılması tam kurulum sayılmaz.
 
+### Otomatik rol kaydı ve geçiş koşulu
+
+Her modül, rollerini sürümlü kurulum bildiriminde taşır. Setup veya NextMonitor etkinleştirmesi bu rol tanımlarını ilgili kurum ve modül kapsamında NextID ile NextRole'a otomatik kaydeder. NextID kimliği doğrular ve gereken rol bilgisini sağlar; NextRole izinleri ve atamaları yönetir. Rol tanımının kaydı bir kişiye yetki vermez. Yeniden kurulum kayıtları çoğaltmaz, mevcut atamaları korur. Kayıt çakışırsa veya iki sistemden birine tamamlanamazsa modül etkinleşmez ve mevcut erişimler değişmez.
+
+Her uygulama modülünü diğer uygulama modülleri olmadan, NextID ve NextRole ile test et: iki sistemde otomatik rol kaydı, yetkili erişim ve yetkisiz erişimin reddi. İlk aşamanın geçiş şartı, temiz Setup kurulumunun ardından Chrome'da yetkili kullanıcıyla oturum açmak, 16 modülün her birini açmak ve temel işlevlerini doğrulamaktır.
+
 ## 2. Sonraki aşama: NextMonitor'dan tek adımla ek modül
 
 Ekipler kendi modüllerini geliştirip kaynak kodu, lisansı, kurulum bildirimi ve test edilmiş imajıyla GitHub'da paylaşabilir. Kataloğa kabul edilen uyumlu sürüm [NextMonitor](../NextMonitor/README.tr.md) ekranında **Pasif** görünür. Pasif görünmek indirme veya kurulum başlatmaz ve modülü varsayılan 16'ya eklemez.

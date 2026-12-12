@@ -13,6 +13,12 @@ Default and Harran target the same [16 baseline modules](https://github.com/huma
 
 **Acceptance:** Each module runs on its own and can be reinstalled from its published image. Then verify profile selection from the Setup command, sign-in, authorized menu access and operation of all 16 modules together in a fresh environment. A working sign-in page alone does not count as a full installation.
 
+### Automatic role registration and Phase 1 exit gate
+
+Each module declares its roles in its versioned installation manifest. Setup or NextMonitor activation automatically registers these definitions in NextID and NextRole, scoped to the institution and module. NextID authenticates and supplies required role information; NextRole manages permissions and assignments. Registering definitions does not grant access to a person. Reinstallation does not duplicate entries or alter current assignments. If definitions conflict or either registration fails, the module stays inactive and existing access does not change.
+
+Test each application module with NextID and NextRole but without other application modules: verify automatic registration in both systems, authorized access and unauthorized denial. The Phase 1 exit gate is a fresh Setup installation, sign-in in Chrome with an authorized account, and successful access and basic functional checks for all 16 modules.
+
 ## 2. Later stage: one-click module installation in NextMonitor
 
 Teams can develop and share their own modules on GitHub with source, license, an installation manifest and a tested image. A compatible release admitted to the catalog appears as **Inactive** in [NextMonitor](../NextMonitor/README.md). Listing the module neither downloads nor installs it and does not add it to the baseline 16.
